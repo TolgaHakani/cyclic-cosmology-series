@@ -1,0 +1,21 @@
+(A) Ince kabuk: Compton boyu / nesne boyu  (m_eff^2 ~ 4 pi G rho alpha-egimi ~ G rho)
+   Gunes (ort. yogunluk 1.41 g/cm3)        : Compton ~ 6.75e+13 cm, boy 7.0e+10 cm, oran 9.7e+02
+   Dunya (5.5)                             : Compton ~ 3.42e+13 cm, boy 6.4e+08 cm, oran 5.4e+04
+   Gunes Sistemi gezegenler arasi (1e-23)  : Compton ~ 2.54e+25 cm, boy 1.5e+15 cm, oran 1.7e+10
+   Samanyolu diski (7e-24)                 : Compton ~ 3.03e+25 cm, boy 3.0e+22 cm, oran 1.0e+03
+   -> oran >> 1 her olcekte: karanlik enerji olcekli bir potansiyelle ince kabuk perdelemesi olusmaz;
+      Brax ve ark. gibi cok dik potansiyel (ince ayar) gerekir.
+
+(B) Damour-Nordtvedt cekicisi: V = Lambda, psi(N) carpisma sonrasindan (a=1e-12) bugune
+   q=1.44: w_f=0.180 -> w(BBN)=0.180, w(rek)=0.100, w(bugun)=0.0000;  G_BBN/G_0-1=+0.045, G_rek/G_0-1=+0.013;  Gdot/G=-9.8e-19/yil, gamma-1=-1.4e-09
+   q=1.56: w_f=0.219 -> w(BBN)=0.219, w(rek)=0.122, w(bugun)=0.0001;  G_BBN/G_0-1=+0.067, G_rek/G_0-1=+0.020;  Gdot/G=-1.6e-18/yil, gamma-1=-2.4e-09
+   q=2.0: w_f=0.333 -> w(BBN)=0.333, w(rek)=0.191, w(bugun)=0.0001;  G_BBN/G_0-1=+0.167, G_rek/G_0-1=+0.050;  Gdot/G=-5.2e-18/yil, gamma-1=-9.5e-09
+   q=2.77: w_f=0.469 -> w(BBN)=0.469, w(rek)=0.282, w(bugun)=0.0003;  G_BBN/G_0-1=+0.377, G_rek/G_0-1=+0.115;  Gdot/G=-1.8e-17/yil, gamma-1=-4.5e-08
+   q=1.5 (w_f=0.2) evrimi: z=10000: w=0.1802, z=3400: w=0.1540, z=1100: w=0.1113, z=100: w=0.0298, z=10: w=0.0041, z=3: w=0.0011, z=1: w=0.0003, z=0: w=0.0001
+
+(C) Genisleme icin G (tensor, G(+) = G/(1-w^2)) ve kinetik enerji payi; Makale 24 BBN %95: G_BBN/G-1 in [-0.084, +0.054]
+   q=1.44: G_BBN/G_0-1 = +0.034 (uyumlu),  G_rek/G_0-1 = +0.010,  en buyuk kinetik pay 1.4e-03
+   q=1.56: G_BBN/G_0-1 = +0.050 (uyumlu),  G_rek/G_0-1 = +0.015,  en buyuk kinetik pay 2.1e-03
+   q=2.0: G_BBN/G_0-1 = +0.125 (DISLANDI),  G_rek/G_0-1 = +0.038,  en buyuk kinetik pay 5.2e-03
+   q=2.77: G_BBN/G_0-1 = +0.283 (DISLANDI),  G_rek/G_0-1 = +0.086,  en buyuk kinetik pay 1.1e-02
+   BBN siniri -> w_f < 0.226, q < 1.585;  H31 penceresiyle: q in [1.44, 1.59]

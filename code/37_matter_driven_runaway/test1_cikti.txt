@@ -1,0 +1,32 @@
+(a) alan butcesi: Cassini bolgesi w<0.0061 -> psi < 0.0149 ;  MESSENGER (|phi'|=0.26) w<0.0027 -> psi < 0.0066
+    Makale 35 tablosunda varsayilan |phi'| = 0.10-0.25 ile sinira kalan sure (e-katlanma):
+      w=0.0061, |phi'|=0.1: sinira 0.149 e-katlanma (~2.16 Gyr)
+      w=0.0061, |phi'|=0.25: sinira 0.060 e-katlanma (~0.87 Gyr)
+      w=0.003, |phi'|=0.1: sinira 0.073 e-katlanma (~1.06 Gyr)
+      w=0.003, |phi'|=0.25: sinira 0.029 e-katlanma (~0.43 Gyr)
+      w=0.0012, |phi'|=0.1: sinira 0.029 e-katlanma (~0.43 Gyr)
+      w=0.0012, |phi'|=0.25: sinira 0.012 e-katlanma (~0.17 Gyr)
+    son ~1 e-katlanma (karanlik enerji cagi) boyunca Cassini bolgesinde kalmak icin |phi'| < 0.0149  ->  1+w < 1.1e-04  (pratikte kozmolojik sabit)
+
+(b) H31 donma degerinden Cassini bolgesine gereken alan yolu:
+    q=1.44: w_f=0.180, psi_f=0.447, gereken yol 0.432
+    q=2.0: w_f=0.333, psi_f=0.849, gereken yol 0.834
+    q=2.77: w_f=0.469, psi_f=1.248, gereken yol 1.233
+
+(c) BBN oncesi kacis: H ~ m aninda rho_osc/rho_r ~ Dpsi^2/6, esitlige kadar ~ T_osc/T_esit kat buyur (T_esit=0.8 eV)
+    q=1.44: Dpsi=0.43, baslangic 0.031;  T_osc=1e+06 eV -> esitlikte rho_osc/rho_r ~ 3.9e+04  (karanlik madde ~1)
+    q=1.44: Dpsi=0.43, baslangic 0.031;  T_osc=1e+09 eV -> esitlikte rho_osc/rho_r ~ 3.9e+07  (karanlik madde ~1)
+    q=2.0: Dpsi=0.83, baslangic 0.116;  T_osc=1e+06 eV -> esitlikte rho_osc/rho_r ~ 1.4e+05  (karanlik madde ~1)
+    q=2.0: Dpsi=0.83, baslangic 0.116;  T_osc=1e+09 eV -> esitlikte rho_osc/rho_r ~ 1.4e+08  (karanlik madde ~1)
+    -> radyon hafifse evreni kat kat kapatir; bozunmasi icin m >~ 10-100 TeV gerekir: o zaman agir/kararlidir, karanlik enerji olamaz
+
+(d) BBN sonrasi kacis: G degisimi ve hizi
+    q=1.44: Delta G/G = 0.034;  5-10 Gyr icinde olursa |Gdot/G| ~ 6.7e-12-3.4e-12 /yil  (MESSENGER sinir 4e-14)
+    q=1.56: Delta G/G = 0.050;  5-10 Gyr icinde olursa |Gdot/G| ~ 1.0e-11-5.0e-12 /yil  (MESSENGER sinir 4e-14)
+    q=2.0: Delta G/G = 0.125;  5-10 Gyr icinde olursa |Gdot/G| ~ 2.5e-11-1.3e-11 /yil  (MESSENGER sinir 4e-14)
+    q=2.77: Delta G/G = 0.283;  5-10 Gyr icinde olursa |Gdot/G| ~ 5.7e-11-2.8e-11 /yil  (MESSENGER sinir 4e-14)
+
+(e) Ozel an: |phi'| hizinda Cassini bolgesini (psi<0.015) gecis suresi / karanlik enerji cagi (~1 e-katlanma)
+    |phi'|=0.05: 29.9%
+    |phi'|=0.1: 14.9%
+    |phi'|=0.26: 5.7%
