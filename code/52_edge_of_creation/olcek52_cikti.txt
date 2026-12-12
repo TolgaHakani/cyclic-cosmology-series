@@ -1,0 +1,9 @@
+   durum      H_duvar[GeV]   l_duvar   gereken M₁₁ (duvarda)   H_UV·l_UV (=gereken M₁₁, çarpışmada)   M₁₁ = 4e16 GeV ile
+   β=0,003     6.11e+15       40.4        2.47e+17 GeV             1.57e+18 GeV                    duvarda da kalır
+   β=0,010     1.80e+15       39.9        7.17e+16 GeV             4.56e+17 GeV                    duvarda da kalır
+   β=0,030     5.04e+14       39.3        1.98e+16 GeV             1.26e+17 GeV                    yalnız duvarda geçer
+
+   H·L'nin 1'i geçtiği nokta (M₁₁ = 4e16 GeV): duvardan sonra N* = 2 ln(M₁₁/(H_duvar l_duvar)) k e-katı (negatifse duvardan önce).
+   β=0,003: N* = -3.64 (N_d = 3.7)
+   β=0,010: N* = -1.17 (N_d = 3.7)
+   β=0,030: N* = +1.41 (N_d = 3.7)

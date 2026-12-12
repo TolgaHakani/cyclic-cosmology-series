@@ -1,0 +1,14 @@
+Kalan aksiyon tayfı ve aksiyon karanlık madde payına sınır (α₀ = π/2 ve α₀ = π/2 ± 0,3):
+   durum                 α₀       P_δα        P_Sa/P_ζ (R_a=1)   R_a,max (tam ilişkili, β<0,001)   R_a,max (ilişkisiz, β<0,039)
+   θ=28,9°, β=0,003      1.571    8.47e-05       4.03e+04               1.58e-04                         1.00e-03
+   θ=28,9°, β=0,003      1.271    9.28e-05       8.12e+04               1.11e-04                         7.07e-04
+   θ=28,9°, β=0,003      1.871    9.28e-05       2.40e+04               2.04e-04                         1.30e-03
+   θ=28,9°, β=0,010      1.571    7.22e-06       3.44e+03               5.40e-04                         3.44e-03
+   θ=28,9°, β=0,010      1.271    7.91e-06       6.92e+03               3.80e-04                         2.42e-03
+   θ=28,9°, β=0,010      1.871    7.91e-06       2.05e+03               6.99e-04                         4.45e-03
+   θ=28,9°, β=0,030      1.571    5.55e-07       2.64e+02               1.95e-03                         1.24e-02
+   θ=28,9°, β=0,030      1.271    6.08e-07       5.32e+02               1.37e-03                         8.73e-03
+   θ=28,9°, β=0,030      1.871    6.08e-07       1.57e+02               2.52e-03                         1.61e-02
+
+Sonuç: aksiyon ya kütlesiz kalmalı (enerjice önemsiz) ya da karanlık maddenin en çok ~10⁻³'ünü oluşturmalı.
+Aksiyon baskın olup bozunursa (eğrilik alanı/kurvaton benzeri) ζ'nin kendisi değişir; bu dal ayrıca hesaplanmalıdır.
