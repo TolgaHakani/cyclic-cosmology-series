@@ -1,0 +1,11 @@
+{
+ "dN_bbn_max": 0.33171428571428574,
+ "x_max_bbn": 0.532035925170635,
+ "dN_cmb_max": 0.28,
+ "x_max_cmb": 0.46211217955134093,
+ "dN_at_x02": 0.009824000000000001,
+ "f_br_conservative": 0.05,
+ "d_max_micron": 52,
+ "r_now": 0.036,
+ "sigma_r_future": 0.001
+}
