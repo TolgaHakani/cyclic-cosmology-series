@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use these papers or code, please cite the individual Zenodo records listed in README.md. This entry cites the series as a whole."
+title: "Cyclic Cosmology with Ghost-Free Log-Periodic Dark Energy: A Paper Series"
+authors:
+  - family-names: Hakani
+    given-names: Tolga
+    orcid: "https://orcid.org/0009-0000-6677-1260"
+date-released: 2026-12-10
+license: CC-BY-4.0
+type: dataset
+keywords:
+  - cosmology
+  - dark energy
+  - conformal cyclic cosmology
+  - primordial power spectrum
+  - DESI
+  - philosophy of cosmology
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24534874
+    description: "Paper 2 (main dark-energy model)"
+preferred-citation:
+  type: article
+  title: "Oscillating Dark Energy That Does Not Cross the Phantom Divide: A Ghost-Free Log-Periodic Parametrization for DESI DR2"
+  authors:
+    - family-names: Hakani
+      given-names: Tolga
+      orcid: "https://orcid.org/0009-0000-6677-1260"
+  year: 2026
+  doi: 10.5281/zenodo.24534874
+  publisher:
+    name: Zenodo
