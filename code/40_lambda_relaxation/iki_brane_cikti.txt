@@ -1,0 +1,25 @@
+1) H bizim branede: tam cozum vs kapali bicim  (H l)^2 = 2 rho+ + rho+^2  [= RS Friedmann: H^2 = (k^2/3) rho (1 + rho/2 sigma)]
+   rho+=1e-06 rho-=-2.0e-06: (Hl)^2=2.000001e-06  formul=2.000001e-06  statik=True  L=0.3466  w=0.7071  Einstein hatasi=4.4e-16
+   rho+=1e-06 rho-=-1.0e-05: (Hl)^2=2.000001e-06  formul=2.000001e-06  statik=True  L=1.1513  w=0.3162  Einstein hatasi=4.4e-16
+   rho+=1e-06 rho-=-5.0e-01: (Hl)^2=2.000001e-06  formul=2.000001e-06  statik=True  L=6.4496  w=0.0013  Einstein hatasi=4.4e-16
+   rho+=1e-03 rho-=-2.0e-03: (Hl)^2=2.001000e-03  formul=2.001000e-03  statik=True  L=0.3463  w=0.7069  Einstein hatasi=4.4e-16
+   rho+=1e-03 rho-=-1.0e-02: (Hl)^2=2.001000e-03  formul=2.001000e-03  statik=True  L=1.149  w=0.3155  Einstein hatasi=4.4e-16
+   rho+=1e-03 rho-=-5.0e-01: (Hl)^2=2.001000e-03  formul=2.001000e-03  statik=True  L=2.996  w=0.04  Einstein hatasi=4.4e-16
+   rho+=1e-01 rho-=-2.0e-01: (Hl)^2=2.100000e-01  formul=2.100000e-01  statik=True  L=0.3233  w=0.6908  Einstein hatasi=1.1e-16
+   rho+=1e-01 rho-=-1.0e+00: (Hl)^2=2.100000e-01  formul=2.100000e-01  statik=True  L=0.973  w=0.2646  Einstein hatasi=1.1e-16
+   rho+=1e-01 rho-=-5.0e-01: (Hl)^2=2.100000e-01  formul=2.100000e-01  statik=True  L=0.7175  w=0.4099  Einstein hatasi=1.7e-16
+
+2) Ayna vakumunun etkisi: rho+ sabit (1e-3), rho- taranir
+   rho-=-0.5000: (Hl)^2=2.001000e-03  statik=True  L=2.9960  w=0.0400
+   rho-=-0.0100: (Hl)^2=2.001000e-03  statik=True  L=1.1490  w=0.3155
+   rho-=-0.0020: (Hl)^2=2.001000e-03  statik=True  L=0.3463  w=0.7069
+   rho-=-0.0011: (Hl)^2=2.001000e-03  statik=True  L=0.0476  w=0.9534
+   rho-=-0.0010: (Hl)^2=2.001000e-03  statik=False  L=-  w=-
+   rho-=-0.0009: (Hl)^2=2.001000e-03  statik=False  L=-  w=-
+   rho-=+0.0000: (Hl)^2=2.001000e-03  statik=False  L=-  w=-
+   rho-=+0.0100: (Hl)^2=2.001000e-03  statik=False  L=-  w=-
+
+3) Enerji paritesi rho- = -rho+ : s- = s+ -> L = 0 (braneler cakisir), H yine yalniz rho+'dan
+   rho+=1e-06: L=6.17e-10, w=1.000000, (Hl)^2=2.000e-06
+   rho+=1e-03: L=5.00e-10, w=1.000000, (Hl)^2=2.001e-03
+   rho+=1e-01: L=4.76e-10, w=1.000000, (Hl)^2=2.100e-01

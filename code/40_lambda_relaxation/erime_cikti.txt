@@ -1,0 +1,33 @@
+1) Carpismada gizli sektorun isinmasi (iz anomalisi) ve bugunku foton sicakligina gore oran
+   SU(2): pay 6.1e-05, T_h/T (carpisma) = 0.18, T_h/T_gamma = 0.060, Delta N_eff = 1.7e-04
+   SU(3): pay 1.4e-04, T_h/T (carpisma) = 0.17, T_h/T_gamma = 0.058, Delta N_eff = 3.9e-04
+
+2) Asilan minimum sayisi (beta=0.1, eps=2 rho_Lambda, M = 4.76 meV)
+   n=3.33 (saf SU(2)  ) f=1e+14 GeV: r=0.03: 0.00057  r=0.06: 0.0061  r=0.1: 0.033  r=0.17: 0.18  r=0.3: 1.1
+   n=3.33 (saf SU(2)  ) f=1e+15 GeV: r=0.03: 5.7e-06  r=0.06: 6.1e-05  r=0.1: 0.00033  r=0.17: 0.0018  r=0.3: 0.011
+   n=3.33 (saf SU(2)  ) f=1e+16 GeV: r=0.03: 5.7e-08  r=0.06: 6.1e-07  r=0.1: 3.3e-06  r=0.17: 1.8e-05  r=0.3: 0.00011
+   n=7.00 (saf SU(3)  ) f=1e+14 GeV: r=0.03: 0.0053  r=0.06: 0.051  r=0.1: 0.26  r=0.17: 1.4  r=0.3: 7.8
+   n=7.00 (saf SU(3)  ) f=1e+15 GeV: r=0.03: 5.3e-05  r=0.06: 0.00051  r=0.1: 0.0026  r=0.17: 0.014  r=0.3: 0.078
+   n=7.00 (saf SU(3)  ) f=1e+16 GeV: r=0.03: 5.3e-07  r=0.06: 5.1e-06  r=0.1: 2.6e-05  r=0.17: 0.00014  r=0.3: 0.00078
+   n=8.00 (QCD benzeri) f=1e+14 GeV: r=0.03: 0.0067  r=0.06: 0.065  r=0.1: 0.33  r=0.17: 1.7  r=0.3: 9.8
+   n=8.00 (QCD benzeri) f=1e+15 GeV: r=0.03: 6.7e-05  r=0.06: 0.00065  r=0.1: 0.0033  r=0.17: 0.017  r=0.3: 0.098
+   n=8.00 (QCD benzeri) f=1e+16 GeV: r=0.03: 6.7e-07  r=0.06: 6.5e-06  r=0.1: 3.3e-05  r=0.17: 0.00017  r=0.3: 0.00098
+
+3) Esik: yarim minimumdan az yuvarlanma icin T_h/T_gamma ust siniri
+   n=3.33 f=1e+14: T_h/T_gamma < 0.234
+   n=3.33 f=3e+14: T_h/T_gamma < 0.475
+   n=3.33 f=1e+15: T_h/T_gamma < 1.000
+   n=3.33 f=1e+16: T_h/T_gamma < 1.000
+   n=7.00 f=1e+14: T_h/T_gamma < 0.123
+   n=7.00 f=3e+14: T_h/T_gamma < 0.250
+   n=7.00 f=1e+15: T_h/T_gamma < 0.546
+   n=7.00 f=1e+16: T_h/T_gamma < 1.000
+   n=8.00 f=1e+14: T_h/T_gamma < 0.113
+   n=8.00 f=3e+14: T_h/T_gamma < 0.230
+   n=8.00 f=1e+15: T_h/T_gamma < 0.509
+   n=8.00 f=1e+16: T_h/T_gamma < 1.000
+
+4) Carpisma tekmesi: kuantum tekmeleri dphi ~ H/2pi; bir minimum icin H ~ 2 pi f -> T_carp < sqrt(2 pi f M_P_red)
+   f=1e+14 GeV: T_carpisma < 3.9e+16 GeV
+   f=1e+15 GeV: T_carpisma < 1.2e+17 GeV
+   f=1e+16 GeV: T_carpisma < 3.9e+17 GeV
