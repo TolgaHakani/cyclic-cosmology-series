@@ -1,0 +1,14 @@
+(0) Denetim: tek döngü (n_s = 1 beklenir) ve kuvvet yasası duvarı q = 175 (n_s = 0,9682, α_s = 0 beklenir)
+   tek döngü: n_s = 1.00000, α_s = -1.4e-14, ε = 4.00000
+   kuvvet yasası q = 175: n_s = 0.96819, α_s = -2.2e-07, ε = 3.90671
+
+(1) Kritik yarıçap duvarı: kip çözümünden n_s(k); n_s = 0,9682 olan ölçekte kayma ve vadinin konumu
+     k_w    n_s        α_s (kip)     α_s (zarf, kritik48)   d = R/R_c − 1    ε (arka plan)    Planck Δχ²     1σ içinde mi (−0,0115…+0,0018)
+      2   0.9682    -0.01576       -0.01517             0.0268          3.9105         +2.14         hayır
+      3   0.9682    -0.01140       -0.01134             0.0348          3.9102         +0.49         evet
+      4   0.9682    -0.00896       -0.00903             0.0421          3.9100         -0.06         evet
+      6   0.9682    -0.00627       -0.00638             0.0560          3.9094         -0.38         evet
+     10   0.9682    -0.00388       -0.00397             0.0832          3.9086         -0.50         evet
+     20   0.9682    -0.00192       -0.00196             0.1547          3.9078         -0.24         evet
+   (kip çözümü, eğim hızlı değişirken arka planın gecikmesini ve yerel formülün ötesindeki düzeltmeleri içerir)
+   Planck 2018 kayma uyumumuz: α_s = -0.0047 (-0.0115 … +0.0018)

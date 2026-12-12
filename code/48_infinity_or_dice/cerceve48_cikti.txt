@@ -1,0 +1,78 @@
+(1) Makale 47'nin pencere değerleri (dal 1: c ≈ b_eff(1−%1,2); dal 2)
+  dal 1: θ= +0.0°, c=2.795, p=0.256; ln V=+1.012L, ln ρ=-0.337L, ln ξ=-1.012L
+     Einstein: ω=+0.000, ln a eğimi=+0.256, ışık tam (+0.256), gözlemci tam
+     11B: ω=-0.337, ln a eğimi=-0.081, ışık tam (-0.419), gözlemci tam
+     10B sicim: ω=-0.506, ln a eğimi=-0.250, ışık tam (-0.756), gözlemci tam
+     orbifold momentumlu (11B): tam (-0.675)
+  dal 1: θ=+10.0°, c=2.753, p=0.264; ln V=+1.012L, ln ρ=-0.234L, ln ξ=-0.909L
+     Einstein: ω=+0.000, ln a eğimi=+0.264, ışık tam (+0.264), gözlemci tam
+     11B: ω=-0.389, ln a eğimi=-0.125, ışık tam (-0.514), gözlemci tam
+     10B sicim: ω=-0.506, ln a eğimi=-0.242, ışık tam (-0.748), gözlemci tam
+     orbifold momentumlu (11B): tam (-0.623)
+  dal 1: θ=+20.0°, c=2.626, p=0.290; ln V=+1.012L, ln ρ=-0.125L, ln ξ=-0.799L
+     Einstein: ω=+0.000, ln a eğimi=+0.290, ışık tam (+0.290), gözlemci tam
+     11B: ω=-0.444, ln a eğimi=-0.154, ışık tam (-0.597), gözlemci tam
+     10B sicim: ω=-0.506, ln a eğimi=-0.216, ışık tam (-0.722), gözlemci tam
+     orbifold momentumlu (11B): tam (-0.568)
+  dal 1: θ=+28.0°, c=2.468, p=0.328; ln V=+1.012L, ln ρ=-0.027L, ln ξ=-0.701L
+     Einstein: ω=+0.000, ln a eğimi=+0.328, ışık tam (+0.328), gözlemci tam
+     11B: ω=-0.493, ln a eğimi=-0.164, ışık tam (-0.657), gözlemci tam
+     10B sicim: ω=-0.506, ln a eğimi=-0.178, ışık tam (-0.684), gözlemci tam
+     orbifold momentumlu (11B): tam (-0.519)
+  dal 1: θ=-10.0°, c=2.753, p=0.264; ln V=+1.012L, ln ρ=-0.440L, ln ξ=-1.115L
+     Einstein: ω=+0.000, ln a eğimi=+0.264, ışık tam (+0.264), gözlemci tam
+     11B: ω=-0.286, ln a eğimi=-0.022, ışık tam (-0.308), gözlemci tam
+     10B sicim: ω=-0.506, ln a eğimi=-0.242, ışık tam (-0.748), gözlemci tam
+     orbifold momentumlu (11B): tam (-0.726)
+  dal 1: θ=-20.0°, c=2.626, p=0.290; ln V=+1.012L, ln ρ=-0.550L, ln ξ=-1.225L
+     Einstein: ω=+0.000, ln a eğimi=+0.290, ışık tam (+0.290), gözlemci tam
+     11B: ω=-0.231, ln a eğimi=+0.059, ışık tam (-0.172), gözlemci tam
+     10B sicim: ω=-0.506, ln a eğimi=-0.216, ışık tam (-0.722), gözlemci tam
+     orbifold momentumlu (11B): tam (-0.781)
+  dal 1: θ=-28.0°, c=2.468, p=0.328; ln V=+1.012L, ln ρ=-0.648L, ln ξ=-1.323L
+     Einstein: ω=+0.000, ln a eğimi=+0.328, ışık tam (+0.328), gözlemci tam
+     11B: ω=-0.182, ln a eğimi=+0.146, ışık tam (-0.036), gözlemci tam
+     10B sicim: ω=-0.506, ln a eğimi=-0.178, ışık tam (-0.684), gözlemci tam
+     orbifold momentumlu (11B): tam (-0.830)
+  dal 2: θ= +0.0°, c=2.568, p=0.303; ln V=+1.101L, ln ρ=-0.367L, ln ξ=-1.101L
+     Einstein: ω=+0.000, ln a eğimi=+0.303, ışık tam (+0.303), gözlemci tam
+     11B: ω=-0.367, ln a eğimi=-0.064, ışık tam (-0.431), gözlemci tam
+     10B sicim: ω=-0.551, ln a eğimi=-0.247, ışık tam (-0.798), gözlemci tam
+     orbifold momentumlu (11B): tam (-0.734)
+  dal 2: θ=+20.0°, c=2.510, p=0.317; ln V=+1.059L, ln ρ=-0.130L, ln ξ=-0.836L
+     Einstein: ω=+0.000, ln a eğimi=+0.317, ışık tam (+0.317), gözlemci tam
+     11B: ω=-0.464, ln a eğimi=-0.147, ışık tam (-0.611), gözlemci tam
+     10B sicim: ω=-0.529, ln a eğimi=-0.212, ışık tam (-0.741), gözlemci tam
+     orbifold momentumlu (11B): tam (-0.595)
+  dal 2: θ=+28.0°, c=2.457, p=0.331; ln V=+1.016L, ln ρ=-0.027L, ln ξ=-0.704L
+     Einstein: ω=+0.000, ln a eğimi=+0.331, ışık tam (+0.331), gözlemci tam
+     11B: ω=-0.495, ln a eğimi=-0.164, ışık tam (-0.658), gözlemci tam
+     10B sicim: ω=-0.508, ln a eğimi=-0.177, ışık tam (-0.685), gözlemci tam
+     orbifold momentumlu (11B): tam (-0.522)
+  => pencerenin tamamında üç çerçevede tamlık ve geçmişte ξ → 0: True
+
+(2) θ = 0'da çerçeve koşullarının c'ye göre sınırları
+  c=  1.00: p=2.000, ln a_11 eğimi=+1.057, ışık(11B)=+0.114, ışık(sicim)=-0.828, orbifold=-1.886
+  c=  1.50: p=0.889, ln a_11 eğimi=+0.260, ışık(11B)=-0.368, ışık(sicim)=-0.997, orbifold=-1.257
+  c=  2.00: p=0.500, ln a_11 eğimi=+0.029, ışık(11B)=-0.443, ışık(sicim)=-0.914, orbifold=-0.943
+  c=  2.45: p=0.333, ln a_11 eğimi=-0.052, ışık(11B)=-0.436, ışık(sicim)=-0.821, orbifold=-0.770
+  c=  2.80: p=0.255, ln a_11 eğimi=-0.082, ışık(11B)=-0.418, ışık(sicim)=-0.755, orbifold=-0.673
+  c=  4.00: p=0.125, ln a_11 eğimi=-0.111, ışık(11B)=-0.346, ışık(sicim)=-0.582, orbifold=-0.471
+  c=  8.00: p=0.031, ln a_11 eğimi=-0.087, ışık(11B)=-0.204, ışık(sicim)=-0.322, orbifold=-0.236
+  c= 20.00: p=0.005, ln a_11 eğimi=-0.042, ışık(11B)=-0.089, ışık(sicim)=-0.136, orbifold=-0.094
+  c=100.00: p=0.000, ln a_11 eğimi=-0.009, ışık(11B)=-0.019, ışık(sicim)=-0.028, orbifold=-0.019
+  (her sütunda ≥ −1 tamlık demektir; ln a eğimi > 0 geçmişte sonsuz büyük ölçek demektir)
+
+(3) Potansiyel ailesi V = −s^(−n) t^(−m) ve dilaton aksiyonunun b'si
+  n=2, m=0: θ=+0.0°, c=2.8284, b_eff=2.8284, b/c−1=+0.0000
+  n=1.976, m=0: θ=+0.0°, c=2.7945, b_eff=2.8284, b/c−1=+0.0121
+  n=2, m=0.5: θ=+8.2°, c=2.8577, b_eff=2.7994, b/c−1=-0.0204
+  n=2, m=-0.5: θ=-8.2°, c=2.8577, b_eff=2.7994, b/c−1=-0.0204
+  n=1, m=0: θ=+0.0°, c=1.4142, b_eff=2.8284, b/c−1=+1.0000
+  n=3, m=0: θ=+0.0°, c=4.2426, b_eff=2.8284, b/c−1=-0.3333
+  => m = 0 (T'den bağımsız potansiyel) ise θ = 0 ve b/c = 2/n: ölçekten bağımsızlık tam olarak V ∝ −(Re S)^−2 demektir.
+     m ≠ 0 yörüngeyi döndürür ve b/c < 1 yapar (mavi tayf): gözlenen kırmızı eğim m ≈ 0 ister.
+  Kapalı biçim (m = 0): ε = n², n_s − 1 = −2 n (2 − n)/(n² − 1)
+     n_s = 0.965: n = 1.9743, ε = 3.898
+     n_s = 0.9682: n = 1.9766, ε = 3.907
+     n_s = 0.9714: n = 1.9789, ε = 3.916

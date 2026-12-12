@@ -1,0 +1,57 @@
+E0  Tek döngü SS potansiyeli: V ∝ (n_F−n_B) s^-2 R_str^-4 ; S-aksiyonu Ω² ∝ s^-2  ⇒  Ω² ∝ V  ⇒  n_s = 1 (tam)
+    denetim: n = 2 → n_s = 1.000000
+
+E1  Serbest SS yarıçapları (Coudarchet vd. α = √(1/2 + 1/n)):
+    n=  1: c = 4α = 4.899, b_eff = 2/α = 1.633, b/c = 0.333, n_s = 2.455
+    n=  2: c = 4α = 4.000, b_eff = 2/α = 2.000, b/c = 0.500, n_s = 2.143
+    n=  3: c = 4α = 3.651, b_eff = 2/α = 2.191, b/c = 0.600, n_s = 1.941
+    n=  6: c = 4α = 3.266, b_eff = 2/α = 2.449, b/c = 0.750, n_s = 1.615
+    n=100: c = 4α = 2.857, b_eff = 2/α = 2.801, b/c = 0.980, n_s = 1.052
+    => her n için b/c = n/(n+2) < 1 (mavi). SS yarıçap(lar)ı H'den ağır sabitlenmeli; o zaman m = 0, n = 2 tam.
+
+E2  Kayma teoremi: n_etkin = 2 − δn(s), δn ∝ s^-k
+    k=1.00: |α_s| ≈ 0.0440  (DIŞLANIR)
+    k=0.50: |α_s| ≈ 0.0220  (DIŞLANIR)
+    k=0.15: |α_s| ≈ 0.0066  (Planck 1σ içinde)
+    k=0.10: |α_s| ≈ 0.0044  (Planck 1σ içinde)
+    k=0.05: |α_s| ≈ 0.0022  (Planck 1σ içinde)
+    gerekli δn = 0.0234. Tamsayı döngü katkıları (k = 1) ve 1/s'li eşik düzeltmeleri dışlanır;
+    sapma neredeyse SABİT bir üs olmalı (k ≲ 0,15): ör. ln s türü (k_etkin = 1/ln s, ln s ≳ 7) ya da sabit kesirli üs.
+
+E3  Güç yasası sabitleme: ikinci terim B s^-a R^-γ (B>0, γ>4 gerekir: küçük R'de itici)
+    Coudarchet vd.: her döngü düzeyinde KK kulesi katkısı ∝ M⁴ ∝ R^-4 (aynı üs) → γ = 4, minimum yok.
+     a  γ    c      b/c    n_s   (yalnız vadisi var ve ekpirotik olanlar)
+     0   5  4.714  0.2000  2.758
+     0   6  4.899  0.3333  2.455
+     1   5  4.899  0.3333  2.455
+    => vadi yalnız a < 2 için oluşuyor ve hepsi güçlü mavi; a = 2 (aynı döngü düzeyi) vadisiz. Kesirli a ile de n_s = 0,968 yakalanmıyor (aşağıda nan).
+    DÜZELTME (sabit48.py): yukarıdaki süzgeç (0<t<1) yalnız iki NEGATİF terimin vadisini arar. Negatif sürücü + POZİTİF duvar
+    için kararlı vadi t*<0 dalındadır; orada δ = (a−2)/(γ−4), b/c = 1/(1−2δ) ve a>2 kırmızı verir. Ayrıntı: sabit48_cikti.txt.
+    gözlenen n_s için gereken (kesirli) a: γ=5: a=nan, γ=6: a=nan, γ=8: a=nan, γ=12: a=nan
+
+E4  Heterotik M-kuramı K = −3 ln[s^{4/3} − (s−y)^{4/3}] homojen: K(λs, λy) = K − 4 ln λ
+    Işın boyunca u^T(∂²K)u = 4 → G_uu = 2 → ψ = √2 ln λ; aksiyon metriği ∝ λ^-2 → her aksiyon için b = √2.
+    V ∝ λ^-2: c = 1.414 (ekpiroz: False), b/c = 1.000, n_s = nan
+    V ∝ λ^-3: c = 2.121 (ekpiroz: False), b/c = 0.667, n_s = nan
+    V ∝ λ^-4: c = 2.828 (ekpiroz: True), b/c = 0.500, n_s = 2.333
+    V ∝ λ^-5: c = 3.536 (ekpiroz: True), b/c = 0.400, n_s = 2.429
+    => sabit-ξ yolu b = c ile ekpirozu birlikte veremez; dışlanır.
+
+E5  SS yarıçapının hangi birimde sabitlendiği: R_str ∝ s^-δ_R → n = 2 − 4δ_R
+    sicim birimi                      : δ_R = 0.0000 → n = 2.000, c = 2.828, n_s = 1.000
+    11B birimi (R_11 sabit, t sabit)  : δ_R = 0.1667 → n = 1.333, c = 1.886, ekpiroz yok
+    4B Planck birimi                  : δ_R = 0.5000 → n = 0.000, c = 0.000, ekpiroz yok
+    gözlenen n_s için δ_R = 0.00585: sicim birimine yakın, 11B birimine doğru %3.5'lik karışım.
+    Karışım, iki sabitleyici sertliği aynı s-kuvvetiyle ölçeklenirse SABİT kalır (kayma yok); ölçeklenmezse E2 kaymasına düşer.
+
+E6  İşaret ve geçiş
+    Benakli (2026) denk. 17.13: bozon kulesi kaymasız, fermiyon kulesi kaymış → V_D < 0. Kütlesiz düzeyde n_B > n_F gerekir.
+    Fraiman vd. (2024): O(16)×O(16) S¹'de taşyonsuz maksimal zenginleşme noktalarının hepsi Λ > 0 ve kararsız;
+    Λ < 0 bölgeleri açılma sınırlarına yakın. => Kararlı (tüm Narain moduli'de minimum) ve Λ_1 < 0 nokta: AÇIK SORUN.
+    s =   5: e^-s / s^-2 = 1.68e-01
+    s =  10: e^-s / s^-2 = 4.54e-03
+    s =  20: e^-s / s^-2 = 8.24e-07
+    s =  30: e^-s / s^-2 = 8.42e-11
+    s =  50: e^-s / s^-2 = 4.82e-19
+    Tek döngü baskınlığı s ≳ 11.9 (anlıkhal/tek döngü < 1e-3, O(1) katsayı); daha güçlü bağlaşımda e^-s terimi
+    ekpirozu bitirir — 'ilk ateşe' geçişin doğal yeri.

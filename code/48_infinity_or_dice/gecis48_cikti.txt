@@ -1,0 +1,93 @@
+G0  KMA ölçekleri ufku terk ederken dilaton (tek döngü ölçeklemesi: Δln s = (4/3) N_k)
+    N_k = 50: s_KMA/s_son = e^67 = 9.0e+28;  g_4²(KMA) = 1/s ≲ 1e-29;  (M_s/M_Pl)_KMA/(M_s/M_Pl)_son = 3e-15
+    N_k = 60: s_KMA/s_son = e^80 = 5.5e+34;  g_4²(KMA) = 1/s ≲ 2e-35;  (M_s/M_Pl)_KMA/(M_s/M_Pl)_son = 4e-18
+    N_k = 70: s_KMA/s_son = e^93 = 3.4e+40;  g_4²(KMA) = 1/s ≲ 3e-41;  (M_s/M_Pl)_KMA/(M_s/M_Pl)_son = 5e-21
+    => KMA modları çıkarken sicim bağlaşımı astronomik ölçüde küçük: 1/s'li her düzeltme (iki döngü, eşik, ξ) ~10^-29–10^-41.
+
+G1  Yüksek döngü duvarları fiziksel s değerinde (sürücü −A s^-2 R^-4; gereken δ = 0,00585)
+  (a) Tek döngü minimumu (analitik, aynı düzey) + iki döngü: δn ≈ Λ2/(|Λ1| s) ~ 1/s_KMA → n_s − 1 ~ 10^-30: gözlenemez.
+  (b) Eşik duvarı B s^-3 (R/R_c − 1)^-k: δ = (R−1)/[(k+1)R − 5(R−1)], B/A = 4 s (R−1)^{k+1} R^-5 / k
+      k= 1: R*/R_c − 1 = 0.0115; s = 1e+31 → B/A = 5.0e+27
+      k= 1: R*/R_c − 1 = 0.0115; s = 1e+35 → B/A = 5.0e+31
+      k= 4: R*/R_c − 1 = 0.0292; s = 1e+31 → B/A = 1.9e+23
+      k= 4: R*/R_c − 1 = 0.0292; s = 1e+35 → B/A = 1.9e+27
+      k= 8: R*/R_c − 1 = 0.0539; s = 1e+31 → B/A = 1.5e+19
+      k= 8: R*/R_c − 1 = 0.0539; s = 1e+35 → B/A = 1.5e+23
+      k=20: R*/R_c − 1 = 0.1355; s = 1e+31 → B/A = 6.3e+11
+      k=20: R*/R_c − 1 = 0.1355; s = 1e+35 → B/A = 6.3e+15
+      k=60: R*/R_c − 1 = 0.5307; s = 1e+31 → B/A = 1.3e+12
+      k=60: R*/R_c − 1 = 0.5307; s = 1e+35 → B/A = 1.3e+16
+      (Önceki turdaki S3 tablosu pivotta s = 30 almıştı; doğru s ile küçük k'lerde B/A ~ 10^20+ gerekir → dışlanır.)
+  (c) Üstel duvar B s^-3 e^(−κR), κ = 4π (ilk kütleli düzey): vadi koşulu e^(−κR) R^5 = 4A s/(κB); sol taraf ≤ 6.7e-05
+      → B/A ≥ 5e+34 (s = 1e31): dışlanır.
+  (d) Saf güç yasası R^-γ, γ ≈ 175: ölçeksiz; R* ∝ s^-δ, 80 e-katlık ln s'de R* × 1.60. Biçimsel olarak mümkün,
+      ama iki döngü vakum enerjisi ∝ g² M⁴ ∝ s^-3 R^-4 (Abel–Stewart 2017): R^-175'lik bir terimin bilinen kaynağı yok.
+
+G2  Tek terimli (tek döngü düzeyi) potansiyelde kırmızı eğim yasağı
+    V = −s^-n F(moduli), yörünge gradyan boyunca ya da F'nin minimumunda: c² = 2n² + Σα_i² ≥ max(6, 2n²), b = 2√2·û_S → b/c = 4n/c².
+    n = 1: (b/c)_max = 0.667
+    n = 2: (b/c)_max = 1.000
+    n = 3: (b/c)_max = 0.667
+    Kırmızı eğim b/c = 1.0118 ister → 4n/c² = 1.0118 ve c² ≥ max(6, 2n²) ⇒ n ∈ (1.518, 1.9767]: tamsayı döngü sayımıyla sağlanamaz.
+    => Sabit çözümde n_s ≥ 1. Kırmızı eğim ancak (i) farklı s-kuvvetli terimlerin tekil dengesiyle ya da (ii) çekiciye henüz varmamış
+       (geçiş hâlindeki) arka planla mümkün.
+
+G3  Arka plan yörüngesi (ψ = 0): kinasyon X = √6 → ölçekleme X = c = 2√2
+    kinasyondan ayrılma üssü (n başına): 0.9282 (analitik √6(c−√6) = 0.9282);  çekiciye yaklaşma: -0.9999 (analitik −(ε−3) = −1)
+    geçişin %10–%90 süresi: Δn = 4.56 (a'nın e-katı), Δln k = 11.32
+    ε = 4 çekicisine yaklaşma yavaş: sapma ∝ a^(ε−3) = a ∝ k^(−(ε−3)/(ε−1)) = k^(−1/3).
+
+G4  Aksiyon tayfı (tam mod çözümü), x = ln(k/k_orta), k_orta: X = (√6 + c)/2 anında ufuk
+       x      n_s (tam)  n_s (yarı-durağan)
+     -12.0    0.5392     0.5389
+      -8.0    0.5558     0.5543
+      -4.0    0.6343     0.6287
+      -2.0    0.7156     0.7072
+      +0.0    0.8081     0.7986
+      +2.0    0.8853     0.8768
+      +4.0    0.9364     0.9304
+      +6.0    0.9661     0.9624
+      +8.0    0.9823     0.9802
+     +10.0    0.9908     0.9897
+     +12.0    0.9953     0.9947
+     +16.0    0.9987     0.9986
+     +20.0    0.9997     0.9996
+     +26.0    1.0000     0.9999
+    erken (kinasyon) sınırı: n_s → 4 − 2√3 = 0.5359 (Copeland–Easther–Wands 1997'nin aksiyon tayfı); geç sınır: n_s → 1.
+    Pivot (n_s = 0.9682): x_p = 6.20 (geçiş ortasından 6.2 e-kat k sonra; %90 noktasından +0.1 e-kat)
+      ufuk çıkışında X = 2.7918 (c − X = 0.0367), ε_etkin = X²/2 = 3.897 (çekici: 4)
+      α_s = +0.01022,  β_s = -0.00315;   α_s/(1−n_s) = 0.3215 (asimptotik 1/3),  β_s/α_s = -0.3086 (asimptotik −1/3)
+      n_s = 0.9650: α_s = +0.01121, β_s = -0.00342, x_p = 5.90
+      n_s = 0.9714: α_s = +0.00923, β_s = -0.00288, x_p = 6.53
+      n_s = 0.9743: α_s = +0.00833, β_s = -0.00261, x_p = 6.86
+      ln(k/k_p) = -5.3 (ℓ ≈ 2): P/P_güç yasası = 1.289 (α_s, β_s Taylor açılımı: 1.248), yerel n_s = 0.8458
+      ln(k/k_p) = -3.2 (ℓ ≈ 30): P/P_güç yasası = 1.077 (α_s, β_s Taylor açılımı: 1.072), yerel n_s = 0.9139
+      ln(k/k_p) = -1.6 (ℓ ≈ 150): P/P_güç yasası = 1.016 (α_s, β_s Taylor açılımı: 1.015), yerel n_s = 0.9472
+      ln(k/k_p) = +1.6 (ℓ ≈ 3500): P/P_güç yasası = 1.011 (α_s, β_s Taylor açılımı: 1.011), yerel n_s = 0.9811
+      ln(k/k_p) = +3.0 (Ly-α, k ≈ 1/Mpc): P/P_güç yasası = 1.035 (α_s, β_s Taylor açılımı: 1.032), yerel n_s = 0.9880
+    => Tayf dışbükey (pozitif kayma): büyük ölçeklerde daha kırmızı ve fazla güç, küçük ölçeklerde n_s → 1.
+    Yakınsama: κ_i = 60, 150, 400 ile x_p, α_s, β_s dördüncü anlamlı basamağa kadar aynı (ΔlnP ~ 1e-7).
+    Karşı dal (X > c, potansiyel fazlası; geçmişi tekil): n_s = 1.0105, 1.0047, 1.0021, 1.0007 → yukarıdan 1'e iner (MAVİ).
+    => Geçmişi tam olan dal (kinasyon kökenli, X < c) kırmızı; geçmişi tekil olan dal mavi eğim verir.
+
+G5  Homojen aksiyon hızı Y = e^(−bφ/2) χ̇/H:  d ln Y/dN = −3 + bX/2 + (X² + Y²)/2
+    kinasyon: üs = +3.464 > 0 → büzülmede (N azalır) Y ∝ a^3.46 söner: kararlı.
+    ölçekleme: üs = +5.000 > 0 → büzülmede (N azalır) Y ∝ a^5.00 söner: kararlı.
+    sayısal: (X, Y) = (2,6; 0,5) → 25 e-kat büzülmeden sonra (2.828427; 1.0e-18); c = 2.828427
+    (Di Marco–Finelli–Brandenberger 2003'teki kararsızlık, bağlaşımın ters işaretli olduğu duruma aittir.)
+
+G6  Geçmiş kinasyon yönü ψ ≠ 0 (T hızı): pivot bağıntısının sağlamlığı
+    tamlık ölçütü (b = c = 2√2): cosψ > √6·... → ψ < 30° (X_S > 6/c = 2.121)
+    ψ = 10°: pivotta c − X_S = 0.0376, X_T = 0.0385;  α_s = +0.00996, α_s/(1−n_s) = 0.3131, β_s = -0.00291
+    ψ = 20°: pivotta c − X_S = 0.0392, X_T = 0.0624;  α_s = +0.00952, α_s/(1−n_s) = 0.2992, β_s = -0.00252
+    ψ = 27°: pivotta c − X_S = 0.0398, X_T = 0.0685;  α_s = +0.00937, α_s/(1−n_s) = 0.2947, β_s = -0.00238
+    => T hızının katkısı ikinci mertebe (+X_T²/3, k^(−2/3) ile söner): α_s'yi en çok ~%10 küçültür.
+
+G7  Veriyle karşılaştırma (pivot k = 0,05/Mpc)
+    Öngörü: α_s = +0.0102 (n_s = 0.9682±0.0032 için ±0.0011),  β_s = -0.0032
+    Planck 2018 + lens + BAO (yalnız α_s): α_s = -0.0041 ± 0.0067 → sapma +2.1σ
+    Planck + ACT DR6 (P-ACT, yalnız α_s): α_s = +0.0060 ± 0.0055 → sapma +0.8σ
+    P-ACT + lens + BAO (P-ACT-LB, yalnız α_s): α_s = +0.0062 ± 0.0052 → sapma +0.8σ
+    ACT+Planck+SPT-3G (α_s, β_s serbest): α_s = +0.0080 ± 0.0057 → sapma +0.4σ;  β_s = +0.0148 ± 0.0088 → -2.0σ
+    ACT+Planck+SPT + eBOSS Ly-α (α_s, β_s serbest): α_s = -0.0032 ± 0.0039 → sapma +3.4σ;  β_s = -0.0076 ± 0.0035 → +1.3σ
+    (β_s serbest uyumlarda α_s–β_s ilişkilidir; sapmalar tek tek değerlendirildi, ortak olabilirlik hesaplanmadı.)

@@ -1,0 +1,122 @@
+A1  Cins sayımı: V_E = Λ_h^(4) · V_str^(h−1) · s^−(h+1)
+    sympy: V_E = Lambda*V_str**(h - 1)*s**(-h - 1)
+    h=0 (ağaç): n=1, c=1.4142, ekpiroz (c>√6=2.449): False, b/c=2.000
+    h=1 (tek döngü): n=2, c=2.8284, ekpiroz (c>√6=2.449): True, b/c=1.000
+    h=2 (iki döngü): n=3, c=4.2426, ekpiroz (c>√6=2.449): True, b/c=0.667
+    Sonuç: dilatonun kinetik bağlaşımı (b = 2√2) ile tam eşleşen tek düzey tek döngüdür: c = b ⇔ h = 1.
+    Ağaç düzeyi c = √2 < √6 ekpiroz üretmez; iki döngü c = 3√2 > b mavi tayf verir.
+    T bağlılığı (Λ_1^(4) ∝ −R_SS^-4):
+      R_SS sabit/ayrı ve ağır modülüs: m=0.0, θ=0.0°, c=2.828, b/c=1.000, n_s=1.000
+      R_SS = genel hacim yarıçapı (t ∝ R²): m=2.0, θ=30.0°, c=3.266, b/c=0.750, n_s=1.615
+      R_SS serbest radyon (κ=1.225): c=4.320, b/c=0.429, n_s=2.280  → dışlanır
+      R_SS serbest radyon (κ=1.000): c=4.899, b/c=0.333, n_s=2.455  → dışlanır
+    => Tek döngü potansiyeli ancak SS yarıçapı ağır (kararlı) ve genel hacimden bağımsızsa pencereye girer.
+
+A2  Kırmızı sapmanın kaynağı (gözlenen n_s = 0,9682 ± 0,0032)
+    (i) ağaç karışımı: gereken n=1.9766 → x=0.0239, dc/dφ=-0.0457, α_s≈+0.0429 (Planck: −0,0045±0,0067) → dışlanır
+    (ii) tam Kähler, V = −A s^−2 (tek döngü), gradyan yörüngesi:
+         ξ       c        b        b/c−1     n_s
+        0.000  2.82829  2.82843  +0.00005  0.9999
+        0.010  2.81427  2.82844  +0.00503  0.9865
+        0.020  2.80010  2.82847  +0.01013  0.9728
+        0.050  2.75742  2.82873  +0.02586  0.9298
+        0.080  2.71453  2.82920  +0.04224  0.8840
+        0.100  2.68582  2.82964  +0.05355  0.8518
+        0.150  2.61363  2.83121  +0.08325  0.7646
+        0.200  2.54085  2.83344  +0.11515  0.6663
+        0.300  2.39357  2.83996  +0.18649  0.4270
+    => n=2 tam tek döngüde gözlenen n_s, ξ_CMB = 0.0233 (1σ: 0.0210–0.0256) ile elde edilir.
+    (iii) iki döngü (n = 3) karışımı n_etkin'i 2'nin üstüne iter → mavi; dışlanır.
+    ξ_CMB'de d ln ξ/dφ = +1.392, dn_s/d ln ξ = -0.0326 → |α_s| ≈ 0.0435 (Planck 1σ ≈ 0,0067)
+    CMB bandında (7,7 M_Pl) ξ ×4.5e+04 değişir → ξ yolu kayma sınırıyla dışlanır.
+    (iv) sabit sapma: V ∝ −s^-2 R*^-4, R* ∝ s^δ → n = 2 + 4δ; gözlenen için δ = -0.0058 (kayma ≈ 0).
+         Bu, SS yarıçapını sabitleyen mekanizmanın dilatona %0,6 düzeyinde bağlı olmasını ister; doğal ama türetilmedi.
+
+A3  Sonsuz geçmişte EFT geçerliliği (ln X = k_X · L, L = ln(−t_E) → ∞ geçmiş)
+     θ      g_s²     V_str    H/M_s    H/M_KK   (eğim; <0 geçmişte sönüyor = iyi, V_str için ≥0 iyi)
+      +0°  -1.012   +0.000   -0.494   -0.494   denetimde
+     +10°  -0.703   +0.309   -0.494   -0.443   denetimde
+     +20°  -0.374   +0.638   -0.494   -0.388   denetimde
+     +28°  -0.080   +0.932   -0.494   -0.339   denetimde
+     -10°  -1.321   -0.309   -0.494   -0.546   DENETİM DIŞI
+     -20°  -1.650   -0.638   -0.494   -0.600   DENETİM DIŞI
+     -28°  -1.944   -0.932   -0.494   -0.649   DENETİM DIŞI
+    => θ < 0 dalında V_str (sicim birimi) geçmişte sıfıra gider: α' düzeltmeleri büyür. Denetimli pencere θ ∈ [0°, 28,9°].
+
+A4  Geriye doğru dinamik (gerçek zamanda t → −∞)
+    Ölçekleme çözümü geriye doğru eyer noktasıdır: φ̇'nin ölçekleme değerinden küçük bir sapması iki ayrı geçmiş verir.
+    düz, izotrop, δφ̇/φ̇ = +1e-08           : τ_son =   60.0, H < 0 sürüyor (tam)
+       Δln s = +60.74, Δln ξ = -60.74, ln V_str = +0.00;  kesirler |V|,kin,kayma,eğrilik = [0.185 0.815 0.    0.   ]
+    düz, izotrop, δφ̇/φ̇ = -1e-08           : τ_son =   60.0, H < 0 sürüyor (tam)
+       Δln s = +60.72, Δln ξ = -60.72, ln V_str = +0.00;  kesirler |V|,kin,kayma,eğrilik = [0.191 0.809 0.    0.   ]
+    düz, izotrop, δφ̇/φ̇ = +1e-03           : τ_son =   60.0, H < 0 sürüyor (tam)
+       Δln s = +65.31, Δln ξ = -65.31, ln V_str = +0.00;  kesirler |V|,kin,kayma,eğrilik = [0. 1. 0. 0.]
+    düz, izotrop, δφ̇/φ̇ = -1e-03           : τ_son =   27.3, H = 0: daha geçmişte genişleyen evre → tekil başlangıç (EKSİK)
+       Δln s = +27.01, Δln ξ = -27.01, ln V_str = +0.00;  kesirler |V|,kin,kayma,eğrilik = [0.5 0.5 0.  0. ]
+    (Not: H Friedmann kısıtından hesaplanır; Raychaudhuri ile ilerletmek kısıtı bozan üstel bir mod üretir.)
+    düz + kayma 1e-6, δ>0                   : τ_son =   28.3, H = 0: daha geçmişte genişleyen evre → tekil başlangıç (EKSİK)
+       Δln s = +27.57, Δln ξ = -27.57, ln V_str = +0.00;  kesirler |V|,kin,kayma,eğrilik = [0.5 0.  0.5 0. ]
+    düz + kayma 1e-2, δ>0                   : τ_son =    9.0, H = 0: daha geçmişte genişleyen evre → tekil başlangıç (EKSİK)
+       Δln s = +8.04, Δln ξ = -8.04, ln V_str = +0.00;  kesirler |V|,kin,kayma,eğrilik = [0.5   0.002 0.498 0.   ]
+    açık Ω_k=1e-6, δ>0                      : τ_son =   10.8, H = 0: daha geçmişte genişleyen evre → tekil başlangıç (EKSİK)
+       Δln s = +8.45, Δln ξ = -8.45, ln V_str = +0.00;  kesirler |V|,kin,kayma,eğrilik = [0.5   0.339 0.    0.161]
+    açık Ω_k=1e-2, δ>0                      : τ_son =    4.6, H = 0: daha geçmişte genişleyen evre → tekil başlangıç (EKSİK)
+       Δln s = +2.21, Δln ξ = -2.21, ln V_str = +0.00;  kesirler |V|,kin,kayma,eğrilik = [0.5   0.339 0.    0.161]
+    kapalı Ω_k=−1e-6, δ>0                   : τ_son =    9.3, H = 0: daha geçmişte genişleyen evre → tekil başlangıç (EKSİK)
+       Δln s = +9.86, Δln ξ = -9.86, ln V_str = +0.00;  kesirler |V|,kin,kayma,eğrilik = [0.015 0.5   0.    0.485]
+    T-hızı kesri ile geçmiş kinasyon yönü ψ (δ>0 kolunda; ξ→0, g_s→0, V_str↛0 için 0° ≤ ψ < 30°):
+      kesir 1e-10, işaret +: ψ =  +2.36°, dönüm: False  ξ→0, denetimde
+      kesir 1e-10, işaret −: ψ =  -2.36°, dönüm: False  ξ→0 ama V_str→0
+      kesir 1e-06, işaret +: ψ = -88.00°, dönüm: True  ok/denetim bozulur
+      kesir 1e-06, işaret −: ψ = +88.00°, dönüm: True  ok/denetim bozulur
+      kesir 1e-03, işaret +: ψ = -88.90°, dönüm: True  ok/denetim bozulur
+      kesir 1e-03, işaret −: ψ = +88.90°, dönüm: True  ok/denetim bozulur
+      kesir 1e-02, işaret +: ψ = -86.72°, dönüm: True  ok/denetim bozulur
+      kesir 1e-02, işaret −: ψ = +86.72°, dönüm: True  ok/denetim bozulur
+    Analitik ölçüt: kinasyon/Kasner geçmişinde h = 1/3 ve w_S' = −t²V' (sürtünme yok) → t²V ∝ e^{(2 − c w_S)τ}.
+      Tamlık ⇔ c·w_S > 2. Sert (stiff) bütçe Σp_i² + Σw² = 1 içinde w_S² ≤ 2/3 olduğundan:
+      dilaton hızının sert bütçedeki payı > 6/c² = 0.768; yön sınırı ψ < arccos(√6/c) = 28.8°
+    Sayısal sınama (δφ̇/φ̇ = 1e-2 ile kinasyona çıkış; kayma ve T hızı kesri tarama):
+      Ω_σ=0.000, T-kesri=0.00: tam (kinasyon)  [kin 1.00, kayma 0.00]
+      Ω_σ=0.000, T-kesri=0.02: dönüm → EKSİK  [kin 0.50, kayma 0.00]
+      Ω_σ=0.000, T-kesri=0.05: dönüm → EKSİK  [kin 0.50, kayma 0.00]
+      Ω_σ=0.000, T-kesri=0.08: dönüm → EKSİK  [kin 0.50, kayma 0.00]
+      Ω_σ=0.001, T-kesri=0.00: dönüm → EKSİK  [kin 0.01, kayma 0.49]
+      Ω_σ=0.001, T-kesri=0.02: dönüm → EKSİK  [kin 0.48, kayma 0.02]
+      Ω_σ=0.001, T-kesri=0.05: dönüm → EKSİK  [kin 0.49, kayma 0.01]
+      Ω_σ=0.001, T-kesri=0.08: dönüm → EKSİK  [kin 0.49, kayma 0.01]
+      Ω_σ=0.030, T-kesri=0.00: dönüm → EKSİK  [kin 0.01, kayma 0.49]
+      Ω_σ=0.030, T-kesri=0.02: dönüm → EKSİK  [kin 0.21, kayma 0.29]
+      Ω_σ=0.030, T-kesri=0.05: dönüm → EKSİK  [kin 0.32, kayma 0.18]
+      Ω_σ=0.030, T-kesri=0.08: dönüm → EKSİK  [kin 0.37, kayma 0.13]
+      Ω_σ=0.100, T-kesri=0.00: dönüm → EKSİK  [kin 0.02, kayma 0.48]
+      Ω_σ=0.100, T-kesri=0.02: dönüm → EKSİK  [kin 0.10, kayma 0.40]
+      Ω_σ=0.100, T-kesri=0.05: dönüm → EKSİK  [kin 0.18, kayma 0.32]
+      Ω_σ=0.100, T-kesri=0.08: dönüm → EKSİK  [kin 0.24, kayma 0.26]
+      Ω_σ=0.200, T-kesri=0.00: dönüm → EKSİK  [kin 0.03, kayma 0.47]
+      Ω_σ=0.200, T-kesri=0.02: dönüm → EKSİK  [kin 0.07, kayma 0.43]
+      Ω_σ=0.200, T-kesri=0.05: dönüm → EKSİK  [kin 0.13, kayma 0.37]
+      Ω_σ=0.200, T-kesri=0.08: dönüm → EKSİK  [kin 0.17, kayma 0.33]
+    Açık evren: eğrilik ∝ a^-2 kinetiği (∝ a^-6) geçer, alan donar, V(φ_∞) < 0 sabit gibi davranır → dönüm.
+    Bu, negatif potansiyelli yavaş büzülmede açık evren geçmişinin TAM OLMADIĞINI gösterir (KRS 2026 §8 açık-evren önermesine şerh).
+
+A5  Kinasyon geçmişi (a_E ∝ |t|^{1/3}, φ = √(2/3) L yönü ψ) üç çerçevede tamlık
+    ψ=  +0°: ışık E +0.333, 11B -0.436, sicim -0.821; orbifold -0.770; gözlemci ω_min -0.577 → tam
+    ψ= +10°: ışık E +0.333, 11B -0.541, sicim -0.804; orbifold -0.700; gözlemci ω_min -0.569 → tam
+    ψ= +20°: ışık E +0.333, 11B -0.618, sicim -0.752; orbifold -0.609; gözlemci ω_min -0.543 → tam
+    ψ= +29°: ışık E +0.333, 11B -0.663, sicim -0.677; orbifold -0.512; gözlemci ω_min -0.505 → tam
+    ψ= +45°: ışık E +0.333, 11B -0.682, sicim -0.483; orbifold -0.309; gözlemci ω_min -0.508 → tam
+    ψ= +90°: ışık E +0.333, 11B -0.333, sicim +0.333; orbifold +0.333; gözlemci ω_min -0.333 → tam
+    ψ= -30°: ışık E +0.333, 11B -0.000, sicim -0.667; orbifold -0.833; gözlemci ω_min -0.500 → tam
+    ψ= -90°: ışık E +0.333, 11B +1.000, sicim +0.333; orbifold -0.333; gözlemci ω_min -0.000 → tam
+    ψ=+180°: ışık E +0.333, 11B +1.103, sicim +1.488; orbifold +0.770; gözlemci ω_min +0.385 → tam
+    Kasner (vakum) en kötü üs p_min = −1/3 ≥ −1 → tam. Denetimli kinasyon yönlerinde (0°–30°) tamlık: True
+
+A6  Kuantum kararlılık
+    Hiçlik kabarcığı (SS dairesi): B ≈ π² (R_E M_Pl)² / 2 ... ; R_E M_Pl = R_str (M_Pl/M_s) ∝ R_str s^{1/2} → B ∝ R_str² s
+      θ=0°, k_s=1.012, B(t0)=10: ∫ T³ e^(−B) dT = 6.09e-06 (sonlu; B(t0)↑ ile üstel söner)
+      θ=0°, k_s=1.012, B(t0)=50: ∫ T³ e^(−B) dT = 4.06e-24 (sonlu; B(t0)↑ ile üstel söner)
+      θ=28°, k_s=1.012, B(t0)=10: ∫ T³ e^(−B) dT = 6.10e-06 (sonlu; B(t0)↑ ile üstel söner)
+      θ=28°, k_s=1.012, B(t0)=50: ∫ T³ e^(−B) dT = 4.06e-24 (sonlu; B(t0)↑ ile üstel söner)
+    Mithani–Vilenkin sıfır boyuta tünelleme: yalnız kapalı (sonlu) uzayda tanımlı; kapalı durum A4'te zaten dışlandı.
+    Sonsuz geçmişte H → 0, g_s → 0: ilmek ve anlıkhal düzeltmeleri e^(−s) ve s^−1 ile söner.

@@ -1,0 +1,17 @@
+(1) Kayma α_s: (model − ölçüm)/σ
+   model                                              α_s        ACT     P-ACT  P-ACT-LB  Planck18
+   Kuvvet yasası duvarı (q ayarlı)                  +0.0000    -1.55    -1.09    -1.19    +0.61
+   Kritik duvar k_w = 3                             -0.0114    -2.06    -3.16    -3.38    -1.09
+   Kritik duvar k_w = 6                             -0.0063    -1.83    -2.24    -2.40    -0.33
+   Kritik duvar k_w = 10                            -0.0039    -1.72    -1.80    -1.94    +0.03
+   Kritik duvar k_w = 20                            -0.0019    -1.63    -1.44    -1.56    +0.33
+   Kinasyon belleği (Planck en iyi, n_s = 0,9706)   +0.0095    -1.11    +0.64    +0.63    +2.03
+   Kinasyon belleği, n_s = 0,9737                   +0.0088    -1.15    +0.50    +0.49    +1.92
+   Logaritmik duvar (logduvar48.py): n = 2 ⇒ n_s = 1: CMB-SPA'dan 9.7σ, CMB-SPA + DESI'den 10.5σ.
+   Not: kritik duvar α_s değerleri n_s = 0,9682'de; güncel n_s ≈ 0,974'e yeniden ayarlanmadı.
+
+(2) Uzaysal eğrilik (Ω_K > 0 açık)
+   DESI DR2 + CMB          : Ω_K = +0.0023 ± 0.0011;  düz 2.1σ;  Ω_K = −0,001 3.0σ;  Ω_K = −0,002 3.9σ
+   DESI DR2 + Lyα FS + CMB : Ω_K = +0.0021 ± 0.0011;  düz 1.9σ;  Ω_K = −0,001 2.8σ;  Ω_K = −0,002 3.7σ
+   P-ACT-LB                : Ω_K = +0.0019 ± 0.0015;  düz 1.3σ;  Ω_K = −0,001 1.9σ;  Ω_K = −0,002 2.6σ
+   Yaratılış dalı Ω_K → 0⁻ (|Ω_K| ∝ e^{−2N}): veriyle uyumlu; ölçülebilir kapalılık (Ω_K ≲ −0,001) 2,8–3σ'da dışlanır.

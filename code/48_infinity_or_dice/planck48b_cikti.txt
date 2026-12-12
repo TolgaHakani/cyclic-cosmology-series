@@ -1,0 +1,10 @@
+P4  Düşük ℓ TT olabilirliği olmadan (ℓ ≥ 30 TT,TE,EE + düşük ℓ EE): PL ve KM yeniden en küçüklenir
+    [PL] yineleme: #0: χ² = 979.762, doğrusal en küçük = 979.522, adım = 0.47σ; #1: χ² = 979.521, doğrusal en küçük = 979.521, adım = 0.00σ
+  PL: ω_b = 0.02233, ω_c = 0.12065, 100θ = 1.04081, τ = 0.0540, ln10¹⁰A = 3.0455, n = 0.9627, H0 = 67.07
+      χ²: yüksek ℓ = 583.30, düşük ℓ EE = 396.12, önsel = 0.05; toplam (düşük ℓ TT hariç) = 979.47;  [bu noktada düşük ℓ TT = 23.87]
+    [KM] yineleme: #0: χ² = 982.247, doğrusal en küçük = 981.007, adım = 1.02σ; #1: χ² = 980.984, doğrusal en küçük = 980.984, adım = 0.01σ
+  KM: ω_b = 0.02228, ω_c = 0.12020, 100θ = 1.04084, τ = 0.0510, ln10¹⁰A = 3.0358, n = 0.9661, H0 = 67.19
+      χ²: yüksek ℓ = 584.98, düşük ℓ EE = 395.88, önsel = 0.05; toplam (düşük ℓ TT hariç) = 980.91;  [bu noktada düşük ℓ TT = 30.20]
+    KM − PL (düşük ℓ TT hariç): Δχ² = +1.44  [yüksek ℓ +1.68, düşük ℓ EE -0.24]
+    KM'nin bu durumda en iyi n(k*) = 0.9661 (x_p = 6.00, α_s = +0.0109)
+    Tüm veriyle fark: +6.64 (planck48.py).  CAMB çağrısı: 28, süre 71 s

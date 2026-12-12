@@ -1,0 +1,12 @@
+Duvara yaklaşırken iki bran (sabit eğimli arka plan, n = 1,9766; ξ = 1 − V_-/V_+)
+     ξ        duvara kalan e-kat (k)   b_-/b_+    V_-/V_+     g_-²/g_+²     H_+Ω_+/H     H_-Ω_-/H     |H_-|/|H_+|
+   0.0100           4.026           0.9983     9.90e-01         1.01       0.996             1           1.01
+   0.1000           2.307           0.9826     9.00e-01         1.11       0.961          1.03           1.09
+   0.5000           0.979           0.8909     5.00e-01            2       0.798          1.24           1.75
+   0.9000           0.280           0.6813     1.00e-01           10       0.600          2.53            6.2
+   0.9900           0.059           0.4641     1.00e-02          100       0.526          9.74           39.9
+   0.9990           0.013           0.3160     9.96e-04        1e+03       0.510          43.3            269
+   0.9999           0.003           0.2149     9.85e-05     1.01e+04       0.507           201       1.84e+03
+=> ayna (pozitif gerilimli) branın büyüklükleri duvarda sonlu kalır; bizim (negatif gerilimli) branımızda ölçek çarpanı ve
+   Calabi–Yau hacmi sıfıra gider, ayar bağlaşımı ve bran çerçevesindeki Hubble hızı ıraksar (|H_-|/|H_+| ∝ w^{-5/4}).
+   Duvar teması çarpışmadan ÖNCE gelir (LMT: negatif gerilimli bran bükülme çarpanının sıfırından seker).

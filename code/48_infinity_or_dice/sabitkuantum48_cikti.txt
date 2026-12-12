@@ -1,0 +1,34 @@
+(1) Wheeler–DeWitt, sabit eğimli potansiyel V = −V0 e^{−cφ_s}, c = √2 n
+   n = 2.0: c = 2.82843, κ_c = 1.41421; KTD bağıl artığı = 2.1e-16; ν = 1.4142·ω; ikinci bileşen e^(−2πν) = e^(−8.886 ω); yayılan pencere 0° … arccos(√6/c) = 30.000°
+   n = 1.9766: c = 2.79533, κ_c = 1.34681; KTD bağıl artığı = 1.4e-15; ν = 1.4850·ω; ikinci bileşen e^(−2πν) = e^(−9.330 ω); yayılan pencere 0° … arccos(√6/c) = 28.803°
+   => çözüm aynı biçimdedir; pencerenin üst sınırı 30°'den 28,80°'ye iner (LMT yönüyle çakışma yalnız tam tek döngüde).
+
+(2) Tek alanlı etkin potansiyelle sınırsızlık eyeri: kapalı biçimler ve bağımsız denetim
+     n        n_s       ε = n²    c φI = −πε/(ε−1)   arg τ_c       T_c        a0 = α      Re S_E·|V_SP|    Im a0/|a0| (doğrudan)   klasikleşme üssü (ε−3)/(ε−1)
+   1.97431   0.9650   3.89790     -4.22569        -31.057°    1.23765    2.7131        -192.0           -2.7e-05                 0.3098
+   1.97662   0.9682   3.90703     -4.22228        -30.959°    1.23636    2.7011        -191.3           -2.7e-05                 0.3120
+   1.97893   0.9714   3.91616     -4.21890        -30.862°    1.23507    2.6893        -190.5           -2.6e-05                 0.3142
+   2.00000   1.0000   4.00000     -4.18879        -30.000°    1.22341    2.5881        -183.6           -2.1e-05                 0.3333
+   => eyer noktası sabit eğimli potansiyelde de vardır (ε = 3,907 > 3); ağırlık exp(+2|Re S_E|/|V_SP|), tek döngüye göre biraz daha büyük.
+
+(3) İki alanlı açık çözüm (dilaton + yarıçap modülü): vadide kalma ve etkin ε
+   q = 40: n = 1.88889, δ = -0.02778;  ρ_SP ayarı η = -0.0005: yarıçap salınımı (rms) 5.5e-07 (η = 0'da 2.5e-06); vadiden sabit kayma D = -6.45e-04
+            ε (x → 0'a uzatılmış) = 3.5498 (beklenen n²/(1+2δ²) = 3.5624);  T_c = 1.28821 (tek alan etkin: 1.28820);  α = 3.3121 (tek alan: 3.3122)
+   q = 175: n = 1.97661, δ = -0.00585;  ρ_SP ayarı η = +0.0000: yarıçap salınımı (rms) 3.5e-08 (η = 0'da 3.5e-08); vadiden sabit kayma D = -3.29e-05
+            ε (x → 0'a uzatılmış) = 3.9054 (beklenen n²/(1+2δ²) = 3.9067);  T_c = 1.23641 (tek alan etkin: 1.23641);  α = 2.7015 (tek alan: 2.7015)
+   => gerçek (açık) çözümde ağır yarıçap modülü vadiyi izler; iki alanlı çözüm tek alanlı etkin potansiyelin çözümüne iner.
+
+(4) Kapalı evren eyeri, iki alan: açık çözümün çöküş çevresinde θ0 = πε/(2(ε−1)) kadar döndürülmesi (simetri görüntüsü)
+    a_kapalı = i e^{−iθ0} a_açık(T),  T_c − T = (−t) e^{iθ0};  φ_kapalı = φ_açık + iφI,  ρ_kapalı = ρ_açık + iδ√2 φI
+   q = 40, dönüş yarıçapı x = 0.02:  [−t = 2e-02: Im a/Re a = -1.9e-01, Im φ = -1.7e-01, Im ρ = -3.8e-03]  [−t = 1e-04: Im a/Re a = -4.8e-02, Im φ = -5.1e-02, Im ρ = +1.5e-03]  [−t = 1e-06: Im a/Re a = -1.9e-02, Im φ = -2.1e-02, Im ρ = +7.9e-04]
+   q = 40, dönüş yarıçapı x = 0.002:  [−t = 2e-03: Im a/Re a = -9.5e-02, Im φ = -9.7e-02, Im ρ = +5.3e-03]  [−t = 1e-04: Im a/Re a = -4.8e-02, Im φ = -5.1e-02, Im ρ = +1.5e-03]  [−t = 1e-06: Im a/Re a = -1.9e-02, Im φ = -2.1e-02, Im ρ = +7.9e-04]
+   q = 175, dönüş yarıçapı x = 0.02:  [−t = 2e-02: Im a/Re a = -1.6e-01, Im φ = -1.4e-01, Im ρ = -3.0e-02]  [−t = 1e-04: Im a/Re a = +1.3e-01, Im φ = +4.9e-01, Im ρ = +1.1e-01]  [−t = 1e-06: Im a/Re a = +1.4e-01, Im φ = +5.2e-01, Im ρ = +1.1e-01]
+   q = 175, dönüş yarıçapı x = 0.002:  [−t = 2e-03: Im a/Re a = -7.2e-02, Im φ = -6.9e-02, Im ρ = -4.3e-02]  [−t = 1e-04: Im a/Re a = +6.1e-02, Im φ = +2.3e-01, Im ρ = +4.7e-03]  [−t = 1e-06: Im a/Re a = +2.2e-01, Im φ = +6.6e-01, Im ρ = +9.5e-02]
+    (karşılaştırma, tek alan ε = 4: −t = 1e-2'de Im a/Re a = −0,12; 1e-3'te −0,055; sönme üssü (ε−3)/(ε−1) k e-katı başına)
+
+(5) Kuantum düzeltmeleri
+   yarıçap modülünün sıfır nokta enerjisi (Hubble hacmi başına m_R/2): ΔV/|V| ≈ [3/(8π(ε−3))]·(m_R/H)·(H/M_Pl)² = 3.4·(H/M_Pl)²
+      H = 1e-05 M_Pl: ΔV/|V| ≈ 3.4e-10  (eğimi değiştirmek için gereken ölçek ~1e-3)
+      H = 1e-08 M_Pl: ΔV/|V| ≈ 3.4e-16  (eğimi değiştirmek için gereken ölçek ~1e-3)
+   yarıçap modülü ağırdır (m_R/H ≈ 26): kendi pertürbasyonları ufuk dışında büyümez; gözlenebilir eş eğrilik bırakmaz.
+   döngü açılımı: vadide iki döngü/tek döngü oranı r = 4/q = %2,3 ve s'den bağımsız; ölçünün seçtiği s_SP → ∞ sınırında denetim iyileşir.

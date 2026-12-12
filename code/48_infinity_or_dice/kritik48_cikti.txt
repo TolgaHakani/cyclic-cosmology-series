@@ -1,0 +1,32 @@
+(1) Pivotta n_s = 0,9682 olacak biçimde vadi; kayma α_s = dn_s/d ln k (d ln s/d ln k = −2n/(n²−1))
+     k     d = R/R_c − 1    r = iki döngü/tek döngü    n_etkin     α_s        β_s (kaymanın kayması)   κ·m_R/|H|    Planck Δχ² (güç yasasına göre)
+      1       0.0057            0.0228              1.97662   -0.02277     -1.7e-02                 35.8         +4.58
+      2       0.0116            0.0228              1.97662   -0.01517     -7.6e-03                 30.9         +1.90
+      3       0.0174            0.0228              1.97662   -0.01134     -4.2e-03                 29.1         +0.47
+      4       0.0234            0.0228              1.97662   -0.00903     -2.7e-03                 28.2         -0.05
+      6       0.0355            0.0228              1.97662   -0.00638     -1.3e-03                 27.2         -0.37
+     10       0.0606            0.0228              1.97662   -0.00397     -5.0e-04                 26.4         -0.51
+     20       0.1290            0.0228              1.97662   -0.00196     -1.1e-04                 25.8         -0.25
+     50       0.3998            0.0228              1.97662   -0.00065     -9.1e-06                 25.4         -0.07
+    çözümsel: α_s ≈ −(4/3)·(2n/(n²−1))·r/(k+1) = −0.0415/(k+1)
+    Planck 2018 (kendi uyumumuz): α_s = -0.0047 (-0.0115 … +0.0018); en iyi kaymalı model Δχ² = -0.53
+    karşılaştırma: kuvvet yasası duvarı (egim48): α_s = 0, gereken üs q ≈ 175.
+
+(2) İki alanlı dinamik denetim (φ = ln s/√2, ρ = ln R, κ = 1): vadiden başlat; yerel ε ile zarf öngörüsü n_etkin²
+   k = 2: başlangıç ln s = 20.75 (pivottan 8 birim zayıf bağlaşım yönünde)
+      n = 0.5 e-kat: ln s =  18.747;  ölçülen ε = 3.99253;  zarf n_etkin² = 3.98769;  d (dinamik) = 0.00154, d (vadi) = 0.00154
+      n = 1.0 e-kat: ln s =  16.750;  ölçülen ε = 3.98840;  zarf n_etkin² = 3.97597;  d (dinamik) = 0.00300, d (vadi) = 0.00300
+      n = 1.5 e-kat: ln s =  14.754;  ölçülen ε = 3.97920;  zarf n_etkin² = 3.95296;  d (dinamik) = 0.00586, d (vadi) = 0.00586
+      n = 2.0 e-kat: ln s =  12.761;  ölçülen ε = 3.96056;  zarf n_etkin² = 3.90749;  d (dinamik) = 0.01149, d (vadi) = 0.01150
+   k = 6: başlangıç ln s = 31.95 (pivottan 8 birim zayıf bağlaşım yönünde)
+      n = 0.5 e-kat: ln s =  29.957;  ölçülen ε = 3.96854;  zarf n_etkin² = 3.96074;  d (dinamik) = 0.01483, d (vadi) = 0.01483
+      n = 1.0 e-kat: ln s =  27.965;  ölçülen ε = 3.96296;  zarf n_etkin² = 3.94777;  d (dinamik) = 0.01977, d (vadi) = 0.01978
+      n = 1.5 e-kat: ln s =  25.976;  ölçülen ε = 3.95374;  zarf n_etkin² = 3.93051;  d (dinamik) = 0.02639, d (vadi) = 0.02640
+      n = 2.0 e-kat: ln s =  23.989;  ölçülen ε = 3.94043;  zarf n_etkin² = 3.90754;  d (dinamik) = 0.03526, d (vadi) = 0.03529
+   => yörünge vadiyi izler; yerel ε zarf öngörüsüyle uyuşur ve s azaldıkça yavaşça düşer (kayma).
+
+(3) Okuma: gözlenen eğim, yarıçap modülünün kritik yarıçapın yüzde kaç üstünde oturduğunu söyler
+   k =  2: R = 1.0116 R_c (%1.2 üstünde);  iki döngü terimi tek döngünün %2.28'i;  öngörülen kayma α_s = -0.0152
+   k =  4: R = 1.0234 R_c (%2.3 üstünde);  iki döngü terimi tek döngünün %2.28'i;  öngörülen kayma α_s = -0.0090
+   k =  6: R = 1.0355 R_c (%3.5 üstünde);  iki döngü terimi tek döngünün %2.28'i;  öngörülen kayma α_s = -0.0064
+   k = 10: R = 1.0606 R_c (%6.1 üstünde);  iki döngü terimi tek döngünün %2.28'i;  öngörülen kayma α_s = -0.0040

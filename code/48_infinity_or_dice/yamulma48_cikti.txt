@@ -1,0 +1,37 @@
+(1) Yamulma payının evrimi: Ω_σ ∝ a^(2ε−6); k cinsinden e-kat başına üs (2ε−6)/(ε−1)
+   saf kinasyon (yön eğimi)               ε = 3.000: üs = 0.000 → 60 e-katta Ω_σ × 1.0e+00
+   sabit eğimli potansiyel (n = 1,9766)   ε = 3.907: üs = 0.624 → 60 e-katta Ω_σ × 5.5e-17
+   tek döngü ölçekleme                    ε = 4.000: üs = 0.667 → 60 e-katta Ω_σ × 4.2e-18
+   => saf kinasyonda yamulma ne söner ne büyür: başlangıçta ne ise sonda da odur.
+
+(2) Yöne bağlı eğimin sayısal denetimi (eksenel simetri: e = (e, e, −2e); kip denklemi doğrudan çözülür, Wronskian normu k'den bağımsız)
+     e          Ω_σ        eksen      p_i       n_s − 1 (formül)   n_s − 1 (sayısal)
+     0e+00    0.00e+00     x,y    0.33333     -0.031792          -0.031792
+     0e+00    0.00e+00     z      0.33333     -0.031792          -0.031792
+     1e-03    9.00e-06     x,y    0.33433     -0.036333          -0.036333
+     1e-03    9.00e-06     z      0.33133     -0.022710          -0.022710
+     1e-02    9.00e-04     x,y    0.34333     -0.076576          -0.076576
+     1e-02    9.00e-04     z      0.31333     +0.057838          +0.057838
+   küçük e: n_s(i) − ⟨n_s⟩ ≈ −4.548·e_i;  eksenler arası fark Δn_s = 4.548·Δe
+
+(3) İstatistiksel eşyönlülük: iki eksen arasındaki güç oranı P_i/P_j = (k/k_son)^(−Δn_s) = exp(Δn_s · N_k)
+    (N_k: kipin çıkışından kinasyonun sonuna e-kat; P = P_0(1 + g cos²ϑ) için g ≈ ln(P_z/P_x), Δe = e_z − e_x = 3e)
+    |g| < 0.02, N_k = 10: Δe < 4.4e-04 → Ω_σ < 1.9e-07;  eğim farkı Δn_s < 2.0e-03
+    |g| < 0.02, N_k = 55: Δe < 8.0e-05 → Ω_σ < 6.4e-09;  eğim farkı Δn_s < 3.6e-04
+    |g| < 0.01, N_k = 10: Δe < 2.2e-04 → Ω_σ < 4.8e-08;  eğim farkı Δn_s < 1.0e-03
+    |g| < 0.01, N_k = 55: Δe < 4.0e-05 → Ω_σ < 1.6e-09;  eğim farkı Δn_s < 1.8e-04
+    Karşılaştırma: Makale 48 notundaki kinasyon hafızası senaryosunda yamulma bastırması: en büyük ölçekte 0,15; pivotta 0,008.
+
+(4) Kuantum taban: ufuktan büyük kütleçekim dalgaları bir yamayı yamultur; kinasyonda tensör tayfı mavidir (n_T ≈ 3),
+    bu yüzden pay en geç çıkan kiplerden gelir: Ω_σ(kuantum) ~ P_T ~ (2/π²)(H/M_Pl)² (çıkışta)
+    H_çıkış = 1e-05 M_Pl: Ω_σ(kuantum) ~ 2.0e-11
+    H_çıkış = 1e-06 M_Pl: Ω_σ(kuantum) ~ 2.0e-13
+    H_çıkış = 1e-08 M_Pl: Ω_σ(kuantum) ~ 2.0e-17
+    => H_çıkış ≲ 1e-5 M_Pl için kuantum taban, eşyönlülük sınırının (~1e-8…1e-9) altında kalır; klasik yamulma ise bir
+       sınır koşuludur (düz dalda zaten tam sıfır istenir); dinamik bir açıklaması yoktur.
+
+(5) Üç okuma
+    okuma                 Planck (n_s = 0,9682 sabit)   kayma     yamulmayı bastırır mı        çarpışma κ    yaratılış dalında
+    yön eğimi             Δχ² ≈ +0,7                    0         hayır (üs 0)                 +0,02         yok
+    sabit eğim            Δχ² ≈ +0,7                    0         evet (60 e-katta 6e-17)        +0,49         var
+    kinasyon hafızası     Δχ² = +6,6                    +0,0095   kısmen (0,15 / 0,008)        +0,48         yok

@@ -1,0 +1,20 @@
+(a) Yaratılan evren çekiciye hangi yandan yaklaşıyor?  X = φ̇/H, ölçeklemede X = c = 2,8284
+   −t = 5.0e-02 (N =  2.25): Re X = 2.81128, Im X = +1.0e+00; δ = c − X = +0.01715; asimptotik yasa: n_s − 1 ≈ −K δ = -0.01431
+   −t = 1.0e-02 (N =  3.45): Re X = 3.07652, Im X = +4.5e-01; δ = c − X = -0.24809; asimptotik yasa: n_s − 1 ≈ −K δ = +0.20706
+   −t = 1.0e-03 (N =  5.18): Re X = 2.98651, Im X = +1.5e-01; δ = c − X = -0.15808; asimptotik yasa: n_s − 1 ≈ −K δ = +0.13193
+   −t = 9.9e-05 (N =  6.91): Re X = 2.91282, Im X = +6.3e-02; δ = c − X = -0.08440; asimptotik yasa: n_s − 1 ≈ −K δ = +0.07044
+   −t = 9.9e-06 (N =  8.64): Re X = 2.87383, Im X = +3.0e-02; δ = c − X = -0.04541; asimptotik yasa: n_s − 1 ≈ −K δ = +0.03790
+   −t = 9.8e-07 (N = 10.38): Re X = 2.85325, Im X = +1.5e-02; δ = c − X = -0.02482; asimptotik yasa: n_s − 1 ≈ −K δ = +0.02072
+   −t = 1.0e-07 (N = 12.08): Re X = 2.84230, Im X = +8.4e-03; δ = c − X = -0.01388; asimptotik yasa: n_s − 1 ≈ −K δ = +0.01158
+   |δ| ∝ (−t)^0.265 = k^(−0.353) (beklenen 1/4 ve 1/3)
+   yaratılıştan N = 15 e-kat sonra çıkan kip: δ ≈ -5.29e-03 → n_s − 1 ≈ +4.41e-03
+   yaratılıştan N = 20 e-kat sonra çıkan kip: δ ≈ -9.99e-04 → n_s − 1 ≈ +8.34e-04
+   yaratılıştan N = 30 e-kat sonra çıkan kip: δ ≈ -3.56e-05 → n_s − 1 ≈ +2.97e-05
+   yaratılıştan N = 60 e-kat sonra çıkan kip: δ ≈ -1.62e-09 → n_s − 1 ≈ +1.35e-09
+   => δ'nın işareti negatifse (X > c) bu, geçmişi tekil olan 'mavi dal'dır; burada tekillik yerine sınırsızlık başlığı var.
+
+(b) İki modül: V = −e^{−√2P} cosh^{−3}(2u/√6); güney kutbunda P' = u' = 0; sanal kısım dilaton yönünde (ê_s)
+   u_SP = 12.0 (ξ_SP = 9.3e-09):  [−t=1e-01: Im a/Re a = -0.306, Im φ_s = -0.240, Im φ_T = -2.9e-09, Re u = 11.18, ξ = 3.5e-08]  [−t=1e-02: Im a/Re a = -0.117, Im φ_s = -0.109, Im φ_T = -1.4e-08, Re u = 9.89, ξ = 2.9e-07]  [−t=1e-03: Im a/Re a = -0.055, Im φ_s = -0.055, Im φ_T = -5.7e-08, Re u = 8.54, ξ = 2.6e-06]
+   u_SP =  6.0 (ξ_SP = 1.7e-04):  [−t=1e-01: Im a/Re a = -0.306, Im φ_s = -0.240, Im φ_T = -5.3e-05, Re u = 5.18, ξ = 6.3e-04]  [−t=1e-02: Im a/Re a = -0.119, Im φ_s = -0.113, Im φ_T = -2.6e-04, Re u = 3.91, ξ = 5.1e-03]  [−t=1e-03: Im a/Re a = -0.064, Im φ_s = -0.073, Im φ_T = -9.1e-04, Re u = 2.70, ξ = 3.6e-02]
+   u_SP =  3.0 (ξ_SP = 2.2e-02):  [−t=1e-01: Im a/Re a = -0.341, Im φ_s = -0.314, Im φ_T = -6.1e-03, Re u = 2.32, ξ = 6.6e-02]  [−t=1e-02: Im a/Re a = -0.217, Im φ_s = -0.281, Im φ_T = -1.6e-02, Re u = 1.72, ξ = 1.7e-01]  [−t=1e-03: Im a/Re a = -0.204, Im φ_s = -0.284, Im φ_T = -1.9e-02, Re u = 1.60, ξ = 2.0e-01]
+   tek alan karşılaştırması: −t=1e-02: Im a/Re a = -0.118, Im φ = -0.110, −t=1e-03: Im a/Re a = -0.055, Im φ = -0.055

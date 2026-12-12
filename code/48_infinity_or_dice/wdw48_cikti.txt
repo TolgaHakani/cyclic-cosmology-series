@@ -1,0 +1,36 @@
+(A) Klasik yörüngeler (T, X) düzleminde: kısıt Ẋ² = E² + 2V0 e^{√2X}, Ṫ = −E (korunan)
+   sympy: dX_ph/dn + (3 − X_ph²/2)(c − X_ph) = 0   (X_ph = φ̇_s/H, n = −ln a, r = E/Ẋ)
+   E > 0: uzak geçmişte (X → −∞) φ̇_s/H = +2.4495, evren büzülüyor; a'nın dönüş sayısı = 0; X = 6'da δ = c − φ̇_s/H = +8.20e-03 (kırmızı yan); sonda φ̇_s/H = 2.828427; faz denklemiyle sayısal fark ≤ 9.1e-11
+   E < 0: uzak geçmişte (X → −∞) φ̇_s/H = -2.4495, evren genişliyor; a'nın dönüş sayısı = 1; X = 6'da δ = c − φ̇_s/H = -8.39e-03 (mavi yan); sonda φ̇_s/H = 2.828428; faz denklemiyle sayısal fark ≤ 2.6e-07
+   => düz uzayda iki sınıf, T yönündeki momentumun (E) işaretiyle ayrılır: biri büzülen kinasyondan gelen, geçmişi tam
+      (kırmızı) dal; öteki tekil bir genişlemeden dönen (mavi) dal. E = 0 tam ölçekleme çözümüdür. Yasak bölge yok (k = 0).
+
+(B) Dalga fonksiyonu: Ψ = e^{−iET + ikφ_T} H^(1)_{iν}(z)
+   E = 1.3, k = 0.0, (A, φ_s, φ_T) = (0.4, 0.7, 0.0): |(∂_A² − ∂_s² − ∂_T² + 2a⁶V)Ψ| / |2a⁶V Ψ| = 1.0e-12
+   E = 2.0, k = 0.9, (A, φ_s, φ_T) = (-0.8, -1.1, 0.5): |(∂_A² − ∂_s² − ∂_T² + 2a⁶V)Ψ| / |2a⁶V Ψ| = 2.3e-12
+   E = 0.7, k = 0.69, (A, φ_s, φ_T) = (1.5, 0.2, -0.3): |(∂_A² − ∂_s² − ∂_T² + 2a⁶V)Ψ| / |2a⁶V Ψ| = 5.9e-07
+   ν = 0.5: X → −∞'da iki düzlem dalganın şiddet oranı = 4.321392e-02;  e^(−2πν) = 4.321392e-02
+   ν = 1.0: X → −∞'da iki düzlem dalganın şiddet oranı = 1.867443e-03;  e^(−2πν) = 1.867443e-03
+   ν = 2.0: X → −∞'da iki düzlem dalganın şiddet oranı = 3.487342e-06;  e^(−2πν) = 3.487342e-06
+   ν = 4.0: X → −∞'da iki düzlem dalganın şiddet oranı = 1.216156e-11;  e^(−2πν) = 1.216156e-11
+   => X → +∞'da (ateşe doğru) yalnız giden dalga koşulu, geçmişte e^(−2πν) olasılıklı ikinci bir bileşen bırakır:
+      dilatonun potansiyel uçurumuna varmadan geri döndüğü (ateşe ulaşmayan) büzülme. ν = √2 ω.
+      Hubble hacmi için |E| ~ √6 (M_Pl/H)²: H ≤ 1e-5 M_Pl → ν ≳ 1e10 → olasılık e^(−6e10): sıfır.
+
+(C) T yönündeki momentum k: uzak geçmişte ω² = E² − k²; kinasyon yönü tan ψ = k/(√3 E + 2ω)
+   ω/E = 1.00 (k/E = 0.0000): ψ =   0.000°, kinasyonda aksiyon tayfı n_s = 4 − 2√3 cos ψ = 0.5359
+   ω/E = 0.80 (k/E = 0.6000): ψ =  10.208°, kinasyonda aksiyon tayfı n_s = 4 − 2√3 cos ψ = 0.5907
+   ω/E = 0.50 (k/E = 0.8660): ψ =  17.588°, kinasyonda aksiyon tayfı n_s = 4 − 2√3 cos ψ = 0.6978
+   ω/E = 0.20 (k/E = 0.9798): ψ =  24.681°, kinasyonda aksiyon tayfı n_s = 4 − 2√3 cos ψ = 0.8524
+   ω/E = 0.05 (k/E = 0.9987): ψ =  28.597°, kinasyonda aksiyon tayfı n_s = 4 − 2√3 cos ψ = 0.9585
+   ω/E = 0.00 (k/E = 1.0000): ψ =  30.000°, kinasyonda aksiyon tayfı n_s = 4 − 2√3 cos ψ = 1.0000
+   n_s = 0,9682 ⇔ ψ = 28.931° ⇔ ω/E = 0.03793 (k/E = 0.99928)
+   |k| > |E| (ψ > 30°): ω sanal → uzak geçmiş klasik olarak YASAK; düzgün çözüm J_μ(z), μ = √2·√(k² − E²) (gerçek, X → −∞'da söner).
+      μ = 0.5: ψ'' + (−μ²/2 + 2V0 e^(√2X))ψ artığı = 2.4e-13;  ψ(−30)/ψ(−3) = 7.2e-05
+      μ = 2.0: ψ'' + (−μ²/2 + 2V0 e^(√2X))ψ artığı = 2.2e-13;  ψ(−30)/ψ(−3) = 2.6e-17
+   => yayılan (klasik) geçmişlerin penceresi 0° ≤ ψ ≤ 30°: üst sınır tam LMT yönüdür (ω = 0).
+
+(D) E = k = 0: ψ = J_0(z) — gerçek, X → −∞'da sonlu (→ 1); WKB evresi ±z: Ṫ = 0, yani tam ölçekleme çözümü
+   X = -8.0: J_0 = +0.999988, denklem artığı = 4.1e-16
+   X = +0.0: J_0 = +0.223891, denklem artığı = 3.8e-11
+   X = +4.0: J_0 = -0.008477, denklem artığı = 2.1e-08

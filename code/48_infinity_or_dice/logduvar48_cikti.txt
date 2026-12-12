@@ -1,0 +1,15 @@
+Gözlenen n_s = 0,9682 için gereken n = 1.97662 (< 2). Vadide n_eff:
+   ln s        L = ln d            d            r = V_w/V_Cas      n_eff − 2
+    -1.0            -2.3972     9.097e-02       2.013e+00       +6.681e-01
+     0.0            -3.0415     4.776e-02       5.325e-01       +3.475e-01
+     1.0            -4.3459     1.296e-02       9.480e-02       +8.659e-02
+     2.0            -6.5079     1.492e-03       8.601e-03       +8.528e-03
+     3.0           -10.0180     4.459e-05       2.228e-04       +2.228e-04
+     5.0           -25.3855     9.445e-12       4.101e-11       +4.101e-11
+     8.0          -110.2009     1.382e-48       5.628e-48       +0.000e+00
+    12.0          -807.8582     0.000e+00       0.000e+00       +0.000e+00
+    20.0        -44053.9316     0.000e+00       0.000e+00       +0.000e+00
+    40.0    -970330391.8196     0.000e+00       0.000e+00       +0.000e+00
+  En küçük n_eff − 2 = +0.000e+00 ≥ 0: n ≥ 2 her yerde; kırmızı eğim yok.
+  Neden: duvar enerjisi Casimir ile aynı işarette (negatif) ve d ≈ e^{−2√s} ile üstel küçülür; kuvvet ıraksar ama V'ye katkısı sıfıra gider.
+  Kırmızı eğim pozitif ve Casimir'e oranı sonlu bir duvar enerjisi ister (Makale 48: r = 4d/(k_w(1+d)) > 0). B < 0 ise kuvvet çekicidir: duvar yok.

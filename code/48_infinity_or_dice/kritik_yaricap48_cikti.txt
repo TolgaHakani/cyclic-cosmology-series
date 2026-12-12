@@ -1,0 +1,25 @@
+(A) R → R_c⁺ (d = R/R_c − 1): tekil katkının ve R'ye göre türevinin yerel üsleri (log d'ye göre eğim)
+    d          V üssü      dV/dR üssü    dV/dR işareti (kuvvet −dV/dR: −1 ise R'yi R_c'den uzaklaştırır, +1 ise R_c'ye çeker; ikisinde de R_c'de sıfıra iner)
+  kompakt olmayan boyut sayısı D = 4
+      1e-02    +1.7966      +0.7762        -1    (beklenen V ~ d^2.0·ln d)
+      1e-04    +1.8928      +0.8868        -1    (beklenen V ~ d^2.0·ln d)
+      1e-06    +1.9282      +0.9257        -1    (beklenen V ~ d^2.0·ln d)
+  kompakt olmayan boyut sayısı D = 5
+      1e-02    +2.5125      +1.5174        +1    (beklenen V ~ d^2.5)
+      1e-04    +2.5001      +1.5002        +1    (beklenen V ~ d^2.5)
+      1e-06    +2.5000      +1.4975        +1    (beklenen V ~ d^2.5)
+  kompakt olmayan boyut sayısı D = 6
+      1e-02    +2.8157      +1.8065        +1    (beklenen V ~ d^3.0·ln d)
+      1e-04    +2.8965      +1.8929        +1    (beklenen V ~ d^3.0·ln d)
+      1e-06    +2.9299      +1.9223        +1    (beklenen V ~ d^3.0·ln d)
+    Sonuç: üs her D'de pozitif (D/2): V ve kuvvet R_c'de sonlu, kuvvet orada sıfır. Hipotez 1'in (R − R_c)^{−k_w}, k_w > 0, biçimi çıkmaz;
+    bu mekanizma k_w = −D/2 verir (D = 4'te −2, logaritmalı). R_c'de itici duvar yok; R < R_c'de kip takiyon olur.
+
+(B) V = s^{-2}[−A R^{-4} + 2 V_4(m²(R))]: ∂_R V = 0 noktaları s'den bağımsız mı? (A = 10⁻³ keyfi)
+   s =    1.0: ∂_R V = 0 noktaları R/R_c = [1.0016, 1.535439]
+   s =   10.0: ∂_R V = 0 noktaları R/R_c = [1.0016, 1.535439]
+   s =  100.0: ∂_R V = 0 noktaları R/R_c = [1.0016, 1.535439]
+   Noktalar s'den bağımsız ⇒ V_vadi ∝ s^{-2}, n = 2: kırmızı eğim yok (Makale 48'de eğim duvarın farklı s kuvvetinden, s^{-3}, gelir).
+
+(C) İki döngü (D = 4, yalnız güç sayımı; katsayı ve işaret hesaplanmadı): en tekil terim V ~ m²(ln m²)² ∝ d (ln d)²;
+    kuvvet (ln d)² gibi ıraksar. Bu terimin eğime etkisi logduvar48.py'de.

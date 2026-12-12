@@ -1,0 +1,24 @@
+(1) Kapalı evren anlıkhali (Battarra–Lehners) = açık evren çözümünün karmaşık ölçekleme dönüşümü
+    ε      c φI (kapalı form)   F(φI) = Im a0/|a0|     T_c (açık)    |τ_c|, arg τ_c (sayısal)      beklenen arg     α_açık    a0 (kapalı)   4π²cos·I_düz
+    4.0   -4.188790          -2.1e-05           1.223409     1.223409, -30.0000°         -30.0000°     2.58815    2.58803     -183.56
+    5.0   -3.926991          -1.5e-06           1.105612     1.105612, -22.5000°         -22.5000°     1.89114    1.89113     -127.22
+    6.0   -3.769911          -2.4e-07           1.016258     1.016258, -18.0000°         -18.0000°     1.56151    1.56151     -96.83
+    8.0   -3.590392          -2.2e-08           0.887706     0.887706, -12.8571°         -12.8571°     1.21725    1.21725     -65.23
+    (önceki bağımsız sayısal ayar: ε = 4: φI = −1,48094 → cφI = −4,18873; −4π/3 = −4,18879; karmaşık yoldan doğrudan Re S_E: −182,4 (ε=4), −96,2 (6), −64,9 (8); yöntem hatası ~%1)
+
+(2) Ağırlık ve süre.  |V_SP|/|V_*| = 16 e^{−(8/3)N}  (ε = 4; N: yaratılıştan KMA kiplerinin çıkışına e-kat, k cinsinden)
+    Re S_E = -183.56/|V_SP|, |2 Re S_E| = 367.1/|V_SP|  (M_Pl = 1; |V_SP|: güney kutbundaki potansiyel)
+      N      ln(ağırlık)·|V_*|      Ω_k(çıkışta) ~ e^{−2N}      n_s − 1 (yaratılış kalıntısı)     kayma α_s
+       8       4.223e+10             1.13e-07               +4.58e-02                 -1.5e-02
+      10       8.747e+12             2.06e-09               +2.35e-02                 -7.8e-03
+      15       5.401e+18             9.36e-14               +4.44e-03                 -1.5e-03
+      20       3.335e+24             4.25e-18               +8.39e-04                 -2.8e-04
+      30       1.271e+36             8.76e-27               +2.99e-05                 -1.0e-05
+      60       7.044e+70             7.67e-53               +1.36e-09                 -4.5e-10
+    => sınırsızlık ağırlığı N ile çift üstel büyür: olasılık, kesme ne olursa olsun kesmenin kendisinde toplanır (N → ∞).
+
+(3) Ölçü seçenekleri (yaratılış dalı; T hızı sıfır ⇒ yön eğimi yok)
+    çıplak sınırsızlık (Hartle–Hawking) ağırlığı, N → ∞: potansiyel tek döngü (n = 2) ise n_s = 1.0000;  sabit eğimli potansiyel (n = 1,9766) ise n_s = 0.9682
+    tünelleme (ters işaretli) ağırlığı, en kısa: N ≈ 8: potansiyel tek döngü (n = 2) ise n_s = 1.0458;  sabit eğimli potansiyel (n = 1,9766) ise n_s = 1.0140
+    düzlük koşullu (|Ω_k| < 0,005 ⇒ N ≳ 7,6) + sınırsızlık ağırlığı: potansiyel tek döngü (n = 2) ise n_s = 1.0000;  sabit eğimli potansiyel (n = 1,9766) ise n_s = 0.9682
+    Gözlem: n_s = 0,9682 ± 0,0032.

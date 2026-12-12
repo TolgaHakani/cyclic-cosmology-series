@@ -1,0 +1,77 @@
+P0  Doğrulama: Planck 2018 en iyi uyumunda (TT,TE,EE+lowE, plik) χ² değerleri
+    tablo ile verilen güç yasası, A_planck = 1: yüksek ℓ (plik-lite TTTEEE) = 584.97, düşük ℓ TT = 23.23, düşük ℓ EE = 396.05;  H0 = 67.33
+    (beklenen: ≈ 585, 23,2, 396,1;  düşük EE'de ara değerlemeli sürümle fark: +0.100)
+    Düşük ℓ TT verisinin kendi tercihi: ΛCDM D_ℓ (ℓ = 2–29) × f, f = 0.908 (+0.047/−0.044);  χ²(f=1) − χ²(en iyi) = 3.60
+
+P1  En iyi uyumlar (tam CAMB + tam olabilirlik)
+    [PL] yineleme: #0: χ²(tam) = 1003.295, doğrusal en küçük = 1003.128, adım = 0.30σ; #1: χ²(tam) = 1003.131, doğrusal en küçük = 1003.131, adım = 0.00σ
+  PL    ω_b = 0.02236, ω_c = 0.12021, 100θ = 1.04085, τ = 0.0537, ln10¹⁰A = 3.0435, n = 0.9648, H0 = 67.26, A_planck = 1.00059
+        χ²: yüksek ℓ = 583.64, düşük ℓ TT = 23.37, düşük ℓ EE = 396.01, önsel = 0.06;  TOPLAM = 1003.07
+    [CAMB çağrısı: 15, süre 37 s]
+    [RUN] yineleme: #0: χ²(tam) = 1003.131, doğrusal en küçük = 1002.601, adım = 0.70σ; #1: χ²(tam) = 1002.609, doğrusal en küçük = 1002.609, adım = 0.00σ
+  RUN   ω_b = 0.02238, ω_c = 0.12034, 100θ = 1.04085, τ = 0.0548, ln10¹⁰A = 3.0472, n = 0.9637, α = -0.0049, H0 = 67.23, A_planck = 1.00058
+        χ²: yüksek ℓ = 584.16, düşük ℓ TT = 22.22, düşük ℓ EE = 396.10, önsel = 0.05;  TOPLAM = 1002.53
+        Δχ² (PL'ye göre): yüksek ℓ +0.52, düşük ℓ TT -1.15, düşük ℓ EE +0.09, önsel -0.00;  TOPLAM -0.54
+    [KM] yineleme: #0: χ²(tam) = 1016.806, doğrusal en küçük = 1009.823, adım = 1.03σ; #1: χ²(tam) = 1009.796, doğrusal en küçük = 1009.792, adım = 0.04σ; #2: χ²(tam) = 1009.792, doğrusal en küçük = 1009.792, adım = 0.00σ
+  KM    ω_b = 0.02235, ω_c = 0.11917, 100θ = 1.04095, τ = 0.0517, ln10¹⁰A = 3.0347, n = 0.9706, H0 = 67.65, A_planck = 1.00068
+        χ²: yüksek ℓ = 586.26, düşük ℓ TT = 27.54, düşük ℓ EE = 395.85, önsel = 0.07;  TOPLAM = 1009.72
+        Δχ² (PL'ye göre): yüksek ℓ +2.62, düşük ℓ TT +4.17, düşük ℓ EE -0.17, önsel +0.02;  TOPLAM +6.64
+    [CAMB çağrısı: 36, süre 90 s]
+    [KM27] yineleme: #0: χ²(tam) = 1008.630, doğrusal en küçük = 1008.521, adım = 0.28σ; #1: χ²(tam) = 1008.514, doğrusal en küçük = 1008.514, adım = 0.00σ
+  KM27  ω_b = 0.02234, ω_c = 0.11942, 100θ = 1.04092, τ = 0.0519, ln10¹⁰A = 3.0358, n = 0.9694, H0 = 67.54, A_planck = 1.00065
+        χ²: yüksek ℓ = 585.54, düşük ℓ TT = 26.97, düşük ℓ EE = 395.88, önsel = 0.07;  TOPLAM = 1008.46
+        Δχ² (PL'ye göre): yüksek ℓ +1.90, düşük ℓ TT +3.61, düşük ℓ EE -0.13, önsel +0.01;  TOPLAM +5.39
+    [ASY] yineleme: #0: χ²(tam) = 1010.515, doğrusal en küçük = 1010.478, adım = 0.16σ; #1: χ²(tam) = 1010.474, doğrusal en küçük = 1010.474, adım = 0.00σ
+  ASY   ω_b = 0.02236, ω_c = 0.11903, 100θ = 1.04096, τ = 0.0517, ln10¹⁰A = 3.0343, n = 0.9713, H0 = 67.71, A_planck = 1.00070
+        χ²: yüksek ℓ = 586.68, düşük ℓ TT = 27.79, düşük ℓ EE = 395.84, önsel = 0.08;  TOPLAM = 1010.39
+        Δχ² (PL'ye göre): yüksek ℓ +3.04, düşük ℓ TT +4.42, düşük ℓ EE -0.17, önsel +0.02;  TOPLAM +7.32
+    [CAMB çağrısı: 44, süre 112 s]
+
+    KM en iyi uyumunun ilkel tayfı: n(k*) = 0.9706, x_p = 6.44 (geçiş ortasından sonra e-kat), α_s = +0.0095, β_s = -0.0029
+    P_KM/P_PL (her biri kendi en iyi uyumunda):  k = 0.0002: 1.250,  k = 0.001: 1.083,  k = 0.005: 1.010,  k = 0.02: 0.990,  k = 0.05: 0.991,  k = 0.1: 0.997,  k = 0.2: 1.007
+    Düşük ℓ: D_ℓ^TT [μK²]   ℓ:            2       3       5      10      15      20      25      29
+      olabilirliğin başvuru tayfı:     229     943    1508     812    1028     667     826     989
+      PL  en iyi uyum:                1019     965     876     819     849     907     978    1040
+      KM  en iyi uyum:                1216    1122     985     882     893     941    1006    1065
+      KM/PL:                         1.193   1.163   1.125   1.077   1.053   1.038   1.029   1.024
+
+P2  Profil olabilirlikleri (ızgara noktalarında tam hesap)
+    PL:  n_s: en iyi = 0.9649, Δχ² = 1 aralığı [0.9604, 0.9691] (−0.0045/+0.0042); χ²_min = 1003.06;  |tam − doğrusal|_maks = 0.090
+      (Planck 2018, TT,TE,EE+lowE: n_s = 0,9649 ± 0,0044)
+    [CAMB çağrısı: 68, süre 174 s]
+    RUN: α_s: en iyi = -0.0047, Δχ² = 1 aralığı [-0.0115, 0.0018] (−0.0068/+0.0065); χ²_min = 1002.53;  |tam − doğrusal|_maks = 0.472
+      (karşılaştırma: Planck 2018 + mercekleme + BAO için yayımlanan değer −0,0041 ± 0,0067)
+    [CAMB çağrısı: 90, süre 232 s]
+    KM:  n(k*): en iyi = 0.9706, Δχ² = 1 aralığı [0.9668, 0.9745] (−0.0039/+0.0039); χ²_min = 1009.72;  |tam − doğrusal|_maks = 5.595
+      en iyi: n(k*) = 0.9706 → x_p = 6.44, α_s = +0.0095, β_s = -0.0029
+      −1σ: n(k*) = 0.9668 → x_p = 6.06, α_s = +0.0107, β_s = -0.0033
+      +1σ: n(k*) = 0.9745 → x_p = 6.88, α_s = +0.0083, β_s = -0.0026
+      KM profili, n(k*) → Δχ² (PL en iyi uyumuna göre) [yüksek ℓ; düşük ℓ TT; düşük ℓ EE]:
+        n = 0.9575: +18.27   [ +6.29; +12.46; -0.47]   (ω_c = 0.1223, τ = 0.0452)
+        n = 0.9600: +14.26   [ +4.05; +10.68; -0.45]   (ω_c = 0.1217, τ = 0.0464)
+        n = 0.9625: +11.07   [ +2.55; +8.98; -0.45]   (ω_c = 0.1211, τ = 0.0475)
+        n = 0.9650:  +8.76   [ +1.76; +7.39; -0.38]   (ω_c = 0.1205, τ = 0.0488)
+        n = 0.9675:  +7.31   [ +1.69; +5.89; -0.28]   (ω_c = 0.1199, τ = 0.0501)
+        n = 0.9700:  +6.67   [ +2.34; +4.50; -0.19]   (ω_c = 0.1193, τ = 0.0515)
+        n = 0.9725:  +6.89   [ +3.67; +3.21; -0.03]   (ω_c = 0.1187, τ = 0.0529)
+        n = 0.9750:  +7.94   [ +5.68; +2.04; +0.17]   (ω_c = 0.1181, τ = 0.0545)
+        n = 0.9775:  +9.85   [ +8.35; +0.97; +0.47]   (ω_c = 0.1175, τ = 0.0562)
+        n = 0.9800: +12.62   [+11.63; +0.02; +0.88]   (ω_c = 0.1169, τ = 0.0581)
+        n = 0.9825: +16.19   [+15.46; -0.82; +1.43]   (ω_c = 0.1163, τ = 0.0603)
+        n = 0.9850: +20.61   [+19.82; -1.54; +2.16]   (ω_c = 0.1157, τ = 0.0630)
+        n = 0.9875: +25.94   [+24.52; -2.13; +3.34]   (ω_c = 0.1151, τ = 0.0664)
+        n = 0.9900: +32.47   [+29.23; -2.58; +5.59]   (ω_c = 0.1145, τ = 0.0714)
+        n = 0.9925: +40.62   [+33.07; -2.88; +10.17]   (ω_c = 0.1138, τ = 0.0801)
+        n = 0.9950: +50.77   [+36.49; -3.08; +17.08]   (ω_c = 0.1132, τ = 0.0908)
+    [CAMB çağrısı: 122, süre 314 s]
+
+    KM, n(k*) = 0,9682 sabit (Makale 47'nin değeri): Δχ² (PL'ye göre) = +7.04  [yüksek ℓ +1.80; düşük ℓ TT +5.49; düşük ℓ EE -0.26]
+
+P3  Özet (Δχ², güç yasası ΛCDM'e göre; + = daha kötü uyum)
+    PL    (ek parametre: 0):  toplam  +0.00   yüksek ℓ  +0.00   düşük ℓ TT +0.00   düşük ℓ EE +0.00
+    RUN   (ek parametre: 1):  toplam  -0.54   yüksek ℓ  +0.52   düşük ℓ TT -1.15   düşük ℓ EE +0.09
+    KM    (ek parametre: 0):  toplam  +6.64   yüksek ℓ  +2.62   düşük ℓ TT +4.17   düşük ℓ EE -0.17
+    KM27  (ek parametre: 0):  toplam  +5.39   yüksek ℓ  +1.90   düşük ℓ TT +3.61   düşük ℓ EE -0.13
+    ASY   (ek parametre: 0):  toplam  +7.32   yüksek ℓ  +3.04   düşük ℓ TT +4.42   düşük ℓ EE -0.17
+    KM − PL = +6.64 (aynı parametre sayısı; olabilirlik oranı e^(−Δχ²/2) = 0.036);  KM − RUN = +7.19
+    Toplam CAMB çağrısı: 124;  süre: 319 s
