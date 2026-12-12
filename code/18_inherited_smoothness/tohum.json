@@ -1,0 +1,44 @@
+{
+ "rho_DM": 33300000000.0,
+ "qM_cmb": 2159029.1067619952,
+ "qM_lya": 60.0,
+ "qM_lya_cons": 170.0,
+ "q_max": {
+  "stellar remnant (1 Msun)": {
+   "cmb": 1,
+   "lya": 1,
+   "lya_cons": 1
+  },
+  "globular cluster (1e5)": {
+   "cmb": 1,
+   "lya": 0.0006,
+   "lya_cons": 0.0017
+  },
+  "dwarf galaxy (1e9)": {
+   "cmb": 0.0021590291067619953,
+   "lya": 6e-08,
+   "lya_cons": 1.7e-07
+  },
+  "Milky-Way halo (1e12)": {
+   "cmb": 2.1590291067619954e-06,
+   "lya": 6e-11,
+   "lya_cons": 1.7e-10
+  },
+  "group (1e13)": {
+   "cmb": 2.1590291067619952e-07,
+   "lya": 6e-12,
+   "lya_cons": 1.7e-11
+  },
+  "cluster (1e15)": {
+   "cmb": 2.1590291067619954e-09,
+   "lya": 6e-14,
+   "lya_cons": 1.7e-13
+  }
+ },
+ "M_max_if_q1": {
+  "cmb": 2159029.1067619952,
+  "lya": 60.0,
+  "lya_cons": 170.0
+ },
+ "spacing_kpc_at_q1_M60": 1.2168461497782317
+}
