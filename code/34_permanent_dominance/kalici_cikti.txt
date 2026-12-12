@@ -1,0 +1,44 @@
+ADIM 1a: brane siralamasi (a+ > a-) ve bukulme w = a-/a+
+   q in (1,10], tau in (-1, 50] (tau=-1: bulk ufku): her yerde 0 < a- < a+  ->  True
+   gerilimler brane sabitleri (+sigma, -sigma); siralama korunursa sonraki carpismada da ayni brane pozitif
+
+ADIM 2: bulk kutlesi  M' = (q+1)^2 - Gam+  =  (w^2 Gam+ + Gam-)/(1-w^2)  (her paylasim icin ozdes)
+   en buyuk sapma: 7.1e-14
+   sonuc: H+^2 a^4 = (Gam+ + Gam-)/(1-w^2): iki branenin isinimi ayni G4 = G/(1-w^2) ile kutlecekir;
+   bulk kara deligi ayri bir karanlik isinim turu DEGIL (Delta N_eff katkisi yok).
+   q=1.5: M'/Gam+ = 0.0629,  G4/G = 1.0417,  ayna Gam-/Gam+ = 0.0204
+   q=2.0: M'/Gam+ = 0.1250,  G4/G = 1.1250,  ayna Gam-/Gam+ = 0.0000
+   q=2.5: M'/Gam+ = 0.2401,  G4/G = 1.2250,  ayna Gam-/Gam+ = 0.0123
+   Not: radyon BBN sonrasi kayarsa G4 degisir; Makale 24 (|dG/G|<~0.05) -> |d(w^2)| < 0.05 (1-w^2)
+
+ADIM 3: guncel N_eff (Delta N_eff >= 0 fiziksel onsel, %95 tek yanli ust sinir)
+   P-ACT-LB (ACT DR6)        : Delta N_eff = -0.184 +- 0.13  ->  %95 ust sinir: Bayes 0.162, basit 0.030
+   P-ACT-LB-BBN              : Delta N_eff = -0.154 +- 0.11  ->  %95 ust sinir: Bayes 0.137, basit 0.027
+   CMB-SPA (SPT-3G dahil)    : Delta N_eff = -0.234 +- 0.12  ->  %95 ust sinir: Bayes 0.128, basit 0.000
+   temkinli sinir Delta N_eff < 0.162  ->  N-/N+ < 0.0263,  x = T_ayna/T < 0.403  (eski: 0.045, 0.46)
+   H31 Higgs kanali penceresi (yalniz taze uretim): q in [1.44, 2.77]   (eski: [1.30, 3.08])
+   Makale 32 kanallari: Higgs 0.07-0.13 (q=1.5-2.5) UYUMLU; fermiyon/konformal 0.2-2 cogunlukla DISLANDI
+
+ADIM 1b: cok dongulu harita  r_{n+1} = F(r_n; r_f, phi)
+   sabit nokta (gorunur baskin): r* = (1-phi) r_f / (1 + phi r_f)  < r_f   (miras aynayi daha da sogutur)
+   ayna baskinliginin devrilme kosulu: 2 phi + r_f < 1  ->  phi < (1-r_f)/2
+   phi=0.0: ayna sicak basladi (r0=5) -> r_12 = 0.004867  (pozitif brane devraldi)
+   phi=0.2: ayna sicak basladi (r0=5) -> r_12 = 0.00389  (pozitif brane devraldi)
+   phi=0.45: ayna sicak basladi (r0=5) -> r_12 = 0.002671  (pozitif brane devraldi)
+   phi=0.6: ayna sicak basladi (r0=5) -> r_12 = 1.512  (ayna baskinligi surdu)
+   phi=0.9: ayna sicak basladi (r0=5) -> r_12 = 9.049  (ayna baskinligi surdu)
+
+   gurultu: her dongude q log-duzgun [1.05, 10], 10^5 dongu, gorunur baslangic
+   phi=0.0: sektor donusumu = 0,  ortalama Delta N_eff = 0.811,  ACT ile uyumlu dongu orani = 29%,  Delta N_eff 5-50-95% = [0.005 0.464 2.466]
+   phi=0.5: sektor donusumu = 0,  ortalama Delta N_eff = 0.358,  ACT ile uyumlu dongu orani = 42%,  Delta N_eff 5-50-95% = [0.002 0.224 1.026]
+   phi=0.9: sektor donusumu = 0,  ortalama Delta N_eff = 0.066,  ACT ile uyumlu dongu orani = 88%,  Delta N_eff 5-50-95% = [0.    0.043 0.181]
+
+ADIM 4: son gecis aninda gerilimler donmus olsaydi (kucuk instanton): onceki evrende ayna sicak (r_{n-1}>1)
+   phi=  0.0: bugun en az Delta N_eff = 2.62e-07  ->  ACT ile UYUMLU
+   phi=0.005: bugun en az Delta N_eff = 0.0309  ->  ACT ile UYUMLU
+   phi= 0.01: bugun en az Delta N_eff = 0.062  ->  ACT ile UYUMLU
+   phi= 0.02: bugun en az Delta N_eff = 0.125  ->  ACT ile UYUMLU
+   phi= 0.05: bugun en az Delta N_eff = 0.323  ->  ACT ile DISLANDI
+   phi=  0.1: bugun en az Delta N_eff = 0.682  ->  ACT ile DISLANDI
+   phi=  0.3: bugun en az Delta N_eff = 2.63  ->  ACT ile DISLANDI
+   kritik miras kesri: phi > 0.0256 ise son gecisteki donusum ACT ile dislanir
