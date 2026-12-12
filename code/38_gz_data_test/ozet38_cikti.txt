@@ -1,0 +1,8 @@
+pp             : en iyi q=1.344 (Delta chi2 LCDM'e gore -6.61, h=0.6897);  %68 q in [1.261, 1.416],  %95 q in [1.156, 1.479]
+pp_noomc       : en iyi q=1.000 (Delta chi2 LCDM'e gore +0.00, h=0.6797);  %68 q in [1.000, 1.307],  %95 q in [1.000, 1.548]
+des            : en iyi q=1.338 (Delta chi2 LCDM'e gore -6.25, h=0.6889);  %68 q in [1.254, 1.411],  %95 q in [1.146, 1.474]
+pp_shoes       : en iyi q=1.473 (Delta chi2 LCDM'e gore -25.09, h=0.7038);  %68 q in [1.415, 1.527],  %95 q in [1.354, 1.577]
+pp_shoes_noomc : en iyi q=1.737 (Delta chi2 LCDM'e gore -19.54, h=0.7194);  %68 q in [1.628, 1.839],  %95 q in [1.514, 1.931]
+
+Temiz durum (omega_c onselsiz, SH0ES yok): q < 1.548 (%95)  ->  w_f < 0.215, G_BBN/G0-1 < 0.048
+H31 penceresi (KMA): q >= 1.44  ->  kesisim q in [1.44, 1.55]
