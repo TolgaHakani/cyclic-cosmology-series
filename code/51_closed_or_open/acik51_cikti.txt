@@ -1,0 +1,54 @@
+(1) Gerçel Öklid çözümü, φ_SP = 0 (|V_SP| = 1): kapanıyor mu?
+   ε =  4.0: τ = 50.0'e kadar a = 57.65, a' = 1.1532, φ = 3.013  → kapanmıyor (kompakt instanton yok)
+   ε =  5.0: τ = 50.0'e kadar a = 55.83, a' = 1.1171, φ = 2.764  → kapanmıyor (kompakt instanton yok)
+   ε =  6.0: τ = 50.0'e kadar a = 54.71, a' = 1.0950, φ = 2.576  → kapanmıyor (kompakt instanton yok)
+   ε =  8.0: τ = 50.0'e kadar a = 53.41, a' = 1.0689, φ = 2.302  → kapanmıyor (kompakt instanton yok)
+   ε = 10.0: τ = 50.0'e kadar a = 52.68, a' = 1.0541, φ = 2.108  → kapanmıyor (kompakt instanton yok)
+
+(2) Tek alan: kapalı eyerin açık sürdürmesi (Hawking–Turok), a_açık(t) = −i a_E(it)
+   ε = 4.0:  t=10: Im a/Re a=+3.2e-03, c·Imφ/π=-0.9864, V=+4.97e-03;  t=30: Im a/Re a=-2.9e-04, c·Imφ/π=-1.0024, V=+5.48e-04;  t=100: Im a/Re a=+4.5e-04, c·Imφ/π=-1.0008, V=+5.02e-05;  t=200: Im a/Re a=+3.9e-04, c·Imφ/π=-0.9997, V=+1.25e-05;  da/dt(200) = 1.1550
+   ε = 5.0:  t=10: Im a/Re a=+1.0e-03, c·Imφ/π=-0.9934, V=+3.94e-03;  t=30: Im a/Re a=-6.4e-05, c·Imφ/π=-1.0024, V=+4.40e-04;  t=100: Im a/Re a=+3.3e-04, c·Imφ/π=-1.0002, V=+4.02e-05;  t=200: Im a/Re a=+2.1e-04, c·Imφ/π=-0.9996, V=+1.00e-05;  da/dt(200) = 1.1183
+   ε = 6.0:  t=10: Im a/Re a=+3.2e-04, c·Imφ/π=-0.9968, V=+3.27e-03;  t=30: Im a/Re a=+3.6e-05, c·Imφ/π=-1.0020, V=+3.68e-04;  t=100: Im a/Re a=+2.3e-04, c·Imφ/π=-0.9999, V=+3.35e-05;  t=200: Im a/Re a=+1.2e-04, c·Imφ/π=-0.9997, V=+8.35e-06;  da/dt(200) = 1.0957
+   ε = 8.0:  t=10: Im a/Re a=-3.6e-06, c·Imφ/π=-0.9996, V=+2.44e-03;  t=30: Im a/Re a=+8.4e-05, c·Imφ/π=-1.0013, V=+2.77e-04;  t=100: Im a/Re a=+1.1e-04, c·Imφ/π=-0.9998, V=+2.51e-05;  t=200: Im a/Re a=+4.1e-05, c·Imφ/π=-0.9998, V=+6.26e-06;  da/dt(200) = 1.0692
+
+(3) İki alan, q = 175: n = 1.976608, c_etkin = √2 n = 2.79535, ε_etkin = 3.90671, φI = -1.510510
+   η ayarlı (Makale 48 v2):
+      t =  10: a =   10.594, Im a/Re a = +4.5e-03, c_etkin·Im φ/π = -0.9991, Im(ρ−δ√2φ) = +1.3e-02, V = +1.18e-03-7e-05i, |v2/v1| = 1.5e-64
+      t =  30: a =   31.346, Im a/Re a = +1.2e-03, c_etkin·Im φ/π = -1.0053, Im(ρ−δ√2φ) = +7.7e-04, V = +1.85e-04+3e-06i, |v2/v1| = 1.8e-87
+      t = 100: a =  104.537, Im a/Re a = +6.5e-04, c_etkin·Im φ/π = -1.0038, Im(ρ−δ√2φ) = +2.9e-03, V = +1.71e-05+1e-09i, |v2/v1| = 4.0e-117
+      t = 200: a =  209.072, Im a/Re a = +3.4e-04, c_etkin·Im φ/π = -1.0034, Im(ρ−δ√2φ) = +3.5e-03, V = +4.16e-06-1e-08i, |v2/v1| = 1.0e-134
+   η = 0 (Makale 48 v1):
+      t =  10: a =   10.437, Im a/Re a = -2.3e-04, c_etkin·Im φ/π = -1.1604, Im(ρ−δ√2φ) = +1.2e-01, V = +1.60e-03+3e-05i, |v2/v1| = 9.3e-82
+      t =  30: a =   31.312, Im a/Re a = +4.4e-04, c_etkin·Im φ/π = -1.1601, Im(ρ−δ√2φ) = +1.2e-01, V = +1.87e-04+3e-06i, |v2/v1| = 1.7e-108
+      t = 100: a =  104.447, Im a/Re a = +2.6e-04, c_etkin·Im φ/π = -1.1581, Im(ρ−δ√2φ) = +1.3e-01, V = +1.67e-05-8e-08i, |v2/v1| = 1.4e-138
+      t = 200: a =  208.899, Im a/Re a = +6.3e-05, c_etkin·Im φ/π = -1.1584, Im(ρ−δ√2φ) = +1.2e-01, V = +4.16e-06-1e-08i, |v2/v1| = 6.8e-156
+
+(4) Eğrilik ↔ mavi kalıntı (ε = 4 kapalı eyer; Makale 48 kapali48/olcu48 tanımları)
+   N_b − ln(a|H|) = 0.527 (−t=1e-4), 0.463 (1e-6), 0.443 (1e-8);  D ≈ 0.447 (yavaş sürükleniyor; belirsizlik ~0,05)
+   ln(k*/a0H0) = 5.401 (k* = 0,05/Mpc, h = 0,6766)  ⇒  N_b = −½ ln|Ω_K| + 5.85
+     |Ω_K| = 1.0e-02: N_b =  8.15, b = 0.0436
+     |Ω_K| = 5.0e-03: N_b =  8.50, b = 0.0388
+     |Ω_K| = 2.1e-03: N_b =  8.93, b = 0.0336
+     |Ω_K| = 1.0e-03: N_b =  9.30, b = 0.0297
+     |Ω_K| = 1.0e-04: N_b = 10.45, b = 0.0202
+     |Ω_K| = 1.0e-05: N_b = 11.60, b = 0.0138
+   Planck mavi kalıntı sınırı N_b > 8,5 ⇒ |Ω_K| < 0.0050;  en iyi uyum N_b = 11,5 ⇒ |Ω_K| = 1.2e-05
+   Makale 48'deki N_h ≥ 3,11 aynı ölçekte N_b ≥ 8.96 demektir.
+   DESI DR2 IV (Lyα) + CMB: kapalı dal önseli (Ω_K ≤ 0) ile %95: |Ω_K| < 1.19e-03 ⇒ N_b > 9.22, b < 0.0305;  Ω_K = 0 merkezden 1.91σ
+   DESI DR2 BAO + CMB: kapalı dal önseli (Ω_K ≤ 0) ile %95: |Ω_K| < 1.13e-03 ⇒ N_b > 9.24, b < 0.0303;  Ω_K = 0 merkezden 2.09σ
+
+(5) Gerçel çözümün (cφI = 0) Öklid kesitini σ_b'de uç brane ile kapatma: T = 2a'/a, γ_gerekli = φ'a/(2a'),
+    S_E = −2π²∫a³V dσ − 2π² a_b² a'_b (birim |V_SP| = 1). Ölçekle uyumlu gerilim: γ = c/2.
+   ε = 4.0: γ_gerekli ≤ 0.3758 (en büyük, σ_b = 5.03); σ_b → ∞: γ → 0.3535 (1/c = 0.3536); ölçekle uyumlu c/2 = 1.4142 hiç sağlanmıyor;  S_E(σ_b = 3, 10, 100) = -192.0, -2242.6, -227469
+   ε = 5.0: γ_gerekli ≤ 0.3388 (en büyük, σ_b = 4.12); σ_b → ∞: γ → 0.3165 (1/c = 0.3162); ölçekle uyumlu c/2 = 1.5811 hiç sağlanmıyor;  S_E(σ_b = 3, 10, 100) = -189.9, -2184.2, -220313
+   ε = 6.0: γ_gerekli ≤ 0.3110 (en büyük, σ_b = 3.56); σ_b → ∞: γ → 0.2890 (1/c = 0.2887); ölçekle uyumlu c/2 = 1.7321 hiç sağlanmıyor;  S_E(σ_b = 3, 10, 100) = -188.3, -2146.2, -215915
+   ε = 8.0: γ_gerekli ≤ 0.2711 (en büyük, σ_b = 2.90); σ_b → ∞: γ → 0.2504 (1/c = 0.2500); ölçekle uyumlu c/2 = 2.0000 hiç sağlanmıyor;  S_E(σ_b = 3, 10, 100) = -186.2, -2099.9, -210780
+
+(6) Genel sınır: Hamilton kısıtı a'² = 1 + (a²/3)(Σφ_A'²/2 − V), V ≤ 0 ⇒ |φ'|a/(2a') < √(3/2) = 1.2247.
+    Birleşim: φ_A' = γ_A T, T = 2a'/a ⇒ |φ'|a/(2a') = |γ| = |∇ ln T|.  Sayısal en büyük oran (tek üstel, c taraması):
+   c=0.50: 0.250 (c·max=0.13);  c=1.00: 0.500 (c·max=0.50);  c=1.50: 0.649 (c·max=0.97);  c=2.00: 0.512 (c·max=1.02);  c=2.83: 0.376 (c·max=1.06);  c=4.00: 0.271 (c·max=1.08);  c=6.00: 0.183 (c·max=1.10)
+    t'ye potansiyel V ∝ −s⁻² t⁻ᵐ (hareket (2√2, m√(2/3)) yönünde): izinli |γ|:
+   m=0: ≤0.376;  m=1: ≤0.362;  m=2: ≤0.329;  m=3: ≤0.289;  m=6: ≤0.194
+   3-çevrim M5 (BPS akı duvarı): T ∝ e^(−0.707φ_s − 1.225φ_T), |γ| = 1.414 > 1.2247; hizalanma için m = 6
+   2-çevrim×aralık M5: T ∝ e^(−1.414φ_s − 0.408φ_T), |γ| = 1.472 > 1.2247; hizalanma için m = 1
+   sarılmamış M2: T ∝ e^(−1.414φ_s − 1.225φ_T), |γ| = 1.871 > 1.2247; hizalanma için m = 3

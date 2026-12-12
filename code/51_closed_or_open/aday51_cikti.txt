@@ -1,0 +1,18 @@
+(i) Boyut çözümlemesi: L ≫ ℓ₁₁, ℓ_CY olan 5B kuramda sınırlar arası enerji Ẽ = −J/L⁴ · [1 + Σ c_p (ℓ_*/L)^{p−4}].
+    s-bağımsızlık (q = (4−p)/3) ⇒ ℓ_*^{p−4} ∝ V_CY^{−(p−4)/3} ⇒ ℓ_* = ℓ₁₁³/ℓ_CY² (11B birimlerinde; V_CY = ℓ_CY⁶).
+    Bu, 4-çevrime sarılı M5'ten gelen sicimin uzunluk ölçeği (gerilim ∝ ℓ_CY⁴/ℓ₁₁⁶). ℓ_*/ℓ₁₁ = (ℓ₁₁/ℓ_CY)² < 1, çünkü ℓ_CY > ℓ₁₁
+    (CY'nin geometrik betimlemesi için gerekli). Dik terimler L < ℓ_* < ℓ₁₁'de baskınlaşır: etkin kuramın dışında. ⇒ (i) ELENİR.
+    Tek kaçış: ℓ_CY < ℓ₁₁ (alt-Planck CY) — bu, Varsayım D'nin kendisini (CY'nin geometrik dondurulması) anlamsızlaştırır.
+
+(ii) −D t^{−m} V₋^{−k}: bizim bran'da g₋² ∝ 1/V₋ ile güçlenen terim; f₀ = 1e-3 (kip çıkışında), t_kip = 20, ΔN_k ≈ 24
+     m   k   temas  |  κ(t=10)  κ(t=1)  κ(t=0.1)  κ(t=0.01)  [u o anda]
+      0 0.5     1   |  +0.489[5.0e-01]  +0.483[3.2e+00]  +0.483[5.8e+00]  +0.483[8.3e+00]
+      0 1.0     1   |  +0.489[5.0e-01]  +0.483[3.2e+00]  +0.483[5.8e+00]  +0.483[8.3e+00]
+      0 3.0   tekil: duvarda sonsuz derin kuyu, integrasyon çöküyor (ValueError) — yörünge duvara düşer
+      6 0.5     1   |  +0.489[4.9e-01]  +0.483[3.2e+00]  +0.483[5.8e+00]  +0.483[8.3e+00]
+      6 1.0     1   |  +0.489[4.9e-01]  +0.483[3.2e+00]  +0.483[5.8e+00]  +0.483[8.3e+00]
+      6 3.0     0   |  -0.811[1.6e+01]  -0.756[1.5e+01]  -0.756[1.4e+01]  -0.756[1.3e+01]
+     12 0.5     1   |  +0.489[5.0e-01]  +0.483[3.2e+00]  +0.483[5.8e+00]  -0.077[7.9e+00]
+     12 1.0     1   |  +0.490[4.9e-01]  +0.483[3.2e+00]  -0.007[5.6e+00]  -0.165[6.7e+00]
+     12 3.0     0   |  -0.488[1.7e+01]  -0.459[1.7e+01]  -0.459[1.7e+01]  -0.459[1.8e+01]
+   Not: u ≈ 0'da kalan ve κ ≈ −0,577 olan satırlar duvara yapışma (yörünge duvar boyunca kayar; durma48 (b) ile aynı).

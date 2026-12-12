@@ -1,0 +1,28 @@
+Düz ΛCDM: Planck Δχ² = 0, DESI χ² = 3.64  → toplam 3.64
+
+kapalı:
+   en iyi N_b = 11.76: b = 0.0131, Ω_K = -7.33e-06;  Planck Δχ² = -0.80, DESI χ² = 3.67, toplam = 2.87  (ΛCDM'e göre Δχ² = -0.77)
+   N_b =   8.5: b = 0.0388, Ω_K = -5.01e-03, Planck Δχ² = +1.80, DESI χ² = 41.80, toplam = 43.60
+   N_b =   9.0: b = 0.0328, Ω_K = -1.84e-03, Planck Δχ² = +0.70, DESI χ² = 12.82, toplam = 13.52
+   N_b =   9.5: b = 0.0278, Ω_K = -6.78e-04, Planck Δχ² = +0.02, DESI χ² = 6.38, toplam = 6.39
+   N_b =  10.0: b = 0.0235, Ω_K = -2.48e-04, Planck Δχ² = -0.40, DESI χ² = 4.56, toplam = 4.16
+   N_b =  11.0: b = 0.0169, Ω_K = -3.38e-05, Planck Δχ² = -0.77, DESI χ² = 3.76, toplam = 2.99
+   N_b =  12.0: b = 0.0121, Ω_K = -4.56e-06, Planck Δχ² = -0.79, DESI χ² = 3.66, toplam = 2.88
+   N_b =  15.0: b = 0.0044, Ω_K = -1.13e-08, Planck Δχ² = -0.48, DESI χ² = 3.64, toplam = 3.16
+   N_b =  20.0: b = 0.0008, Ω_K = -5.14e-13, Planck Δχ² = -0.10, DESI χ² = 3.64, toplam = 3.54
+   Δχ² < 3,84 aralığı: N_b ∈ [9.46, 25.00+]  (Ω_K ∈ [-2.3e-17, -7.3e-04])
+
+açık (Varsayım K):
+   en iyi N_b = 9.07: b = 0.0381, Ω_K = +1.61e-03;  Planck Δχ² = +1.65, DESI χ² = 0.20, toplam = 1.85  (ΛCDM'e göre Δχ² = -1.80)
+   N_b =   8.5: b = 0.0460, Ω_K = +5.01e-03, Planck Δχ² = +nan, DESI χ² = 7.01, toplam = nan
+   N_b =   9.0: b = 0.0389, Ω_K = +1.84e-03, Planck Δχ² = +1.83, DESI χ² = 0.06, toplam = 1.89
+   N_b =   9.5: b = 0.0330, Ω_K = +6.78e-04, Planck Δχ² = +0.72, DESI χ² = 1.67, toplam = 2.40
+   N_b =  10.0: b = 0.0279, Ω_K = +2.48e-04, Planck Δχ² = +0.03, DESI χ² = 2.83, toplam = 2.87
+   N_b =  11.0: b = 0.0200, Ω_K = +3.38e-05, Planck Δχ² = -0.64, DESI χ² = 3.53, toplam = 2.89
+   N_b =  12.0: b = 0.0143, Ω_K = +4.56e-06, Planck Δχ² = -0.81, DESI χ² = 3.63, toplam = 2.82
+   N_b =  15.0: b = 0.0053, Ω_K = +1.13e-08, Planck Δχ² = -0.54, DESI χ² = 3.64, toplam = 3.10
+   N_b =  20.0: b = 0.0010, Ω_K = +5.14e-13, Planck Δχ² = -0.12, DESI χ² = 3.64, toplam = 3.52
+   Δχ² < 3,84 aralığı: N_b ∈ [8.63, 25.00+]  (Ω_K ∈ [+2.3e-17, +3.9e-03])
+
+Not: Planck profili düz evren varsayımıyla hesaplandı; Ω_K ~ 10⁻³ CMB'yi ancak açısal çap uzaklığı ve merceklenme yoluyla
+etkiler, ki bunlar DESI+CMB değerinde zaten var. Bu yüzden bu ortak olabilirlik yaklaşık bir karşılaştırmadır.

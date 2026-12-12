@@ -1,0 +1,40 @@
+(1) Gerçel açık çözüm (ε = 4): T_c = 1.22340879 (Makale 48: 1,22341)
+      x = T_c − T     N_b      ln|ȧ|     Ω_K = 1/ȧ²       X = φ̇/H     δ = c − X     n_s − 1 ≈ −Kδ
+      1.0e-02         3.46     2.520   +6.480e-03     3.50754      -0.67911      +0.56679
+      1.0e-03         5.18     4.524   +1.177e-04     3.06692      -0.23850      +0.19905
+      1.0e-04         6.91     6.359   +2.997e-06     2.93792      -0.10950      +0.09138
+      1.0e-05         8.64     8.142   +8.474e-08     2.88402      -0.05560      +0.04640
+      1.0e-06        10.36     9.894   +2.546e-09     2.85809      -0.02967      +0.02476
+      1.0e-07        12.09    11.634   +7.843e-11     2.84464      -0.01622      +0.01353
+      1.0e-08        13.81    13.368   +2.448e-12     2.83741      -0.00898      +0.00749
+   D_açık = N_b − ln|ȧ| = 0.4506 ± 7.6e-03  (kapalı dal: ≈ 0,447)
+   kalıntı: |δ| ∝ x^0.269;  N_b = 10,38'de δ = -0.02946  (kapalı dal: −0,02482; işaret aynı (mavi))
+   açık dal: N_b = −½ ln Ω_K + 5.851   (ln(k*/a0H0) = 5.401)
+
+(3) Ölçü.  Kapalı dal: −2 Re S_E = +367.1/|V_SP|.  Açık dal (tam instanton): −S_açık(σ_b)/|V_SP|, γ = φ'a/(2a') σ_b'de
+      γ        çözümler σ_b (g(σ_b) = γ)                     en büyük −S_açık     baskın dal
+      0.1000   0.61 (1 kök)           +7.4         kapalı
+      0.2000   1.04 (1 kök)          +21.7         kapalı
+      0.3000   1.73 (1 kök)          +61.7         kapalı
+      0.3400   2.31 (1 kök)         +112.4         kapalı
+      0.3500   2.56 (1 kök)         +138.4         kapalı
+      0.3520   2.62, 29.00, 84.19 (3 kök)      +161281.7         AÇIK
+      0.3535   2.66, 22.95, 199.53 (3 kök)      +906563.2         AÇIK
+      0.3550   2.71, 19.63 (2 kök)        +8739.7         AÇIK
+      0.3600   2.91, 13.75 (2 kök)        +4269.6         AÇIK
+      0.3650   3.16, 10.50 (2 kök)        +2480.3         AÇIK
+      0.3700   3.53, 8.16 (2 kök)        +1487.2         AÇIK
+      0.3750   4.36, 5.89 (2 kök)         +767.3         AÇIK
+   yükselen kolda eşik: σ_b* = 4.110, γ* = 0.3741; γ_max = 0.3758 (σ_b = 5.03); σ_b → ∞: γ → 0.3538 ≈ 1/c = 0.3536
+   Not: σ_b büyüdükçe −S sınırsız büyür; γ ≈ 1/c civarında birçok kök vardır (salınım). Karşılaştırma Gibbons–Hawking ve
+   yarım/tam instanton kurallarına duyarlıdır: açık ağırlık exp(−S_tam), kapalı exp(−2 Re S_yarım) alındı (Hawking–Turok).
+
+(4) Gözlem (açık dal baskınsa: Ω_K > 0).  Ölçü her iki dalda N → ∞ ister (|V_SP| ∝ e^{−8N/3}) ⇒ Ω_K → 0⁺, ölçülemez.
+    Ölçülebilir eğrilik ancak bir kesme/koşul ile; o zaman açık dalın bağıntısı:
+      Ω_K = +1.0e-02: N_b =  8.15, kalıntı genliği (n_s−1 katkısı, pivot) = +0.0516  [kapalı dalda aynı N: +0.0435]
+      Ω_K = +5.0e-03: N_b =  8.50, kalıntı genliği (n_s−1 katkısı, pivot) = +0.0460  [kapalı dalda aynı N: +0.0388]
+      Ω_K = +2.1e-03: N_b =  8.93, kalıntı genliği (n_s−1 katkısı, pivot) = +0.0398  [kapalı dalda aynı N: +0.0335]
+      Ω_K = +1.0e-03: N_b =  9.31, kalıntı genliği (n_s−1 katkısı, pivot) = +0.0352  [kapalı dalda aynı N: +0.0296]
+      Ω_K = +1.0e-04: N_b = 10.46, kalıntı genliği (n_s−1 katkısı, pivot) = +0.0240  [kapalı dalda aynı N: +0.0202]
+    DESI merkez Ω_K = +2,1e-3 ⇒ N_b = 8.93, b = +0.0398;  2σ aralığı Ω_K ∈ [0.0e+00, 4.3e-03] ⇒ N_b ∈ [8.58, ∞)
+    Planck kalıntı sınırı b < 0,039 (Makale 48 v2, kapalı dal biçimi): açık dalda b(N_b) < 0,039 ⇒ N_b > 9.00

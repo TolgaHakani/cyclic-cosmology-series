@@ -1,0 +1,59 @@
+(1) Kip çıkışında FH payı f ile yerel çekici eğimi: ε_eff = ½|∇ln|V||², Δn_s ≈ (4/3)·Δn = Δε/3 (n = √ε; Makale 48 eğim formülü n_s−1 = 2n(n−2)/(n²−1), dn_s/dn = 4/3 at n = 2)
+   f = 1e-02: Δε = -7.764e-02,  Δn_s ≈ -2.59e-02;  CMB penceresinde (ΔN_k ≈ 7) f 7.8e-09 kat düşer → koşu dn_s/dlnk ≈ -6.9e-02
+   f = 1e-03: Δε = -7.976e-03,  Δn_s ≈ -2.66e-03;  CMB penceresinde (ΔN_k ≈ 7) f 7.8e-09 kat düşer → koşu dn_s/dlnk ≈ -7.1e-03
+   f = 1e-04: Δε = -7.998e-04,  Δn_s ≈ -2.67e-04;  CMB penceresinde (ΔN_k ≈ 7) f 7.8e-09 kat düşer → koşu dn_s/dlnk ≈ -7.1e-04
+   f = 1e-05: Δε = -8.000e-05,  Δn_s ≈ -2.67e-05;  CMB penceresinde (ΔN_k ≈ 7) f 7.8e-09 kat düşer → koşu dn_s/dlnk ≈ -7.1e-05
+   ⇒ Planck σ(n_s) ≈ 0,004'e göre f(kip çıkışı) ≲ 1e-3 yeterli; aşağıda f₀ = 1e-3 … 1e-8 taranıyor.
+
+(2) Kip çıkışında (başlangıç) f₀, oradan duvara ΔN_k; sonra duvardan yansıma ve L küçülürken FH devralması.
+    Ölçek: L_FH = FH = tek döngü olduğu aralık uzunluğu. 'L_FH/e^d' noktalarında κ (düzgün çarpışma: κ = 0).
+    u₀   ln f₀   ΔN_k(duvar)  ln(L_duvar/L_FH)  ln(L₀/L_FH)  temas  |  κ @ L_FH   @ e⁻²·L_FH   @ e⁻⁵   @ e⁻¹⁰   @ e⁻²⁰   @ e⁻⁴⁰
+     20   -6.91      24.32        11.301          1.151       1  |  +0.4832  +0.4832  +0.4832  +0.4832  +0.4778  -0.0000
+     20  -11.51      24.32        12.069          1.919       1  |  +0.4832  +0.4832  +0.4832  +0.4832  +0.4829  -0.0000
+     20  -18.42      24.32        13.220          3.070       1  |  +0.4832  +0.4832  +0.4832  +0.4832  +0.4832  -0.0000
+     35   -6.91      42.69        19.466          1.151       1  |  +0.4832  +0.4832  +0.4832  +0.4832  +0.4832  +0.0004
+     35  -11.51      42.69        20.234          1.919       1  |  +0.4832  +0.4832  +0.4832  +0.4832  +0.4832  +0.0100
+     35  -18.42      42.69        21.385          3.070       1  |  +0.4832  +0.4832  +0.4832  +0.4832  +0.4832  +0.3388
+     50   -6.91      61.06        27.631          1.151       1  |  +0.4832  +0.4832  +0.4832  +0.4832  +0.4832  +0.4832
+     50  -11.51      61.06        28.399          1.919       1  |  +0.4832  +0.4832  +0.4832  +0.4832  +0.4832  +0.4832
+     50  -18.42      61.06        29.550          3.070       1  |  +0.4832  +0.4832  +0.4832  +0.4832  +0.4832     —   
+
+(3) Geri dönüş (relaksasyon) uzunluğu: |κ| < 0,02 (gözlemsel kinasyon ölçeği 0,0215) için L_FH'nin altında gereken Δ ln L
+   u₀ =   20, f₀ = 1e-03: Δ ln L = 23.5  (L_son/L_FH = 0.000)
+   u₀ =   20, f₀ = 1e-05: Δ ln L = 24.9  (L_son/L_FH = 0.000)
+   u₀ =   20, f₀ = 1e-08: Δ ln L = 27.0  (L_son/L_FH = 0.000)
+   u₀ =   35, f₀ = 1e-03: Δ ln L = 38.3  (L_son/L_FH = 0.000)
+   u₀ =   35, f₀ = 1e-05: Δ ln L = 39.7  (L_son/L_FH = 0.000)
+   u₀ =   35, f₀ = 1e-08: Δ ln L = 41.8  (L_son/L_FH = 0.000)
+   u₀ =   50, f₀ = 1e-03: Δ ln L = 53.15  (L_son/L_FH = 0.000)
+   u₀ =   50, f₀ = 1e-05: Δ ln L = 54.55  (L_son/L_FH = 0.000)
+   u₀ =   50, f₀ = 1e-08: Δ ln L = None  (L_son/L_FH = nan)
+
+(4) f₀ = 1e-3; gereken toplam hiyerarşi L_kip/L_rel (|κ| < 0,02 olduğu L):
+   ΔN_k =   7.17: ln(L_kip/L_rel) =  10.80  (×4.91e+04)
+   ΔN_k =   9.62: ln(L_kip/L_rel) =  12.75  (×3.45e+05)
+   ΔN_k =  12.07: ln(L_kip/L_rel) =  14.75  (×2.55e+06)
+   ΔN_k =  16.97: ln(L_kip/L_rel) =  18.70  (×1.32e+08)
+   ΔN_k =  24.32: ln(L_kip/L_rel) =  24.65  (×5.08e+10)
+   ΔN_k =  34.11: ln(L_kip/L_rel) =  32.55  (×1.37e+14)
+   ΔN_k =  42.69: ln(L_kip/L_rel) =  39.45  (×1.36e+17)
+   ΔN_k =  51.26: ln(L_kip/L_rel) =  46.40  (×1.42e+20)
+   ΔN_k =  61.06: ln(L_kip/L_rel) =  54.30  (×3.83e+23)
+   uyum: ≈ 0.807·ΔN_k + 5.00
+   Kontrol: durma51'deki ln C = −200 satırındaki κ = +0,483 yuvarlama tabanı kaynaklıydı; logaritmik değişkenlerle κ = 0 (ln C = −300'de L_FH e⁻⁶⁰'a kadar devralma yok).
+
+(5) e-kat (k) bütçesi: ΔN_k(duvar), N_k(kip çıkışı→κ≈0), N_k(duvar→κ≈0)
+     7.17          21.49            14.32
+     9.62          26.53            16.92
+    12.07          31.70            19.63
+    16.97          41.93            24.97
+    24.32          57.31            33.00
+    34.11          77.77            43.65
+    42.69          95.61            52.93
+    51.26         113.56            62.30
+    61.06         134.02            72.96
+
+(6) durma51 düzeniyle (u₀ = 28) logaritmik değişkenli denetim:
+   ln C = -120.0: κ (L_FH e^-60'ta) = +0.0000, ε = 12.00, temas 1
+   ln C = -200.0: κ (L_FH e^-60'ta) = +0.0000, ε = 12.00, temas 1
+   ln C = -300.0: κ (L_FH e^-60'ta) = +0.4832, ε = 3.00, temas 1

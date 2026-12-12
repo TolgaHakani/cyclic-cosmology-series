@@ -1,0 +1,50 @@
+(1) g(x) = E/E(r=0), x = r/L  (1'den küçük: itici düzeltme çekimi zayıflatır)
+     x =  0.0001: g = 0.9992,  d ln g/d ln x = -0.0008,  etkin 5B üs  −d ln|E|/d ln L = 3.999
+     x =  0.0010: g = 0.9920,  d ln g/d ln x = -0.0080,  etkin 5B üs  −d ln|E|/d ln L = 3.992
+     x =  0.0100: g = 0.9238,  d ln g/d ln x = -0.0785,  etkin 5B üs  −d ln|E|/d ln L = 3.922
+     x =  0.0500: g = 0.6817,  d ln g/d ln x = -0.3689,  etkin 5B üs  −d ln|E|/d ln L = 3.631
+     x =  0.1000: g = 0.4765,  d ln g/d ln x = -0.6974,  etkin 5B üs  −d ln|E|/d ln L = 3.303
+     x =  0.2000: g = 0.2446,  d ln g/d ln x = -1.2753,  etkin 5B üs  −d ln|E|/d ln L = 2.725
+     x =  0.3000: g = 0.1342,  d ln g/d ln x = -1.6602,  etkin 5B üs  −d ln|E|/d ln L = 2.340
+     x =  0.5000: g = 0.0639,  d ln g/d ln x = -0.6845,  etkin 5B üs  −d ln|E|/d ln L = 3.316
+     x =  1.0000: g = 0.1245,  d ln g/d ln x = +1.6628,  etkin 5B üs  −d ln|E|/d ln L = 5.663
+     x =  2.0000: g = 0.3197,  d ln g/d ln x = +1.0275,  etkin 5B üs  −d ln|E|/d ln L = 5.027
+     x =  5.0000: g = 0.6110,  d ln g/d ln x = +0.4580,  etkin 5B üs  −d ln|E|/d ln L = 4.458
+   küçük x: g ≈ 1 − 7.996 x  (birinci mertebe katsayı b/a)
+
+(2) Çarpışma: V = −s⁻² − C t⁻⁶ g(r s^{1/3}/t).  Yörünge L = 2r'ye (x = 0,5) kadar izlenir; orada son yön ve κ okunur.
+    ln r: BKT ölçeği (büyük ln r ⇒ düzeltme daha erken devreye girer).  ln C = 0.
+    ln r     ilk varış θ    temas    son ê_s    son ê_T      κ        ε      durma
+    -70.0      29.535°       1     -0.1581   -0.9874   -0.1825     7.54    L = r/x_stop
+    -60.0      29.535°       1     -0.1581   -0.9874   -0.1825     7.54    L = r/x_stop
+    -50.0      29.535°       1     -0.1581   -0.9874   -0.1825     7.54    L = r/x_stop
+    -45.0      29.535°       1     -0.1581   -0.9874   -0.1825     7.54    L = r/x_stop
+    -40.0      29.535°       1     -0.1581   -0.9874   -0.1825     7.54    L = r/x_stop
+    -35.0      29.535°       1     -0.1581   -0.9874   -0.1825     7.54    L = r/x_stop
+    -30.0      29.535°       1     -0.1584   -0.9874   -0.1829     7.54    L = r/x_stop
+    -26.0      29.529°       1     -0.1588   -0.9873   -0.1834     6.85    L = r/x_stop
+    (başlangıçta ln x = ln r + 22,2; geçerli tarama x_başlangıç ≪ 1 ⇔ ln r ≲ −25)
+
+(3) Durma noktasına duyarlılık (ln r = −50): x_stop = 0,01 / 0,05 / 0,1 / 0,3 / 0,5 / 1
+   x_stop = 0.01: son ê_s -0.0053, ê_T -1.0000, κ = -0.0061, ε = 11.78
+   x_stop = 0.05: son ê_s -0.0257, ê_T -0.9997, κ = -0.0297, ε = 11.00
+   x_stop = 0.10: son ê_s -0.0505, ê_T -0.9987, κ = -0.0583, ε = 10.17
+   x_stop = 0.30: son ê_s -0.1417, ê_T -0.9899, κ = -0.1636, ε = 7.86
+   x_stop = 0.50: son ê_s -0.1581, ê_T -0.9874, κ = -0.1825, ε = 7.54
+   x_stop = 1.00: son ê_s +0.0577, ê_T -0.9983, κ = +0.0667, ε = 14.87
+
+(4) g aralığı: min 0.0615 (x = 0.567), etkin 5B üs min 2.305, maks 5.678; E her yerde < 0: True
+   x = 10: g = 0.7735, d ln g/d ln x = +0.2437
+   x = 100: g = 0.9729, d ln g/d ln x = +0.0271
+   x = 1000: g = 0.9972, d ln g/d ln x = +0.0028
+   ln r = −50, yörünge daha küçük L'ye (büyük x) kadar:
+   x_stop =    0.01: ê_s -0.0053, ê_T -1.0000, κ = -0.0061, ε = 11.78
+   x_stop =    0.10: ê_s -0.0505, ê_T -0.9987, κ = -0.0583, ε = 10.17
+   x_stop =    0.50: ê_s -0.1581, ê_T -0.9874, κ = -0.1825, ε = 7.54
+   x_stop =    1.00: ê_s +0.0577, ê_T -0.9983, κ = +0.0667, ε = 14.87
+   x_stop =    2.00: ê_s +0.0938, ê_T -0.9956, κ = +0.1083, ε = 17.29
+   x_stop =    5.00: ê_s +0.0567, ê_T -0.9984, κ = +0.0655, ε = 14.81
+   x_stop =   20.00: ê_s +0.0190, ê_T -0.9998, κ = +0.0220, ε = 12.84
+   x_stop =  100.00: ê_s +0.0044, ê_T -1.0000, κ = +0.0051, ε = 12.19
+   x_stop = 1000.00: ê_s +0.0005, ê_T -1.0000, κ = +0.0005, ε = 12.02
+   Not: bu tablo FH baskın başlangıçla (ln C = 0) hesaplandı; FH evresine giriş zamanlaması zamanlama51'dedir.
