@@ -1,0 +1,7 @@
+V / (e^K |W|²) = (12*a**2 - 12*a + 4*b**2 - 12*b + 3)/3
+ε - 3 = 4*a**2 - 4*a + 4*b**2/3 - 4*b + 1
+fark = 0
+W sabit (a = b = 0): V/(e^K|W|²) = 1  (n, m) = (1, 3), ε = 4
+çapraz terim katsayısı G12 = (12*a*a2 - 6*a - 6*a2 + 4*b*b2 - 6*b - 6*b2 + 3)/3
+n1 n2 + m1 m2/3 - 3 farkı = 0
+Kenarın sınır noktası (n, m) = (3/2, 3/2): a = -1/4, b = 3/4, ε - 3 = 0

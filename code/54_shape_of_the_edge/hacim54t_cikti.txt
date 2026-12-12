@@ -1,0 +1,30 @@
+θ=28.9 bitti [591 s], satır 225
+θ=28.7 bitti [789 s], satır 300
+Toplam 300 köşe.  Kayma ölçütü olmadan geçen: 94;  vekil e^{|κ|N_d}: 94;  vekil e^{1,5|κ|N_d}: 58;  doğrudan: 83
+ θ=28.9 ρ=0.167 r=0.5: temel 17, v1 17, v2 9, doğrudan 14 / 25
+ θ=28.9 ρ=0.167 r=1.0: temel 15, v1 15, v2 10, doğrudan 14 / 25
+ θ=28.9 ρ=0.167 r=2.0: temel 0, v1 0, v2 0, doğrudan 0 / 25
+ θ=28.9 ρ=0.2 r=0.5: temel 18, v1 18, v2 11, doğrudan 15 / 25
+ θ=28.9 ρ=0.2 r=1.0: temel 13, v1 13, v2 9, doğrudan 12 / 25
+ θ=28.9 ρ=0.2 r=2.0: temel 0, v1 0, v2 0, doğrudan 0 / 25
+ θ=28.9 ρ=0.28 r=0.5: temel 14, v1 14, v2 11, doğrudan 13 / 25
+ θ=28.9 ρ=0.28 r=1.0: temel 6, v1 6, v2 5, doğrudan 5 / 25
+ θ=28.9 ρ=0.28 r=2.0: temel 0, v1 0, v2 0, doğrudan 0 / 25
+ θ=28.7 ρ=0.167 r=1.0: temel 6, v1 6, v2 2, doğrudan 6 / 25
+ θ=28.7 ρ=0.2 r=1.0: temel 5, v1 5, v2 1, doğrudan 4 / 25
+ θ=28.7 ρ=0.28 r=1.0: temel 0, v1 0, v2 0, doğrudan 0 / 25
+Doğrudan ölçütle geçenlerde:  beta ∈ [0.01, 0.03];  Aw ∈ [1.5, 4];  n1 ∈ [0.0236, 0.0778];  fnl ∈ [-2.02, 8.7];  win ∈ [0.16, 0.401];  Hd ∈ [0.000123, 0.000403];  Huv ∈ [0.0299, 0.0999];  need ∈ [1.17e+16, 3.87e+16];  Trh ∈ [2.28e+17, 4.16e+17];  vmed ∈ [1.14, 1.71];  vmaxP ∈ [1.14, 2];  vmax ∈ [1.42, 4.62];  pvol ∈ [0.542, 1];  pjoint ∈ [0.167, 0.417]
+Temel sınamaları geçen 94 köşede: Planck evrelerinde en büyük hacim çarpanı ortanca 1.58, en çok 2.28;  bütün evrelerde en çok 4.84;  P(hacim 2 kat içinde) ∈ [0.54, 1.00]
+A_w = 3, r = 1 köşeleri (θ ρ β | f_NL pencere | vekil v2 | hacim: ortanca, Planck evrelerinde en çok, hepsinde en çok | P(hacim) | v1 v2 doğrudan):
+  28.9 0.167 0.02 | +1.6 %29 | ×1.40 | ×1.37, ×1.50, ×2.30 | 0.79 | True True True
+  28.9 0.167 0.03 | +4.6 %32 | ×2.54 | ×1.47, ×1.47, ×3.90 | 0.71 | True False True
+  28.9 0.2 0.02 | +4.2 %27 | ×1.36 | ×1.39, ×1.39, ×2.33 | 0.79 | True True True
+  28.9 0.2 0.03 | +8.0 %28 | ×2.58 | ×1.52, ×1.52, ×3.97 | 0.62 | True False True
+  28.9 0.28 0.02 | +13.8 %18 | ×1.21 | ×1.48, ×1.35, ×2.52 | 0.71 | False False False
+  28.9 0.28 0.03 | +26.6 %19 | ×2.60 | ×1.69, ×1.35, ×4.39 | 0.62 | False False False
+  28.7 0.167 0.02 | +1.6 %29 | ×1.42 | ×1.40, ×1.55, ×2.52 | 0.79 | True True True
+  28.7 0.167 0.03 | +4.7 %32 | ×2.69 | ×1.49, ×1.49, ×4.44 | 0.62 | True False True
+  28.7 0.2 0.02 | +4.2 %26 | ×1.38 | ×1.42, ×1.42, ×2.56 | 0.71 | False False False
+  28.7 0.2 0.03 | +8.1 %27 | ×2.73 | ×1.54, ×1.54, ×4.53 | 0.62 | True False True
+  28.7 0.28 0.02 | +13.8 %18 | ×1.22 | ×1.53, ×1.38, ×2.79 | 0.71 | False False False
+  28.7 0.28 0.03 | +26.7 %18 | ×2.75 | ×1.75, ×1.38, ×5.06 | 0.54 | False False False
