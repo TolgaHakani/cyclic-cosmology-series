@@ -1,0 +1,7 @@
+{"cases": [
+ {"eps_s":0.023,"omega":3.0,"gamma":0.0,"ns1_num":-0.03511,"ns1_th":-0.03511,"run_num":0.00000,"run_th":0.00000,"wlog_num":6.105,"wlog_th":6.105},
+ {"eps_s":0.023,"omega":3.0,"gamma":0.1,"ns1_num":-0.03449,"ns1_th":-0.03511,"run_num":0.00355,"run_th":0.00363,"wlog_num":6.111,"wlog_th":6.105},
+ {"eps_s":0.023,"omega":3.0,"gamma":0.3,"ns1_num":-0.03541,"ns1_th":-0.03511,"run_num":0.01064,"run_th":0.01090,"wlog_num":6.099,"wlog_th":6.105},
+ {"eps_s":0.050,"omega":3.0,"gamma":0.1,"ns1_num":-0.07651,"ns1_th":-0.07792,"run_num":0.00821,"run_th":0.00841,"wlog_num":6.252,"wlog_th":6.234},
+ {"eps_s":0.023,"omega":6.0,"gamma":0.2,"ns1_num":-0.03465,"ns1_th":-0.03511,"run_num":0.00710,"run_th":0.00727,"wlog_num":12.321,"wlog_th":12.211}
+]}
