@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """sinama53k.py — karma53 (her branda bir yoğuşma) ızgara taraması + Makale 52'nin beş sınaması (ölçütler sinama52 ile aynı).
-Genlik: P_ζ = n₁² c1² P_δy, A_w = c1 x_+(duvar)."""
+Genlik: P_ζ = n₁² c1² P_δy, A_w = c1 x_+(duvar).
+Sürüm 2: CY kayması e^{1,5|κ|N_d} (V_CY ∝ |t|^{-κ}, kinasyonda k e-kat N = (2/3) ln(t_duvar/t)); sürüm 1'de üs e^{|κ|N_d} alınmıştı."""
 import runpy, numpy as np, time, csv
 from scipy.optimize import brentq
 K = runpy.run_path("karma53.py", run_name="lib")
@@ -39,7 +40,7 @@ def tests(thd, Aw, c):
     except ValueError: return None
     dN, Nd, Hd, Huv = parts(lnT)
     d = dict(Hd=Hd, Hk=Hd*np.exp(-eps*dN/(eps - 1)), Ra=np.sqrt(0.001/0.999)*abs(c["n1"]), need=Hd*MP*Lr*np.exp(gL*dN), Huv=Huv, gw=(2/np.pi**2)*Huv**2,
-             Trh=np.exp(lnT), Nd=Nd, drift=np.exp(abs(c["kmed"])*Nd), driftmax=np.exp(c["kmax"]*Nd))
+             Trh=np.exp(lnT), Nd=Nd, drift=np.exp(1.5*abs(c["kmed"])*Nd), driftmax=np.exp(1.5*c["kmax"]*Nd))
     d["ok"] = bool(d["Hk"] < 1.8e-4 and d["need"] < M11 and Huv <= 0.1 and d["gw"] < 0.05 and -11.1 < c["fnl"] < 9.3 and d["drift"] <= 2 and 0.7 < c["rr"] < 1.3)
     return d
 if __name__ == "__main__":

@@ -4,8 +4,10 @@ Tolga Hakani (2026). Makale 53 / Paper 53.
 *The Source of the Conversion at the Wall: Gaugino Condensates on the Two Branes and the Edge Reading of the Creation Branch (H48).*
 DOI: [10.5281/zenodo.25127601](https://doi.org/10.5281/zenodo.25127601)
 
-Ana sonuç / main result: Makale 48'in duvardaki dönüşüm terimi (Varsayım C), her branda birer gaugino yoğuşmasının süpergravite potansiyelinin çapraz terimidir; sabit bir W₀ kenar çekicisini bozar. 300 köşelik taramada 94 köşe Makale 52'nin beş sınamasını geçer (ρ = N₁/N₂ ≈ 1/6–0,28, A_w = 1,5–4, β = 0,01–0,03, r ≤ 1). /
-The conversion term of Paper 48 at the wall (Assumption C) is the cross term of the supergravity potential of one gaugino condensate on each brane; a constant W₀ destroys the edge attractor. In a scan of 300 corners, 94 pass the five tests of Paper 52 (ρ = N₁/N₂ ≈ 1/6–0.28, A_w = 1.5–4, β = 0.01–0.03, r ≤ 1).
+**Sürüm 2 / Version 2** (12.12.2026, doi:[10.5281/zenodo.25128560](https://doi.org/10.5281/zenodo.25128560)): CY kayması e^{1,5|κ|N_d} olarak düzeltildi (sürüm 1'de e^{|κ|N_d}); `sinama53k.py` ve `sekil53.py` değişti, `karma53.py` aynı. Geçen köşe sayısı 94 → 58. / The Calabi–Yau drift is corrected to e^{1.5|κ|N_d} (it was e^{|κ|N_d} in version 1); `sinama53k.py` and `sekil53.py` changed, `karma53.py` is unchanged. Passing corners 94 → 58.
+
+Ana sonuç / main result: Makale 48'in duvardaki dönüşüm terimi (Varsayım C), her branda birer gaugino yoğuşmasının süpergravite potansiyelinin çapraz terimidir; sabit bir W₀ kenar çekicisini bozar. 300 köşelik taramada 58 köşe Makale 52'nin beş sınamasını geçer (ρ = N₁/N₂ ≈ 1/6–0,28, A_w = 1,5–4, β = 0,01–0,03, r ≤ 1). /
+The conversion term of Paper 48 at the wall (Assumption C) is the cross term of the supergravity potential of one gaugino condensate on each brane; a constant W₀ destroys the edge attractor. In a scan of 300 corners, 58 pass the five tests of Paper 52 (ρ = N₁/N₂ ≈ 1/6–0.28, A_w = 1.5–4, β = 0.01–0.03, r ≤ 1).
 
 ## Dosyalar / Files
 
