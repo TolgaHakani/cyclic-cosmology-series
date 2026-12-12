@@ -1,0 +1,33 @@
+our Y_p = 0.24
+
+1) Newton sabitleri (bizim G_N+ = 1 normalize):
+   w=0.47: omega+=5.29, omega-=-1.169;  G_N-/G_N+: hafif radyon 0.516, kararli radyon 0.221
+   w=0.33: omega+=12.3, omega-=-1.337;  G_N-/G_N+: hafif radyon 0.427, kararli radyon 0.109
+   w=0.18: omega+=44.8, omega-=-1.451;  G_N-/G_N+: hafif radyon 0.362, kararli radyon 0.0324
+   w=0.05: omega+=598, omega-=-1.496;  G_N-/G_N+: hafif radyon 0.336, kararli radyon 0.0025
+   w=0.0061: omega+=4.03e+04, omega-=-1.500;  G_N-/G_N+: hafif radyon 0.333, kararli radyon 3.72e-05
+
+2) ayna helyum kesri Y'(x, w)  (w=1: Makale 29)
+   x=0.2: w=1.0: 0.709  w=0.47: 0.628  w=0.33: 0.584  w=0.18: 0.498  w=0.05: 0.280  w=0.0061: 0.014
+   x=0.3: w=1.0: 0.622  w=0.47: 0.520  w=0.33: 0.466  w=0.18: 0.364  w=0.05: 0.141  w=0.0061: 0.001
+   x=0.4: w=1.0: 0.546  w=0.47: 0.430  w=0.33: 0.370  w=0.18: 0.261  w=0.05: 0.065  w=0.0061: 0.000
+   x=0.2: ayna helyumu bizimkine (0.24) w = 0.040 de esit; altinda ayna helyumca fakir
+   x=0.3: ayna helyumu bizimkine (0.24) w = 0.090 de esit; altinda ayna helyumca fakir
+   x=0.4: ayna helyumu bizimkine (0.24) w = 0.160 de esit; altinda ayna helyumca fakir
+
+3) ayna yeniden birlesme: 1+z'_rek = 1091 w/x
+   x=0.2: w=1.0: z'=5454  w=0.47: z'=2563  w=0.33: z'=1799  w=0.18: z'=981  w=0.05: z'=272  w=0.0061: z'=32   (w > x ise bizden once)
+   x=0.3: w=1.0: z'=3636  w=0.47: z'=1708  w=0.33: z'=1199  w=0.18: z'=654  w=0.05: z'=181  w=0.0061: z'=21   (w > x ise bizden once)
+   x=0.4: w=1.0: z'=2726  w=0.47: z'=1281  w=0.33: z'=899  w=0.18: z'=490  w=0.05: z'=135  w=0.0061: z'=16   (w > x ise bizden once)
+
+4) yapi olcekleri (ayna yerel birimlerinde, bizimkine gore)
+   w=0.47: Chandrasekhar/Jeans parcacik sayisi x2.70 (hafif) / x9.63 (kararli);  Eddington buyume zamani x1.94 / x4.53
+   w=0.33: Chandrasekhar/Jeans parcacik sayisi x3.59 (hafif) / x27.8 (kararli);  Eddington buyume zamani x2.34 / x9.18
+   w=0.18: Chandrasekhar/Jeans parcacik sayisi x4.59 (hafif) / x171 (kararli);  Eddington buyume zamani x2.76 / x30.9
+   w=0.05: Chandrasekhar/Jeans parcacik sayisi x5.14 (hafif) / x8e+03 (kararli);  Eddington buyume zamani x2.98 / x400
+   w=0.0061: Chandrasekhar/Jeans parcacik sayisi x5.20 (hafif) / x4.41e+06 (kararli);  Eddington buyume zamani x3.00 / x2.69e+04
+
+5) H31 penceresi w_f = (q-1)/(q+1), q = 1.44-2.77  ->  w = 0.18-0.47;  guncel x < 0.40 (Makale 34)
+   q=1.44: w=0.180;  x=0.4 icin Y'=0.262, z'_rek=491;  x=0.2 icin Y'=0.498, z'_rek=983
+   q=2.0: w=0.333;  x=0.4 icin Y'=0.371, z'_rek=908;  x=0.2 icin Y'=0.585, z'_rek=1817
+   q=2.77: w=0.469;  x=0.4 icin Y'=0.430, z'_rek=1280;  x=0.2 icin Y'=0.628, z'_rek=2560
