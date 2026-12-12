@@ -1,0 +1,19 @@
+1. Required time-averaged growth parameter <G> = <D(1-eps) mdot> (Eddington, eps=0.1: G=9)
+  UHZ1        100 Msun z=25: <G>= 17.9 (k=1.99); 1e5 Msun z=20: <G>=  9.8 (k=1.09)
+  GN-z11      100 Msun z=25: <G>= 14.2 (k=1.58); 1e5 Msun z=20: <G>=  4.9 (k=0.54)
+  QSO1        100 Msun z=25: <G>=  9.4 (k=1.05); 1e5 Msun z=20: <G>=  4.9 (k=0.54)
+  J0313-1806  100 Msun z=25: <G>= 13.6 (k=1.51); 1e5 Msun z=20: <G>=  8.7 (k=0.97)
+
+2. UHZ1 from a 100 Msun seed: duty cycle needed for a given accretion state
+  thin, Eddington            mdot=    10 eps=0.100: G_on=    9.0 -> D >= 1.993
+  thin, eps=0.057 (a=0)      mdot=    18 eps=0.057: G_on=   16.5 -> D >= 1.084
+  mildly super-Eddington     mdot=    30 eps=0.050: G_on=   28.5 -> D >= 0.630
+  super-Eddington            mdot=   100 eps=0.030: G_on=   97.0 -> D >= 0.185
+  strongly super-Eddington   mdot=   300 eps=0.020: G_on=  294.0 -> D >= 0.061
+  hyper-Eddington            mdot=  3000 eps=0.010: G_on= 2970.0 -> D >= 0.006
+  jet-regulated episodic growth (effective 0.1-0.5 Eddington, Regan et al. 2019): G = 0.9-4.5 -> fails
+
+3. Mirror only (stabilised radion), sustained mirror <G'> needed to give UHZ1 its k-1 = 0.99
+  q=1.537, w=0.212: <G'> =     940  (=   104 x Eddington, for 324 Myr in mirror units)
+  q=2.000, w=0.333: <G'> =     241  (=    27 x Eddington, for 324 Myr in mirror units)
+  q=2.602, w=0.445: <G'> =     101  (=    11 x Eddington, for 324 Myr in mirror units)

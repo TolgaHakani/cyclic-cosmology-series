@@ -1,0 +1,33 @@
+Isik butcesi (Ueda vd. 2014): rho_XLF = 3.9e5 (0.1/eps) [Msun/Mpc^3]  (eps = 0.1 icin yerel klasik ile uyumlu)
+  eps = 0.1: isiktan toplanan 3.90e+05
+  klasik, 1-sigma ust (5.5e5): izin verilen karanlik kesir F_max = 0.29
+  klasik, 2-sigma ust (6.2e5): izin verilen karanlik kesir F_max = 0.37
+  Liepold & Ma 2024 (1.8e6): izin verilen karanlik kesir F_max = 0.78
+
+(1) Surekli ayna toplanmasi (z_kapan = 0): <f> ust siniri
+  klasik, 1-sigma ust (5.5e5): <f> < 0.0020  =>  s < 1.9e-05 (w=0.21) .. 8.5e-05 (w=0.347)
+  klasik, 2-sigma ust (6.2e5): <f> < 0.0027  =>  s < 2.5e-05 (w=0.21) .. 1.1e-04 (w=0.347)
+  Liepold & Ma 2024 (1.8e6): <f> < 0.0086  =>  s < 8.0e-05 (w=0.21) .. 3.6e-04 (w=0.347)
+
+(2) Erken kapanan ayna: verilen <f0> icin izinli en gec kapanma z_kapan
+  klasik, 1-sigma ust (5.5e5): f0=0.01: z_kapan >= 0.97;  f0=0.1: z_kapan >= 2.89;  f0=1.0: z_kapan >= 8.83
+  klasik, 2-sigma ust (6.2e5): f0=0.01: z_kapan >= 0.80;  f0=0.1: z_kapan >= 2.73;  f0=1.0: z_kapan >= 8.62
+  Liepold & Ma 2024 (1.8e6): f0=0.01: z_kapan >= 0.10;  f0=0.1: z_kapan >= 2.06;  f0=1.0: z_kapan >= 7.74
+
+(3) Liepold & Ma fazlasini (F = 0.78) ayna karsilarsa gereken <f>
+  ayna z > 0.0 boyunca etkin: <f> = 0.0086  => nufus ortalamasi s = 8.0e-05 .. 3.6e-04
+  ayna z > 1.0 boyunca etkin: <f> = 0.0344  => nufus ortalamasi s = 3.2e-04 .. 1.4e-03
+  ayna z > 2.0 boyunca etkin: <f> = 0.0954  => nufus ortalamasi s = 8.8e-04 .. 4.0e-03
+  ayna z > 3.0 boyunca etkin: <f> = 0.1895  => nufus ortalamasi s = 1.8e-03 .. 7.9e-03
+
+(4) Verim yozlasmasi: isiktan toplanan kutle eps'e bagli
+  eps=0.057: rho_isik = 7.17e+05;  klasik 4.8e5'e gore F = -0.49;  Liepold&Ma'ya gore F = +0.60
+  eps=0.1: rho_isik = 3.90e+05;  klasik 4.8e5'e gore F = +0.19;  Liepold&Ma'ya gore F = +0.78
+  eps=0.2: rho_isik = 1.73e+05;  klasik 4.8e5'e gore F = +0.64;  Liepold&Ma'ya gore F = +0.90
+  eps=0.32: rho_isik = 9.21e+04;  klasik 4.8e5'e gore F = +0.81;  Liepold&Ma'ya gore F = +0.95
+
+(5) Erken evre: f0 = 1, z_kapan = 6 icin z = 6'da karanlik kesir
+  rho_BH(z=6) = 2.73e+08, isik = 3.16e+03, karanlik kesir(z=6) = 1.000;  bugun F = 0.9986
+  f0 = 0.3: z = 6'da rho_karanlik/rho_isik = 7.56; bugun F = 0.0577
+  f0 = 1.0: z = 6'da rho_karanlik/rho_isik = 86549.87; bugun F = 0.9986
+  f0 = 3.0: z = 6'da rho_karanlik/rho_isik = 4782223480924183552.00; bugun F = 1.0000

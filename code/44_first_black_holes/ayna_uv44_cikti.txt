@@ -1,0 +1,16 @@
+Ayna katkisi f = s / w^3 (s = 1: aynanin kendi Eddington hizi)
+  w=0.15   f(s=1) =   296.3
+  w=0.21   f(s=1) =   108.0
+  w=0.25   f(s=1) =    64.0
+  w=0.3    f(s=1) =    37.0
+  w=0.347  f(s=1) =    23.9
+
+Bosluk k - 1'i (bizim sektor Eddington'da, k = 1) aynanin tek basina kapatmasi icin gereken s = (k - 1) w^3
+  UHZ1        100 Msun z=25 : k = 1.99;  s = 0.0092 (w=0.21), 0.0268 (w=0.3), 0.0415 (w=0.347)
+  UHZ1        1e5 Msun z=20 : k = 1.09;  s = 0.0008 (w=0.21), 0.0025 (w=0.3), 0.0038 (w=0.347)
+  GN-z11      100 Msun z=25 : k = 1.58;  s = 0.0054 (w=0.21), 0.0157 (w=0.3), 0.0243 (w=0.347)
+  GN-z11      1e5 Msun z=20 : k = 0.54 <= 1, bosluk yok
+  QSO1        100 Msun z=25 : k = 1.05;  s = 0.0005 (w=0.21), 0.0013 (w=0.3), 0.0021 (w=0.347)
+  QSO1        1e5 Msun z=20 : k = 0.54 <= 1, bosluk yok
+  J0313-1806  100 Msun z=25 : k = 1.51;  s = 0.0048 (w=0.21), 0.0139 (w=0.3), 0.0214 (w=0.347)
+  J0313-1806  1e5 Msun z=20 : k = 0.97 <= 1, bosluk yok

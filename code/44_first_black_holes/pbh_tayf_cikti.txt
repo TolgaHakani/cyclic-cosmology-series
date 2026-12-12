@@ -1,0 +1,7 @@
+rho_crit = 1.26e+11 Msun/Mpc^3
+M=1e+05 Msun (k=5023/Mpc), n=1e-04/Mpc^3: f_PBH=3.0e-10, beta=5.6e-16, P_R needed=0.016 = 7.4e+06 x series maximum
+M=1e+05 Msun (k=5023/Mpc), n=1e-03/Mpc^3: f_PBH=3.0e-09, beta=5.6e-15, P_R needed=0.017 = 7.9e+06 x series maximum
+M=1e+06 Msun (k=1588/Mpc), n=1e-04/Mpc^3: f_PBH=3.0e-09, beta=1.8e-14, P_R needed=0.017 = 8.2e+06 x series maximum
+M=1e+06 Msun (k=1588/Mpc), n=1e-03/Mpc^3: f_PBH=3.0e-08, beta=1.8e-13, P_R needed=0.019 = 8.9e+06 x series maximum
+M=1e+07 Msun (k=502/Mpc), n=1e-04/Mpc^3: f_PBH=3.0e-08, beta=5.6e-13, P_R needed=0.020 = 9.3e+06 x series maximum
+M=1e+07 Msun (k=502/Mpc), n=1e-03/Mpc^3: f_PBH=3.0e-07, beta=5.6e-12, P_R needed=0.022 = 1.0e+07 x series maximum
