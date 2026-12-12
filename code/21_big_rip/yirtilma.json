@@ -1,0 +1,89 @@
+{
+ "rho_de0_over_rhoP": 1.1455535479996288e-123,
+ "rho_c_freeze": 0.477464829275686,
+ "rows": [
+  {
+   "w": -1.05,
+   "t_rip": 231.47031565900173,
+   "t_approx": 232.5182250938037,
+   "freeze_tP": 13.333333333333321,
+   "efolds": 1887.2138564669992,
+   "systems": {
+    "Samanyolu / Milky Way": 1.735829545204357e+16,
+    "G\u00fcne\u015f sistemi (D\u00fcnya y\u00f6r\u00fcngesi) / Solar system": 69433181.80817428,
+    "D\u00fcnya / Earth": 11148.437530801426,
+    "Hidrojen atomu / hydrogen atom": 3.3443112387641934e-16,
+    "N\u00fckleon / nucleon": 3.872360381726961e-23
+   },
+   "patches_log10": 2635.1835924686766,
+   "turn_from_rhoc_half_tP": 6.666666666662678,
+   "turn_from_1em3_tP": 210.71307505708535
+  },
+  {
+   "w": -1.2,
+   "t_rip": 57.266578950681875,
+   "t_approx": 58.12955627345099,
+   "freeze_tP": 3.333333333333334,
+   "efolds": 471.8034641167503,
+   "systems": {
+    "Samanyolu / Milky Way": 4772154864666340.0,
+    "G\u00fcne\u015f sistemi (D\u00fcnya y\u00f6r\u00fcngesi) / Solar system": 19088619.45866536,
+    "D\u00fcnya / Earth": 3064.936332200718,
+    "Hidrojen atomu / hydrogen atom": 9.1942041147525e-17,
+    "N\u00fckleon / nucleon": 1.0645920553923947e-23
+   },
+   "patches_log10": 795.8847025945638,
+   "turn_from_rhoc_half_tP": 1.6666666666656935,
+   "turn_from_1em3_tP": 52.67826876427144
+  },
+  {
+   "w": -1.5,
+   "t_rip": 22.61419245874482,
+   "t_approx": 23.251822509380393,
+   "freeze_tP": 1.3333333333333333,
+   "efolds": 188.7213856467001,
+   "systems": {
+    "Samanyolu / Milky Way": 2214735506809648.8,
+    "G\u00fcne\u015f sistemi (D\u00fcnya y\u00f6r\u00fcngesi) / Solar system": 8858942.027238596,
+    "D\u00fcnya / Earth": 1422.4231009968428,
+    "Hidrojen atomu / hydrogen atom": 4.26698858005763e-17,
+    "N\u00fckleon / nucleon": 4.940723619014098e-24
+   },
+   "patches_log10": 428.0249246197407,
+   "turn_from_rhoc_half_tP": 0.666666666666269,
+   "turn_from_1em3_tP": 21.07130750570847
+  }
+ ],
+ "duality": [
+  {
+   "w": -0.9,
+   "p": 1.176470588235294,
+   "wt": 0.2333333333333334
+  },
+  {
+   "w": -0.95,
+   "p": 1.0810810810810814,
+   "wt": 0.2833333333333333
+  },
+  {
+   "w": -1.0,
+   "p": 1.0,
+   "wt": 0.33333333333333337
+  },
+  {
+   "w": -1.05,
+   "p": 0.9302325581395348,
+   "wt": 0.3833333333333334
+  },
+  {
+   "w": -1.2,
+   "p": 0.7692307692307694,
+   "wt": 0.5333333333333333
+  },
+  {
+   "w": -1.5,
+   "p": 0.5714285714285714,
+   "wt": 0.8333333333333334
+  }
+ ]
+}
