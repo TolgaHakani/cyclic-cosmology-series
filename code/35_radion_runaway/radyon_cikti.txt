@@ -1,0 +1,46 @@
+B) Cassini: w = e^-kL icin omega_BD = 1.5 (1/w^2 - 1) > 4e4
+   w < 0.0061  ->  kL > 5.10
+   H31 donma degeri q=1.44: w_f=0.180, omega_BD=44.6  (Cassini 40000) -> IHLAL
+   H31 donma degeri q=2.0: w_f=0.333, omega_BD=12.0  (Cassini 40000) -> IHLAL
+   H31 donma degeri q=2.77: w_f=0.469, omega_BD=5.3  (Cassini 40000) -> IHLAL
+   -> hafif (kararli kilinmamis) radyon, H31 donma degerinde Cassini tarafindan ~1000 kat dislanir;
+      ya radyon agirdir (karanlik enerji olamaz) ya da braneler o zamandan beri ayrilmistir (runaway): kL_bugun > 5.1
+
+D) BBN->bugun G degisimi tamamen BBN sonrasi kacistan geliyorsa:
+   w_BBN < 0.218  ->  q < 1.558;  H31 penceresiyle kesisim q in [1.44, 1.56]  (log-duzgun [1,10] onselle olasilik 0.034)
+   aksi halde kacisin buyuk kismi BBN oncesinde olmalidir
+
+C) Ay lazer: bugunku yuvarlanma hizi |dphi/dN| < GDOT sqrt6 / (2 w H0)
+   w_bugun=0.006124 (kL=5.10): |dphi/dN| < 0.637,  1+<w> < 0.196,  eps < 0.393
+   w_bugun=0.003 (kL=5.81): |dphi/dN| < 1.301,  1+<w> < 0.818,  eps < 1.64
+   w_bugun=0.001 (kL=6.91): |dphi/dN| < 3.903,  1+<w> < 7.36,  eps < 14.7
+   w_bugun=0.0003 (kL=8.11): |dphi/dN| < 13.010,  1+<w> < 81.8,  eps < 164
+   MESSENGER (gezegen dinamigi): |Gdot/G| < 4e-14 /yil  ->  w |phi'| < GMES sqrt6/(2 H0)
+   w |phi'| < 7.10e-04
+      |phi'|=0.1: w < 0.0071  (kL > 4.95)
+      |phi'|=0.26: w < 0.0027  (kL > 5.90)
+      |phi'|=0.5: w < 0.0014  (kL > 6.56)
+
+A) Mekanizma: V = V0 e^{-lam phi}[1 + A cos(phi/f)], 1+w tepeleri arasindaki alan farki 2 pi f mi?
+   (i) hapsolma rejimi A/f > lam(1-A): yerel cukurlar -> alan hapsolur, hizli titresir, w ~ -1 (kacis yok)
+      lam=1.2 A=0.3 f=0.02: w0=-0.9886, z<6 boyunca toplam alan yer degistirmesi 0.0583
+   (ii) tekduze rejim A/f < lam(1-A): A = 0.6 lam f
+   lam=1.2 A=0.0108 f=0.015: w0=-0.763, |phi'(0)|=0.700, 4 tepe (z<6);  tepeler arasi dphi/(2 pi f) = [1.038 0.996 0.994]
+      yerel omega (z=[1.19 0.51 0.23]): [ 6.27 13.29 18.04]  ongoru <|phi'|>/2f: [ 6.51 13.22 17.93]
+   lam=2.0 A=0.0180 f=0.015: w0=-0.271, |phi'(0)|=1.228, 11 tepe (z<6);  tepeler arasi dphi/(2 pi f) = [1.042 0.999 0.996 0.996 0.998 0.995 0.998 0.996 0.996 0.997]
+      yerel omega (z=[3.09 1.86 1.36 1.03 0.8  0.61 0.46 0.33 0.22 0.12]): [ 6.4  13.96 19.37 23.68 27.21 30.27 32.72 34.96 36.83 38.43]  ongoru <|phi'|>/2f: [ 6.67 13.94 19.29 23.59 27.14 30.11 32.64 34.81 36.69 38.33]
+   lam=0.5 A=0.0036 f=0.012: w0=-0.968, |phi'(0)|=0.255, 2 tepe (z<6);  tepeler arasi dphi/(2 pi f) = [1.027]
+      yerel omega (z=[0.54]): [5.83]  ongoru <|phi'|>/2f: [5.98]
+   lam=0.5 A=0.006 f=0.02: yeterli tepe yok
+
+E) Ongoru: kacis surerken G4 = G/(1-w^2) azalir; Gdot/G = -2 w |phi'| H0/sqrt6,  gamma-1 = -1/(omega_BD+2)
+   w=0.006, |phi'|=0.1: Gdot/G = -3.38e-14 /yil,  gamma-1 = -2.40e-05
+   w=0.006, |phi'|=0.25: Gdot/G = -8.45e-14 /yil,  gamma-1 = -2.40e-05
+   w=0.003, |phi'|=0.1: Gdot/G = -1.69e-14 /yil,  gamma-1 = -6.00e-06
+   w=0.003, |phi'|=0.25: Gdot/G = -4.23e-14 /yil,  gamma-1 = -6.00e-06
+   w=0.0012, |phi'|=0.1: Gdot/G = -6.76e-15 /yil,  gamma-1 = -9.60e-07
+   w=0.0012, |phi'|=0.25: Gdot/G = -1.69e-14 /yil,  gamma-1 = -9.60e-07
+   olcumler: Ay lazer Gdot/G = (7.1 +- 7.6)e-14; MESSENGER |Gdot/G| < 4e-14 /yil; Cassini gamma-1 = (2.1 +- 2.3)e-5
+   q=1.44: w_f=0.180 -> w<0.0061 icin Delta(kL) = 3.39, Delta phi = 0.43 (Planck)
+   q=2.0: w_f=0.333 -> w<0.0061 icin Delta(kL) = 4.00, Delta phi = 0.83 (Planck)
+   q=2.77: w_f=0.469 -> w<0.0061 icin Delta(kL) = 4.34, Delta phi = 1.23 (Planck)
