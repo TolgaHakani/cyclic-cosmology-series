@@ -1,0 +1,6 @@
+θ=28.9 β=0.03: f_NL(π/2) yerel +3.31, iki harmonik +3.36;  g_NL(π/2) -129;  |N'(π/2)|/n1 = 1.015;  Planck 2σ'da izinli evre payı 0.33;  izinli evrelerde f_NL ortanca +0.17
+θ=28.9 β=0.02: f_NL(π/2) yerel +5.03, iki harmonik +4.98;  g_NL(π/2) -344;  |N'(π/2)|/n1 = 1.003;  Planck 2σ'da izinli evre payı 0.25;  izinli evrelerde f_NL ortanca +0.12
+θ=28.9 β=0.01: f_NL(π/2) yerel +6.24, iki harmonik +6.20;  g_NL(π/2) -1589;  |N'(π/2)|/n1 = 1.000;  Planck 2σ'da izinli evre payı 0.12;  izinli evrelerde f_NL ortanca -0.34
+θ=28.7 β=0.03: f_NL(π/2) yerel +3.31, iki harmonik +3.37;  g_NL(π/2) -132;  |N'(π/2)|/n1 = 1.015;  Planck 2σ'da izinli evre payı 0.33;  izinli evrelerde f_NL ortanca +0.15
+θ=28.7 β=0.02: f_NL(π/2) yerel +5.02, iki harmonik +4.97;  g_NL(π/2) -350;  |N'(π/2)|/n1 = 1.003;  Planck 2σ'da izinli evre payı 0.25;  izinli evrelerde f_NL ortanca +0.08
+θ=28.7 β=0.01: f_NL(π/2) yerel +6.21, iki harmonik +6.18;  g_NL(π/2) -1617;  |N'(π/2)|/n1 = 1.000;  Planck 2σ'da izinli evre payı 0.12;  izinli evrelerde f_NL ortanca -0.42

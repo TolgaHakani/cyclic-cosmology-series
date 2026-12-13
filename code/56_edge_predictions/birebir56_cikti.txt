@@ -1,0 +1,9 @@
+(1) 83 köşe: f_NL(pi/2) yerel -6.8 … +7.6 (ortanca -1.4);  iki harmonik -2.0 … +8.7 (ortanca +2.3)
+    işareti değişen 48;  |fark| ortanca 2.8, en çok 12.8;  Planck 2σ dışında 0
+    beta = 0.01: 4 köşe; yerel ortanca -0.6; iki harmonik ortanca +0.9
+    beta = 0.015: 13 köşe; yerel ortanca -0.2; iki harmonik ortanca +1.2
+    beta = 0.02: 20 köşe; yerel ortanca -0.2; iki harmonik ortanca +1.6
+    beta = 0.025: 27 köşe; yerel ortanca -1.7; iki harmonik ortanca +2.8
+    beta = 0.03: 19 köşe; yerel ortanca -4.1; iki harmonik ortanca +3.5
+    Planck 2σ'da izinli evre payı: 0.12 … 0.46 (ortanca 0.33)
+(2) Makale 54 ölçütü, yerel f_NL ile: 92 / 300 (Makale 54: 83);  150'lik alt ızgara: 76;  θ = 28,7°: 15

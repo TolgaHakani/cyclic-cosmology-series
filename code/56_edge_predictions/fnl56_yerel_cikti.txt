@@ -1,0 +1,17 @@
+83 köşe (Makale 54'ün geçen köşeleri), 48 evre, 5 noktalı sonlu fark:
+ alpha0 = pi/2'de f_NL: yerel -6.8 … +7.6 (ortanca -1.4);  Makale 52–55'in iki harmonikli değeri -2.0 … +8.7 (ortanca +2.3)
+ yerel değer Planck 2σ dışında kalan köşe: 0;  işareti değişen: 48;  |fark| ortanca 2.8, en çok 12.8
+   beta=0.01: 4 köşe; yerel f_NL(pi/2) ortanca -0.6 (-3.1 … +7.6); iki harmonik ortanca +0.9; |N'(pi/2)|/n1 1.03
+   beta=0.015: 13 köşe; yerel f_NL(pi/2) ortanca -0.2 (-4.4 … +3.8); iki harmonik ortanca +1.2; |N'(pi/2)|/n1 1.02
+   beta=0.02: 20 köşe; yerel f_NL(pi/2) ortanca -0.2 (-5.5 … +4.9); iki harmonik ortanca +1.6; |N'(pi/2)|/n1 1.02
+   beta=0.025: 27 köşe; yerel f_NL(pi/2) ortanca -1.7 (-6.4 … +3.3); iki harmonik ortanca +2.8; |N'(pi/2)|/n1 1.06
+   beta=0.03: 19 köşe; yerel f_NL(pi/2) ortanca -4.1 (-6.8 … +1.0); iki harmonik ortanca +3.5; |N'(pi/2)|/n1 1.11
+ alpha0 = pi/2'de g_NL: -934 … +41 (ortanca -97);  |N'(pi/2)|/n1: 0.96 … 1.32
+ Planck 2σ'da izinli evre payı: 0.15 … 0.44 (ortanca 0.32)
+ izinli evrelerde f_NL (düzgün evre, köşeler eşit ağırlıklı): ortanca -2.38; %68 -7.42 … +3.66; %95 -10.42 … +8.16
+   P(|f_NL|<1) = 0.12;  P(f_NL>1) = 0.28;  P(f_NL<-1) = 0.60
+   P(|f_NL|<2) = 0.24;  P(f_NL>2) = 0.23;  P(f_NL<-2) = 0.53
+   P(|f_NL|<3) = 0.36;  P(f_NL>3) = 0.19;  P(f_NL<-3) = 0.46
+   P(|f_NL|<5) = 0.58;  P(f_NL>5) = 0.11;  P(f_NL<-5) = 0.31
+ izinli evrelerde g_NL: ortanca -161; %68 -343 … -62; %95 -876 … -2
+ izinli evrelerde genlik |N'|/n1: 0.02 … 1.94

@@ -1,0 +1,43 @@
+300 köşe, 14400 (köşe, evre) noktası
+(1) α0 = π/2'de doğrudan ölçütle geçen köşe: Makale 54 (iki harmonik) 83;  yerel türevle 120;  ikisinde de 81;  kaybedilen 2, kazanılan 39
+    kaybedilen ('28.9', '0.2', '1.5', '0.025', '0.5'): f_NL=+1.5 H_UV=0.104 M11=4.02e+16 hacim×1.60
+    kaybedilen ('28.9', '0.28', '1.5', '0.025', '0.5'): f_NL=+3.3 H_UV=0.103 M11=4.00e+16 hacim×1.55
+    kazanılan ('28.9', '0.167', '1.5', '0.03', '0.5'): yerel f_NL=-0.7 (iki harmonik +1.2)
+    kazanılan ('28.9', '0.167', '2.5', '0.02', '2.0'): yerel f_NL=+3.8 (iki harmonik +12.1)
+    kazanılan ('28.9', '0.167', '2.5', '0.03', '0.5'): yerel f_NL=-3.6 (iki harmonik +0.7)
+    kazanılan ('28.9', '0.167', '4.0', '0.025', '1.0'): yerel f_NL=-4.1 (iki harmonik +18.5)
+    kazanılan ('28.9', '0.2', '1.5', '0.03', '1.0'): yerel f_NL=+0.8 (iki harmonik +2.4)
+    kazanılan ('28.9', '0.2', '2.0', '0.03', '0.5'): yerel f_NL=-1.6 (iki harmonik +1.0)
+    kazanılan ('28.9', '0.2', '4.0', '0.02', '1.0'): yerel f_NL=+3.7 (iki harmonik +22.7)
+    kazanılan ('28.9', '0.2', '4.0', '0.03', '1.0'): yerel f_NL=-2.3 (iki harmonik +53.0)
+    kazanılan ('28.9', '0.28', '1.5', '0.03', '0.5'): yerel f_NL=+1.9 (iki harmonik +3.2)
+    kazanılan ('28.9', '0.28', '3.0', '0.02', '1.0'): yerel f_NL=+8.3 (iki harmonik +13.8)
+    kazanılan ('28.9', '0.28', '3.0', '0.03', '1.0'): yerel f_NL=+1.4 (iki harmonik +26.6)
+    kazanılan ('28.9', '0.28', '4.0', '0.02', '0.5'): yerel f_NL=+2.6 (iki harmonik +11.7)
+    150 köşelik alt ızgarada (θ=28,9°, r ≤ 1): 97 (Makale 54/55: 73)
+(2) en az bir evrede geçen köşe: temel 156, doğrudan 150 (300'de);  (köşe, evre) noktalarının geçen payı: temel 0.134, doğrudan 0.122
+    geçen köşelerde geçen evre payı: ortanca 0.25, en çok 0.42
+    θ=28.9 ρ=0.167 r=0.5: 25 köşe; π/2'de geçen 17; en az bir evrede 17; evre payı 0.205
+    θ=28.9 ρ=0.167 r=1.0: 25 köşe; π/2'de geçen 18; en az bir evrede 18; evre payı 0.188
+    θ=28.9 ρ=0.167 r=2.0: 25 köşe; π/2'de geçen 1; en az bir evrede 11; evre payı 0.067
+    θ=28.9 ρ=0.2 r=0.5: 25 köşe; π/2'de geçen 17; en az bir evrede 17; evre payı 0.203
+    θ=28.9 ρ=0.2 r=1.0: 25 köşe; π/2'de geçen 17; en az bir evrede 17; evre payı 0.180
+    θ=28.9 ρ=0.2 r=2.0: 25 köşe; π/2'de geçen 0; en az bir evrede 10; evre payı 0.052
+    θ=28.9 ρ=0.28 r=0.5: 25 köşe; π/2'de geçen 17; en az bir evrede 18; evre payı 0.198
+    θ=28.9 ρ=0.28 r=1.0: 25 köşe; π/2'de geçen 11; en az bir evrede 16; evre payı 0.145
+    θ=28.9 ρ=0.28 r=2.0: 25 köşe; π/2'de geçen 0; en az bir evrede 2; evre payı 0.005
+    θ=28.7 ρ=0.167 r=1.0: 25 köşe; π/2'de geçen 9; en az bir evrede 9; evre payı 0.095
+    θ=28.7 ρ=0.2 r=1.0: 25 köşe; π/2'de geçen 9; en az bir evrede 9; evre payı 0.085
+    θ=28.7 ρ=0.28 r=1.0: 25 köşe; π/2'de geçen 4; en az bir evrede 6; evre payı 0.047
+(3) f_NL, nokta başına eşit: ortanca -2.72; %68 -7.44 … +2.57; %95 -10.56 … +7.41;  P(|f|<1)=0.13; P(|f|<2)=0.24; P(|f|<3)=0.38; P(|f|<5)=0.60;  P(f<0)=0.71; P(f<-1)=0.64; P(f>1)=0.23
+    g_NL: ortanca -149; %68 -351 … -48; %95 -757 … +5;  τ_NL=(36/25)f²: ortanca 24.2, %95 135
+(3) f_NL, köşe başına eşit: ortanca -2.71; %68 -7.60 … +2.60; %95 -10.52 … +7.41;  P(|f|<1)=0.13; P(|f|<2)=0.24; P(|f|<3)=0.37; P(|f|<5)=0.59;  P(f<0)=0.71; P(f<-1)=0.64; P(f>1)=0.24
+    g_NL: ortanca -173; %68 -464 … -59; %95 -910 … -2;  τ_NL=(36/25)f²: ortanca 24.6, %95 134
+    geçen evreler: α0/π ∈ [0.21, 1.79]; iki küme: (0,1) payı 0.50;  genlik |N'|/n1: 0.78 … 5.49 (ortanca 1.04)
+    H_duvar: 7.07e-05 … 0.000403 (ortanca 0.00026)
+    H_UV: 0.017 … 0.0997 (ortanca 0.0699)
+    M11 [GeV]: 6.66e+15 … 3.87e+16 (ortanca 2.62e+16)
+    T_rh(4B) [GeV]: 1.72e+17 … 4.16e+17 (ortanca 3.48e+17)
+    N_d: 3.66 … 3.91 (ortanca 3.67)
+    hacim oranı: 1.06 … 1.99 (ortanca 1.39)
+    β'ya göre geçen noktalarda f_NL ortancası: β=0.01: -0.7 (30); β=0.015: -1.1 (186); β=0.02: -1.6 (376); β=0.025: -2.5 (536); β=0.03: -3.7 (636)

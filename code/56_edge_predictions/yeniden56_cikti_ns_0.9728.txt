@@ -1,0 +1,1 @@
+n_s = 0.9728: γ = 0.0420, θ = 29.074°: 150 köşe; π/2'de temel 114; Makale 54 ölçütü 93; π/2 evresi kendi ölçütüyle 114; en az bir evrede 121; geçen evre payı 0.223; geçen köşelerde f_NL ortancası -1.34   [701 s]
