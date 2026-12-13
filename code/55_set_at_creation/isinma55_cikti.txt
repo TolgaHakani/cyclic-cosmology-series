@@ -1,0 +1,19 @@
+(a) geçen 83 köşe;  a_11 = 247.0
+  M11 = gereken alt sınır: H_UV/M11 = 6.2–7.1;  T/M11 = 0.93–0.96  (birim çarpanları 10^±3 değişse T ×1.87)
+  M11 = 4e16 GeV: H_UV/M11 = 1.8–6.1;  T/M11 = 0.75–0.93  (birim çarpanları 10^±3 değişse T ×1.87)
+  4B formülüyle T_rh = 2.28e+17–4.16e+17 GeV;  ρ^(1/4) = 5.55e+17–1.01e+18 GeV
+  11B entropisiyle e-kat bütçesi kayması ΔN = +0.61 … +0.74
+(b) e-kat bütçesi ΔN kadar kayarsa geçen köşe (300'de; doğrudan kayma ölçütü tablodan)
+  ΔN = +1.0: temel 91, doğrudan 80
+  ΔN = +0.0: temel 94, doğrudan 83
+  ΔN = -1.0: temel 96, doğrudan 85
+  ΔN = -2.0: temel 98, doğrudan 87
+  ΔN = -3.5: temel 103, doğrudan 91
+  ΔN = -5.0: temel 110, doğrudan 98
+  ΔN = -7.0: temel 114, doğrudan 102
+(c) ısıl dengeye giren gravitino
+  m32 = 5e+04 GeV: T_bozunum ≈ 1.8e-03 GeV, T_baskın ≈ 2.7e+02 GeV, entropi seyreltmesi ≈ 1.5e+05, ΔN ≈ -4.0
+  m32 = 1e+07 GeV: T_bozunum ≈ 5.1e+00 GeV, T_baskın ≈ 5.3e+04 GeV, entropi seyreltmesi ≈ 1.1e+04, ΔN ≈ -3.1
+  m32 = 1e+10 GeV: T_bozunum ≈ 1.6e+05 GeV, T_baskın ≈ 5.3e+07 GeV, entropi seyreltmesi ≈ 3.3e+02, ΔN ≈ -1.9
+  m32 = 1e+13 GeV: T_bozunum ≈ 5.1e+09 GeV, T_baskın ≈ 5.3e+10 GeV, entropi seyreltmesi ≈ 1.1e+01, ΔN ≈ -0.8
+  m32 = 2e+15 GeV: T_bozunum ≈ 1.4e+13 GeV, T_baskın ≈ 1.1e+13 GeV, entropi seyreltmesi ≈ 1.0e+00, ΔN ≈ -0.0

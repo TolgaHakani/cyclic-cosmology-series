@@ -1,0 +1,4 @@
+θ=28.9 β=0.03 N_d=3.67: n1=+0.06153 f_NL(π/2)=+3.36  κ ortanca -0.110  vekil v1 ×1.50  v2 ×1.83 | doğrudan: ortanca ×0.94, Planck evrelerinde en çok ×1.20 (8 evre), bütün evrelerde en çok ×1.37, P(hacim 2 kat içinde)=1.00, P(ortak)=0.33
+θ=28.9 β=0.01 N_d=3.67: n1=+0.01706 f_NL(π/2)=+6.20  κ ortanca +0.004  vekil v1 ×1.01  v2 ×1.02 | doğrudan: ortanca ×0.99, Planck evrelerinde en çok ×1.03 (4 evre), bütün evrelerde en çok ×1.11, P(hacim 2 kat içinde)=1.00, P(ortak)=0.17
+θ=28.7 β=0.03 N_d=3.91: n1=+0.06098 f_NL(π/2)=+3.37  κ ortanca -0.109  vekil v1 ×1.53  v2 ×1.89 | doğrudan: ortanca ×0.93, Planck evrelerinde en çok ×1.23 (8 evre), bütün evrelerde en çok ×1.42, P(hacim 2 kat içinde)=1.00, P(ortak)=0.33
+θ=28.7 β=0.01 N_d=3.91: n1=+0.01691 f_NL(π/2)=+6.18  κ ortanca +0.005  vekil v1 ×1.02  v2 ×1.03 | doğrudan: ortanca ×0.99, Planck evrelerinde en çok ×1.04 (4 evre), bütün evrelerde en çok ×1.12, P(hacim 2 kat içinde)=1.00, P(ortak)=0.17

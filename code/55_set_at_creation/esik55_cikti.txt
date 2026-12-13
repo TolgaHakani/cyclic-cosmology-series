@@ -1,0 +1,9 @@
+83 köşe (Makale 54'ün doğrudan ölçütle geçen köşeleri)
+ q = μ1/μ2: en az 1.214, ortanca 1.581, en çok 2.048
+ δ Re f_-: en az 0.037, ortanca 0.090, en çok 0.152
+ Δα⁻¹: en az 0.462, ortanca 1.125, en çok 1.912
+ x_+ (duvar): en az 0.095, ortanca 0.190, en çok 0.304
+ δ/x_+: en az 0.214, ortanca 0.510, en çok 1.335
+ α_+⁻¹ (duvar): en az 1.194, ortanca 2.387, en çok 3.820
+ C1 = 5: 52 köşe, Δα⁻¹ = 0.46 / 1.09 / 1.71
+ C1 = 6: 31 köşe, Δα⁻¹ = 0.96 / 1.25 / 1.91

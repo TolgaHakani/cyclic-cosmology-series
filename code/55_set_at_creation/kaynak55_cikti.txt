@@ -1,0 +1,18 @@
+M_s^2 = 1/s;  M_11^2 = 1/(s**(2/3)*t);  M_CY^2 = 1/(s*t);  M_L^2 = t**(-3);  m32 = e^(K/2) = 1/(sqrt(s)*t**(3/2))
+hedef: 11B'de -L^(1/2)                             n = 3/2   m = 3/2   ε =   3.00  hedefe uzaklık = 0.00
+m32 M_s^2 (M_Pl ile)                               n = 3/2   m = 3/2   ε =   3.00  hedefe uzaklık = 0.00
+m32 M_s^3                                          n = 2     m = 3/2   ε =   4.75  hedefe uzaklık = 0.50
+CY ölçeği M_CY^4                                   n = 2     m = 2     ε =   5.33  hedefe uzaklık = 0.58
+yığın G-akısı (L V^-1/3)                           n = 2     m = 1     ε =   4.33  hedefe uzaklık = 0.58
+m32 M_11^3                                         n = 3/2   m = 3     ε =   5.25  hedefe uzaklık = 0.87
+akı / gravitino terimi e^K|W0|^2 = m32^2           n = 1     m = 3     ε =   4.00  hedefe uzaklık = 1.00
+m32 M_CY^3                                         n = 2     m = 3     ε =   7.00  hedefe uzaklık = 1.00
+m32^2 M_s^2                                        n = 2     m = 3     ε =   7.00  hedefe uzaklık = 1.00
+sicim ölçeği vakum enerjisi M_s^4 (tek ilmek g^4)  n = 2     m = 0     ε =   4.00  hedefe uzaklık = 1.00
+sınır gerilimi (V)                                 n = 1/3   m = 2     ε =   1.44  hedefe uzaklık = 1.20
+m32^2 M_11^2                                       n = 5/3   m = 4     ε =   8.11  hedefe uzaklık = 1.45
+m32^2 M_CY^2                                       n = 2     m = 4     ε =   9.33  hedefe uzaklık = 1.53
+m32^2 M_L^2                                        n = 1     m = 6     ε =  13.00  hedefe uzaklık = 2.65
+m32^4                                              n = 2     m = 6     ε =  16.00  hedefe uzaklık = 2.65
+aralığın 5B Casimir enerjisi (-1/L^4)              n = 0     m = 6     ε =  12.00  hedefe uzaklık = 3.00
+11B Casimir (-V/L^10)                              n = -3    m = 12    ε =  57.00  hedefe uzaklık = 7.55

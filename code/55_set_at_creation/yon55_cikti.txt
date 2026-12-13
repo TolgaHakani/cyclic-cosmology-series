@@ -1,0 +1,5 @@
+gereken: δθ < 0,10–0,14° (n_s hatası 0,003–0,004)
+ ε = 3.00181, H_duvar = 1.2e-04: ν = 0.00045;  sqrt(P_θ): duvar ölçeğinde 5.90e-04°, CMB ölçeğinde 3.6e-44°;  yamanın ortalama sapması (k < k_CMB) 2.1e-44°;  yama içi rms (k_CMB…k_duvar) 3.25e-04°;  eğim 3.001
+ ε = 3.00181, H_duvar = 4.0e-04: ν = 0.00045;  sqrt(P_θ): duvar ölçeğinde 1.97e-03°, CMB ölçeğinde 1.2e-43°;  yamanın ortalama sapması (k < k_CMB) 7.0e-44°;  yama içi rms (k_CMB…k_duvar) 1.08e-03°;  eğim 3.001
+ ε = 3.00108, H_duvar = 2.0e-04: ν = 0.00027;  sqrt(P_θ): duvar ölçeğinde 9.84e-04°, CMB ölçeğinde 6.1e-44°;  yamanın ortalama sapması (k < k_CMB) 3.5e-44°;  yama içi rms (k_CMB…k_duvar) 5.42e-04°;  eğim 3.001
+ ε = 3.00078, H_duvar = 2.0e-04: ν = 0.00019;  sqrt(P_θ): duvar ölçeğinde 9.84e-04°, CMB ölçeğinde 6.2e-44°;  yamanın ortalama sapması (k < k_CMB) 3.6e-44°;  yama içi rms (k_CMB…k_duvar) 5.42e-04°;  eğim 3.000

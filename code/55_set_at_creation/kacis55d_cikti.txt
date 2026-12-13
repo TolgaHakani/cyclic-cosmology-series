@@ -1,0 +1,15 @@
+SU(5)  | E8 | ρ=0.167 ξ=1.0: temel 0, v2 0, doğrudan 0 / 30   [88 s]
+SU(5)  | E8 | ρ=0.167 ξ=0.3: temel 0, v2 0, doğrudan 0 / 30   [180 s]
+SU(5)  | E7 | ρ=0.278 ξ=1.0: temel 0, v2 0, doğrudan 0 / 30   [269 s]
+SU(5)  | E7 | ρ=0.278 ξ=0.3: temel 0, v2 0, doğrudan 0 / 30   [364 s]
+SO(10) | E8 | ρ=0.267 ξ=1.0: temel 0, v2 0, doğrudan 0 / 30   [459 s]
+SO(10) | E8 | ρ=0.267 ξ=0.3: temel 0, v2 0, doğrudan 0 / 30   [552 s]
+SO(10) | E7 | ρ=0.444 ξ=1.0: temel 0, v2 0, doğrudan 0 / 30   [641 s]
+SO(10) | E7 | ρ=0.444 ξ=0.3: temel 0, v2 0, doğrudan 0 / 30   [727 s]
+E6     | E8 | ρ=0.400 ξ=1.0: temel 0, v2 0, doğrudan 0 / 30   [815 s]
+E6     | E8 | ρ=0.400 ξ=0.3: temel 0, v2 0, doğrudan 0 / 30   [901 s]
+E6     | E7 | ρ=0.667 ξ=1.0: temel 2, v2 1, doğrudan 2 / 30   [982 s]
+E6     | E7 | ρ=0.667 ξ=0.3: temel 0, v2 0, doğrudan 0 / 30   [1058 s]
+Toplam 360: temel 2, v2 1, doğrudan 2
+  temel geçen: E6 E7 ξ=1.0 A_w=4.0 β=0.02 r=0.104 f_NL=+9.1 pencere %21 v2 ×3.11 doğrudan: Planck evrelerinde ×1.95, hepsinde ×5.50 -> True
+  temel geçen: E6 E7 ξ=1.0 A_w=5.0 β=0.01 r=0.054 f_NL=+6.7 pencere %17 v2 ×1.01 doğrudan: Planck evrelerinde ×1.62, hepsinde ×3.25 -> True
