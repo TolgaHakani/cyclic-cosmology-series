@@ -1,0 +1,24 @@
+(1) Heterotik sicim çerçevesi: ρ = M_s⁴ g^a v^b
+   küre (ağaç): H-akısı, H² ~ v⁻⁶                             (n, m) = (   1,    3);  ε =  4.00;  θ =  60.0°;  uzaklık = 1.00
+   küre: iç eğrilik, −R ~ v⁻²                                 (n, m) = (   1,    1);  ε =  1.33;  θ =  30.0°;  uzaklık = 0.58
+   küre: 2-çevrime sarılı NS5 gerilimi                        (n, m) = (   1,    2);  ε =  2.33;  θ =  49.1°;  uzaklık = 0.58
+   simit (tek ilmek): süpersimetrisiz vakum enerjisi ~ v⁶     (n, m) = (   2,   -3);  ε =  7.00;  θ = -40.9°;  uzaklık = 2.65
+   simit: Scherk–Schwarz Casimir ~ v⁻⁴                        (n, m) = (   2,    2);  ε =  5.33;  θ =  30.0°;  uzaklık = 0.58
+   simit: hacimden bağımsız M_s⁴                              (n, m) = (   2,    0);  ε =  4.00;  θ =   0.0°;  uzaklık = 1.00
+   g⁻¹ mertebesi, hacimden bağımsız  [HEDEF]                  (n, m) = ( 3/2,  3/2);  ε =  3.00;  θ =  30.0°;  uzaklık = 0.00
+   g⁻¹ mertebesi, ~ v²                                        (n, m) = ( 3/2,  1/2);  ε =  2.33;  θ =  10.9°;  uzaklık = 0.58
+   g⁻¹ mertebesi, ~ v⁶                                        (n, m) = ( 3/2, -3/2);  ε =  3.00;  θ = -30.0°;  uzaklık = 1.73
+(2) Tip I çerçevesi (aynı s, t): p-zar / yönlendirme düzlemi gerilimi, disk mertebesi
+   p = 9 (iç uzayda 6 boyut)                                  (n, m) = (   0,    3);  ε =  3.00;  θ =  90.0°;  uzaklık = 1.73
+   p = 7 (iç uzayda 4 boyut)                                  (n, m) = ( 1/2,  5/2);  ε =  2.33;  θ =  70.9°;  uzaklık = 1.15
+   p = 5 (iç uzayda 2 boyut)                                  (n, m) = (   1,    2);  ε =  2.33;  θ =  49.1°;  uzaklık = 0.58
+   p = 3 (iç uzayda 0 boyut)                                  (n, m) = ( 3/2,  3/2);  ε =  3.00;  θ =  30.0°;  uzaklık = 0.00
+(3) Hedefin eşdeğer yazımları: −m32 M_s² = −g m32² (W0 sabit) = −M_s⁴/g (sicim çerçevesi, hacimden bağımsız) = −M_I⁴/g_I (tip I)
+(4) Tek parametreli aile V ∝ −m32 M_s² L^γ = −M_s⁴ g^{−1+2γ/3}:  n = 3/2 + γ/3, m = 3/2 − γ, ε − 3 = 4γ²/9
+   γ = 0.0420: ε − 3 = 0.00078; n_s = 0.9728; g'nin üssü −1 + 2γ/3 = -0.9720  (−n_s = -0.9728)
+   γ = 0.0477: ε − 3 = 0.00101; n_s = 0.9692; g'nin üssü −1 + 2γ/3 = -0.9682  (−n_s = -0.9692)
+   γ = 0.0506: ε − 3 = 0.00114; n_s = 0.9674; g'nin üssü −1 + 2γ/3 = -0.9663  (−n_s = -0.9674)
+   γ = 0.0544: ε − 3 = 0.00132; n_s = 0.9651; g'nin üssü −1 + 2γ/3 = -0.9637  (−n_s = -0.9651)
+   γ = 0.0661: ε − 3 = 0.00194; n_s = 0.9579; g'nin üssü −1 + 2γ/3 = -0.9559  (−n_s = -0.9579)
+(5) Koşma, γ'nın biçimine göre (k-e-kat başına ileriye doğru d ln g/dN = +0,0332, d ln L/dN = +0,0221; 1 − n_s = 0,0318):
+   sabit γ (saf kuvvet): α_s = 0;   γ_etkin ∝ g^k: α_s = −k (1 − n_s) 0,0332 = -1.1e-03 k;   γ_etkin ∝ L^(−k): α_s = +k (1 − n_s) 0,0221 = +7.0e-04 k;   logaritmik (1 + γ ln L): α_s = +(3/2)(1 − n_s)² 0,0221 = +3.4e-05

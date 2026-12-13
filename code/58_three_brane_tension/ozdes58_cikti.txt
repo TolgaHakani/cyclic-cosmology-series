@@ -1,0 +1,42 @@
+== tipik: duvar nn = 7.908 (ölçek çarpanı e-katı)
+   duvardan -1.0 e-kat, α0 = 0.60 (yansıma 0): dS_L/dα0 = -8.825145e-19;  sınır terimi = -8.886152e-19;  fark/|terim| = 6.9e-03;  S_L = +1.2780e-11
+   duvardan -1.0 e-kat, α0 = 1.57 (yansıma 0): dS_L/dα0 = -1.563161e-18;  sınır terimi = -1.615045e-18;  fark/|terim| = 3.2e-02;  S_L = +1.2780e-11
+   duvardan -1.0 e-kat, α0 = 2.60 (yansıma 0): dS_L/dα0 = -8.056125e-19;  sınır terimi = -8.355041e-19;  fark/|terim| = 3.6e-02;  S_L = +1.2780e-11
+   duvardan -1.0 e-kat, α0 = 4.20 (yansıma 0): dS_L/dα0 = +1.362102e-18;  sınır terimi = +1.358348e-18;  fark/|terim| = 2.8e-03;  S_L = +1.2780e-11
+   duvardan -1.0 e-kat, δP0: dS_L/dP0 = -1.323273e-11;  sınır terimleri = -1.323270e-11;  fark/|terim| = 2.0e-06
+   duvardan +0.5 e-kat, α0 = 0.60 (yansıma 1): dS_L/dα0 = -3.729851e-11;  sınır terimi = -3.729851e-11;  fark/|terim| = 4.4e-09;  S_L = -3.0212e-11
+   duvardan +0.5 e-kat, α0 = 1.57 (yansıma 1): dS_L/dα0 = -6.898840e-11;  sınır terimi = -6.898840e-11;  fark/|terim| = 9.1e-10;  S_L = -8.5919e-11
+   duvardan +0.5 e-kat, α0 = 2.60 (yansıma 1): dS_L/dα0 = -3.732383e-11;  sınır terimi = -3.732383e-11;  fark/|terim| = 8.7e-10;  S_L = -1.4647e-10
+   duvardan +0.5 e-kat, α0 = 4.20 (yansıma 1): dS_L/dα0 = +6.178715e-11;  sınır terimi = +6.178715e-11;  fark/|terim| = 5.5e-10;  S_L = -1.2020e-10
+   duvardan +0.5 e-kat, δP0: dS_L/dP0 = +1.621343e-10;  sınır terimleri = +1.621344e-10;  fark/|terim| = 1.8e-07
+   duvardan +2.0 e-kat, α0 = 0.60 (yansıma 1): dS_L/dα0 = -7.379007e-11;  sınır terimi = -7.379007e-11;  fark/|terim| = 1.8e-09;  S_L = -5.6809e-11
+   duvardan +2.0 e-kat, α0 = 1.57 (yansıma 1): dS_L/dα0 = -1.235141e-10;  sınır terimi = -1.235141e-10;  fark/|terim| = 3.4e-10;  S_L = -1.6191e-10
+   duvardan +2.0 e-kat, α0 = 2.60 (yansıma 1): dS_L/dα0 = -5.778914e-11;  sınır terimi = -5.778914e-11;  fark/|terim| = 3.9e-10;  S_L = -2.6324e-10
+   duvardan +2.0 e-kat, α0 = 4.20 (yansıma 1): dS_L/dα0 = +1.025471e-10;  sınır terimi = +1.025471e-10;  fark/|terim| = 4.2e-10;  S_L = -2.2108e-10
+   duvardan +2.0 e-kat, δP0: dS_L/dP0 = +2.781328e-10;  sınır terimleri = +2.781328e-10;  fark/|terim| = 1.0e-07
+   duvardan +4.0 e-kat, α0 = 0.60 (yansıma 1): dS_L/dα0 = -8.389892e-11;  sınır terimi = -8.389892e-11;  fark/|terim| = 3.2e-09;  S_L = -7.8697e-11
+   duvardan +4.0 e-kat, α0 = 1.57 (yansıma 1): dS_L/dα0 = -1.266513e-10;  sınır terimi = -1.266513e-10;  fark/|terim| = 6.3e-10;  S_L = -1.9169e-10
+   duvardan +4.0 e-kat, α0 = 2.60 (yansıma 1): dS_L/dα0 = -3.811816e-11;  sınır terimi = -3.811816e-11;  fark/|terim| = 4.2e-09;  S_L = -2.8635e-10
+   duvardan +4.0 e-kat, α0 = 4.20 (yansıma 1): dS_L/dα0 = +9.833416e-11;  sınır terimi = +9.833416e-11;  fark/|terim| = 1.1e-11;  S_L = -2.5088e-10
+   duvardan +4.0 e-kat, δP0: dS_L/dP0 = +3.074829e-10;  sınır terimleri = +3.074830e-10;  fark/|terim| = 9.6e-08
+== m52: duvar nn = 7.914 (ölçek çarpanı e-katı)
+   duvardan -1.0 e-kat, α0 = 0.60 (yansıma 0): dS_L/dα0 = -8.263728e-20;  sınır terimi = -6.374750e-20;  fark/|terim| = 3.0e-01;  S_L = +9.7435e-12
+   duvardan -1.0 e-kat, α0 = 1.57 (yansıma 0): dS_L/dα0 = -1.462106e-19;  sınır terimi = -1.440181e-19;  fark/|terim| = 1.5e-02;  S_L = +9.7435e-12
+   duvardan -1.0 e-kat, α0 = 2.60 (yansıma 0): dS_L/dα0 = -7.536714e-20;  sınır terimi = -5.454350e-20;  fark/|terim| = 3.8e-01;  S_L = +9.7435e-12
+   duvardan -1.0 e-kat, α0 = 4.20 (yansıma 0): dS_L/dα0 = +1.275506e-19;  sınır terimi = +1.346215e-19;  fark/|terim| = 5.3e-02;  S_L = +9.7435e-12
+   duvardan -1.0 e-kat, δP0: dS_L/dP0 = -1.000036e-11;  sınır terimleri = -1.000034e-11;  fark/|terim| = 1.8e-06
+   duvardan +0.5 e-kat, α0 = 0.60 (yansıma 1): dS_L/dα0 = -3.953596e-11;  sınır terimi = -3.953596e-11;  fark/|terim| = 1.9e-09;  S_L = -4.6941e-11
+   duvardan +0.5 e-kat, α0 = 1.57 (yansıma 1): dS_L/dα0 = -7.617206e-11;  sınır terimi = -7.617206e-11;  fark/|terim| = 1.6e-09;  S_L = -1.0718e-10
+   duvardan +0.5 e-kat, α0 = 2.60 (yansıma 1): dS_L/dα0 = -4.338925e-11;  sınır terimi = -4.338925e-11;  fark/|terim| = 1.5e-09;  S_L = -1.7574e-10
+   duvardan +0.5 e-kat, α0 = 4.20 (yansıma 1): dS_L/dα0 = +7.016717e-11;  sınır terimi = +7.016717e-11;  fark/|terim| = 1.0e-09;  S_L = -1.4557e-10
+   duvardan +0.5 e-kat, δP0: dS_L/dP0 = +1.898353e-10;  sınır terimleri = +1.898353e-10;  fark/|terim| = 8.6e-08
+   duvardan +2.0 e-kat, α0 = 0.60 (yansıma 1): dS_L/dα0 = -6.553653e-11;  sınır terimi = -6.553653e-11;  fark/|terim| = 1.3e-09;  S_L = -7.5159e-11
+   duvardan +2.0 e-kat, α0 = 1.57 (yansıma 1): dS_L/dα0 = -1.153591e-10;  sınır terimi = -1.153591e-10;  fark/|terim| = 9.7e-10;  S_L = -1.7083e-10
+   duvardan +2.0 e-kat, α0 = 2.60 (yansıma 1): dS_L/dα0 = -5.564726e-11;  sınır terimi = -5.564726e-11;  fark/|terim| = 2.0e-09;  S_L = -2.6772e-10
+   duvardan +2.0 e-kat, α0 = 4.20 (yansıma 1): dS_L/dα0 = +9.869623e-11;  sınır terimi = +9.869623e-11;  fark/|terim| = 9.3e-10;  S_L = -2.2696e-10
+   duvardan +2.0 e-kat, δP0: dS_L/dP0 = +2.769235e-10;  sınır terimleri = +2.769235e-10;  fark/|terim| = 6.1e-08
+   duvardan +4.0 e-kat, α0 = 0.60 (yansıma 1): dS_L/dα0 = -6.895050e-11;  sınır terimi = -6.895050e-11;  fark/|terim| = 1.6e-09;  S_L = -1.0315e-10
+   duvardan +4.0 e-kat, α0 = 1.57 (yansıma 1): dS_L/dα0 = -1.316495e-10;  sınır terimi = -1.316495e-10;  fark/|terim| = 6.9e-10;  S_L = -2.0630e-10
+   duvardan +4.0 e-kat, α0 = 2.60 (yansıma 1): dS_L/dα0 = +4.277735e-11;  sınır terimi = +4.277735e-11;  fark/|terim| = 6.6e-10;  S_L = -2.8990e-10
+   duvardan +4.0 e-kat, α0 = 4.20 (yansıma 1): dS_L/dα0 = +1.194760e-10;  sınır terimi = +1.194760e-10;  fark/|terim| = 9.8e-10;  S_L = -2.7415e-10
+   duvardan +4.0 e-kat, δP0: dS_L/dP0 = +3.121508e-10;  sınır terimleri = +3.121508e-10;  fark/|terim| = 5.3e-08

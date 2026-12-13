@@ -1,0 +1,7 @@
+1764 geçen nokta: H_UV = 0.0170 … 0.0997 (ortanca 0.0699);  Ω_GW = 5.9e-05 … 2.0e-03 (ortanca 9.9e-04)
+çarpan ΔN_eff/Ω_GW = 2.859 (g* = 106,75);  g* = 228,75 (MSSM) için 2.217
+   g* = 106,75, seyreltme yok: ΔN_eff = 1.7e-04 … 5.8e-03 (ortanca 2.8e-03; %95 5.4e-03)
+   g* = 228,75, seyreltme yok: ΔN_eff = 1.3e-04 … 4.5e-03 (ortanca 2.2e-03; %95 4.2e-03)
+   gravitino seyreltmesi D = 3,3e2 (m32 = 1e10 GeV): ΔN_eff = 7.4e-08 … 2.5e-06 (ortanca 1.2e-06; %95 2.4e-06)
+   D = 1,1e4 (m32 = 1e7 GeV): ΔN_eff = 6.9e-10 … 2.4e-08 (ortanca 1.2e-08; %95 2.2e-08)
+sınamanın sınırı H_UV = 0,1: Ω_GW = 2.0e-03, ΔN_eff = 5.8e-03
