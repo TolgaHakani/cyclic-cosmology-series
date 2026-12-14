@@ -1,0 +1,12 @@
+A) pair coefficient for monomials (n1,m1),(n2,m2)
+   AB coefficient - 2(n1 n2 + m1 m2/3 - 3) = 0
+B) numerical check, 4 random monomials: V = e^{-k r}[(k^2-3)P^2+Q^2] when all share k along a direction
+   k^2=1.440  direct=-1.121320e-01  formula=-1.121320e-01
+   k^2=3.000  direct=4.186512e-02  formula=4.186512e-02
+   k^2=4.410  direct=3.088866e+00  formula=3.088866e+00
+C) D-term with FI term xi = a1/t - b1/s and f = S:  V_D = xi^2/(2 s)
+   a1**2/(2*s*t**2) - a1*b1/(s**2*t) + b1**2/(2*s**3)   -> terms (1,2),(2,1),(3,0); perfect square
+D) critical monomial W=(T^3/S)^(1/4) with K0 + c X^a Y^b, first order in c
+   V at c=0: 0
+   V1 = f * s^(-3/2) t^(-3/2) X^a Y^b /16,  f = -(9*a**2 + 6*a*b + 3*a + b**2 + 3*b)/4
+   family a=-gamma/3, b=gamma (X^aY^b = (2g_h^2)^(gamma/3)... power of coupling): f = -gamma/2  series: -gamma/2

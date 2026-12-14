@@ -1,0 +1,23 @@
+1) exact in c on the real slice: V/e^G0 against first order -(gamma/2) u, u=c X^a Y^b (gamma=0.05)
+   u=0.001  exact=-2.502473e-05 first order=-2.500000e-05 ratio=1.0010
+   u=0.01   exact=-2.524845e-04 first order=-2.500000e-04 ratio=1.0099
+   u=0.1    exact=-2.759855e-03 first order=-2.500000e-03 ratio=1.1039
+   u=0.5    exact=-2.049405e-02 first order=-1.250000e-02 ratio=1.6395
+   sign for c<0: 0.00024754
+2) field-space metric change at u=0.01: G_SS X^2, G_TT Y^2/3, G_ST X Y
+    1.0001694 0.99984167 -8.33333e-6
+3) axions: V/e^G0 off the real slice (c=0 and u=0.01)
+   sigma/s=0     tau/t=0      c=0: +4.93038e-31   u=0.01: -2.52484e-04
+   sigma/s=0.01  tau/t=0      c=0: -1.24984e-04   u=0.01: -3.78715e-04
+   sigma/s=0.1   tau/t=0      c=0: -1.23455e-02   u=0.01: -1.27210e-02
+   sigma/s=1     tau/t=0      c=0: -5.25560e-01   u=0.01: -5.31037e-01
+   sigma/s=0     tau/t=0.01   c=0: +2.24994e-04   u=0.01: -2.52611e-05
+   sigma/s=0     tau/t=0.1    c=0: +2.24441e-02   u=0.01: +2.24140e-02
+   sigma/s=0     tau/t=1      c=0: +1.89202e+00   u=0.01: +1.91050e+00
+4) axion masses at the real slice (canonical fields sigma/(sqrt2 s), sqrt(3/2) tau/t), in units of e^G0 and of |V|
+   u=0     m2_sigma/e^G0=-5.0000  m2_tau/e^G0=+3.0000 
+   u=0.01  m2_sigma/e^G0=-5.0498  m2_tau/e^G0=+3.0297   m2_sigma/|V|=-20000.6
+5) analytic c=0 form: V/e^G0 = 1 + (5/4) x - (9/4) y, x=s^2/|S|^2, y=t^2/|T|^2
+   num=-0.101011  formula=-0.101011
+   num=+0.997889  formula=+0.997889
+   num=+0.223607  formula=+0.223607

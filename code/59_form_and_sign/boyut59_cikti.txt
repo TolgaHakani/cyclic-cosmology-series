@@ -1,0 +1,19 @@
+c^2 - c_crit^2 (general) = -(-D*chi**2 + 2*chi**2 + 4*chi*d + 4*chi*w - 4*d - 4*w + 8)/4
+disk (chi=1): (D - 10)/4    -> zero iff D = 10, for every d and every wrapping w
+sphere (chi=2): D - d - w - 4    -> zero iff number of unwrapped directions k-w = 4
+torus (chi=0): d + w - 2
+
+epsilon = c^2 (d-2)/4 for a disk-level brane, point-like in the internal space (critical value d-1):
+  D=10: d=3: 2 (2) d=4: 3 (3) d=5: 4 (4) d=6: 5 (5) d=7: 6 (6) d=8: 7 (7) d=9: 8 (8)
+  D=11: d=3: 33/16 (2) d=4: 25/8 (3) d=5: 67/16 (4) d=6: 21/4 (5) d=7: 101/16 (6) d=8: 59/8 (7) d=9: 135/16 (8)
+  D=26: d=3: 3 (2) d=4: 5 (3) d=5: 7 (4) d=6: 9 (5) d=7: 11 (6) d=8: 13 (7) d=9: 15 (8)
+
+d=4, D=10, disk level, p-brane wrapping w=p-3 of six equal circles; projection on the two-modulus (s,t) plane
+  full moduli space: eps = c^2/2;  (s,t) plane: only the dilaton and the overall volume count
+  p=3: eps_full=3  eps_(s,t)=3   (n,m)=(3/2,3/2), n^2+m^2/3=3
+  p=5: eps_full=3  eps_(s,t)=7/3   (n,m)=(1,2), n^2+m^2/3=7/3
+  p=7: eps_full=3  eps_(s,t)=7/3   (n,m)=(1/2,5/2), n^2+m^2/3=7/3
+  p=9: eps_full=3  eps_(s,t)=3   (n,m)=(0,3), n^2+m^2/3=3
+
+d=4, sphere level (NS5-like, tension e^{-2phi}) wrapping w internal directions: eps_full = w=0: 4, w=1: 7/2, w=2: 3, w=3: 5/2, w=4: 2, w=5: 3/2, w=6: 1
+point-like 3-brane at disk level in D dimensions, d=4: eps = 9/4 + (D-4)/8 -> D=9: 23/8, D=10: 3, D=11: 25/8, D=12: 13/4, D=26: 5
