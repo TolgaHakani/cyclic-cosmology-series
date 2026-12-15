@@ -1,0 +1,155 @@
+Sequences of absorptions: n events with the same history in their own units; one event with release at 2.87 for comparison.
+A_s = 3, n1 = 0.0615, f0 = -2.7; |T-1| < 0.1 needs |L_a| < 0.0246; 8 relative phases db (first event), linear shape.
+
+1. Linear response (eta = 0.002): largest |L_a|/eta over the phases, and the eta at which |T-1| = 0.1 if the response stayed linear
+   var  travel  rule   n   X_total(range)        phases of later branes   max|L_a|/eta   eta(|T-1|=0.1)   max|L_aa|/eta   drift of alpha (rad, max)
+   A    fast    rho    1        72.6-72.9        same                         0.985       0.02497             1.05       3.20e-02
+   A    fast    rho    4         140-142         same                         2.803       0.00878             3.09       8.85e-02
+   A    fast    rho    4         140-142         random                       2.478       0.00993             2.69       7.73e-02
+   A    fast    rho    7         168-171         same                         3.552       0.00693             4.01       1.09e-01
+   A    fast    rho    7         169-170         random                       1.787       0.01377             1.91       4.82e-02
+   A    fast    rho   13        87.9-89.2        same                         3.630       0.00678             4.08       1.09e-01
+   A    fast    rho   13        88.3-88.8        random                       1.275       0.01930             1.32       3.40e-02
+   A    fast    t      1        72.6-72.9        same                         2.785       0.00883             2.89       3.20e-02
+   A    fast    t      4         140-142         same                         4.039       0.00609             4.44       8.85e-02
+   A    fast    t      4         140-142         random                       3.570       0.00689             3.88       7.73e-02
+   A    fast    t      7         168-171         same                         4.427       0.00556             4.97       1.09e-01
+   A    fast    t      7         169-170         random                       2.227       0.01105             2.38       4.82e-02
+   A    fast    t     13        87.9-89.2        same                         4.023       0.00612             4.53       1.09e-01
+   A    fast    t     13        88.3-88.8        random                       1.413       0.01741             1.46       3.40e-02
+   A    slow    rho    1    1.25e+03-1.26e+03    same                         0.987       0.02493             1.11       6.79e-02
+   A    slow    rho    4    8.73e+06-8.83e+06    same                         3.015       0.00816             4.16       2.56e-01
+   A    slow    rho    4    8.73e+06-8.83e+06    random                       2.696       0.00912             3.53       2.27e-01
+   A    slow    rho    7    2.52e+10-2.56e+10    same                         4.069       0.00605             7.00       4.22e-01
+   A    slow    rho    7    2.53e+10-2.55e+10    random                       1.705       0.01443             1.97       1.83e-01
+   A    slow    rho   13    3.54e+16-3.61e+16    same                         5.571       0.00442            12.30       6.97e-01
+   A    slow    rho   13    3.57e+16-3.58e+16    random                       0.523       0.04705             0.53       8.49e-02
+   A    slow    t      1    1.25e+03-1.26e+03    same                         2.794       0.00880             2.96       6.79e-02
+   A    slow    t      4    8.73e+06-8.83e+06    same                         4.354       0.00565             5.88       2.56e-01
+   A    slow    t      4    8.73e+06-8.83e+06    random                       3.892       0.00632             5.02       2.27e-01
+   A    slow    t      7    2.52e+10-2.56e+10    same                         5.031       0.00489             8.61       4.22e-01
+   A    slow    t      7    2.53e+10-2.55e+10    random                       2.139       0.01150             2.43       1.83e-01
+   A    slow    t     13    3.54e+16-3.61e+16    same                         6.149       0.00400            13.51       6.97e-01
+   A    slow    t     13    3.57e+16-3.58e+16    random                       0.571       0.04307             0.57       8.49e-02
+   B    fast    rho    1        72.7-72.8        same                         0.191       0.12894             0.19       1.63e-05
+   B    fast    rho    4         141-141         same                         0.649       0.03788             0.66       4.03e-03
+   B    fast    rho    4         141-141         random                       0.571       0.04307             0.58       3.46e-03
+   B    fast    rho    7         169-170         same                         0.976       0.02521             1.01       6.95e-03
+   B    fast    rho    7         169-170         random                       0.490       0.05021             0.49       3.11e-03
+   B    fast    rho   13        88.3-88.8        same                         1.369       0.01797             1.39       1.06e-02
+   B    fast    rho   13        88.5-88.6        random                       0.478       0.05148             0.48       3.18e-03
+   B    fast    t      1        72.7-72.8        same                         0.191       0.12894             0.19       1.63e-05
+   B    fast    t      4         141-141         same                         0.649       0.03788             0.66       4.03e-03
+   B    fast    t      4         141-141         random                       0.571       0.04307             0.58       3.46e-03
+   B    fast    t      7         169-170         same                         0.976       0.02521             0.99       6.95e-03
+   B    fast    t      7         169-170         random                       0.490       0.05021             0.49       3.11e-03
+   B    fast    t     13        88.3-88.8        same                         1.369       0.01797             1.41       1.06e-02
+   B    fast    t     13        88.5-88.6        random                       0.478       0.05148             0.48       3.18e-03
+   B    slow    rho    1    1.23e+03-1.28e+03    same                         9.317       0.00264             9.48       2.10e-02
+   B    slow    rho    4    8.16e+06-9.45e+06    same                        36.218       0.00068            47.74       2.51e-01
+   B    slow    rho    4    8.23e+06-9.37e+06    random                      32.364       0.00076            41.18       2.23e-01
+   B    slow    rho    7    2.23e+10-2.89e+10    same                        61.579       0.00040           106.98       4.69e-01
+   B    slow    rho    7    2.42e+10-2.67e+10    random                      26.617       0.00092            28.99       2.12e-01
+   B    slow    rho   13    2.83e+16-4.53e+16    same                       135.843       0.00018           342.93       8.42e-01
+   B    slow    rho   13    3.51e+16-3.67e+16    random                      12.004       0.00205            12.35       1.14e-01
+   B    slow    t      1    1.23e+03-1.28e+03    same                         9.317       0.00264             9.48       2.10e-02
+   B    slow    t      4    8.16e+06-9.45e+06    same                        36.218       0.00068            47.74       2.51e-01
+   B    slow    t      4    8.23e+06-9.37e+06    random                      32.364       0.00076            41.18       2.23e-01
+   B    slow    t      7    2.23e+10-2.89e+10    same                        61.579       0.00040           106.98       4.69e-01
+   B    slow    t      7    2.42e+10-2.67e+10    random                      26.617       0.00092            28.99       2.12e-01
+   B    slow    t     13    2.83e+16-4.53e+16    same                       135.843       0.00018           342.92       8.42e-01
+   B    slow    t     13    3.51e+16-3.67e+16    random                      12.004       0.00205            12.35       1.14e-01
+
+2. Ratio of the response of n events to that of one event of the same kind (max|L_a|, eta = 0.002)
+   A fast rho : n=4 same: 2.85; n=4 random: 2.52; n=7 same: 3.61; n=7 random: 1.81; n=13 same: 3.68; n=13 random: 1.29
+   A fast t   : n=4 same: 1.45; n=4 random: 1.28; n=7 same: 1.59; n=7 random: 0.80; n=13 same: 1.44; n=13 random: 0.51
+   A slow rho : n=4 same: 3.05; n=4 random: 2.73; n=7 same: 4.12; n=7 random: 1.73; n=13 same: 5.64; n=13 random: 0.53
+   A slow t   : n=4 same: 1.56; n=4 random: 1.39; n=7 same: 1.80; n=7 random: 0.77; n=13 same: 2.20; n=13 random: 0.20
+   B fast rho : n=4 same: 3.40; n=4 random: 2.99; n=7 same: 5.11; n=7 random: 2.57; n=13 same: 7.17; n=13 random: 2.50
+   B fast t   : n=4 same: 3.40; n=4 random: 2.99; n=7 same: 5.11; n=7 random: 2.57; n=13 same: 7.17; n=13 random: 2.50
+   B slow rho : n=4 same: 3.89; n=4 random: 3.47; n=7 same: 6.61; n=7 random: 2.86; n=13 same: 14.58; n=13 random: 1.29
+   B slow t   : n=4 same: 3.89; n=4 random: 3.47; n=7 same: 6.61; n=7 random: 2.86; n=13 same: 14.58; n=13 random: 1.29
+   rms of L_a/eta over phases (and draws), fast travel, rule rho:  A n=1 same: 0.697; A n=4 same: 1.988; A n=4 random: 1.036; A n=7 same: 2.523; A n=7 random: 0.677; A n=13 same: 2.578; A n=13 random: 0.499; B n=1 same: 0.135; B n=4 same: 0.459; B n=4 random: 0.239; B n=7 same: 0.690; B n=7 random: 0.185; B n=13 same: 0.968; B n=13 random: 0.187
+
+2b. Sum rule for variant A, fast travel, frozen axion: L_a = -eta sin(db) sum_i (1 - 1/X_i); for n equal events of total X: n (1 - X^(-1/n)) -> ln X
+   n =  1: numerical -L_a/eta = 0.985;  n (1 - 1/X_event) = 0.986;  ln X_total = 4.287
+   n =  4: numerical -L_a/eta = 2.803;  n (1 - 1/X_event) = 2.839;  ln X_total = 4.949
+   n =  7: numerical -L_a/eta = 3.552;  n (1 - 1/X_event) = 3.637;  ln X_total = 5.132
+   n = 13: numerical -L_a/eta = 3.630;  n (1 - 1/X_event) = 3.792;  ln X_total = 4.483
+
+3. Per-event response inside a sequence (same phases, eta = 0.002, db = pi/2): first and last event multiplication, drift of the axion
+   A fast n= 1: X_first = 72.7469, X_last = 72.7469, X_total = 72.75, alpha drift = +3.197e-02, L_a = -1.970e-03, L_aa = +1.188e-04
+   A slow n= 1: X_first = 1253.2026, X_last = 1253.2026, X_total = 1253, alpha drift = +6.788e-02, L_a = -1.974e-03, L_aa = +2.203e-04
+   A fast n= 4: X_first = 3.4463, X_last = 3.4459, X_total = 141, alpha drift = +8.848e-02, L_a = -5.606e-03, L_aa = +5.270e-04
+   A slow n= 4: X_first = 54.4302, X_last = 54.4122, X_total = 8.771e+06, alpha drift = +2.558e-01, L_a = -6.029e-03, L_aa = +1.713e-03
+   A fast n= 7: X_first = 2.0816, X_last = 2.0814, X_total = 169.3, alpha drift = +1.091e-01, L_a = -7.104e-03, L_aa = +7.926e-04
+   A slow n= 7: X_first = 30.6452, X_last = 30.6313, X_total = 2.534e+10, alpha drift = +4.218e-01, L_a = -7.951e-03, L_aa = +3.560e-03
+   A fast n=13: X_first = 1.4118, X_last = 1.4117, X_total = 88.51, alpha drift = +1.089e-01, L_a = -7.260e-03, L_aa = +7.950e-04
+   A slow n=13: X_first = 18.7635, X_last = 18.7549, X_total = 3.562e+16, alpha drift = +6.971e-01, L_a = -8.216e-03, L_aa = +5.752e-03
+   B fast n= 1: X_first = 72.7514, X_last = 72.7514, X_total = 72.75, alpha drift = +1.625e-05, L_a = -3.816e-04, L_aa = +3.092e-06
+   B slow n= 1: X_first = 1253.2242, X_last = 1253.2242, X_total = 1253, alpha drift = +2.101e-02, L_a = -1.863e-02, L_aa = +3.291e-04
+   B fast n= 4: X_first = 3.4463, X_last = 3.4463, X_total = 141.1, alpha drift = +4.033e-03, L_a = -1.299e-03, L_aa = +1.596e-05
+   B slow n= 4: X_first = 54.4280, X_last = 54.1997, X_total = 8.702e+06, alpha drift = +2.510e-01, L_a = -7.244e-02, L_aa = +1.776e-02
+   B fast n= 7: X_first = 2.0816, X_last = 2.0816, X_total = 169.3, alpha drift = +6.945e-03, L_a = -1.952e-03, L_aa = +2.951e-05
+   B slow n= 7: X_first = 30.6437, X_last = 30.4016, X_total = 2.466e+10, alpha drift = +4.694e-01, L_a = -1.194e-01, L_aa = +5.368e-02
+   B fast n=13: X_first = 1.4118, X_last = 1.4118, X_total = 88.55, alpha drift = +1.055e-02, L_a = -2.737e-03, L_aa = +5.113e-05
+   B slow n=13: X_first = 18.7624, X_last = 18.5167, X_total = 3.246e+16, alpha drift = +8.392e-01, L_a = -1.840e-01, L_aa = +1.366e-01
+
+4. Pass / fail at finite coupling: every phase (and both seeds) inside Planck and |T-1| < 0.1, f0 = -2.7
+   var  travel  rule   n   phases    eta=0.002        eta=0.007        eta=0.02      (P = Planck, T = amplitude)
+   A    fast    rho    1   same     PT  T 0.99..1.01   PT  T 0.97..1.03   PT  T 0.92..1.08
+   A    fast    rho    4   same     PT  T 0.98..1.02   PT  T 0.92..1.08   --  T 0.73..1.27
+   A    fast    rho    4   random   PT  T 0.98..1.02   PT  T 0.93..1.07   P-  T 0.77..1.23
+   A    fast    rho    7   same     PT  T 0.97..1.03   PT  T 0.90..1.10   --  T 0.65..1.35
+   A    fast    rho    7   random   PT  T 0.99..1.01   PT  T 0.95..1.05   P-  T 0.84..1.14
+   A    fast    rho   13   same     PT  T 0.97..1.03   PT  T 0.90..1.10   --  T 0.65..1.35
+   A    fast    rho   13   random   PT  T 0.99..1.01   PT  T 0.96..1.04   P-  T 0.90..1.10
+   A    fast    t      1   same     PT  T 0.98..1.02   PT  T 0.92..1.08   P-  T 0.78..1.22
+   A    fast    t      4   same     PT  T 0.97..1.03   P-  T 0.89..1.11   --  T 0.62..1.38
+   A    fast    t      4   random   PT  T 0.97..1.03   P-  T 0.90..1.10   --  T 0.67..1.32
+   A    fast    t      7   same     PT  T 0.96..1.04   P-  T 0.88..1.12   --  T 0.57..1.43
+   A    fast    t      7   random   PT  T 0.98..1.02   PT  T 0.94..1.06   P-  T 0.80..1.17
+   A    fast    t     13   same     PT  T 0.97..1.03   P-  T 0.89..1.11   --  T 0.61..1.39
+   A    fast    t     13   random   PT  T 0.99..1.01   PT  T 0.96..1.04   P-  T 0.89..1.11
+   A    slow    rho    1   same     PT  T 0.99..1.01   PT  T 0.97..1.03   P-  T 0.90..1.10
+   A    slow    rho    4   same     PT  T 0.98..1.02   P-  T 0.90..1.10   --  T 0.77..1.23
+   A    slow    rho    4   random   PT  T 0.98..1.02   PT  T 0.91..1.09   --  T 0.77..1.22
+   A    slow    rho    7   same     PT  T 0.97..1.03   --  T 0.85..1.15   --  T 0.80..1.20
+   A    slow    rho    7   random   PT  T 0.99..1.01   PT  T 0.95..1.05   --  T 0.79..1.15
+   A    slow    rho   13   same     PT  T 0.95..1.05   --  T 0.88..1.12   --  T 0.87..1.13
+   A    slow    rho   13   random   PT  T 1.00..1.00   PT  T 0.99..1.02   --  T 0.90..1.12
+   A    slow    t      1   same     PT  T 0.98..1.02   PT  T 0.92..1.08   P-  T 0.78..1.22
+   A    slow    t      4   same     PT  T 0.96..1.04   P-  T 0.85..1.15   --  T 0.66..1.34
+   A    slow    t      4   random   PT  T 0.97..1.03   P-  T 0.87..1.13   --  T 0.67..1.31
+   A    slow    t      7   same     PT  T 0.96..1.04   --  T 0.82..1.18   --  T 0.75..1.25
+   A    slow    t      7   random   PT  T 0.98..1.02   PT  T 0.94..1.06   P-  T 0.75..1.22
+   A    slow    t     13   same     PT  T 0.95..1.05   --  T 0.86..1.14   --  T 0.85..1.15
+   A    slow    t     13   random   PT  T 1.00..1.00   PT  T 0.98..1.02   P-  T 0.90..1.12
+   B    fast    rho    1   same     PT  T 1.00..1.00   PT  T 0.99..1.01   PT  T 0.98..1.02
+   B    fast    rho    4   same     PT  T 0.99..1.01   PT  T 0.98..1.02   PT  T 0.95..1.05
+   B    fast    rho    4   random   PT  T 1.00..1.00   PT  T 0.98..1.02   PT  T 0.95..1.05
+   B    fast    rho    7   same     PT  T 0.99..1.01   PT  T 0.97..1.03   PT  T 0.92..1.08
+   B    fast    rho    7   random   PT  T 1.00..1.00   PT  T 0.99..1.01   PT  T 0.96..1.04
+   B    fast    rho   13   same     PT  T 0.99..1.01   PT  T 0.96..1.04   P-  T 0.89..1.11
+   B    fast    rho   13   random   PT  T 1.00..1.00   PT  T 0.99..1.01   PT  T 0.96..1.04
+   B    fast    t      1   same     PT  T 1.00..1.00   PT  T 0.99..1.01   PT  T 0.98..1.02
+   B    fast    t      4   same     PT  T 0.99..1.01   PT  T 0.98..1.02   PT  T 0.95..1.05
+   B    fast    t      4   random   PT  T 1.00..1.00   PT  T 0.98..1.02   PT  T 0.95..1.05
+   B    fast    t      7   same     PT  T 0.99..1.01   PT  T 0.97..1.03   PT  T 0.92..1.08
+   B    fast    t      7   random   PT  T 1.00..1.00   PT  T 0.99..1.01   PT  T 0.96..1.04
+   B    fast    t     13   same     PT  T 0.99..1.01   PT  T 0.96..1.04   P-  T 0.89..1.11
+   B    fast    t     13   random   PT  T 1.00..1.00   PT  T 0.99..1.01   PT  T 0.96..1.04
+   B    slow    rho    1   same     PT  T 0.92..1.08   P-  T 0.74..1.26   --  T 0.25..1.75
+   B    slow    rho    4   same     P-  T 0.71..1.29   --  T -0.20..2.20   --  T -1.97..3.97
+   B    slow    rho    4   random   P-  T 0.74..1.26   --  T -0.03..2.02   --  T -1.65..3.34
+   B    slow    rho    7   same     --  T 0.50..1.50   --  T -1.16..3.16   --  T -1.97..3.97
+   B    slow    rho    7   random   P-  T 0.78..1.19   --  T 0.22..1.68   --  T -1.58..5.62
+   B    slow    rho   13   same     --  T -0.10..2.10   --  T -1.52..3.52   --  T -1.92..3.92
+   B    slow    rho   13   random   PT  T 0.90..1.09   --  T 0.58..1.37   --  T -1.60..5.72
+   B    slow    t      1   same     PT  T 0.92..1.08   P-  T 0.74..1.26   --  T 0.25..1.75
+   B    slow    t      4   same     P-  T 0.71..1.29   --  T -0.20..2.20   --  T -1.97..3.97
+   B    slow    t      4   random   P-  T 0.74..1.26   --  T -0.03..2.02   --  T -1.65..3.34
+   B    slow    t      7   same     --  T 0.50..1.50   --  T -1.16..3.16   --  T -1.97..3.97
+   B    slow    t      7   random   P-  T 0.78..1.19   --  T 0.22..1.68   --  T -1.58..5.62
+   B    slow    t     13   same     --  T -0.10..2.10   --  T -1.52..3.52   --  T -1.92..3.92
+   B    slow    t     13   random   PT  T 0.90..1.09   --  T 0.58..1.37   --  T -1.60..5.72

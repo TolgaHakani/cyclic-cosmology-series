@@ -1,0 +1,36 @@
+1. Unstable maximum (db = 0), release at a = 2.87, fixed proper time, f0 = -2.7, sigma^2 = P_dalpha; Gauss-Legendre on 17 intervals up to 8 sigma
+   var travel   eta      r     order  points  sum w     |L(-d)-L(d)|max    D            rho         amp       range of L
+   A   fast   0.0185   0.1    6     102     1.000000  3.7e-12            2571.2       0.019791    50.7173   5.893e-02
+   A   fast   0.0185   0.1   12     204     1.000000  1.7e-11            2571.2       0.019791    50.7173   5.897e-02
+   A   fast   0.1      0.1    6     102     1.000000  1.8e-10            10934        0.009620    104.5710  3.727e-01
+   A   fast   0.1      0.1   12     204     1.000000  3.0e-09            10934        0.009620    104.5714  3.491e-01
+   A   fast   0.0185   0.3    6     102     1.000000  1.2e-11            4.3562e-05   0.999978    1.0000    5.380e-05
+   A   fast   0.0185   0.3   12     204     1.000000  1.0e-11            4.3562e-05   0.999978    1.0000    5.447e-05
+   A   fast   0.1      0.3    6     102     1.000000  1.1e-11            1.4537e+05   0.002712    381.2782  2.196e-01
+   A   fast   0.1      0.3   12     204     1.000000  9.3e-12            1.4537e+05   0.002712    381.2782  2.197e-01
+   A   slow   0.0185   0.1    6     102     1.000000  1.8e-12            1353.1       0.027243    36.7988   6.197e-02
+   A   slow   0.0185   0.1   12     204     1.000000  3.8e-11            1353.2       0.027243    36.7989   6.202e-02
+   B   slow   0.0185   0.1    6     102     1.000000  4.4e-13            2036.4       0.022258    45.1380   6.872e-02
+   B   slow   0.0185   0.1   12     204     1.000000  4.3e-13            2036.4       0.022258    45.1380   6.871e-02
+   B   fast   0.0185   0.1    6     102     1.000000  4.6e-11            8.3189e-11   1.000000    1.0000    7.422e-08
+   B   fast   0.0185   0.1   12     204     1.000000  5.3e-11            8.2774e-11   1.000000    1.0000    7.514e-08
+
+2. Independent brane phases, variant A, fast travel, frozen axion, fixed radiation density
+   a. finite coupling: max over the phase of |sin D/(1 + eta cos D)| = (1 - eta^2)^(-1/2); bound |L_a| <= eta ln X/(1 - eta^2)^(1/2)
+      eta = 0.002 : numerical maximum 1.00000200, closed form 1.00000200
+      eta = 0.007 : numerical maximum 1.00002450, closed form 1.00002450
+      eta = 0.02  : numerical maximum 1.00020006, closed form 1.00020006
+      eta = 0.1   : numerical maximum 1.00503782, closed form 1.00503782
+   b. expected rms of L_a/eta for n equal events at fixed total X = 69.2: (n/2)^(1/2) (1 - X^(-1/n)); coherent maximum n (1 - X^(-1/n)); ln X = 4.237
+      n =   1: rms 0.697, coherent 0.986, large-n form ln X/(2n)^(1/2) = 2.996
+      n =   2: rms 0.880, coherent 1.760, large-n form ln X/(2n)^(1/2) = 2.119
+      n =   4: rms 0.924, coherent 2.613, large-n form ln X/(2n)^(1/2) = 1.498
+      n =   7: rms 0.850, coherent 3.179, large-n form ln X/(2n)^(1/2) = 1.132
+      n =  13: rms 0.709, coherent 3.616, large-n form ln X/(2n)^(1/2) = 0.831
+      n =  30: rms 0.510, coherent 3.951, large-n form ln X/(2n)^(1/2) = 0.547
+      n = 100: rms 0.293, coherent 4.148, large-n form ln X/(2n)^(1/2) = 0.300
+   c. the runs of dizi62.py (their total X differs from case to case): per-event factor from n(1 - 1/X_event) of that output
+      n =  1, X_event = 71.429, X_total = 71.4: expectation 0.697; sum rule with the eight drawn phase sets: rms 0.697, max 0.986; integration (dizi62): rms 0.697, max 0.985
+      n =  4, X_event = 3.445, X_total = 140.9: expectation 1.004; sum rule with the eight drawn phase sets: rms 1.046, max 2.496; integration (dizi62): rms 1.036, max 2.478
+      n =  7, X_event = 2.081, X_total = 169.3: expectation 0.972; sum rule with the eight drawn phase sets: rms 0.691, max 1.821; integration (dizi62): rms 0.677, max 1.787
+      n = 13, X_event = 1.412, X_total = 88.5: expectation 0.744; sum rule with the eight drawn phase sets: rms 0.519, max 1.320; integration (dizi62): rms 0.499, max 1.275
