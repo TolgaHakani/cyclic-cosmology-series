@@ -1,0 +1,12 @@
+1. exact (3/2,3/2), contraction, negative potential; alpha = angle between the field velocity and the gradient of V
+   alpha0^2/|y0| = 0.25  after 400 e-folds: eps-3 = +2.16e-03   alpha = 0.0047   (1/400 = 2.50e-03)  -> aligned, running amplitude
+   alpha0^2/|y0| = 0.8   after 400 e-folds: eps-3 = +1.55e-03   alpha = 0.0144   (1/400 = 2.50e-03)  -> aligned, running amplitude
+   alpha0^2/|y0| = 1.25  after 400 e-folds: eps-3 = +6.72e-04   alpha = 0.0303   (1/400 = 2.50e-03)  -> aligned, running amplitude
+   alpha0^2/|y0| = 4.0   after 400 e-folds: eps-3 = +4.92e-12   alpha = 0.1504   (1/400 = 2.50e-03)  -> potential has died out, direction frozen
+2. spectral index of the S-axion, mode equation integrated for seven wavenumbers
+   fixed point, (3/2,3/2) limit check: n=1.5168, m=1.4503 (series corner), scaling solution n_s = 0.9682   (formula 0.9682)   eps-3 at the end = +0.0018
+   exact (3/2,3/2), running amplitude, V/3H^2 = -0.002 at start                             n_s = 1.0029   (formula 1.0030)   eps-3 at the end = +0.0058
+   exact (3/2,3/2), running amplitude, V/3H^2 = -0.01 at start                              n_s = 1.0136   (formula 1.0150)   eps-3 at the end = +0.0248
+   on the critical circle, n=1.5175, m=sqrt(3(3-n^2)), V/3H^2 = -0.002                      n_s = 0.9680   (formula 0.9681)   eps-3 at the end = +0.0058
+   formulas: scaling solution n_s = 3 + (2-4n)/(eps-1); critical circle with running amplitude n_s = 4 - 2n + (2n/3 - 1/2)(eps-3), with eps-3 at the start of the run
+   n needed for n_s = 0.965 on the critical circle: n = 1.5175, m = 1.4462

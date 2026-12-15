@@ -1,0 +1,30 @@
+1. one RR field: 20000 random plane contents (nine plane types, 0-4 of each); mismatches with T_min = sum T + |sum Q|: 0
+   type-II planes only: 1296 contents; mismatches with 2 max(n+ - n-, nbar+ - nbar-): 0
+2. two RR fields: 765 cases; mismatches with T_min = sum T + max(|Q1|,|Q2|): 0
+3. models from the literature (plane content -> T_min in plane units; sign reported in the source)
+   type I                                     p=9  planes {'O-': 1}              T_min=+0  reported +0  agree
+   Sugimoto USp(32)                           p=9  planes {'aO+': 1}             T_min=+2  reported +1  agree
+   brane susy breaking T4/Z2, 9-sector        p=9  planes {'O-': 1}              T_min=+0  reported +0  agree
+   brane susy breaking T4/Z2, 5-sector        p=5  planes {'O+': 1}              T_min=+2  reported +1  agree
+   O8/anti-O8 pair, no branes                 p=8  planes {'O-': 1, 'aO-': 1}    T_min=-2  reported -1  agree
+   Dudas-Mourad 9D (SO(16)xUSp(16))           p=8  planes {'O-': 1, 'aO+': 1}    T_min=+2  reported +1  agree
+   0'B in 10D (U(32))                         p=9  planes {'Q+': 1}              T_min=+1  reported +1  agree
+   0'B on T6/Z2, 9-sector                     p=9  planes {'Q+': 1}              T_min=+1  reported +1  agree
+   0'B on T6/Z2, 3-sector                     p=3  planes {'Q+': 1}              T_min=+1  reported +1  agree
+   tachyonic type 0 orientifold, no branes    p=9  planes {'T-': 1}              T_min=-1  reported -1  agree
+   all agree: True
+4. tree-channel content of the four Klein bottles of type 0B, and of the same with the reflection of six coordinates
+   (the reflection acts as +-i on Ramond ground states, so in Tr(Omega R ...) the Ramond characters change sign)
+   Omega                  nine-plane: V8: graviton/dilaton only (pure tension)     three-plane: O8: tachyon only (no tension, no charge)
+   Omega(-1)^F_R          nine-plane: O8: tachyon only (no tension, no charge)     three-plane: V8: graviton/dilaton only (pure tension)
+   Omega(-1)^f_R          nine-plane: -C8: RR only (pure charge)                   three-plane: -S8: RR only (pure charge)
+   Omega(-1)^(f_R+F_R)    nine-plane: -S8: RR only (pure charge)                   three-plane: -C8: RR only (pure charge)
+   check against the literature: Omega(-1)^f_R gives charge/charge (Blumenhagen-Kumar: RR 10-form and 4-form tadpoles, no NS tadpole): True
+   f3(1/t)=f3(t): 0.00e+00   f2(1/t)=f4(t): 2.22e-16   f1(1/t)=sqrt(t) f1(t): 0.00e+00   f3^8-f4^8-f2^8: 3.36e-15
+5. type 0B on T6/Z2 with nine- and three-planes: smallest disk-level tension in each sector
+   (pure tension plane: -1 with the sign of the standard model, cancellable by branes; tachyon-only: 0; pure charge: +1)
+   Omega                  A9_min=-1  A3_min=+0   A9 can vanish: True   A3<0 possible: False  bulk tachyon kept by the projection: True
+   Omega(-1)^F_R          A9_min=+0  A3_min=-1   A9 can vanish: True   A3<0 possible: True   bulk tachyon kept by the projection: True
+   Omega(-1)^f_R          A9_min=+1  A3_min=+1   A9 can vanish: False  A3<0 possible: False  bulk tachyon kept by the projection: False
+   Omega(-1)^(f_R+F_R)    A9_min=+1  A3_min=+1   A9 can vanish: False  A3<0 possible: False  bulk tachyon kept by the projection: False
+   projections with A9=0 possible and A3<0: ['Omega(-1)^F_R'] | of these without bulk tachyon: []

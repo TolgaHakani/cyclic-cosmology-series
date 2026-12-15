@@ -1,0 +1,34 @@
+1. the eight Klein bottles that keep the graviton (eps_V = +1)
+   eps(O,V,S,C)=(1, 1, 1, 1)     tree channel=('1', '0', '0', '0')         one sector: True  couples to: tachyon  keeps tachyon: True
+   eps(O,V,S,C)=(1, 1, 1, -1)    tree channel=('1/2', '1/2', '1/2', '-1/2') one sector: False couples to: -        keeps tachyon: True
+   eps(O,V,S,C)=(1, 1, -1, 1)    tree channel=('1/2', '1/2', '-1/2', '1/2') one sector: False couples to: -        keeps tachyon: True
+   eps(O,V,S,C)=(1, 1, -1, -1)   tree channel=('0', '1', '0', '0')         one sector: True  couples to: tension  keeps tachyon: True
+   eps(O,V,S,C)=(-1, 1, 1, 1)    tree channel=('1/2', '-1/2', '-1/2', '-1/2') one sector: False couples to: -        keeps tachyon: False
+   eps(O,V,S,C)=(-1, 1, 1, -1)   tree channel=('0', '0', '0', '-1')        one sector: True  couples to: charge   keeps tachyon: False
+   eps(O,V,S,C)=(-1, 1, -1, 1)   tree channel=('0', '0', '-1', '0')        one sector: True  couples to: charge   keeps tachyon: False
+   eps(O,V,S,C)=(-1, 1, -1, -1)  tree channel=('-1/2', '1/2', '-1/2', '-1/2') one sector: False couples to: -        keeps tachyon: False
+   admissible (one sector, unit coefficient): 4 | pure tension: [(1, 1, -1, -1)] | every pure-tension Klein bottle keeps the tachyon: True
+2. nine-plane from Omega_X, three-plane from Omega_X h; A_min: -1 pure (negative) tension, 0 tachyon-only, +1 pure charge
+   Omega                h=R                 O9: tension  O3: tachyon  A9_min=-1 A3_min=+0  O9-O3 sector: different   tachyon zero mode kept: True
+   Omega                h=R(-1)^F_L         O9: tension  O3: tension  A9_min=-1 A3_min=-1  O9-O3 sector: same sector tachyon zero mode kept: True
+   Omega                h=R(-1)^f_L         O9: tension  O3: charge   A9_min=-1 A3_min=+1  O9-O3 sector: different   tachyon zero mode kept: False
+   Omega                h=R(-1)^(F_L+f_L)   O9: tension  O3: charge   A9_min=-1 A3_min=+1  O9-O3 sector: different   tachyon zero mode kept: False
+   Omega(-1)^F_R        h=R                 O9: tachyon  O3: tension  A9_min=+0 A3_min=-1  O9-O3 sector: different   tachyon zero mode kept: True
+   Omega(-1)^F_R        h=R(-1)^F_L         O9: tachyon  O3: tachyon  A9_min=+0 A3_min=+0  O9-O3 sector: same sector tachyon zero mode kept: True
+   Omega(-1)^F_R        h=R(-1)^f_L         O9: tachyon  O3: charge   A9_min=+0 A3_min=+1  O9-O3 sector: different   tachyon zero mode kept: False
+   Omega(-1)^F_R        h=R(-1)^(F_L+f_L)   O9: tachyon  O3: charge   A9_min=+0 A3_min=+1  O9-O3 sector: different   tachyon zero mode kept: False
+   Omega(-1)^f_R        h=R                 O9: charge   O3: charge   A9_min=+1 A3_min=+1  O9-O3 sector: different   tachyon zero mode kept: False
+   Omega(-1)^f_R        h=R(-1)^F_L         O9: charge   O3: charge   A9_min=+1 A3_min=+1  O9-O3 sector: same sector tachyon zero mode kept: False
+   Omega(-1)^f_R        h=R(-1)^f_L         O9: charge   O3: tachyon  A9_min=+1 A3_min=+0  O9-O3 sector: different   tachyon zero mode kept: False
+   Omega(-1)^f_R        h=R(-1)^(F_L+f_L)   O9: charge   O3: tension  A9_min=+1 A3_min=-1  O9-O3 sector: different   tachyon zero mode kept: False
+   Omega(-1)^(f_R+F_R)  h=R                 O9: charge   O3: charge   A9_min=+1 A3_min=+1  O9-O3 sector: different   tachyon zero mode kept: False
+   Omega(-1)^(f_R+F_R)  h=R(-1)^F_L         O9: charge   O3: charge   A9_min=+1 A3_min=+1  O9-O3 sector: same sector tachyon zero mode kept: False
+   Omega(-1)^(f_R+F_R)  h=R(-1)^f_L         O9: charge   O3: tension  A9_min=+1 A3_min=-1  O9-O3 sector: different   tachyon zero mode kept: False
+   Omega(-1)^(f_R+F_R)  h=R(-1)^(F_L+f_L)   O9: charge   O3: tachyon  A9_min=+1 A3_min=+0  O9-O3 sector: different   tachyon zero mode kept: False
+   cases with A9=0 possible and A3<0: [('Omega', 'R(-1)^F_L'), ('Omega(-1)^F_R', 'R')]
+   in all of them the tachyon zero mode is kept: True
+   cases with A3<0 and no tachyon zero mode: [('Omega(-1)^f_R', 'R(-1)^(F_L+f_L)', 'A9_min=+1'), ('Omega(-1)^(f_R+F_R)', 'R(-1)^f_L', 'A9_min=+1')]
+3. T-duality check: the pair (O9,O3) of [Omega(-1)^F_R, h=R] is the mirror of [Omega, h=R]: True
+4. twisted NS ground state: E0 = -1/2 + 6(1/16+1/16) = 1/4 -> massive, no twisted tachyon (Blumenhagen-Kumar Table 1: twisted NS-NS massive)
+5. frame variables: O9 -> ('0', '3')   O3 -> ('3/2', '3/2')
+   three-plane of the T-dual frame written in the original variables: V ~ g^3 R^-6 -> (n,m) = ('0', '3')  (the nine-plane of the original frame)

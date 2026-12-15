@@ -1,0 +1,7 @@
+checked 1296 configurations; mismatches with T_min = 2 max(n+ - n-, nbar+ - nbar-): 0
+negative net tension in 225 configurations; all have n- > n+ and nbar- > nbar+: True
+examples (O+, anti-O+, O-, anti-O-, T_min): [(0, 0, 1, 1, -2), (0, 0, 1, 2, -2), (0, 0, 1, 3, -2)] ...
+  type I (one O9-)                     T_min = +0
+  Sugimoto (one O9+)                   T_min = +2
+  M-theory breaking (O8-, anti-O8-)    T_min = -2
+  O-/O+ pair replaced by anti pair     T_min = +0

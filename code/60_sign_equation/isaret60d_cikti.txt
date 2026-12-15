@@ -1,0 +1,12 @@
+sanity: theta identity th3^4 - th4^4 - th2^4 = 0: 1.1e-15
+h = R or R(-1)^F_L         (x_O = +1)
+   tau=(0.13+0.9j)    W(tau+1)/W(tau)=+1.000000   Z10(tau+2)/Z10(tau)=+1.000000   Z11(-1/tau)/Z11(tau)=+1.000000
+   tau=(-0.31+1.2j)   W(tau+1)/W(tau)=+1.000000   Z10(tau+2)/Z10(tau)=+1.000000   Z11(-1/tau)/Z11(tau)=+1.000000
+   tau=(0.42+0.75j)   W(tau+1)/W(tau)=+1.000000   Z10(tau+2)/Z10(tau)=+1.000000   Z11(-1/tau)/Z11(tau)=+1.000000
+h = R(-1)^f_L or R(-1)^(F_L+f_L)  (x_O = -1)
+   tau=(0.13+0.9j)    W(tau+1)/W(tau)=+1.000000   Z10(tau+2)/Z10(tau)=-1.000000   Z11(-1/tau)/Z11(tau)=-1.000000
+   tau=(-0.31+1.2j)   W(tau+1)/W(tau)=+1.000000   Z10(tau+2)/Z10(tau)=-1.000000   Z11(-1/tau)/Z11(tau)=-1.000000
+   tau=(0.42+0.75j)   W(tau+1)/W(tau)=+1.000000   Z10(tau+2)/Z10(tau)=-1.000000   Z11(-1/tau)/Z11(tau)=-1.000000
+reading: Z10(tau+2) = -Z10(tau) means every twisted state has L0 - L0bar in 1/4 + Z/2: no level-matched states,
+         the Z2 cannot be gauged (anomalous).  x_O = -1 is forced by the factor (-1)^f_L, whatever the Ramond signs.
+analytic check: Re(th3^2 conj(th2^2)) changes sign under tau -> tau+2: True
