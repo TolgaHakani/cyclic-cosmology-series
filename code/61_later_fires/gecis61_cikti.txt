@@ -1,0 +1,39 @@
+1. F = 1/prod(X); for equal heating in the first fire (R = 1, an assumption) mirror/visible = F after the rekindlings; sufficient, not necessary, targets:
+   Standard-Model copy      C_h = 7.40  ->  F_suff = 0.0145,  X_suff = 69.16,  extra expansion (1/4) ln X >= 1.06 e-folds
+   single massless photon   C_h = 4.40  ->  F_suff = 0.0243,  X_suff = 41.12,  extra expansion (1/4) ln X >= 0.93 e-folds
+   confined pure-gauge mirror: no light degrees of freedom, no bound on F
+2. zeta_vis = T zeta0 + 2 V zeta0^2: finite-difference check
+   F=0.1000 b=0.00: T=0.100000 (formula 0.100000)  2V=0.180000 (formula 0.180000)  power ratio 0.010000  f_NL +3.00
+   F=0.0100 b=0.00: T=0.010000 (formula 0.010000)  2V=0.019800 (formula 0.019800)  power ratio 0.000100  f_NL +60.00
+   F=0.0100 b=0.50: T=0.505000 (formula 0.505000)  2V=0.004950 (formula 0.004950)  power ratio 0.255025  f_NL -5.31
+   F=0.0100 b=1.00: T=1.000000 (formula 1.000000)  2V=0.000000 (formula 0.000000)  power ratio 1.000000  f_NL -2.70
+   F=0.0145 b=0.97: T=0.970435 (formula 0.970435)  2V=0.000026 (formula 0.000026)  power ratio 0.941744  f_NL -2.78
+3. timing ripples of relative size delta, uncorrelated above the horizon at the rekindling: contribution at k = 0.05/Mpc
+   T* = 0.02    GeV: k* = aH = 2.34e+05 /Mpc, (k/k*)^3 = 9.8e-21, delta = 0.01 -> P ~ 9.8e-25   (P_zeta = 2.1e-9)
+   T* = 0.02    GeV: k* = aH = 2.34e+05 /Mpc, (k/k*)^3 = 9.8e-21, delta = 0.14 -> P ~ 1.9e-22   (P_zeta = 2.1e-9)
+   T* = 0.02    GeV: k* = aH = 2.34e+05 /Mpc, (k/k*)^3 = 9.8e-21, delta = 0.19 -> P ~ 3.5e-22   (P_zeta = 2.1e-9)
+   T* = 1       GeV: k* = aH = 1.62e+07 /Mpc, (k/k*)^3 = 3.0e-26, delta = 0.01 -> P ~ 3.0e-30   (P_zeta = 2.1e-9)
+   T* = 1       GeV: k* = aH = 1.62e+07 /Mpc, (k/k*)^3 = 3.0e-26, delta = 0.14 -> P ~ 5.8e-28   (P_zeta = 2.1e-9)
+   T* = 1       GeV: k* = aH = 1.62e+07 /Mpc, (k/k*)^3 = 3.0e-26, delta = 0.19 -> P ~ 1.1e-27   (P_zeta = 2.1e-9)
+   T* = 1000    GeV: k* = aH = 1.72e+10 /Mpc, (k/k*)^3 = 2.5e-35, delta = 0.01 -> P ~ 2.5e-39   (P_zeta = 2.1e-9)
+   T* = 1000    GeV: k* = aH = 1.72e+10 /Mpc, (k/k*)^3 = 2.5e-35, delta = 0.14 -> P ~ 4.9e-37   (P_zeta = 2.1e-9)
+   T* = 1000    GeV: k* = aH = 1.72e+10 /Mpc, (k/k*)^3 = 2.5e-35, delta = 0.19 -> P ~ 8.9e-37   (P_zeta = 2.1e-9)
+   T* = 1e+10   GeV: k* = aH = 1.72e+17 /Mpc, (k/k*)^3 = 2.5e-56, delta = 0.01 -> P ~ 2.5e-60   (P_zeta = 2.1e-9)
+   T* = 1e+10   GeV: k* = aH = 1.72e+17 /Mpc, (k/k*)^3 = 2.5e-56, delta = 0.14 -> P ~ 4.9e-58   (P_zeta = 2.1e-9)
+   T* = 1e+10   GeV: k* = aH = 1.72e+17 /Mpc, (k/k*)^3 = 2.5e-56, delta = 0.19 -> P ~ 8.9e-58   (P_zeta = 2.1e-9)
+3b. nonlinear dependence of the multiplication factor on zeta_0 (finite differences)
+   example X0 = 100: L' = 0.0000, L'' = -7.9200, T = 1.0000, f_NL: -2.7 -> -4.35
+   Planck 2 sigma around f0 = -2.7 allows L'' between -40.3 and 57.6 at T = 1
+4. Paper 52 tests with the first-fire radiation multiplied by X in later rekindlings (a_rh H_rh/(a_0 H_0) falls by X^(1/4): N_top -> N_top - (1/4) ln X)
+   theta=28.9 X=1       dN_k=61.6 N_d=3.67  S4 need=1.97e+16 GeV  H_UV=0.051  Om_GW=5.2e-04  -> PASS
+   theta=28.9 X=70      dN_k=60.6 N_d=3.64  S4 need=1.96e+16 GeV  H_UV=0.050  Om_GW=5.0e-04  -> PASS
+   theta=28.9 X=1000    dN_k=59.9 N_d=3.63  S4 need=1.95e+16 GeV  H_UV=0.049  Om_GW=4.9e-04  -> PASS
+   theta=28.9 X=1e+06   dN_k=58.2 N_d=3.59  S4 need=1.93e+16 GeV  H_UV=0.048  Om_GW=4.6e-04  -> PASS
+   theta=28.9 X=1e+12   dN_k=54.8 N_d=3.52  S4 need=1.89e+16 GeV  H_UV=0.045  Om_GW=4.1e-04  -> PASS
+   theta=28.9: self-consistent shift of dN_k is -ln X/(4(1 + gL/4 - q/2)) = -ln X/4.0540 (for X = 1e12: -6.816 against -ln X/4 = -6.908)
+   theta=28.7 X=1       dN_k=61.6 N_d=3.91  S4 need=2.52e+16 GeV  H_UV=0.073  Om_GW=1.1e-03  -> PASS
+   theta=28.7 X=70      dN_k=60.5 N_d=3.88  S4 need=2.50e+16 GeV  H_UV=0.071  Om_GW=1.0e-03  -> PASS
+   theta=28.7 X=1000    dN_k=59.9 N_d=3.86  S4 need=2.48e+16 GeV  H_UV=0.070  Om_GW=1.0e-03  -> PASS
+   theta=28.7 X=1e+06   dN_k=58.2 N_d=3.82  S4 need=2.44e+16 GeV  H_UV=0.068  Om_GW=9.2e-04  -> PASS
+   theta=28.7 X=1e+12   dN_k=54.8 N_d=3.73  S4 need=2.35e+16 GeV  H_UV=0.062  Om_GW=7.9e-04  -> PASS
+   theta=28.7: self-consistent shift of dN_k is -ln X/(4(1 + gL/4 - q/2)) = -ln X/4.0579 (for X = 1e12: -6.809 against -ln X/4 = -6.908)

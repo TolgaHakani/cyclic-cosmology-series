@@ -1,0 +1,12 @@
+check: d ln I/dN deep in the radiation era = 8.000001 (exact 8)
+delta_max   X cap        Gamma/H_v^4   SM copy (prod X >= 69.159)   single photon (>= 41.121)
+0.14        1.362721924  645.62415     14                           13   [ln ratio: 13.68861, 12.00879]
+0.16        1.987621772  119.70194     7                            6   [ln ratio: 6.16708, 5.41028]
+0.19        3.306739695  35.24279      4                            4   [ln ratio: 3.54226, 3.10756]
+sensitivity to the percolation criterion I = c:
+   sharpness dlnI/dN, c = 0.34: delta<0.14: 1.3627  delta<0.16: 1.9876  delta<0.19: 3.3067
+   sharpness dlnI/dN, c = 1.00: delta<0.14: 1.3627  delta<0.16: 1.9876  delta<0.19: 3.3067
+   sharpness dlnI/dN, c = 3.00: delta<0.14: 1.3627  delta<0.16: 1.9876  delta<0.19: 3.3067
+   sharpness dI/dN, c = 0.34: delta<0.14: no solution  delta<0.16: no solution  delta<0.19: no solution
+   sharpness dI/dN, c = 1.00: delta<0.14: 1.3627  delta<0.16: 1.9876  delta<0.19: 3.3067
+   sharpness dI/dN, c = 3.00: delta<0.14: 55.6919  delta<0.16: 99.2333  delta<0.19: 220.6584
