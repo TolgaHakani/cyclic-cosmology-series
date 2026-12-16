@@ -1,0 +1,4 @@
+One event, M2, variant A, eta = 0.0185: share of the pairs that straddle the unstable phase in V_D and V_L (sigma_alpha = 7.45e-4)
+    r      a_p       V_D          straddling share    V_L          straddling share
+   0.03   2.8700   3.984784e-03   0.9936              5.323545e-04   0.3698
+   0.1    2.8700   6.943836e-01   0.9482              4.172439e-01   0.4056
