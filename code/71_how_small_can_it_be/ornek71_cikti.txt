@@ -1,0 +1,27 @@
+(a) Angle test: region 0 < y < x/(1+x^2)^p, 0 < x < R, unit thickness
+  p = 1.0  R =     10  numerical 2.307560258  closed form 2.307560258
+  p = 1.0  R =   1000  numerical 6.907755779  closed form 6.907755779
+  p = 1.0: opening angle at the origin = 45 deg in both cases; limit R -> infinity: diverges
+  p = 1.5  R =     10  numerical 0.900496281  closed form 0.900496281
+  p = 1.5  R =   1000  numerical 0.999000000  closed form 0.999000000
+  p = 1.5: opening angle at the origin = 45 deg in both cases; limit R -> infinity: 1
+
+(b) Hyperbolic cusp dl^2 = dr^2 + exp(-2r)(dx^2+dy^2), 0<x<Lx, 0<y<Ly, r>0: volume / (Lx Ly)
+  numerical 0.500000000  closed form 0.5
+
+(c) Three-sphere: total volume 2 pi^2 R_K^3 over the volume of a geodesic ball of radius chi = u R_K
+  u = 0.20  ratio = 2 pi/(2u - sin 2u) = 593.8
+  u = 0.22  ratio = 2 pi/(2u - sin 2u) = 446.9
+  u = 0.24  ratio = 2 pi/(2u - sin 2u) = 344.8
+
+(d) Conditional volume numbers; V_ref = (4 pi/3) chi_rec^3
+  D = 1.94 chi_rec (cubic-torus limit R_i > 0.97 chi_rec)    V_min/chi^3 = 5.1629  V_min/V_ref = 1.2325  cubic torus L=D: 1.7431  every observer E6 (2 D^3): 3.4862
+  D = 1.97 chi_rec (98.5 per cent of the LSS diameter)       V_min/chi^3 = 5.4061  V_min/V_ref = 1.2906  cubic torus L=D: 1.8252  every observer E6 (2 D^3): 3.6504
+  D = 2.00 chi_rec (LSS diameter)                            V_min/chi^3 = 5.6569  V_min/V_ref = 1.3505  cubic torus L=D: 1.9099  every observer E6 (2 D^3): 3.8197
+  ratio cubic torus / minimum = sqrt(2) = 1.414214
+
+(e) Reference ball and distinct physical points, D = 1.97 chi_rec, twelve nearest images at D
+  cap height h = 0.0150 chi_rec; second image shell at sqrt(2) D = 2.7860 chi_rec > 2 chi_rec: caps of height h do not overlap
+  volume lost in 12 caps / V_ref = 0.002014875
+  V_min / V_distinct = 1.293216   (V_min / V_ref = 1.290610)
+  ideal matched-circle angular radius arccos(D / 2 chi_rec) = 9.9364 deg

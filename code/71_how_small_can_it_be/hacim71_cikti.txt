@@ -1,0 +1,46 @@
+Universal packing bound V/D^3 >= 1/sqrt(2) = 0.707106781
+
+(1) Explicit constructions (D = 1)
+  E1  fcc primitive lattice                                      V = 0.707106781  D = 1.000000000  V/D^3 = 0.707106781  images at D: 12
+  E2  hexagonal layers ABAB, c=sqrt(2/3)                         V = 0.707106781  D = 1.000000000  V/D^3 = 0.707106781  images at D: 12
+  E3  square layers, c=1/sqrt(2), x=(1/2,0)                      V = 0.707106781  D = 1.000000000  V/D^3 = 0.707106781  images at D: 12
+  E4  hexagonal layers ABC, c=sqrt(2/3), x=(1/3,0)               V = 0.707106781  D = 1.000000000  V/D^3 = 0.707106781  images at D: 12
+  E5  hexagonal layers, c=sqrt(2/3), x at a deep hole            V = 0.707106781  D = 1.000000000  V/D^3 = 0.707106781  images at D: 12
+  E6  hcp: (2a,2b,2c)=(1,sqrt(8/3),sqrt3), x=(0,1/4,1/12) frac.  V = 0.707106781  D = 1.000000000  V/D^3 = 0.707106781  images at D: 12
+  E6  fcc: (2a,2b,2c)=(1,sqrt2,2), x=(1/4,1/4,1/8) frac.         V = 0.707106781  D = 1.000000000  V/D^3 = 0.707106781  images at D: 12
+  E6  fcc: cubic cell sqrt2, x=(0,1/4,0) frac.                   V = 0.707106781  D = 1.000000000  V/D^3 = 0.707106781  images at D: 12
+  parameter order: E1 lower-triangular basis (6); E2 L1, L2, angle, c, x, y; E3-E5 L, c, x, y; E6 a, b, c, x, y, z
+
+(2) Numerical search, at least one suitable observer (6 seeds each)
+  E1: min 0.707106781  max 0.707106782  min - bound = +1.48e-13  seeds within 1e-6 of bound: 6/6
+      bounds [(0.5, 2.5), (-1.3, 1.3), (0.5, 2.5), (-1.3, 1.3), (-1.3, 1.3), (0.5, 2.5)]
+      best parameters [1.880549, 0.940274, 1.628603, 0.940274, -0.542868, 1.535462]  refinement converged: 6/6
+  E2: min 0.707106781  max 0.707106785  min - bound = +3.78e-12  seeds within 1e-6 of bound: 6/6
+      bounds [(0.5, 2.5), (0.5, 2.5), (0.9, 2.3), (0.2, 2.5), (-1.3, 1.3), (-1.3, 1.3)]
+      best parameters [2.304101, 2.304101, 2.094395, 1.881291, -0.576025, -0.332568]  refinement converged: 6/6
+  E3: min 0.707106781  max 0.707106781  min - bound = +1.11e-16  seeds within 1e-6 of bound: 6/6
+      bounds [(0.5, 2.5), (0.2, 2.5), (-1.3, 1.3), (-1.3, 1.3)]
+      best parameters [2.099308, 1.484435, 1.049654, 0.000000]  refinement converged: 6/6
+  E4: min 0.707106781  max 0.707106781  min - bound = +3.33e-16  seeds within 1e-6 of bound: 6/6
+      bounds [(0.5, 2.5), (0.2, 2.5), (-1.3, 1.3), (-1.3, 1.3)]
+      best parameters [1.902596, 1.553463, 1.268398, -1.098465]  refinement converged: 6/6
+  E5: min 0.707106781  max 0.707106781  min - bound = +3.00e-15  seeds within 1e-6 of bound: 6/6
+      bounds [(0.5, 2.5), (0.2, 2.5), (-1.3, 1.3), (-1.3, 1.3)]
+      best parameters [2.422707, 1.978132, 1.211353, 0.699375]  refinement converged: 6/6
+  E6: min 0.707106781  max 0.707110977  min - bound = +4.88e-13  seeds within 1e-6 of bound: 5/6
+      bounds [(0.3, 2.0), (0.3, 2.0), (0.3, 2.0), (-1.0, 1.0), (-1.0, 1.0), (-1.0, 1.0)]
+      best parameters [1.978757, 1.978757, 1.978757, -0.000000, -0.989379, -0.000000]  refinement converged: 6/6
+
+(3) Numerical search, every observer satisfies the threshold (6 seeds each)
+  E1: min 0.707106781  max 0.707106782  closed form 0.707106781  min - closed form = +1.48e-13
+      best parameters [1.880549, 0.940274, 1.628603, 0.940274, -0.542868, 1.535462]  refinement converged: 6/6
+  E2: min 0.866025404  max 0.866025404  closed form 0.866025404  min - closed form = -3.33e-16
+      best parameters [2.491651, 2.491651, 1.047198, 2.491651]  refinement converged: 6/6
+  E3: min 1.000000000  max 1.000000000  closed form 1.000000000  min - closed form = -2.22e-16
+      best parameters [1.712100, 1.712100]  refinement converged: 6/6
+  E4: min 0.866025404  max 0.866025404  closed form 0.866025404  min - closed form = -5.55e-16
+      best parameters [2.069474, 2.069474]  refinement converged: 6/6
+  E5: min 0.866025404  max 0.866025404  closed form 0.866025404  min - closed form = -4.44e-16
+      best parameters [1.712076, 1.712076]  refinement converged: 6/6
+  E6: min 2.000000000  max 2.000000000  closed form 2.000000000  min - closed form = -4.44e-16
+      best parameters [1.664086, 1.664086, 1.664086]  refinement converged: 6/6
