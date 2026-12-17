@@ -1,0 +1,28 @@
+(a) chi_rec / R_H: from r_*/theta_* = 3.1171 ; from the flat-LCDM integral (massless neutrinos) = 3.1158
+    R_H = 4450.6 Mpc, chi_rec = 13873 Mpc
+
+(b) Three-sphere, V = 2 pi^2 R_K^3; V_ref = (4 pi/3) chi_rec^3 (Euclidean reference ball of Paper 71)
+  Paper 51: N_b > 8.5  (|Omega_K| < exp(-5.3)) |Omega_K| = 4.992e-03  N_b =  8.50  R_K/R_H =   14.15  u = chi_rec/R_K = 0.2202  V/V_ref = 4.4121e+02  (geodesic ball: 4.4551e+02)  [bound]
+  Paper 48: |Omega_K| < 0.002                  |Omega_K| = 2.000e-03  N_b =  8.96  R_K/R_H =   22.36  u = chi_rec/R_K = 0.1394  V/V_ref = 1.7396e+03  (geodesic ball: 1.7464e+03)  [bound]
+  Paper 51: DESI DR2 + CMB, closed prior       |Omega_K| = 1.200e-03  N_b =  9.21  R_K/R_H =   28.87  u = chi_rec/R_K = 0.1080  V/V_ref = 3.7431e+03  (geodesic ball: 3.7518e+03)  [bound]
+  Paper 51: joint fit, 95 per cent             |Omega_K| = 7.300e-04  N_b =  9.46  R_K/R_H =   37.01  u = chi_rec/R_K = 0.0842  V/V_ref = 7.8889e+03  (geodesic ball: 7.9001e+03)  [bound]
+  Paper 51: joint fit, best value (example)    |Omega_K| = 7.000e-06  N_b = 11.78  R_K/R_H =  377.96  u = chi_rec/R_K = 0.0082  V/V_ref = 8.4015e+06  (geodesic ball: 8.4016e+06)  [example]
+  sensitivity: if 3.1171 R_H is read as the transverse distance D_M = R_K sin(chi/R_K) on the sphere, chi_rec/R_H = 3.1428 and the first row becomes 430.45
+  ratio of the two conditional lower bounds: 441.2079 / 1.290610 = 341.86
+  flat compact space, Paper 71, D = 1.97 chi_rec: V/V_ref >= 1.2906
+  |Omega_K| at which the three-sphere would equal that flat minimum: 0.2440 (far outside the allowed range)
+
+(c) Quotients S^3/Gamma (orbifold closure assumed): V -> V/|Gamma|, I_E -> I_E/|Gamma|
+    ln[w(Gamma)/w(1)] = -(1 - 1/|Gamma|) * 367.1/|V_SP|  (weight of Paper 48, Eq. 5.8)
+    with |V_SP| = 16 |V_*| exp(-8N/3): 367.1/16 = 22.94375, so ln ratio = -(1 - 1/|Gamma|) * 22.94375 * exp(8N/3)/|V_*|; limit |Gamma| -> infinity: exp(-367.1/|V_SP|) > 0
+    |Gamma| =   2: V/V_ref at |Omega_K| = 0.0012 -> 1871.5 ; ln ratio = -0.5000 * 367.1/|V_SP|
+    |Gamma| =   8: V/V_ref at |Omega_K| = 0.0012 -> 467.9 ; ln ratio = -0.8750 * 367.1/|V_SP|
+    |Gamma| = 120: V/V_ref at |Omega_K| = 0.0012 -> 31.2 ; ln ratio = -0.9917 * 367.1/|V_SP|
+
+(d) Parallel symmetric trace-free tensors invariant under the holonomy (homogeneous shear modes)
+  E1: 5
+  E2: 3
+  E3: 1
+  E4: 1
+  E5: 1
+  E6: 2
