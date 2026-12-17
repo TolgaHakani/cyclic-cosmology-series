@@ -1,0 +1,24 @@
+1. symbolic check of  Theta' = D (p_alpha - p*):  residual = 0
+   energy at fixed charges: E - E(p*) - (D/2)(p_alpha - p*)^2 = 0
+   k = 0, locked velocities: alpha' = (I_n*Q_A - I_n*Q_B + I_t*Q_A)/(I_a*I_n + I_a*I_t + I_n*I_t)
+   Q_A = Q_B = Q: p*/Q = -I_a*I_t*(k - 1)/(I_a*I_n + I_a*I_t*(k - 1)**2 + I_n*I_t)
+   half transfer at k = 0: I_t = [I_a*I_n/(I_a - I_n)]
+
+2. Friction on the relative angle only (both charges conserved), brane momentum only at the start: p_alpha/Q at late time against p*/Q
+   |psi|      k       I_t/I_n      numerical     locked share
+   0.1       0.0    1.000e+02   0.989878      0.989878
+   0.01      0.0    1.000e+00   0.499944      0.499944
+   0.003     0.0    9.000e-02   0.082567      0.082567
+   0.0003    0.0    9.000e-04   0.000899      0.000899
+   0.1       0.3    1.000e+02   1.399370      1.399370
+   0.01      0.3    1.000e+00   0.469728      0.469728
+   half transfer: |psi| = p/(tau sqrt(1 - r^2)) = 0.010001125  (canonical Z, r = 0.015)
+
+3. Hubble friction alone (A = exp(H t), fixed inertias, |psi| = 0.1, k = 0, a small charge in the brane momentum at the start, Theta_i = pi)
+   m_Theta/H = 8.99 ;  p*/Q = 0.98988
+   t        A        max|Theta - pi| in the window    max|p_alpha - p*|/Q in the window   times A^(3/2)        divided by A^(3/2)
+     500     1.649   4.1240e-03                      1.7253e+00                        8.7306e-03        8.1496e-01
+    1000     2.718   2.3219e-03                      4.8781e+00                        1.0406e-02        1.0884e+00
+    2000     7.389   4.9178e-04                      2.3374e+01                        9.8776e-03        1.1637e+00
+    3000    20.086   9.9793e-05                      8.4919e+01                        8.9831e-03        9.4337e-01
+    3900    49.402   2.3176e-05                      3.4305e+02                        8.0476e-03        9.8795e-01
