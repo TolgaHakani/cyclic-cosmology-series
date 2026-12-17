@@ -1,0 +1,14 @@
+Paper 73, radiation produced against the initial phase; rho_i = 0.02, B = 1e-07, surface x = 0.06, 64 phases, harmonics up to 16
+    N_s: 0.485210913 .. 0.580838116    ln K_rad,s: -37.206823105 .. -36.632107019    t_s: 4.110747e+07 .. 5.841328e+07
+    quantity                                   d/dTheta_i at 0      pi/2            pi            3pi/2          max |d/dTheta_i| on the 64 points
+    N_s                                       -5.26567112e-14  +4.82582602e-02  +3.92439050e-14  -4.82582602e-02   5.01026397e-02
+                                              +6.09364348e-02  -1.46354795e-02  -3.32646742e-02  -1.46354795e-02   (second derivative)
+    (1/4) ln K_rad,s                          -2.74403465e-13  -7.24722951e-02  +2.08148876e-13  +7.24722951e-02   7.53189469e-02
+                                              -9.19465733e-02  +2.22290985e-02  +4.97795431e-02  +2.22290985e-02   (second derivative)
+    N_rad = N_s + (1/4) ln K_rad,s  (M-B)     -3.52897373e-13  -2.42140349e-02  +2.31133426e-13  +2.42140349e-02   2.52163072e-02
+                                              -3.10101385e-02  +7.59361901e-03  +1.65148689e-02  +7.59361902e-03   (second derivative)
+    N_rad = N_s + (1/4) ln E_s  (external)    -3.51755954e-13  -2.42477240e-02  +2.24690606e-13  +2.42477240e-02   2.51655596e-02
+                                              -3.05908543e-02  +7.31999210e-03  +1.67503785e-02  +7.31999211e-03   (second derivative)
+    conditional sum with Paper 52 at Theta_i = pi/2 (N''_52 = 0.015432):
+      same orientation       N'_tot = -0.08571403   amplitude ratio 1.39372   power ratio 1.94247   f_NL = 2.6117
+      opposite orientation   N'_tot = +0.03728597   amplitude ratio 0.60628   power ratio 0.36757   f_NL = 13.8017

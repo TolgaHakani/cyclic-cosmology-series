@@ -1,0 +1,8 @@
+Paper 73, complete conversion, full potential, Theta_i = pi/2; rho_i = 0.01, B = 1e-07, x_s = 0.05
+    n    F - F_s            p_alpha/p_s    V/rho_r       x            Delta        1 - radiation share
+    6    9.970033471e-03   +0.999998   1.8292e-10   0.05000919   11.159305   3.1071e-10
+    7    9.985688221e-03   +0.999764   9.9423e-09   0.05001578   11.159303   9.9819e-09
+    8    9.991408800e-03   +0.967204   4.0411e-07   0.05034503   11.159302   4.5535e-07
+    10   9.990439357e-03   -16.293844   5.2595e-07   0.06006836   11.159326   1.1636e-06
+    f = 1, free regime, infinite time: special form 9.994800677515e-03   general closed form 9.994800677515e-03   alpha'_s/H_s 9.996260523327e-03   lambda_inf H_s 1.0000069363   x_inf 0.05000911   Delta_inf 11.159302
+    x_inf from the special form: 0.0500091111
