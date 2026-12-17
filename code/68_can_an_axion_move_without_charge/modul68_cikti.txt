@@ -1,0 +1,18 @@
+1. eta_loc along the trajectory, B = 1e-6, alpha_i = pi/2 (20001 points up to the first crossing)
+   pot     t          V(B=0)        interference amplitude   eta_loc
+   rigid       0.000  1.0876e-09    1.1414e-13               1.0494e-04
+   rigid    1000.000  2.6103e-10    3.4355e-14               1.3161e-04
+   rigid    2000.000  2.8324e-11    7.8115e-15               2.7579e-04
+   rigid    3000.000  1.9446e-11    2.9915e-14               1.5383e-03
+   rigid    3561.438  1.5465e-14    2.6189e-16               1.6934e-02
+   rigid    3627.643  3.3961e-15    2.2500e-31               6.6251e-17
+   rigid   largest eta_loc on the grid: 0.01693 at t = 3561.44
+   full        0.000  1.0876e-09    8.5618e-14               7.8720e-05
+   full     1000.000  2.6154e-10    2.5796e-14               9.8630e-05
+   full     2000.000  2.8911e-11    5.9649e-15               2.0632e-04
+   full     3000.000  1.9685e-11    2.2669e-14               1.1516e-03
+   full     3559.425  1.6128e-14    1.9789e-16               1.2270e-02
+   full     3622.825  3.8368e-15    2.1877e-17               5.7019e-03
+   full    largest eta_loc on the grid: 0.01227 at t = 3559.43
+
+2. Initial point: |W0_psi|^2 = 1.085834304e-09, |W0_Z|^2 = 1.779408e-12, V_rig(B=0) = 1.087613712e-09, share of |W0_psi|^2: 0.998364

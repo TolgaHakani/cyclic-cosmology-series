@@ -1,0 +1,27 @@
+1. First harmonics at the first crossing (16 phases); columns: coefficient of sin alpha_i, of cos alpha_i (both divided by B), mean, second-harmonic amplitude / B
+   pot     B       quantity          sin/B            cos/B            mean               2nd/B
+   rigid   1e-07   total           +6.71812074e+00  +8.90535919e-02  +9.1714688456e-04  2.40e-05
+   rigid   1e-07   geometric       +9.97569784e-01  -1.87399429e-02  +9.1714684957e-04  3.73e-06
+   rigid   1e-07   momentum part   +5.72055096e+00  +1.07793546e-01  +3.4985006491e-11  2.04e-05
+   rigid   1e-07   P_sigma,c       +1.09221331e-03  -9.53842200e-06  +9.0515632494e-15  1.87e-09
+   rigid   1e-07   J_c - 1 = B (+6.71812 cos alpha_i -0.08905 sin alpha_i),  amplitude 6.7187 B
+   rigid   1e-06   total           +6.71812984e+00  +8.90421663e-02  +9.1715613825e-04  2.40e-04
+   rigid   1e-06   geometric       +9.97569007e-01  -1.87432785e-02  +9.1715263973e-04  3.73e-05
+   rigid   1e-06   momentum part   +5.72056084e+00  +1.07785446e-01  +3.4985184876e-09  2.04e-04
+   rigid   1e-06   P_sigma,c       +1.09220262e-03  -9.54140863e-06  +9.0515525547e-13  1.87e-08
+   rigid   1e-06   J_c - 1 = B (+6.71813 cos alpha_i -0.08904 sin alpha_i),  amplitude 6.7187 B
+   full    1e-07   total           +4.80106746e+00  +1.78223685e-01  +9.1668014818e-04  1.44e-05
+   full    1e-07   geometric       +5.08306756e-01  -1.20524564e-03  +9.1668012860e-04  1.71e-06
+   full    1e-07   momentum part   +4.29276071e+00  +1.79428922e-01  +1.9582600631e-11  1.29e-05
+   full    1e-07   P_sigma,c       +8.18292637e-04  +1.43093558e-05  +5.0135020991e-15  9.85e-10
+   full    1e-07   J_c - 1 = B (+4.80107 cos alpha_i -0.17822 sin alpha_i),  amplitude 4.8044 B
+   full    1e-06   total           +4.80108356e+00  +1.78214284e-01  +9.1668925648e-04  1.44e-04
+   full    1e-06   geometric       +5.08306701e-01  -1.20782312e-03  +9.1668729820e-04  1.71e-05
+   full    1e-06   momentum part   +4.29277686e+00  +1.79422108e-01  +1.9582723636e-09  1.29e-04
+   full    1e-06   P_sigma,c       +8.18283082e-04  +1.43063302e-05  +5.0134835312e-13  9.85e-09
+   full    1e-06   J_c - 1 = B (+4.80108 cos alpha_i -0.17821 sin alpha_i),  amplitude 4.8044 B
+
+2. Initial point of Paper 66, B = 1e-6: superpotential terms and the phase-dependent interference term of the potential
+   |W0| = 4.94280e-08   |B exp(-aS S)| = 4.81778e-08   ratio 0.97471
+   rigid  amplitude of the interference term / V(B = 0): closed form 1.04943e-04 ; from the potential on the circle, (max - min)/(2 V(B=0)) = 1.04943e-04
+   full   amplitude of the interference term / V(B = 0): closed form 7.87196e-05 ; from the potential on the circle, (max - min)/(2 V(B=0)) = 7.87196e-05

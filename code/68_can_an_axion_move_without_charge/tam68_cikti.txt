@@ -1,0 +1,13 @@
+V at the initial point (B = 0): full 1.087628387e-09, rigid 1.087613712e-09, Paper 66 (flat metric) 1.087613712e-09
+Downward crossings of x = 0, B = 0 (Paper 66 without dilaton: 3624.6255, 11170.868, 20819.890)
+  potential   t_c           a        Delta        alpha - alpha_i   4 aS q int x du   difference   P_sigma     P_u/tau       energy check
+  rigid      3627.68163  1.06987  0.99601089  +9.171467911e-04  +9.171467911e-04  -8.7e-19   -1.1e-23  +9.3643e-09   +9.1e-15
+  rigid     11348.00350  1.19852  0.95023376  +8.072106236e-03  +8.072106236e-03  +6.9e-18   +1.2e-21  +3.5421e-08   -8.3e-15
+  rigid     19381.51971  1.31443  0.88933630  +5.962027828e-03  +5.962027828e-03  +3.4e-17   +2.7e-21  +5.3641e-08   -2.0e-14
+  full       3622.84686  1.06978  1.00066334  +9.166800562e-04  +9.166800562e-04  -2.7e-18   -5.1e-22  +9.3649e-09   +1.4e-14
+  full      11237.04104  1.19683  0.97055343  +7.959704842e-03  +7.959704842e-03  -2.9e-17   -4.4e-21  +2.9335e-08   +7.0e-15
+  full      26063.49222  1.40089  0.89214935  -1.756990920e-02  -1.756990920e-02  -3.8e-17   +5.7e-21  +1.2426e-08   -2.6e-14
+B = 1e-7, alpha_i = pi/2, first crossing (comparison point of the independent calculation)
+  potential   t_c           Delta        total            geometric        momentum part     P_sigma           energy check
+  rigid      3627.67658  0.99601094  9.178186953e-04  9.172466063e-04  5.720891e-07   1.0923025e-10   +4.8e-14
+  full       3622.84316  1.00066340  9.171602542e-04  9.167309591e-04  4.292951e-07   8.1834182e-11   +3.8e-14

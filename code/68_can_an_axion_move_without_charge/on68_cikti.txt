@@ -1,0 +1,8 @@
+first crossings of x = 0 (downwards): t = [ 3624.6255452  11170.86805364 20819.88964221 32496.24547738]
+  t =   3624.626  x = -0.00000  u = -1.21924e-03  int x du = +7.642145e-05   Delta alpha = 12 int x du = +9.17057e-04  (f_alpha^2 = 1/18, canonical Z)
+  t =  11170.868  x = -0.00000  u = +9.19340e-03  int x du = +6.755621e-04   Delta alpha = 12 int x du = +8.10674e-03  (f_alpha^2 = 1/18, canonical Z)
+  t =  20819.890  x = +0.00000  u = -1.31183e-02  int x du = +1.208135e-04   Delta alpha = 12 int x du = +1.44976e-03  (f_alpha^2 = 1/18, canonical Z)
+  t =  10000.000  x = +0.02189  u = +4.02612e-03  int x du = +6.055347e-04   Delta alpha = 12 int x du = +7.26642e-03  (f_alpha^2 = 1/18, canonical Z)
+  t =  30000.000  x = +0.01594  u = -1.07016e-02  int x du = -5.489846e-04   Delta alpha = 12 int x du = -6.58782e-03  (f_alpha^2 = 1/18, canonical Z)
+  t = 100000.000  x = -0.01349  u = -1.67808e-02  int x du = -2.606598e-03   Delta alpha = 12 int x du = -3.12792e-02  (f_alpha^2 = 1/18, canonical Z)
+  t = 300000.000  x = -0.01061  u = +6.08562e-03  int x du = -4.445417e-03   Delta alpha = 12 int x du = -5.33450e-02  (f_alpha^2 = 1/18, canonical Z)
