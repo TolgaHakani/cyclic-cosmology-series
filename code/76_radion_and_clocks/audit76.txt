@@ -1,0 +1,20 @@
+scan76.csv rows 180 max |d m0^2/k^2|, |d F_end|, rel d alpha-: 9.261774258639832e-08 1.678807404204008e-08 9.069202528048472e-09
+sensitivity76.csv: g+, g-, d alpha- (spectral), d m0^2/k^2 (Riccati)
+100.0 100.0 1.747948452646142e-09 -3.9968028886505635e-15
+100.0 inf -1.3051226765981028e-11 0.0
+inf 100.0 4.578182277725773e-11 -6.661338147750939e-16
+10.0 100.0 1.1489248441520772e-09 5.551115123125783e-16
+100.0 10.0 6.767313376343509e-10 -2.0095036745715333e-14
+1000.0 1000.0 -3.925459957088151e-11 -1.9984014443252818e-15
+inf inf -6.109857064728885e-11 0.0
+h=1/2 crossings 4.3197066993761 0.46299439734851966 lowest mode at g1 -1.363742452298311e-11 modes at g2 -0.7488902845485642 7.399414414521743e-12 nodes 1
+KMP (41)/[(27),(30)] at D = 8.0 radion 1.4139763346000978 KK n=1 1.3144076442415111 analytic KK ratio 1.3144076406643928
+KMP (41)/[(27),(30)] at D = 20.0 radion 1.4142135608668016 KK n=1 1.0539188437111588 analytic KK ratio 1.0539186848884148
+linearised Einstein equations for (4),(6),(11),(12): largest residual 3.126388037344441e-13
+(19): gradient coefficient of the second-order action minus expected 0.0
+(13), e = 1 : scalar junction minus claimed form 2.6645352591003757e-15  metric junction at first order 1.7763568394002505e-15
+(13), e = -1 : scalar junction minus claimed form 7.105427357601002e-15  metric junction at first order 3.552713678800501e-15
+special sector: gauge modes in (11), (12) at lambda=0, residuals 0.0 0.0  sample |F_gauge| 0.8608370863051136
+displaced brane, e = 1 : metric junction 0.0  scalar junction + e v k xi omega g 0.0
+displaced brane, e = -1 : metric junction 0.0  scalar junction + e v k xi omega g 0.0
+all audit checks passed
