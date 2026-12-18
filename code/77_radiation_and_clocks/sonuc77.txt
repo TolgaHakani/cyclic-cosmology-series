@@ -1,0 +1,22 @@
+Ricci tt, ii, zz, tz through order 3 passed
+r=1, w=0.5779741114, D=0.54822620128, I3=0.26897513125, C=0.844888804652
+  H/k=0.01000 pulse coefficient=0.83174959655 abs diff=1.314e-02
+  H/k=0.00500 pulse coefficient=0.83828577645 abs diff=6.603e-03
+  H/k=0.00250 pulse coefficient=0.84157888233 abs diff=3.310e-03
+  H/k=0.00125 pulse coefficient=0.84323173493 abs diff=1.657e-03
+r=2, w=0.5779741114, D=0.33130401384, I3=0.15518928989, C=0.307363987500
+  H/k=0.01000 pulse coefficient=0.30448298078 abs diff=2.881e-03
+  H/k=0.00500 pulse coefficient=0.30591908226 abs diff=1.445e-03
+  H/k=0.00250 pulse coefficient=0.30664043029 abs diff=7.236e-04
+  H/k=0.00125 pulse coefficient=0.30700193218 abs diff=3.621e-04
+r=5, w=0.5779741114, D=0.14348122795, I3=0.06576038837, C=0.057562731038
+  H/k=0.01000 pulse coefficient=0.05732899322 abs diff=2.337e-04
+  H/k=0.00500 pulse coefficient=0.05744570787 abs diff=1.170e-04
+  H/k=0.00250 pulse coefficient=0.05750418083 abs diff=5.855e-05
+  H/k=0.00125 pulse coefficient=0.05753344628 abs diff=2.928e-05
+r=10, w=0.5779741114, D=0.07268979341, I3=0.03319053491, C=0.014770520874
+  H/k=0.01000 pulse coefficient=0.01474011276 abs diff=3.041e-05
+  H/k=0.00500 pulse coefficient=0.01475530665 abs diff=1.521e-05
+  H/k=0.00250 pulse coefficient=0.01476291122 abs diff=7.610e-06
+  H/k=0.00125 pulse coefficient=0.01476671540 abs diff=3.805e-06
+All checks passed
