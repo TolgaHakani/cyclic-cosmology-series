@@ -1,0 +1,6 @@
+tz vacuum and mixed coefficients OK
+tt vacuum and mixed coefficients OK
+xx/R^2 vacuum and mixed coefficients OK
+zz vacuum and mixed coefficients OK
+scalar vacuum and mixed coefficients OK
+Off-shell bulk projection and normalized weight OK

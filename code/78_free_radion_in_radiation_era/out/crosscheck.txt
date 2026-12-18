@@ -1,0 +1,5 @@
+ADM shear, trace reversal, time kinetic cancellation: OK
+r 1.0 pulse error 6.057092879620596e-12
+r 2.0 pulse error 5.623667033665549e-13
+r 5.0 pulse error 4.374482159252545e-13
+r 10.0 pulse error 1.2856384497701789e-13
