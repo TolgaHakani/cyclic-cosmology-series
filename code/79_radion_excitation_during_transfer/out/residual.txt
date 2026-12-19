@@ -1,0 +1,9 @@
+tz shear only: -3*(R(t)*Derivative(s(t, z), t, z) + 4*Derivative(R(t), t)*Derivative(s(t, z), z))/R(t)
+tz Q: 0 mixed: 9*b(z)**2*f(z)*Derivative(Q(t), t)*Derivative(s(t, z), z)
+zz shear only: 0
+zz Q: Y*b(z)**2*f(z) mixed: 6*(Y*s(t, z) - lambda*Q(t)*s(t, z) + Derivative(Q(t), t)*Derivative(s(t, z), t))*b(z)**2*f(z)
+Israel shear and trace split OK
+tz common trace perturbation OK
+zz common trace perturbation OK
+combined background tz cancellation OK
+Scalar, total derivative, Riesz identity and both endpoint conditions OK
