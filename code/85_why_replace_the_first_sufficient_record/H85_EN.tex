@@ -1,0 +1,332 @@
+\title{Why Replace the First Sufficient Record?\\A shared phase, selection rules and a test with one reading per system}
+\author{Tolga Hakani}
+\maketitle
+\setlength{\emergencystretch}{3em}
+\hyphenpenalty=10000\relax
+
+\begin{abstract}
+Does the search stop at the first record that makes it possible to correct an error? This question has testable implications even when we observe only one selected value per system. From the distributions under two threshold conditions, we derive the smallest fraction of systems incompatible with the first-sufficient rule. For two projections of a shared phase, a competing rule reproduces both distributions at angles up to $16.2^\circ$. A third condition breaks this equivalence at every nonzero angle up to a right angle. At $14.4^\circ$, the first synthetic experiment with a prespecified sample of $1\,968$ systems yielded $689$ successes, below the $691$ required for rejection. Across $8\,000$ repetitions of the same design, the rejection rate was $80.15\%$. When random assignment is unavailable, we give a sampling rule that balances mixtures of latent rates under a specific retention model. These results apply to the selection mechanisms we specify. They do not establish the existence of a cosmological selector.
+\end{abstract}
+\noindent\textbf{Keywords} Partial memory, selection rule, shared phase, counterfactual outcome, error correction.
+
+\section{From possibility to choice}
+Suppose an archive contains two documents. The first suffices to correct an error. The second offers more reliable information on the same subject. The adequacy of the first document leaves open why the second was chosen. If we see only the document retrieved from the archive, how can we tell which search rule was used?
+
+The Rule Priority Hypothesis distinguishes how events follow one another in a sequence from what grounds the rule describing that sequence \cite{p82}. Paper 83 examined whether a distinction preserved in the past can be read today \cite{p83}. Paper 84 asked when a third record could correct a mistaken decision \cite{p84}. We now test the selection rule by varying the conditions under which the decision is made. We observe each system under one condition and use its potential outcome under the other condition in the proof.
+
+We address three questions. Are the distributions of the selected records consistent with stopping at the first sufficient candidate? Can a shared physical source conceal differences between selection rules? If the observer cannot set the threshold, under what assumptions does the comparison remain valid? We close by asking what these results imply about purpose.
+
+\section{Partial memory and the third record}
+\subsection{From retention to a selection threshold}
+In the single-transition model of Paper 84, two histories are equally likely. Let $1\ge R>S>T_3>0$ be the retentions and $V=T_3/S$ the relative retention of the third record. Conditional on the history and the retentions, errors are independent and symmetric. The respective accuracies are $A=0.5+0.4R$, $B=0.5+0.4S$ and $E=0.5+0.4SV$. When the first two responses disagree, the optimal decision follows the first. Once the third response is available, the net gain attainable by allowing the last two responses to overrule the first when they agree against it is
+\begin{align}
+ \Delta(V)&=[(1-A)BE-A(1-B)(1-E)]_+\nonumber\\
+ &=0.2S(1-0.64RS)[V-h]_+,\qquad
+ h=\frac{R-S}{S(1-0.64RS)}
+ \label{gain}
+\end{align}
+where $[z]_+=\max(z,0)$. Expected accuracy increases when $V>h$. This does not guarantee correction of any particular decision.
+
+The candidate list $(V_1,\ldots,V_n)$ and its order are fixed in advance for each system. Each candidate is a possible third record. The selector can inspect the candidate values before learning whether the responses are correct. Rule $P$ takes the first candidate and $D_n$ takes the first to exceed the threshold. If none does, $D_n$ returns to the first. With two candidates, $J$ switches to the second only when
+\begin{equation}
+ V_2>\max(V_1,h)
+ \label{switch}
+\end{equation}
+holds. This rule follows from the reward in \eqref{gain} as the switching cost tends to zero from above. Ties favor the first candidate. Rule $M$ takes the larger of the two values regardless of the threshold. Under the control condition $h=1$, the rules $D_n,J,P$ return the first candidate. Rule $M$ gives the same output under both conditions.
+
+\subsection{An unknown number of candidates}
+Given $(h,n)$, suppose the candidates are independent draws from a common continuous distribution with cumulative distribution function $F$. The number $n$ is determined before the candidates are observed. Let $a=F(h)<1$. When the selected candidate is sufficient, its rank among sufficient candidates measures how much room remains for improvement.
+\begin{equation}
+ Y_*=\frac{F(V)-a}{1-a},\qquad
+ P_{D_n}(Y_*\le y,V>h\mid h,n)=
+ \sum_{i=1}^n a^{i-1}(1-a)y=(1-a^n)y .
+ \label{excess}
+\end{equation}
+Thus $Y_*$ is uniform conditional on success. This result survives mixing over $n$. Under $J$ with two independent candidates, a successful selection returns the larger value. Hence $P_J(Y_*>1/2\mid V>h,h)=(3+a)/[4(1+a)]$. Rule $M$ gives the same conditional result.
+
+In the first series of synthetic experiments, $R^2$ was uniform on $[0.09,1]$ and $(S/R)^2$ was independently uniform on $[0,1]$. We took $F(v)=v^2$. Among systems satisfying $h<0.50$ and $V>h$, we took the first $30$ and counted occurrences of $Y_*>1/2$. Under $J$, the weight of each threshold depends on its probability of success. The mean probability in the eligible group is
+\begin{equation}
+ \frac{\mathbb E[\mathbf1_{\{h<0.50\}}(1-[(1+a)/2]^2)]}
+ {\mathbb E[\mathbf1_{\{h<0.50\}}(1-a^2)]}=0.72018035
+ \label{weighted}
+\end{equation}
+The rejection threshold is $20$, the false rejection probability is $0.04937$ and theoretical power is $0.80633$. The first $J$ trial yielded $19$ successes. Among $8\,000$ repetitions, $6\,519$ led to rejection. We keep the counts from this earlier study separate from those of the new experiment below. Dependence among candidates invalidates the argument for \eqref{excess}.
+
+\section{Sharp inference from two conditions}
+\subsection{How many systems must violate the rule?}
+We use scores on a common scale in $[0,1]$. We allow the same strictly increasing transformation under both conditions. In what follows, the score is usually $V^2$ and the low threshold is $a$. Let $x$ and $y$ be the outputs of a list under the control and low-threshold conditions, respectively. We need not read the same list twice. We assume that lists in the two groups follow the same distribution.
+
+Under $D_n$ the set of possible pairs is
+\begin{equation}
+ {\cal D}_a=\{(x,y):x=y\}\ \cup\ \{(x,y):x\le a<y\}
+ \label{pairs}
+\end{equation}
+A sufficient first candidate is retained. An insufficient one is either retained or replaced by a sufficient candidate. Conversely, two candidates suffice to realize any allowed pair. Let $C$ and $L$ denote the control and low-threshold output distributions. Among all joint distributions with these marginals, the smallest probability of falling outside \eqref{pairs} is
+\begin{equation}
+ \epsilon_*=\max\left\{
+ \sup_{B\subset(a,1]}[C(B)-L(B)],\
+ \sup_{B\subset[0,a]}[L(B)-C(B)]\right\}.
+ \label{distance}
+\end{equation}
+The suprema range over measurable sets. For now the distribution of the reserve candidate is unrestricted.
+
+\paragraph{Proof.} Every unit of probability lost from a set in the upper region or added to a set in the lower region requires a pair outside the allowed set. This gives two lower bounds. To show attainability, place the common part of $C$ and $L$ on the diagonal. Its density with respect to $C+L$ is the smaller of the two densities at each point. Let $s$ be the remaining mass on each side. Denote the two suprema on the right by $e_+$ and $e_-$. The remaining control mass in the lower region is $s-e_+$ and the remaining low-threshold mass in the upper region is $s-e_-$. We can match the smaller of these amounts from the lower to the upper region. This leaves $s-\min(s-e_+,s-e_-)$, which equals \eqref{distance}. All $1\,052$ linear programming checks on finite tables gave the same result.
+
+The quantity $\epsilon_*$ is the smallest incompatible fraction required by the observations. Since we cannot observe both outcomes of the same system together, the actual switching frequency may be higher. In a finite sample the two empirical distributions may have no points in common. Equation \eqref{distance} is a population result. In our experiments we fix the interval before observing the data.
+
+\subsection{When the reserve and the first candidate have the same distribution}
+Suppose both candidates under $J$ have marginal distribution $C$. The candidates may be dependent. The measure inequalities $L\le C$ in the lower region and $L\le 2C$ on the full space hold. If $\epsilon_*=0$, then $L\ge C$ in the upper region. In this case a symmetric distribution of candidate pairs with both marginals equal to $C$ can reproduce the output distributions of $J$ under both conditions using $D_2$.
+
+Let $\mu=(C-L)|_{[0,a]}$ in the lower region and $\nu=(L-C)|_{(a,1]}$ in the upper region. These two positive measures have the same mass $s$ and satisfy $\mu+\nu\le C$. Place $C-\mu-\nu$ on the diagonal. If $s>0$, add the following measure to the joint distribution.
+\begin{equation}
+ (\mu\otimes\nu+\nu\otimes\mu)/s
+ \label{sym}
+\end{equation}
+Both marginals are $C$. In each cross term $D_2$ selects the candidate in the upper region. At the low threshold the output distribution is $C-\mu-\nu+2\nu=L$. If $s=0$, the diagonal alone suffices. This construction is tailored to a particular low threshold, which motivates testing another threshold.
+
+\section{One reading per system}
+\subsection{A joint constraint on three conditions}
+For $0<a<b<1$, take the low, high and control thresholds to be $a,b,1$, respectively. Let $W_L,W_H,W_C$ be the potential outputs of the same list. Count each of the following events as a success in its respective arm.
+\begin{equation}
+ E_L=\{W_L>b\},\qquad E_H=\{W_H\le a\},\qquad
+ E_C=\{a<W_C\le b\}.
+ \label{events}
+\end{equation}
+For $D_n$ these events are pairwise disjoint. If $E_H$ occurs, no candidate exceeds $b$ and the first candidate is at most $a$. If $E_C$ occurs, the first candidate is selected immediately at the low threshold. These observations exclude all pairwise intersections. Since $P$ and $M$ each give the same value under all conditions, at most one success is possible for either rule as well.
+
+The fallback matters. We require $D_n$ to return the first candidate whenever none qualifies, including in the control arm. For thresholds $a=0.09$, $b=0.50$ and scores $(0.8,0.2)$, a uniform random fallback would give $P(E_L)=1$, $P(E_H)=0$ and $P(E_C)=1/2$. The sum would exceed one.
+
+Once the list is fixed for each system, independently assign the system to one of the three arms with equal probabilities. Assume that assignment leaves the candidate list unchanged and that choices in one system do not affect those in another. Conditional on all lists, the success indicators are independent with probabilities at most $1/3$. Generate each indicator using an independent uniform draw. Comparing the same draws with $1/3$ can only increase the count, so the sum is stochastically bounded above by $\operatorname{Bin}(N,1/3)$. This guarantee against false rejection allows dependence between lists. The power calculations below assume independent systems.
+
+\subsection{An exact interpretation of the distributional gap}
+Under $J$ write $U_1,U_2$ for the two candidate scores. Event $E_L$ means that the larger score exceeds $b$, and $E_H$ means that $U_1\le a$ and $U_2\le b$. The control retains the first candidate. For the success probability $p$ we obtain
+\begin{equation}
+ G=3p-1=P(E_L)+P(E_H)+P(E_C)-1
+   =P(a<U_1\le b,\ U_2>b).
+ \label{gap}
+\end{equation}
+The derivation allows dependence between candidates. The gap directly measures the probability of a specific region in which a better candidate can replace a first candidate lying between the thresholds. A positive $G$ rules out the first-sufficient rule. Interpreting this quantity as an actual switching probability additionally requires the assumption that $J$ applies.
+
+For two independent uniform scores, $G=(b-a)(1-b)$. The preliminary test in the supplementary package used $a=0.09$ and $b=0.49$. These choices give $G=0.204$. With $311$ independent systems, a test requiring at least $118$ successes has power $0.80096$. Only the assigned arm needs to be read for each system. The primary experiment in the next section uses $b=0.50$ for candidates derived from a shared phase.
+
+\section{What distinction does a shared phase conceal?}
+\subsection{Two projections of a single physical response}
+In the linear model of Paper 83, with $m$ events and fixed weights $w_i$, let
+\begin{equation}
+ X+iZ=\sum_{j=1}^m w_j e^{i\phi_j}=\rho e^{i\Phi},\qquad
+ Y=\sum_{j=1}^m\sin\phi_j
+ \label{wave}
+\end{equation}
+describe the response. The initial angle is uniform. At each transition, the previous axis is retained with probability $r$ and one of its two directions is chosen with equal probability. Otherwise, a new angle is drawn independently from the uniform distribution. Rotating all angles together leaves the joint law unchanged. Thus, conditional on $\rho>0$, the angle $\Phi$ is uniform and independent of $\rho$. This result holds for every $r$.
+
+We now specify a measurement procedure. Take two axes separated by a smaller angle $\alpha=\pi d$, where $0\le d\le1/2$, and convert the absolute values of the normalized projections into ranks.
+\begin{equation}
+ U_1=\frac{2}{\pi}\arcsin|\cos\Phi|,\qquad
+ U_2=\frac{2}{\pi}\arcsin|\cos(\Phi-\pi d)|,\qquad V_j=\sqrt{U_j}.
+ \label{fold}
+\end{equation}
+Each score is uniform, so the marginal distribution function of each $V_j$ is $v^2$. The common angle induces dependence between the scores. The apparatus requires accurate calibration and knowledge of $\rho$. The selector computes both candidates and reports only the selected score to the observer. This additional prescription leaves open how the retention factor of an actual cosmological mode relates to \eqref{fold}.
+
+\subsection{The region where two arms cannot discriminate}
+Rescale a half turn to a circle of unit circumference. The event $\{U_j\le t\}$ corresponds to an arc of length $t$. The distance between the arc centers is $d$. Adding the overlaps in both directions gives
+\begin{equation}
+ K_d(t)=P(\max(U_1,U_2)\le t)=[t-d]_+ +[t+d-1]_+
+ \label{arcs}
+\end{equation}
+for the distribution function of the maximum. Under $J$ at the low threshold, for $t\ge a$ the output distribution function is $K_d(t)$. The control density is one. Above the threshold, the slope of $K_d$ falls below one only for $t<d$. Below the threshold, $J$ retains the first candidate, so there is no positive increment there. Hence
+\begin{equation}
+ \epsilon_*=[d-a]_+ .
+ \label{blind}
+\end{equation}
+For $a=0.09$, at every angle in $0\le\alpha\le16.2^\circ$, the construction in \eqref{sym} gives a $D_2$ rule that matches both distributions in full. The dependence structure of the matching candidates may differ from that of the original phase pair. Independent knowledge of the candidate geometry narrows this class of alternatives.
+
+\subsection{What the high threshold reveals}
+Set $b=1/2$. Conditional on $U_1=u$, the score $U_2$ takes one of two equally weighted values, $|u-2d|$ and $1-|1-u-2d|$. For $a<u\le1/2$, the first branch exceeds $1/2$ when $u<2d-1/2$, and the second when $u>1/2-2d$. The endpoints have probability zero. Equation \eqref{gap} now gives
+\begin{equation}
+ G(d)=\frac{\min(2d,1/2-a)+[2d-1/2-a]_+}{2}
+ \label{phasegap}
+\end{equation}
+for the gap. For $0<a<1/2$, this expression is positive for every $d>0$. The distinction holds at the population level. As $d$ decreases, the required sample size grows. At $d=0$, the two candidates coincide.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.96\linewidth]{results/angle_EN.pdf}
+\caption{Two bounds for a common source. The dashed curve gives the minimum fraction of incompatible lists required by the two arms. The solid curve shows $3p-1$ for three arms. At $14.4^\circ$ in the detail on the right, the first quantity is zero and the second is $0.08$.}
+\label{angle}
+\end{figure}
+
+\subsection{The first count and repeated trials}
+At $14.4^\circ$ we obtain $d=0.08$ and $p=0.36$. Using the exact upper binomial tail, the smallest fixed sample design with a false rejection probability of at most $0.05$ and power of at least $0.80$ has $N=1\,968$ and $k=691$. We simulated \eqref{wave} directly with four events, $r=0.8$, and the weights from case A of Paper 64 \cite{p64}. The low threshold, high threshold, and control arms received $657$, $693$, and $618$ lists, respectively. Under $J$, the counts of successes were $375+55+259=689$. The one-sided tail probability was $0.06051$. We could not reject the null hypothesis in this first sample.
+
+For the first sample, $\widehat G=0.0503$. Assuming independent systems with a common success probability $p$, we inverted the two binomial tails at $0.025$ each and applied $3p-1$ to the endpoints. The $95\%$ confidence interval is approximately $[-0.0130,\,0.1149]$. It includes both zero and the prediction $0.08$. This additional uncertainty calculation leaves the initial decision rule unchanged.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{First trial and validation runs with the prespecified cutoff of $691$. The last two columns give the theoretical and empirical rejection probabilities, respectively.}
+\label{trial}
+\begin{tabular}{lrrrr}
+\toprule
+Rule & First count & Rejections / $8\,000$ & Theory & Simulation\\
+\midrule
+$J$ & $689$ & $6\,412$ & $0.80059$ & $0.80150$\\
+$D_2$ & $634$ & $378$ & $0.04995$ & $0.04725$\\
+$M$ & $634$ & $400$ & $0.04995$ & $0.05000$\\
+$P$ & $634$ & $378$ & $0.04995$ & $0.04725$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In the validation runs we drew the resultant angle directly from the uniform distribution. All four rules used the same lists and assignments. Since $2d<b-a$, a first score at or below $a$ implies that the second score cannot exceed $b$. The success indicators for $D_2$ and $P$ are therefore identical in this design. The matching first count for $M$ was a coincidence. The Monte Carlo standard error for $J$ was approximately $0.00447$. The rejection rate across repeated trials leaves the tail probability of the first trial unchanged.
+
+\subsection{Orthogonal projections and measurement error}
+At $\alpha=90^\circ$, we have $U_2=1-U_1$. At the low threshold, $J$ always returns a score of at least $1/2$. Two arms suffice in this special case. Assign each list independently with equal probability to the control arm or the low threshold arm. Flag any score in $(a,b)$. For fixed $N$, reject if there are at least five flags and the first five all come from the control arm.
+
+Suppose the Euclidean norm of the measurement error in the vector is at most $\lambda\rho$, with $0\le\lambda<1$. The error enters only after selection. A tangent from the origin to the error disk bounds the angular error by $\arcsin\lambda$. By \eqref{fold}, the score error is at most $\eta=2\arcsin(\lambda)/\pi$. Flag scores in $(a+\eta,b-3\eta)$ in the control arm and in $(a-\eta,b-\eta)$ in the low threshold arm.
+
+Under $D_n$, a control flag requires the true first score to lie in $(a,b-2\eta)$. For every list in this set, the low threshold retains the same candidate and guarantees a flag. Thus, for the first five flags to come from the control arm, the first five lists in this fixed set must all be assigned to that arm. The false rejection probability is at most $2^{-5}$. The same argument holds for $M$ using the common maximum. Under $J$, the low threshold arm never produces a flag. In the control arm, true scores in $(a+2\eta,b-4\eta)$ are certain to produce a flag. For independent uniform angles, a lower bound on power is
+\begin{equation}
+ P\left\{\operatorname{Bin}\left(N,[b-a-6\eta]_+/2\right)\ge5\right\}
+ \label{guard}
+\end{equation}
+under this rule. With error-free readings, $32$ systems yield power $0.81443$. For $\lambda=0.02$, $39$ systems yield power of at least $0.80208$. This guarantee requires a hard error bound. Knowledge of the standard deviation alone is insufficient.
+\section{When the observer cannot choose the threshold}
+\subsection{Balancing naturally occurring groups}
+We return to the model in \eqref{gain}. The first two retention factors determine the threshold. We use $V$ directly as the score. Set $u=0.30$ and $v=0.70$. Assign systems to group $L$ if $h<u$, to group $H$ if $u\le h\le v$, and to the control group if $h\ge1$. We omit systems in the remaining interval. In \eqref{events}, replace the cutoffs $a,b$ by $u,v$. The three events remain disjoint for every fixed list. If the output in arm $H$ is at most $u$, the first candidate must score at most $u$ and no candidate can score above $v$. If the first candidate scores in $(u,v]$, arm $L$ retains it. These implications hold for every threshold in the corresponding interval.
+
+If the candidate lists follow different laws across groups, the same argument need not hold for the group frequencies. The truncated model of Paper 84 offers a partial solution. Given a latent rate $\theta>0$ and a cutoff $c=0.30$, let $R^\theta$ and $(S/R)^\theta$ be independent and uniform on $[c^\theta,1]$ and $[0,1]$, respectively. A change of variables gives
+\begin{equation}
+ f_\theta(R,S)=\frac{\theta^2 S^{\theta-1}}{(1-c^\theta)R},
+ \qquad \max(c,S)<R<1
+ \label{joint}
+\end{equation}
+At fixed $S=s\ge c$, $\log R$ is uniform on $[\log s,0]$. This conditional law is independent of $\theta$.
+
+Given $S$ and $\theta$, assume that the candidate list, including its order and length, is independent of $R$. Restrict attention to $c\le s<0.625$. The solution of $h=t$ is $R_t=s(1+t)/(1+0.64ts^2)$. The upper limit follows from $R_1<1$. The probabilities of the three groups conditional on $s$ are
+\begin{equation}
+ (\pi_L,\pi_H,\pi_C)=
+ \frac{(\log(R_u/s),\log(R_v/R_u),\log(1/R_1))}{\log(1/s)}
+ \label{widths}
+\end{equation}
+Independently retain each system in group $j$ with probability $\min_i\pi_i/\pi_j$. For every group, the joint probability of entering that group and being retained equals $\min_i\pi_i$. Thus in the retained sample the joint law of $s$, the latent rate and the list is the same across all three groups. The mixture weights of the rates need not be known. For independent systems, the first $N$ retained records satisfy the binomial bound with parameter $1/3$.
+
+\subsection{The cost of screening}
+To quantify power, take two independent candidates at each rate with $F_\theta(v)=v^\theta$. Write $a_\theta=u^\theta$ and $b_\theta=v^\theta$, and let $m_H$ denote the mean of $h^\theta$ at that rate among retained systems in the high-threshold group. Under $J$ the three success probabilities are $1-b_\theta^2$, $a_\theta m_H$ and $b_\theta-a_\theta$. Accounting for variation in the threshold gives
+\begin{equation}
+ 3p_{J,\theta}=1+b_\theta(1-b_\theta)-a_\theta(1-m_H)
+ \label{passive}
+\end{equation}
+We reweight the rates by their retention probabilities.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Two examples with naturally occurring groups. $N$ is the number of retained systems and $k$ is the rejection threshold. The last column gives the mean number screened among systems satisfying $R\ge c$.}
+\label{screen}
+\begin{tabular}{lrrrrrr}
+\toprule
+Rate & Fraction retained & $p_J$ & $N$ & $k$ & Power & Screened\\
+\midrule
+Fixed & $0.29220$ & $0.39422$ & $390$ & $146$ & $0.80330$ & $1\,335$\\
+Mixture & $0.27319$ & $0.39126$ & $427$ & $159$ & $0.80199$ & $1\,563$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The first row uses $\theta=2$. In the second row, the fraction with rate $1$ after truncation is $0.228685$ and the remaining systems have rate $2.471254$. These values come from the example in Paper 84 designed to match two summary statistics. In every retained group the theoretical fraction with rate $1$ was $0.19003$. In addition to evaluating the integrals in two ways, we screened one million independent systems for each row. The two runs retained $292\,528$ and $272\,379$ systems, respectively. These counts serve as checks on the sampling algorithm.
+
+\paragraph{When can the test mislead us?} If the list has an additional dependence on $R$, \eqref{widths} does not guarantee a common candidate law. As an extreme example, suppose each list contains a single candidate. In $L$ its score is $0.9$, in $H$ it is $0.1$, and in the control group it is $0.5$. All three groups then always register a success. The apparent distinction is spurious even with perfectly balanced group sizes. More generally, suppose the pairwise total variation distances between the three retained list laws are at most $\xi$. Taking one law as the common reference, each of the other two event probabilities can increase by at most $\xi$. For varying thresholds, enlarge each group's event to include every list for which the event occurs at some admissible threshold in that group. The three enlarged events remain disjoint. Hence $3p-1\le2\xi$. Misclassification of groups due to measurement error requires separate treatment.
+
+\section{What have we learned about the rationale for the rule?}
+The first-sufficient rule makes a specific prediction. If the first candidate is sufficient, the rule retains it even when another candidate is more reliable. The three-condition experiment tests this constraint without observing the discarded records. The observed values may be consistent with a utility function. An automatic comparator that reads the threshold and the two candidates and applies \eqref{switch} produces the same values.
+
+Consider two fixed, fully specified explanations. Let $H_1$ denote conscious selection and $H_0$ automatic operation. Let $z$ include the candidate list and all other latent inputs. Assume both explanations share the input law $\mu$. If, given the experimental condition $j$ and the inputs, the observed data $D$ also have the same conditional law $K_j$ under both explanations, then
+\begin{equation}
+ P(D\in B\mid j,H_1)=\int K_j(B\mid z)\,d\mu(z)=P(D\in B\mid j,H_0).
+ \label{purpose}
+\end{equation}
+When the observer changes the experimental condition, \eqref{purpose} holds as long as the input law remains common and, for every $j$, both explanations specify the same $K_j$. The likelihood ratio of these two models is one wherever defined. The data therefore leave the prior odds between the two models unchanged.
+
+\paragraph{Extending the comparison to a family of hypotheses.} We retain the distinction drawn in Paper 84 \cite{p84}. Let $\mathcal H$ be the family of explanations positing a conscious creator, $\mathcal G$ the subfamily specifying a particular purpose and selection rule, and $\mathcal O=\mathcal H\setminus\mathcal G$ the remaining explanations. For the same data and background information, the Bayes factor against a specified rival $\mathcal N$ combines the predictions of the subfamilies using their prior weights.
+\begin{equation}
+ B_{\mathcal H/\mathcal N}
+ =\lambda_{84} B_{\mathcal G/\mathcal N}
+ +(1-\lambda_{84})B_{\mathcal O/\mathcal N},
+ \qquad \lambda_{84}=P(\mathcal G\mid\mathcal H).
+ \label{family}
+\end{equation}
+Here $\lambda_{84}$ is the conditional weight assigned to the particular purpose and rule within the family of explanations positing a creator. The prior probability of the creator hypothesis is $P(\mathcal H)$. We assign no numerical value to either quantity and hence compute no posterior probability for the creator hypothesis. A likelihood ratio of one for the two fixed models does not imply a Bayes factor of one for the entire family.
+
+To make progress with a new measurement, we must specify in advance which input or response the two explanations predict differently and why. Moving from a claim of conscious selection to an explanation of why the universe exists requires an additional philosophical premise.
+
+\section{Conclusion}
+Selection behavior hidden under a single observational condition can become visible at different thresholds. A shared physical phase can generate candidates that reveal this behavior or, under certain conditions, conceal it. An observational application first requires an account of what constitutes an independent system, which processes determine candidate scores and which thresholds are known before the third record is observed. We have not counted modes in a single universe as separate experiments. We have assigned no probability to a creator.
+
+\clearpage
+\appendix
+\section{Additional information from a common source}
+\subsection{Residual error after optimal prediction}
+Can $Z$ in \eqref{wave} carry additional information? We ask what fraction of the variance remains unexplained when we use $X,Y$ to predict $Z$. Write $W=\sum_i w_i^2$ and let $\bar w$ be the mean weight. Independence of the direction signs gives $\operatorname{Var} Z=W/2$. Choosing $g=\bar wY$ yields
+\begin{equation}
+ e=\frac{\inf_g\mathbb E[(Z-g(X,Y))^2]}{W/2}
+ \le f_\perp=\frac{\sum_i(w_i-\bar w)^2}{W}
+ \label{mmse}
+\end{equation}
+For the lower bound, consider maximal consecutive blocks sharing a single axis. Within a block write $e^{i\phi_j}=s_j e^{i\Theta}$, with independent fair signs and a uniform angle $\Theta$. A block is balanced if its signs sum to zero. Even if we reveal the blocks, the signs, all cosines and the sines of the unbalanced blocks, the signs of the sines of the balanced blocks remain hidden. The revealed information determines $X,Y$. Denote the total contribution of the balanced blocks to $Z$ by $H$. Then $\mathbb E[H\mid X,Y]=0$ and $\mathbb E[ZH]=\mathbb E[H^2]$.
+
+For a consecutive interval $I$, let $\ell$ be its length, $b_I$ the number of its immediate neighbors outside the interval and $\bar w_I$ its mean weight. The probability that the interval forms a maximal block is $r^{\ell-1}(1-r)^{b_I}$. Conditional on balance, the mean product of two distinct signs is $-1/(\ell-1)$. Hence
+\begin{equation}
+ L=\frac{\mathbb E[H^2]}{W/2}
+ =\frac1W\sum_{\substack{I,\ \ell=|I|\\2\mid\ell}}
+ r^{\ell-1}(1-r)^{b_I}\frac{\binom{\ell}{\ell/2}}{2^\ell}
+ \frac{\ell}{\ell-1}\sum_{i\in I}(w_i-\bar w_I)^2
+ \label{block}
+\end{equation}
+
+\subsection{Even if the axis is never preserved}
+For $m\ge2$, let $T$ be the event that the last two events each form a singleton block. Its probability is $q=(1-r)^{\min(2,m-1)}$. On this event, the two angles $\alpha,\beta$ are independent and uniform. Let their weights be $s,t$. Write the contributions of the two events as
+\begin{align}
+ x&=s\cos\alpha+t\cos\beta,\quad y=\sin\alpha+\sin\beta,\quad
+ z=s\sin\alpha+t\sin\beta,\nonumber\\
+ D&=\det\frac{\partial(x,y)}{\partial(\alpha,\beta)},\qquad
+ Q=\mathbf1_T xD
+ \label{jac}
+\end{align}
+The variable $Q$ is orthogonal to every square-integrable function of $X,Y$. First fix the other contributions at $c_1,c_2$. For a polynomial $g$, integrate $F_x=xg(c_1+x,c_2+y)$ with respect to the first coordinate to obtain $F(x,y)$. The identity $F_xD=\partial_\alpha(F\partial_\beta y)-\partial_\beta(F\partial_\alpha y)$ expresses the integrand as a difference of two derivatives of periodic functions, so its integral vanishes. Density of polynomials on the compact support extends the result to general $g$. On $T$, the contribution $H$ comes entirely from earlier blocks, so $Q$ is orthogonal to it as well.
+
+Direct integration over the two angles and orthogonal projection give
+\begin{align}
+ \mathbb E[ZQ]&=qst(t-s)/4,\qquad
+ \mathbb E[Q^2]=q(s^4+6s^2t^2+t^4)/16,\nonumber\\
+ e&\ge L+\frac{2q s^2t^2(t-s)^2}{W(s^4+6s^2t^2+t^4)}
+ \label{plus}
+\end{align}
+When $q=0$, we use only $H$. If the last two weights are positive and distinct, the lower bound is positive throughout $r<1$. For four events and $r=0$, we have $L=0$ and the new term contributes $3.908\times10^{-6}$.
+
+\subsection{Perfect preservation}
+At $r=1$, write $A=\sum w_is_i$ and $B=\sum s_i$. Then $X=A\cos\Theta$, $Y=B\sin\Theta$ and $Z=A\sin\Theta$. The input weights satisfy $\sum|w_i-\bar w|<\bar w$. Thus if $B\ne0$, then $A$ and $B$ have the same sign. Ellipses with different pairs of semiaxes intersect at only finitely many points. Almost surely, $|A/B|$ is then determined and $Z=|A/B|Y$. When $B=0$, reflection symmetry forces the conditional mean to vanish. Hence $e=L$. With an odd number of events, balance is impossible and $e=0$. This exact result relies on error-free measurements.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Inputs from Paper 64, Table 1, case A. The first three numerical columns give variance fractions for $r=0.8$. The last column gives the exact error at $r=1$.}
+\label{limits}
+\begin{tabular}{rrrrr}
+\toprule
+$m$ & $L$ & \eqref{plus} & $f_\perp$ & $e(1)$\\
+\midrule
+$4$ & $4.292\times10^{-6}$ & $4.448\times10^{-6}$ & $1.188\times10^{-5}$ & $5.940\times10^{-6}$\\
+$7$ & $7.080\times10^{-7}$ & $7.585\times10^{-7}$ & $4.441\times10^{-6}$ & $0$\\
+$49$ & $7.804\times10^{-9}$ & $8.259\times10^{-9}$ & $4.771\times10^{-8}$ & $0$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Positive $e$ shows that the first two values do not carry all the information about the third. All three arise from the same phase sequence. This information gap alone does not require an independent physical origin.
+
+\paragraph{Data and code.} All experiments use synthetic data. The two local protocol records do not constitute an externally timestamped preregistration. We fixed the thresholds for the new experiment after the theoretical calculation and before generating the sample. The accompanying package contains the code, inputs and counts.
+\paragraph{Contribution statement.} Artificial intelligence tools were also used in preparing this paper.
+
+\begin{thebibliography}{9}\small
+\bibitem{p82} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417053}{Cyclic Cosmology Series 82} (2026).
+\bibitem{p83} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417909}{Cyclic Cosmology Series 83} (2026).
+\bibitem{p84} T. Hakani, \href{https://doi.org/10.5281/zenodo.25419558}{Cyclic Cosmology Series 84} (2026).
+\bibitem{p64} T. Hakani, \href{https://doi.org/10.5281/zenodo.25279360}{Cyclic Cosmology Series 64} (2026).
+\end{thebibliography}

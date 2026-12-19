@@ -1,0 +1,334 @@
+\title{İlk Yeterli Kayıt Neden Değişir?\\Ortak faz, seçim kuralları ve tek okumayla sınama}
+\author{Tolga Hakani}
+\maketitle
+\setlength{\emergencystretch}{3em}
+\hyphenpenalty=10000\relax
+
+\begin{abstract}
+Bir hatayı düzeltmeye yetecek ilk kayıt bulunduğunda arama duruyor mu? Elimizde her sistemden yalnız bir seçilmiş değer olsa bile bu sorunun sınanabilir sonuçları vardır. İki eşik koşulundaki dağılımlardan ilk yeterli kayıt kuralıyla bağdaşmayan en küçük payı türetiyoruz. Ortak fazın iki izdüşümünden üretilen adaylarda iki koşulun çıktı dağılımları, eksenler arasındaki açı $16{,}2^\circ$'yi aşmadığında rakip bir kuralla tam olarak eşleşebilir. Üçüncü bir koşul bu eşleşmeyi sıfırdan farklı her dar veya dik açıda bozar. $14{,}4^\circ$ için önceden belirlenmiş $1\,968$ sistemlik ilk yapay deneyde $689$ başarı, ret için gereken $691$'in altında kaldı. Aynı tasarımın $8\,000$ tekrarında ret oranı $\%80{,}15$ oldu. Rastgele atama yapılamadığında, belirli bir kalıcılık modelinde gizli hız karışımlarını dengeleyen bir örnekleme kuralı veriyoruz. Bu sonuçlar tanımlı seçim düzeneklerine aittir. Kozmolojik bir seçici saptamıyoruz.
+\end{abstract}
+\noindent\textbf{Anahtar sözcükler} Kısmi bellek, seçim kuralı, ortak faz, karşıolgusal sonuç, hata düzeltme.
+
+\section{Bir imkândan bir seçime}
+Bir arşivde iki belge olduğunu düşünelim. İlki bir yanlışın düzeltilmesine yetiyor. İkincisi aynı konuda daha güvenilir bilgi sunuyor. İlk belgenin yeterli olması, ikinci belgenin niçin seçildiğini açıklamaya yetmez. Peki yalnızca arşivden çıkan belgeyi görebiliyorsak, hangi arama kuralının izlendiğini nasıl anlayabiliriz?
+
+Kural Önceliği Hipotezi, bir dizideki olayların nasıl birbirini izlediği ile diziyi anlatan kuralın neye dayandığını ayırır \cite{p82}. Makale 83, geçmişte korunan bir ayrımın bugün okunabilirliğini ele aldı \cite{p83}. Makale 84, üçüncü bir kaydın yanlış kararı hangi koşullarda düzeltebileceğini sordu \cite{p84}. Şimdi kararın verildiği koşulu değiştirerek seçim kuralını sınayacağız. Her sistem tek koşulda gözlenecek. Öteki koşuldaki sonucunu kanıtta kullanacağız.
+
+Üç soruyu ele alıyoruz. Seçilen kayıtların dağılımları ilk yeterli adayda durmakla bağdaşır mı? Ortak bir fiziksel kaynak seçim kuralları arasındaki farkı gizleyebilir mi? Gözlemci eşiği seçemiyorsa karşılaştırma hangi varsayımlarla geçerli kalır? Son bölümde bu sonuçlardan amaç hakkında ne çıkarılabileceğine dönüyoruz.
+
+\section{Kısmi bellek ve üçüncü kayıt}
+\subsection{Kalıcılıktan seçim eşiğine}
+Makale 84'ün tek geçişli modelinde iki olası geçmiş eşit olasılıklıdır. $1\ge R>S>T_3>0$ kalıcılıklar, $V=T_3/S$ üçüncü kaydın göreli kalıcılığı olsun. Geçmiş ve kalıcılıklar bilindiğinde hatalar bağımsız ve simetriktir. Doğruluklar sırasıyla $A=0{,}5+0{,}4R$, $B=0{,}5+0{,}4S$, $E=0{,}5+0{,}4SV$ olur. İlk iki yanıt çeliştiğinde ilkine uymak en iyi karardır. Üçüncü yanıt gelince son ikisinin ilkine birlikte karşı çıkması durumunda sağlanabilecek net kazanç
+\begin{align}
+ \Delta(V)&=[(1-A)BE-A(1-B)(1-E)]_+\nonumber\\
+ &=0{,}2S(1-0{,}64RS)[V-h]_+,\qquad
+ h=\frac{R-S}{S(1-0{,}64RS)}
+ \label{gain}
+\end{align}
+olur. Burada $[z]_+=\max(z,0)$. $V>h$ ise beklenen doğruluk artar. Belirli bir kararın mutlaka düzeleceği sonucu çıkmaz.
+
+Bir sistemde aday listesi $(V_1,\ldots,V_n)$ ve sırası önceden sabittir. Her aday ayrı bir olası üçüncü kayıttır. Seçici aday değerlerini yanıtların doğruluğunu öğrenmeden önce görebilir. $P$ ilk adayı, $D_n$ eşiği geçen ilk adayı seçer. Hiçbiri geçmezse $D_n$ ilkine döner. İki adaylı $J$, ikinciye yalnız
+\begin{equation}
+ V_2>\max(V_1,h)
+ \label{switch}
+\end{equation}
+olduğunda geçer. Bu kural, ödül \eqref{gain} ve geçiş maliyeti pozitif taraftan sıfıra giderken elde edilir. Eşitlikte ilk aday kalır. $M$ eşiğe bakmadan iki adayın büyüğünü alır. Kontrol $h=1$ iken $D_n,J,P$ ilk adayı verir, $M$ iki koşulda da aynı çıktıyı verir.
+
+\subsection{Aday sayısı bilinmediğinde}
+$(h,n)$ verildiğinde adaylar bağımsız ve aynı sürekli dağılım fonksiyonu $F$ ile çekilsin. $n$ adaylar görülmeden belirlenmiştir. $a=F(h)<1$ olsun. Seçilen aday yeterliyse, daha iyi bir aday için ne kadar yer kaldığını şu sırayla ölçebiliriz.
+\begin{equation}
+ Y_*=\frac{F(V)-a}{1-a},\qquad
+ P_{D_n}(Y_*\le y,V>h\mid h,n)=
+ \sum_{i=1}^n a^{i-1}(1-a)y=(1-a^n)y .
+ \label{excess}
+\end{equation}
+Dolayısıyla başarı koşulunda $Y_*$ düzgündür. Bu sonuç $n$'in karışımında da geçerlidir. İki bağımsız adaylı $J$ altında başarılı seçim iki adayın büyüğüdür. O zaman $P_J(Y_*>1/2\mid V>h,h)=(3+a)/[4(1+a)]$ olur. $M$ aynı koşullu sonucu verir.
+
+İlk yapay deney dizisinde $R^2$ değişkeni $[0{,}09,1]$, $(S/R)^2$ ise $[0,1]$ üzerinde düzgün ve bağımsızdı. $F(v)=v^2$ aldık. $h<0{,}50$ ve $V>h$ olan ilk $30$ sistemde $Y_*>1/2$ olaylarını saydık. $J$ için farklı eşiklerin ağırlığı başarı olasılığıyla değişir. Uygun dilimde ortalama
+\begin{equation}
+ \frac{\mathbb E[\mathbf1_{\{h<0{,}50\}}(1-[(1+a)/2]^2)]}
+ {\mathbb E[\mathbf1_{\{h<0{,}50\}}(1-a^2)]}=0{,}72018035
+ \label{weighted}
+\end{equation}
+olur. Ret eşiği $20$, yanlış ret olasılığı $0{,}04937$, kuramsal güç $0{,}80633$'tür. İlk $J$ denemesi $19$'da kaldı. $8\,000$ tekrarın $6\,519$'unda ret çıktı. Bu önceki çalışma ile aşağıdaki yeni deneyin sayımlarını birleştirmiyoruz. Adaylar bağımlı olduğunda \eqref{excess} gerekçesi kaybolur.
+
+\section{İki koşulun izin verdiği kesin çıkarım}
+\subsection{En az kaç sistem kurala uyamaz?}
+Ortak bir ölçekte $[0,1]$ içindeki puanları kullanalım. Her iki koşulda da aynı kesin artan dönüşüme izin veriyoruz. Aşağıda puan çoğunlukla $V^2$, düşük eşik $a$ olacaktır. Bir listenin kontrol ve düşük eşik çıktıları sırasıyla $x$ ve $y$ olsun. Aynı listeyi iki kez okumamız gerekmez. İki gruptaki listelerin aynı yasadan geldiğini varsayıyoruz.
+
+$D_n$ altında olası çiftler kümesi
+\begin{equation}
+ {\cal D}_a=\{(x,y):x=y\}\ \cup\ \{(x,y):x\le a<y\}
+ \label{pairs}
+\end{equation}
+olur. İlk aday yeterliyse değiştirilmez. Yetersizse ya korunur ya da yeterli bir adaya geçilir. Tersine, izinli her çift iki adayla kurulabilir. $C$ ve $L$ kontrol ve düşük eşik çıktı yasaları olsun. Bu iki yasayı aynı anda veren ortak dağılımlar arasında, \eqref{pairs} dışındaki en küçük olasılık
+\begin{equation}
+ \epsilon_*=\max\left\{
+ \sup_{B\subset(a,1]}[C(B)-L(B)],\
+ \sup_{B\subset[0,a]}[L(B)-C(B)]\right\}.
+ \label{distance}
+\end{equation}
+Her iki supremum da ölçülebilir kümeler üzerinden alınır. Yedek adayın yasası şimdilik serbesttir.
+
+\paragraph{Kanıt.} Üst bölgede bir kümeden kaybolan veya alt bölgede bir kümeye eklenen her birim olasılık, izinli çiftlerin dışına çıkmayı gerektirir. Böylece iki alt sınır elde edilir. Erişilebilirlik için $C$ ile $L$'nin ortak kısmını köşegene koyalım. Bu kısım, $C+L$'ye göre iki yoğunluğun küçük olanıdır. Her iki tarafta kalan toplam $s$ olsun. Sağdaki iki supremumu $e_+$ ve $e_-$ ile gösterelim. Altta kalan kontrol kütlesi $s-e_+$, üstte kalan düşük eşik kütlesi $s-e_-$ olur. Küçük olan kadarını alttan üste eşleştirebiliriz. Geriye $s-\min(s-e_+,s-e_-)$ kalır. Bu da \eqref{distance} değeridir. Sonlu tablolarda doğrusal programla yapılan $1\,052$ denetimin tamamı aynı sonucu verdi.
+
+$\epsilon_*$ gözlemin zorunlu kıldığı en küçük uyumsuz paydır. Aynı sistemin iki sonucunu birlikte göremediğimiz için gerçek değiştirme sıklığı daha yüksek olabilir. Sonlu örnekte iki ampirik dağılımın ortak noktası hiç olmayabilir. \eqref{distance} bir anakütle sonucudur. Deneylerde aralığı veri öncesinde sabitliyoruz.
+
+\subsection{Yedek aday da ilk adayla aynı yasadaysa}
+İki adaylı $J$'nin her iki adayının marjinali $C$ olsun. Adaylar bağımlı olabilir. Altta $L\le C$, tüm uzayda $L\le 2C$ ölçü eşitsizlikleri geçerlidir. $\epsilon_*=0$ ise üstte $L\ge C$ olur. Bu durumda iki marjinali de $C$ olan ve $J$'yi iki koşulda aynen taklit eden simetrik bir $D_2$ listesi vardır.
+
+Altta $\mu=(C-L)|_{[0,a]}$, üstte $\nu=(L-C)|_{(a,1]}$ olsun. Bu iki pozitif ölçünün kütlesi aynı $s$ değeridir ve $\mu+\nu\le C$'dir. $C-\mu-\nu$ kısmını köşegene koyalım. $s>0$ ise ortak yasaya
+\begin{equation}
+ (\mu\otimes\nu+\nu\otimes\mu)/s
+ \label{sym}
+\end{equation}
+ekleyelim. Her iki marjinal $C$ olur. Her iki çapraz terimde de $D_2$ üst adayı seçer. Düşük eşikte çıktı yasası $C-\mu-\nu+2\nu=L$'dir. $s=0$ iken köşegen yeterlidir. Bu yapımın yalnız belirli bir düşük eşiğe uyması, başka bir eşik denemek için gerekçedir.
+
+\section{Her sistemde tek okuma}
+\subsection{Üç koşulun ortak kısıtı}
+$0<a<b<1$ için düşük, yüksek ve kontrol eşiklerini sırasıyla $a,b,1$ alalım. Aynı listenin olası çıktıları $W_L,W_H,W_C$ olsun. Aşağıdaki üç olaydan her biri kendi kolunda bir başarı sayılsın.
+\begin{equation}
+ E_L=\{W_L>b\},\qquad E_H=\{W_H\le a\},\qquad
+ E_C=\{a<W_C\le b\}.
+ \label{events}
+\end{equation}
+$D_n$ için bu olaylar ikişer ikişer ayrıktır. $E_H$ varsa hiçbir aday $b$'yi aşmamış, ilk aday da en çok $a$ olmuştur. $E_C$ varsa düşük eşikte ilk aday hemen seçilir. Bu gerekçeler tüm kesişimleri dışlar. $P$ ve $M$ her koşulda aynı değeri verdiklerinden onlarda da en çok bir başarı mümkündür.
+
+Hiçbir aday yeterli olmadığında $D_n$ her zaman ilkine dönmelidir. Bu koşul kontrol kolunda da geçerlidir. Eşikler $a=0{,}09$, $b=0{,}50$ ve puanlar $(0{,}8,0{,}2)$ olsun. Yetersizlikte eşit olasılıkla rastgele bir aday alınırsa $P(E_L)=1$, $P(E_H)=0$ ve $P(E_C)=1/2$ olur. Toplam biri aşar.
+
+Her sistemin listesi hazır olunca üç koldan birini eşit olasılıkla seçelim. Atamaları birbirinden bağımsız yapalım. Atama aday listesini değiştirmesin ve sistemler birbirinin seçimini etkilemesin. Listelerin tümünü sabit tuttuğumuzda başarılar bağımsız, olasılıkları en çok $1/3$ olan göstergelerdir. Her göstergeyi bağımsız bir düzgün sayıdan üretelim. Aynı sayıları $1/3$ eşiğiyle karşılaştırdığımızda başarı sayısı azalmaz. Böylece toplam, olasılıksal sıralamada $\operatorname{Bin}(N,1/3)$ ile üstten sınırlanır. Bu yanlış ret güvencesi için listelerin birbirinden bağımsız olması gerekmez. Aşağıdaki güç hesapları ise bağımsız sistemler kullanır.
+
+\subsection{Bir dağılım farkının tam karşılığı}
+$J$ altında iki adayın puanlarını $U_1,U_2$ diye yazalım. $E_L$ iki adayın büyüğünün $b$'yi aşması, $E_H$ ise $U_1\le a$ ve $U_2\le b$ anlamına gelir. Kontrol ilk adayı tutar. Başarı olasılığı $p$ için
+\begin{equation}
+ G=3p-1=P(E_L)+P(E_H)+P(E_C)-1
+   =P(a<U_1\le b,\ U_2>b).
+ \label{gap}
+\end{equation}
+Adaylar arasında bağımsızlık kullanmadık. Eşikler arasındaki ilk adayın daha iyi bir aday yüzünden değişebildiği belirli bir bölgenin kütlesi doğrudan ölçülür. Pozitif $G$ ilk yeterli aday kuralını dışlar. Bu ifadeyi gerçek geçiş olasılığı olarak yorumlamak için $J$ ayrıca varsayılmalıdır.
+
+İki adayın puanları bağımsız ve düzgün dağılmışsa $G=(b-a)(1-b)$ olur. Ek paketteki ön sınamada $a=0{,}09$ ve $b=0{,}49$ alınmıştı. Bu seçimle $G=0{,}204$ ve $311$ bağımsız sistemde en az $118$ başarı kuralının gücü $0{,}80096$'dır. Her sistemde yalnızca atanan kolu okumak yeterlidir. Sonraki bölümdeki birincil deneyde ortak fazdan gelen adaylar için $b=0{,}50$ kullanıyoruz.
+
+\section{Ortak faz hangi ayrımı gizler?}
+\subsection{Bir fiziksel yanıtın iki izdüşümü}
+Makale 83'ün doğrusal modelinde $m$ olay ve sabit $w_i$ ağırlıkları için
+\begin{equation}
+ X+iZ=\sum_{j=1}^m w_j e^{i\phi_j}=\rho e^{i\Phi},\qquad
+ Y=\sum_{j=1}^m\sin\phi_j
+ \label{wave}
+\end{equation}
+olsun. İlk açı düzgündür. Her geçişte $r$ olasılıkla eski eksen korunur ve iki yönden biri eşit olasılıkla seçilir. Aksi halde bağımsız düzgün bir açı gelir. Bütün açıları birlikte döndürmek yasayı değiştirmez. Dolayısıyla $\rho>0$ koşulunda $\Phi$ düzgün ve $\rho$'dan bağımsızdır. Bu ifade $r$'ye bağlı değildir.
+
+Şimdi bir ölçüm düzeneği tanımlayalım. Aralarındaki küçük açı $\alpha=\pi d$, $0\le d\le1/2$ olan iki eksen üzerinde, normalize izdüşümlerin mutlak değerlerini sıralara dönüştürelim.
+\begin{equation}
+ U_1=\frac{2}{\pi}\arcsin|\cos\Phi|,\qquad
+ U_2=\frac{2}{\pi}\arcsin|\cos(\Phi-\pi d)|,\qquad V_j=\sqrt{U_j}.
+ \label{fold}
+\end{equation}
+İki puanın her biri düzgündür. Böylece $V_j$'lerin tek tek dağılımı $v^2$ olur. Ortak açı onları birbirine bağlar. Bu düzenek doğru kalibrasyon ve $\rho$ bilgisi gerektirir. Seçici iki adayı hesaplar, gözlemciye yalnız seçilen puan gider. Bu ek tanım, kozmolojik bir kipin gerçek kalıcılığının \eqref{fold} olduğunu söylemez.
+
+\subsection{İki koşulda aynı dağılımı veren açılar}
+Yarım turu birim çembere ölçekleyelim. $\{U_j\le t\}$ uzunluğu $t$ olan bir yaydır. Yayların merkezleri arasındaki uzaklık $d$'dir. İki yöndeki örtüşmeleri toplayınca
+\begin{equation}
+ K_d(t)=P(\max(U_1,U_2)\le t)=[t-d]_+ +[t+d-1]_+
+ \label{arcs}
+\end{equation}
+elde edilir. $J$ için düşük eşikte $t\ge a$ olduğunda çıktı dağılım fonksiyonu $K_d(t)$'dir. Kontrolde yoğunluk birdir. Üst bölgede $K_d$'nin eğimi yalnız $t<d$ iken birin altındadır. Altta $J$ ilk adayı koruduğu için orada pozitif artış yoktur. Böylece
+\begin{equation}
+ \epsilon_*=[d-a]_+ .
+ \label{blind}
+\end{equation}
+$a=0{,}09$ seçilirse $0\le\alpha\le16{,}2^\circ$ boyunca iki dağılımın tamamını \eqref{sym} ile eşleyen bir $D_2$ bulunur. Eşleyen adayların bağımlılık yapısı özgün faz çiftinden farklı olabilir. Aday geometrisi bağımsız olarak biliniyorsa bu rakip sınıfı daralır.
+
+\subsection{Yüksek eşiğin getirdiği bilgi}
+$b=1/2$ alalım. $U_1=u$ verildiğinde $U_2$ eşit ağırlıklı iki değerden biridir. Bunlar $|u-2d|$ ve $1-|1-u-2d|$ olur. $a<u\le1/2$ aralığında ilk dalın $1/2$'yi aşması $u<2d-1/2$, ikincininki $u>1/2-2d$ koşulunu verir. Uç noktaların olasılığı sıfırdır. \eqref{gap} böylece
+\begin{equation}
+ G(d)=\frac{\min(2d,1/2-a)+[2d-1/2-a]_+}{2}
+ \label{phasegap}
+\end{equation}
+olur. $0<a<1/2$ için her $d>0$ pozitif sonuç verir. Bu bir anakütle ayrımıdır. $d$ küçüldükçe gerekli örnek sayısı büyür. $d=0$ ise iki aday zaten aynıdır.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.96\linewidth]{results/angle_TR.pdf}
+\caption{Aynı kaynakta iki farklı sınır. Kesikli eğri iki koşulla zorunlu kılınan uyumsuz payı, sürekli eğri üç koşuldaki $3p-1$ değerini gösterir. Sağdaki ayrıntıda $14{,}4^\circ$ için ilki sıfır, ikincisi $0{,}08$'dir.}
+\label{angle}
+\end{figure}
+
+\subsection{İlk sayım ve tekrarlanan sınamalar}
+$14{,}4^\circ$ için $d=0{,}08$, $p=0{,}36$ bulunur. Tam binom üst kuyruğuyla, yanlış ret en çok $0{,}05$ ve güç en az $0{,}80$ olacak biçimde ilk sabit tasarım $N=1\,968$ ve $k=691$'dir. Dört olay, $r=0{,}8$ ve Makale 64'ün A ağırlıklarıyla \eqref{wave} doğrudan üretildi \cite{p64}. Düşük, yüksek ve kontrol kollarına sırasıyla $657$, $693$ ve $618$ liste atandı. $J$ için başarılar $375+55+259=689$ oldu. Tek yönlü kuyruk $0{,}06051$'dir. İlk örnekte sıfır varsayımını reddedemedik.
+
+\noindent İlk örneğin nokta tahmini $\widehat G=0{,}0503$. Bağımsız sistemlerde ortak başarı olasılığı $p$ için iki binom kuyruğunu ayrı ayrı $0{,}025$ düzeyinde tersine çevirip uçlara $3p-1$ dönüşümünü uyguladık. $\%95$ güven aralığı yaklaşık $[-0{,}0130,\,0{,}1149]$ oldu. Hem sıfır hem de $0{,}08$ öngörüsü bu aralığa girer. Bu ek belirsizlik hesabı ilk karar kuralını değiştirmez.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Önceden konan $691$ eşiğiyle ilk deney ve doğrulama tekrarları. Son iki sütun, sırasıyla kuramsal ve deneysel ret olasılıklarıdır.}
+\label{trial}
+\begin{tabular}{lrrrr}
+\toprule
+Kural & İlk sayım & Ret / $8\,000$ & Kuram & Deney\\
+\midrule
+$J$ & $689$ & $6\,412$ & $0{,}80059$ & $0{,}80150$\\
+$D_2$ & $634$ & $378$ & $0{,}04995$ & $0{,}04725$\\
+$M$ & $634$ & $400$ & $0{,}04995$ & $0{,}05000$\\
+$P$ & $634$ & $378$ & $0{,}04995$ & $0{,}04725$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Tekrarlarda düzgün bileşke açı doğrudan çekildi. Aynı listeler ve atamalar dört kural için kullanıldı. $2d<b-a$ olduğundan ilk puan $a$'yı geçmiyorsa ikinci puan $b$'yi aşamaz. Bu nedenle $D_2$ ve $P$ başarı göstergeleri bu tasarımda aynıdır. $M$'nin ilk sayımındaki sayısal eşitlik rastlantıdır. Tekrarlarda $J$ için Monte Carlo standart hatası yaklaşık $0{,}00447$'dir. Tekrarlanan deneylerin ret oranı ilk denemenin kuyruk olasılığını değiştirmez.
+
+\subsection{Dik izdüşümler ve ölçüm hatası}
+$\alpha=90^\circ$ iken $U_2=1-U_1$. Düşük eşikte $J$ daima en az $1/2$ puan verir. Bu özel durumda iki kol yeterlidir. Kontrol ve düşük eşik arasında adil seçim yapalım. Bir puan $(a,b)$ içindeyse işaretleyelim. Sabit $N$ içinde en az beş işaret varsa ve ilk beşi de kontrolden geldiyse ret verelim.
+
+Ölçülen vektörün Öklid hatası $\lambda\rho$'yu geçmesin, $0\le\lambda<1$. Hata yalnız seçimden sonra gelsin. Hata diskine dışarıdan çizilen teğet açı hatasını $\arcsin\lambda$ ile sınırlar. \eqref{fold} ile puan hatası en çok $\eta=2\arcsin(\lambda)/\pi$ olur. Kontrolde $(a+\eta,b-3\eta)$, düşük eşikte $(a-\eta,b-\eta)$ aralığını işaretleyelim.
+
+$D_n$ altında kontrol işareti için gerçek ilk puanın $(a,b-2\eta)$ içinde bulunması gereklidir. Bu kümedeki listelerde düşük eşik aynı adayı tutar ve kesinlikle işaret verir. Dolayısıyla ilk beş işaretin kontrolden gelmesi, bu sabit kümenin ilk beş listesinin kontrol koluna atanmasını gerektirir. Yanlış ret en çok $2^{-5}$. Aynı kanıt $M$ için ortak maksimumla çalışır. $J$ altında düşük kol hiç işaret vermez. Kontrolde $(a+2\eta,b-4\eta)$ içindeki gerçek puanlar kesinlikle işaretlenir. Bağımsız düzgün açılarla güç alt sınırı
+\begin{equation}
+ P\left\{\operatorname{Bin}\left(N,[b-a-6\eta]_+/2\right)\ge5\right\}
+ \label{guard}
+\end{equation}
+olur. Hatasız durumda $32$ sistemde güç $0{,}81443$'tür. $\lambda=0{,}02$ için $39$ sistemde en az $0{,}80208$ elde edilir. Burada kesin bir hata sınırı gerekir. Yalnız standart sapmayı bilmek yeterli olmaz.
+
+\section{Eşiği seçemeyen gözlemci}
+\subsection{Doğal grupları dengelemek}
+Şimdi \eqref{gain} modeline dönelim. Eşiği ilk iki kalıcılık belirler. Puan olarak doğrudan $V$ kullanacağız. $u=0{,}30$, $v=0{,}70$ olsun. $L$ grubu $h<u$, $H$ grubu $u\le h\le v$, kontrol ise $h\ge1$ olsun. Arada kalan sistemleri kullanmayalım. \eqref{events} içinde sınırları $a,b$ yerine $u,v$ yapalım. Herhangi bir sabit listede üç olay yine ayrıktır. $H$ kolunda sonuç en çok $u$ ise ilk aday en çok $u$ olmalı ve hiçbir aday $v$'yi aşmamalıdır. İlk aday $(u,v]$ içindeyse $L$ kolu onu tutar. Bu çıkarımlar aralık içindeki eşik değerlerinden bağımsızdır.
+
+Grupların aday listeleri farklı yasalardan gelirse bu mantık grupların frekanslarına taşınamaz. Makale 84'ün kesilmiş modelinde bu sorunu kısmen çözebiliriz. Gizli hız $\theta>0$ ve kesim $c=0{,}30$ için $R^\theta$ ve $(S/R)^\theta$ bağımsız, sırasıyla $[c^\theta,1]$ ve $[0,1]$ üzerinde düzgün olsun. Değişken dönüşümü
+\begin{equation}
+ f_\theta(R,S)=\frac{\theta^2 S^{\theta-1}}{(1-c^\theta)R},
+ \qquad \max(c,S)<R<1
+ \label{joint}
+\end{equation}
+verir. $S=s\ge c$ sabitken $\log R$, $[\log s,0]$ üzerinde düzgündür. Bu koşullu yasa $\theta$'dan bağımsızdır.
+
+$S$ ve $\theta$ verildiğinde aday listesi, sırası ve uzunluğu birlikte $R$'den bağımsız olsun. $c\le s<0{,}625$ ile sınırlayalım. $h=t$ çözümü $R_t=s(1+t)/(1+0{,}64ts^2)$'dir. Üst sınır $R_1<1$ koşulundan gelir. Üç grubun $s$ verildiğindeki olasılıkları
+\begin{equation}
+ (\pi_L,\pi_H,\pi_C)=
+ \frac{(\log(R_u/s),\log(R_v/R_u),\log(1/R_1))}{\log(1/s)}
+ \label{widths}
+\end{equation}
+olur. $j$ grubuna gelmiş her sistemi bağımsız olarak $\min_i\pi_i/\pi_j$ olasılıkla tutalım. Her grup için hem gelme hem tutulma olasılığı aynı $\min_i\pi_i$ değeridir. Böylece tutulan örnekte $s$, gizli hız ve listenin ortak yasası her üç grupta aynıdır. Hızların karışım ağırlıklarını bilmek gerekmez. Bağımsız sistemlerde tutulan ilk $N$ kayıt için $1/3$ binom sınırı geçerlidir.
+
+\subsection{Taramanın bedeli}
+Gücü sayısallaştırmak için her hızda bağımsız iki aday ve $F_\theta(v)=v^\theta$ alalım. $a_\theta=u^\theta$, $b_\theta=v^\theta$ ve $m_H$ tutulan yüksek grupta o hız için $h^\theta$ ortalaması olsun. $J$ altında üç başarı olasılığı $1-b_\theta^2$, $a_\theta m_H$, $b_\theta-a_\theta$ olur. Değişen eşiği hesaba katınca
+\begin{equation}
+ 3p_{J,\theta}=1+b_\theta(1-b_\theta)-a_\theta(1-m_H)
+ \label{passive}
+\end{equation}
+bulunur. Hızları tutulma olasılıklarıyla yeniden ağırlıklandırıyoruz.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Doğal gruplarda iki örnek. $N$ tutulan sistem sayısı, $k$ ret eşiğidir. Son sütun $R\ge c$ koşulundan sonraki ortalama tarama sayısıdır.}
+\label{screen}
+\begin{tabular}{lrrrrrr}
+\toprule
+Hız & Tutulan pay & $p_J$ & $N$ & $k$ & Güç & Tarama\\
+\midrule
+Sabit & $0{,}29220$ & $0{,}39422$ & $390$ & $146$ & $0{,}80330$ & $1\,335$\\
+Karışım & $0{,}27319$ & $0{,}39126$ & $427$ & $159$ & $0{,}80199$ & $1\,563$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+İlk satırda $\theta=2$. İkinci satırda kesimden sonra hız $1$'in payı $0{,}228685$, kalan hız $2{,}471254$'tür. Bu değerler Makale 84'teki iki özeti eşlemeye yönelik örnekten alınmıştır. Tutulan her grupta hız $1$'in kuramsal payı $0{,}19003$ oldu. İki ayrı integral hesabına ek olarak her satır için bir milyon bağımsız sistem taradık. Sırasıyla $292\,528$ ve $272\,379$ sistem tutuldu. Bunlar örnekleme algoritmasının kontrolleridir.
+
+\paragraph{Ne zaman yanılırız?} Listenin $R$'ye ek bağımlılığı varsa \eqref{widths} aynı aday yasasını sağlamaz. Uç bir örnekte her listede tek bir aday olsun. Bu adayın puanı $L$'de $0{,}9$, $H$'de $0{,}1$, kontrolde $0{,}5$ olursa üç grup da daima başarı verir. Grup sayıları tam dengeli olsa bile bu sahte bir ayrımdır. Daha genel olarak tutulan üç liste yasasının ikişerli toplam değişim uzaklıkları en çok $\xi$ ise tek bir ortak yasaya göre diğer iki olayın olasılıkları en çok $\xi$ kadar artabilir. Değişen eşiklerde her grupta o grubun izinli eşiklerinden en az birinde gerçekleşebilen olayı kullanalım. Bu üç genişletilmiş olay da ayrıktır. Dolayısıyla $3p-1\le2\xi$ geçerlidir. Ölçüm hatalarıyla yanlış gruba girme ayrıca ele alınmalıdır.
+
+\section{Kuralın gerekçesi hakkında ne öğrendik?}
+İlk yeterli kayıt modelinin belirli bir öngörüsü var. Başka bir aday daha güvenilir olsa bile ilk aday yeterliyse korunur. Üç koşullu deney bu kısıtı, elenen kayıtları görmeden sınar. Gözlenen değerler bir fayda fonksiyonuyla tutarlı olabilir. Aynı değerleri, eşiği ve iki adayı okuyup \eqref{switch} koşulunu uygulayan otomatik bir karşılaştırıcı da verir.
+
+İki sabit ve tam belirtilmiş açıklamayı karşılaştıralım. $H_1$ bilinçli seçimi, $H_0$ otomatik işleyişi göstersin. $z$ aday listesini ve diğer bütün gizli girdileri içersin. İki açıklama için ortak girdi yasası $\mu$ olsun. Deney koşulu $j$ ve girdiler verildiğinde gözlenen veri $D$'nin koşullu yasası $K_j$ de iki açıklamada aynıysa
+\begin{equation}
+ P(D\in B\mid j,H_1)=\int K_j(B\mid z)\,d\mu(z)=P(D\in B\mid j,H_0).
+ \label{purpose}
+\end{equation}
+Gözlemci deney koşulunu değiştirdiğinde, girdi yasası ortak kaldığı ve her $j$ için iki açıklama aynı $K_j$ yasasını verdiği sürece \eqref{purpose} geçerlidir. Bu iki modelin olabilirlik oranı tanımlı olduğu her yerde birdir. Dolayısıyla veri, iki modele başlangıçta verilen olasılıkların oranını değiştirmez.
+
+\paragraph{Bir görüş ailesine geçiş.} Makale 84'teki ayrımı \cite{p84} koruyalım. $\mathcal H$ bilinçli bir yaratıcıyı öngören açıklamalar ailesi, $\mathcal G$ bu aile içinde belirli bir amaç ve seçim kuralı öngören alt aile, $\mathcal O=\mathcal H\setminus\mathcal G$ geri kalan açıklamalar olsun. Aynı veri ve arka plan bilgisiyle, belirli bir rakip $\mathcal N$ karşısındaki Bayes çarpanı, alt ailelerin öngörülerini veri öncesi ağırlıklarıyla birleştirir.
+\begin{equation}
+ B_{\mathcal H/\mathcal N}
+ =\lambda_{84} B_{\mathcal G/\mathcal N}
+ +(1-\lambda_{84})B_{\mathcal O/\mathcal N},
+ \qquad \lambda_{84}=P(\mathcal G\mid\mathcal H).
+ \label{family}
+\end{equation}
+Burada $\lambda_{84}$, yaratıcı görüşünü kabul eden açıklamalar içinde belirli amaca ve kurala verilen koşullu ağırlıktır. $P(\mathcal H)$ ise yaratıcı görüşünün önsel olasılığıdır. Bu iki niceliğe sayısal değer vermiyoruz. Dolayısıyla yaratıcı görüşü için sonsal olasılık hesaplamıyoruz. İki sabit modelin olabilirlik oranının bir olması, tüm ailenin Bayes çarpanının da bir olmasını gerektirmez.
+
+Yeni bir ölçümün bu soruyu ilerletebilmesi için hangi girdinin veya hangi tepkinin iki açıklamada neden farklı olacağı ölçümden önce gerekçelendirilmelidir. Bilinçli seçim iddiasından evrenin varlık nedenine geçiş ayrıca felsefi bir öncül gerektirir.
+
+\section{Sonuç}
+Tek bir gözlem koşulunda görünmeyen seçim davranışı farklı eşiklerde açığa çıkabilir. Aynı fiziksel faz, hem bu davranışı ortaya çıkaran hem de belirli koşullarda gizleyen adaylar üretebilir. Gözleme geçişte önce bağımsız sistemlerin ne olduğu, aday puanlarını hangi süreçlerin belirlediği ve üçüncü kayıt görülmeden hangi eşiklerin bilindiği açıklanmalıdır. Tek evrendeki kipleri ayrı deneyler olarak saymadık. Bir yaratıcıya olasılık atamadık.
+
+\clearpage
+\appendix
+\section{Ortak kaynaktan gelen ek bilgi}
+\subsection{En iyi kestirimden sonra kalan hata}
+\eqref{wave} içindeki $Z$ ek bilgi taşıyabilir mi? Bunu sınamak için $X,Y$'den $Z$'yi kestirirken kaybolan payı hesaplayalım. $W=\sum_i w_i^2$ ve $\bar w$ ağırlıkların ortalamasıdır. Yön işaretleri bağımsız olduğundan $\operatorname{Var} Z=W/2$. $g=\bar wY$ seçimiyle
+\begin{equation}
+ e=\frac{\inf_g\mathbb E[(Z-g(X,Y))^2]}{W/2}
+ \le f_\perp=\frac{\sum_i(w_i-\bar w)^2}{W}
+ \label{mmse}
+\end{equation}
+elde edilir. Alt sınırı kurmak için aynı eksende geçirilen en uzun ardışık blokları kullanalım. Bir blokta $e^{i\phi_j}=s_j e^{i\Theta}$, işaretler bağımsız ve adil, $\Theta$ düzgün olsun. İşaret toplamı sıfırsa blok dengelidir. Blokları, işaretleri, tüm kosinüsleri ve dengeli olmayan blokların sinüslerini versek bile dengeli blokların sinüs işaretleri gizli kalır. Bu bilgi $X,Y$'yi belirler. Dengeli blokların $Z$'ye toplam katkısı $H$ ise $\mathbb E[H\mid X,Y]=0$ ve $\mathbb E[ZH]=\mathbb E[H^2]$ olur.
+
+Ardışık $I$ aralığının uzunluğu $\ell$, dış komşu sayısı $b_I$ ve iç ağırlık ortalaması $\bar w_I$ olsun. Tam blok olasılığı $r^{\ell-1}(1-r)^{b_I}$'dir. Denge altında farklı iki işaretin çarpımının ortalaması $-1/(\ell-1)$ olur. Böylece
+\begin{equation}
+ L=\frac{\mathbb E[H^2]}{W/2}
+ =\frac1W\sum_{\substack{I,\ \ell=|I|\\2\mid\ell}}
+ r^{\ell-1}(1-r)^{b_I}\frac{\binom{\ell}{\ell/2}}{2^\ell}
+ \frac{\ell}{\ell-1}\sum_{i\in I}(w_i-\bar w_I)^2
+ \label{block}
+\end{equation}
+bulunur.
+
+\subsection{Eksen hiç korunmasa bile}
+$m\ge2$ için son iki olayın ayrı ayrı birer tekil blok olması olayına $T$ diyelim. Olasılığı $q=(1-r)^{\min(2,m-1)}$'dir. Bu olayda iki açı $\alpha,\beta$ bağımsız ve düzgündür. Ağırlıkları $s,t$ olsun. Bu iki olayın katkılarını
+\begin{align}
+ x&=s\cos\alpha+t\cos\beta,\quad y=\sin\alpha+\sin\beta,\quad
+ z=s\sin\alpha+t\sin\beta,\nonumber\\
+ D&=\det\frac{\partial(x,y)}{\partial(\alpha,\beta)},\qquad
+ Q=\mathbf1_T xD
+ \label{jac}
+\end{align}
+olarak yazalım. $Q$, $X,Y$'nin karesi integrallenebilir her fonksiyonuna diktir. Önce diğer katkıları $c_1,c_2$ olarak sabitleyelim. Bir polinom $g$ için $F_x=xg(c_1+x,c_2+y)$ olacak biçimde $F(x,y)$ seçelim. $F_xD=\partial_\alpha(F\partial_\beta y)-\partial_\beta(F\partial_\alpha y)$ iki periyodik türevin farkıdır ve integrali sıfırdır. Kompakt destek üzerinde polinomların yoğunluğu sonucu genel $g$'ye taşır. $T$ üzerinde $H$ yalnız önceki bloklardan geldiği için $Q$ ona da diktir.
+
+İki açı üzerinden doğrudan integrasyon ve dik izdüşümle
+\begin{align}
+ \mathbb E[ZQ]&=qst(t-s)/4,\qquad
+ \mathbb E[Q^2]=q(s^4+6s^2t^2+t^4)/16,\nonumber\\
+ e&\ge L+\frac{2q s^2t^2(t-s)^2}{W(s^4+6s^2t^2+t^4)}
+ \label{plus}
+\end{align}
+elde edilir. $q=0$ iken yalnız $H$ kullanılır. Son iki pozitif ağırlık farklıysa $r<1$ boyunca alt sınır pozitiftir. Dört olay ve $r=0$ için $L=0$ iken yeni terim $3{,}908\times10^{-6}$ verir.
+
+\subsection{Tam korunma}
+$r=1$ iken $A=\sum w_is_i$, $B=\sum s_i$ yazalım. $X=A\cos\Theta$, $Y=B\sin\Theta$, $Z=A\sin\Theta$ olur. Girdilerde $\sum|w_i-\bar w|<\bar w$ olduğundan $B\ne0$ ise $A$ ve $B$ aynı işaretlidir. Farklı yarı eksen çiftlerine sahip elipsler yalnızca sonlu noktada kesişir. Olasılığı bir olan kümede $|A/B|$ belirlenir ve $Z=|A/B|Y$ bulunur. $B=0$ iken yansıma simetrisi koşullu ortalamayı sıfırlar. Bu yüzden $e=L$'dir. Olay sayısı tekse denge olamaz ve $e=0$ olur. Bu kesin sonuç hatasız ölçüme dayanır.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Makale 64, Tablo 1, A girdileri. İlk üç sayısal sütun $r=0{,}8$ için varyans paylarıdır. Son sütun $r=1$ için tam hatadır.}
+\label{limits}
+\begin{tabular}{rrrrr}
+\toprule
+$m$ & $L$ & \eqref{plus} & $f_\perp$ & $e(1)$\\
+\midrule
+$4$ & $4{,}292\times10^{-6}$ & $4{,}448\times10^{-6}$ & $1{,}188\times10^{-5}$ & $5{,}940\times10^{-6}$\\
+$7$ & $7{,}080\times10^{-7}$ & $7{,}585\times10^{-7}$ & $4{,}441\times10^{-6}$ & $0$\\
+$49$ & $7{,}804\times10^{-9}$ & $8{,}259\times10^{-9}$ & $4{,}771\times10^{-8}$ & $0$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Pozitif $e$ ilk iki sayının üçüncüye ilişkin tüm bilgiyi taşımadığını gösterir. Üçü de aynı faz dizisinden gelmektedir. Bu bilgi açığı kendi başına bağımsız bir fiziksel köken gerektirmez.
+
+\paragraph{Veri ve kod.} Tüm deneyler yapaydır. İki yerel yöntem kaydı dışarıda tarihlenmiş bir ön kayıt oluşturmaz. Yeni deneyin eşikleri kuramsal hesaptan sonra ve örnek üretilmeden önce sabitlendi. Kod, girdiler ve sayımlar ek pakettedir.
+\paragraph{Katkı beyanı.} Makalenin hazırlanmasında yapay zeka araçları da kullanılmıştır.
+
+\begin{thebibliography}{9}\small
+\bibitem{p82} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417053}{Cyclic Cosmology Series 82} (2026).
+\bibitem{p83} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417909}{Cyclic Cosmology Series 83} (2026).
+\bibitem{p84} T. Hakani, \href{https://doi.org/10.5281/zenodo.25419558}{Cyclic Cosmology Series 84} (2026).
+\bibitem{p64} T. Hakani, \href{https://doi.org/10.5281/zenodo.25279360}{Cyclic Cosmology Series 64} (2026).
+\end{thebibliography}
