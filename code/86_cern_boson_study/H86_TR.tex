@@ -1,0 +1,347 @@
+\title{CERN bozon çalışması\\Kısmi Bellek görüntüsü için geri sayım mı?}
+\author{Tolga Hakani}
+\maketitle
+\setlength{\emergencystretch}{3em}
+\hyphenpenalty=10000\relax
+\begin{abstract}
+İki bozonun spin bağıntılarında daha önceki bir hazırlamanın izi görülebilir mi? İncelediğimiz örnekte çift verisi tek başına bu soruyu yanıtlamaz. İşareti kısmen taşıyan bir kaynak ile işaretten bağımsız bir kaynağın, hazırlama etiketi gözlenmediğinde aynı kuantum durumunu verebildiğini ispatlıyoruz. CMS ön raporundan alınan örnek parametrelerle iki modelin ideal işaret okuma başarıları \%59{,}48 ve \%50'dir. Bunlar kuramsal değerlerdir. ATLAS'ın dolanıklık bulgusu bu iki geçmişi ayırmaz. Kayıt dağılımlarının toplam değişim uzaklığı $t$ ise kurduğumuz altı koşullu karar deneyinde en yüksek dengeli doğruluk $(3+t)/4$ olur. Aynı doğruluk farklı getiriler sağlayabilir. Bir faz modelinde yön bilgisi kaybolurken eksen bilgisinin kısmen korunduğunu gösteriyoruz. Son olarak bir kaydın sonraki etkin parametreyi belirlediği ve yalnızca onunla ilişkili olduğu iki modeli ayıran müdahaleyi veriyoruz. Hesaplar kuramsal ve yapaydır. Çarpıştırıcı olaylarını yeniden çözümlemedik. Katılımcı verisi ya da önceki bir kozmolojik döngüye ait gözlemsel bir iz bildirmiyoruz.
+\end{abstract}
+\noindent\textbf{Anahtar sözcükler} Kısmi bellek, bozon dolanıklığı, nedensellik, döngüsel kozmoloji.
+
+\section{İki bozonun ortak kaydı}
+CERN'deki bir bozunumun son ürünlerinde ortak bir iz bulduğumuzu düşünelim. İz bize parçacıkların birlikte nasıl hazırlandığını mı gösterir, yoksa daha eski bir olayda seçilmiş bir değeri okumamıza da izin verir mi? İkinci soruyu sınamak için aynı düzende farklı geçmişlerin neyi değiştireceğini söylemeliyiz. Bölüm \ref{sec:pair} bu iki soruyu aynı yoğunluk matrisi üzerinde karşılaştırıyor. Başlıktaki “görüntü” ile erişilebilir bir ölçümde ayırt edilebilen izi kastediyoruz.
+
+Geçmişteki bir olay bugün verdiğimiz kararı değiştirebilir. Bunun için olayın bir iz bırakması, izin bugüne ulaşması ve kararın bu ize bağlı olması gerekir. Aynı yasaya uyan iki olay arasında bu üç koşulun hiçbiri sağlanmayabilir. Her defasında yeni bir para atarken aynı olasılık yasasını kullanırız. Son atış, bir öncekini bildirmeyebilir.
+
+Kural Önceliği Hipotezi (TH-000), bir durumun önceki durum ve yasayla açıklanması ile yasanın kendisinin gerekçelendirilmesi arasındaki ayrımı ele alır \cite{p82}. Makale 83, bir fazın yönü unutulurken ekseninin nasıl kalabildiğini gösterdi \cite{p83}. Makale 84 ve 85, hatayı düzeltebilecek bir kaydın hangi koşullarda seçileceğini inceledi \cite{p84,p85}. Burada geçmişten kalan bilginin hangi kararı değiştirebildiğini soruyoruz.
+
+İki ayrı bağlamda aynı matematiksel soruyu kuracağız. Bir deneyde eski kayıtların hangi durumda yetersiz kaldığını biliyoruz ve yeni bir sonucu açıklayabiliyoruz. Kozmolojide geçmiş durumu biz hazırlayamıyoruz. Bu durumda aktarım mekanizmasının neyi koruduğunu ve farklı bir kaynağın aynı gözlemi üretip üretemeyeceğini ayrıca hesaplamak gerekiyor.
+
+\section{İki parçacıkta ortak bilgi}\label{sec:pair}
+\subsection{Deneysel dayanak ve ek varsayımlar}
+CERN'deki ATLAS ve CMS deneyleri $H\to ZZ^*\to4\ell$ bozunumunda iki bozonun spin bağıntılarını inceledi \cite{atlas,cms}. ATLAS'ın tam açısal dağılıma dayalı tamamlayıcı sınaması, bozunumlar hakkında Standart Model varsayımları altında ayrılabilir durum hipotezini dolanık Standart Model hipotezine göre $4{,}7$ standart sapma düzeyinde dışladı. Beklenen anlamlılık $4{,}9$ standart sapmaydı. Ölçümler Standart Model ile uyumludur. Sonuç, bir parçacığın diğerine geçmişten bilgi gönderdiğini göstermez.
+
+CMS ön raporundaki $(f_L,C_{\parallel})$ taramasını kullanıyoruz. Şekil 12'ye karşılık gelen uyumdan Tablo 3'te bildirilen boyuna pay $p=f_L=0{,}53^{+0{,}06}_{-0{,}07}$ ve boyuna ile enine genlikleri ilişkilendiren $C=C_{\parallel}=0{,}19^{+0{,}46}_{-0{,}45}$ değerlerini alıyoruz \cite{cms,gao}. Aşağıdaki iki bileşenli modelde $f_\perp=0$ alıyoruz. Bu, model için seçtiğimiz bir kısıttır. $C$ için \%95 profil aralığı $[-0{,}68,1{,}00]$ sıfırı içerir. Bu nedenle merkez değerleri yalnız bir hesap noktası olarak kullanıyoruz. ATLAS'ın anlamlılık düzeyi bu parametrenin sıfırdan ayrılmasına aktarılamaz.
+
+\subsection{İşareti nereye yazıyoruz?}
+Her spin için üç helisite değeri kullanalım. $|L\rangle=|00\rangle$ ve $|P\rangle=(|{+}{+}\rangle+|{-}{-}\rangle)/\sqrt{2}$ olsun. İki olası işareti ve ek sönümü biz tanımlıyoruz. İki işaret, deneyde gözlenmiş iki olay sınıfı değildir.
+\begin{align}
+ \rho_s={}&p|L\rangle\langle L|+(1-p)|P\rangle\langle P|
+ -s k\left(|L\rangle\langle P|+|P\rangle\langle L|\right),\nonumber\\
+ k={}&\lambda C\sqrt{p(1-p)},\qquad s=\pm1,\quad 0\le\lambda\le1.\label{pair}
+\end{align}
+$\lambda$ katsayısı yalnız $L$ ile $P$ arasındaki girişimi azaltır. Bir tarafta $|0\rangle$ durumunun işaretini $(1-\lambda)/2$ olasılıkla ters çevirmek bu dönüşümü verir. $P$ içindeki iki enine terimin bağıl fazı korunur.
+
+İz uzaklığı, iki durumun farkının özdeğerlerinin mutlak değerleri toplamının yarısıdır. Eşit önsellerle en iyi doğru okuma olasılığı, bir ile bu uzaklığın toplamının yarısıdır \cite{watrous}. Her bir parçacığın indirgenmiş durumu $\operatorname{diag}((1-p)/2,p,(1-p)/2)$ olup $s$ içermez. İki durumun farkının sıfırdan farklı olabilen özdeğerleri $\pm2|k|$ olduğundan, ortak iz uzaklığı ve eşit önsellerle en iyi ayırma olasılığı
+\begin{equation}
+ t_{\rm pair}=2|k|,\qquad P_{\rm opt}=\tfrac12+|k|.\label{joint}
+\end{equation}
+olur. $(|L\rangle\pm|P\rangle)/\sqrt2$ bazında ideal okuma bu değere ulaşır. Ayrı ayrı yapılan iki $J_x$ ölçümünün sonuçlarını çarparak da bilgi alınabilir. $J_x$'in komşu helisiteler arasındaki elemanları $1/\sqrt{2}$, diğerleri sıfırdır. $Q=J_x\otimes J_x$ için $\langle Q\rangle_s=-s\sqrt2 k$ ve $\langle Q^2\rangle_s=(1+p)/2$. Sonuçlar $-1,0,1$ olduğu için bu iki moment dağılımı belirler. Okumalar arasındaki toplam değişim uzaklığı $t_{\rm pair}/\sqrt2$'dir. $k>0$ iken $Q=-1$ sonucu $s=+1$ tahminini destekler. $Q=0$ için iki tahmine eşit şans veririz. Bu iki okuma örneği de algıçların olayları yeniden kurma sürecinden farklı ideal işlemlerdir.
+
+İkinci parçacık üzerinde kısmi devriğin negatif özdeğerlerinin mutlak değerleri $(1-p)/2,|k|/\sqrt2,|k|/\sqrt2$ olup sıfır olabilen terimler dahildir. Negatif bir özdeğer dolanıklık için yeterlidir \cite{peres}. Böylece
+\begin{equation}
+ \mathcal N=\frac{\|\rho_s^{\mathrm{T}_2}\|_1-1}{2}
+ =\frac{1-p}{2}+\sqrt{2}|k|.\label{neg}
+\end{equation}
+Merkez örnekte $\lambda=0$ için $\mathcal N=0{,}235$ iken $\rho_+=\rho_-$. Dolanıklık sürer. Seçtiğimiz işaretin hiçbir izi kalmaz. Tüm köşegen dışı terimleri silmek bu örnekte dolanıklığı da yok eder.
+
+\subsection{Aynı ölçüm sonuçları, farklı geçmişler}
+Aynı yoğunluk matrisinin farklı hazırlamalarla elde edilebildiği bilinir. Saf durum topluluklarının genel sınıflaması için \cite{hjw}'ye bakılabilir. Buradaki katkımız, bu belirsizliği bozon örneğinde iki açık hazırlama ve bir karar deneyiyle nicelleştirmektir.
+
+Denklem \eqref{pair}'de iki işareti eşit ağırlıkla toplarsak girişim terimi silinir. Dolayısıyla bu karışımı CMS merkez değerine uyarlanmış bir örneklem diye sunamayız. Daha güçlü bir sınama için \eqref{pair}'de $s\lambda C$ yerine $c$ koyarak elde edilen matrise $R(c)$ diyelim. $|c|\le1$ için iki boyutlu bloğun determinantı $p(1-p)(1-c^2)\ge0$ olduğundan matris geçerlidir.
+
+Her çift için önceden bağımsız ve adil bir işaret seçilsin. İlk kaynak işaretten bağımsız olarak her seferinde $R(C)$ hazırlasın. Bu kaynakta işaret baştan hiç kodlanmaz. İkinci kaynak $R(C+s\delta)$ hazırlasın. $|\delta|\le1-|C|$ olsun. Girişim teriminin katsayıya doğrusal bağımlılığından
+\begin{equation}
+ \tfrac12 R(C+\delta)+\tfrac12 R(C-\delta)=R(C),\qquad
+ t_{\rm tag}=2|\delta|\sqrt{p(1-p)}.\label{mixture}
+\end{equation}
+elde edilir. Burada $t_{\rm tag}$ ikinci kaynakta iki işarete koşullu durumun iz uzaklığıdır. İlkinde bu uzaklık sıfırdır. İşaret kaydı dışarıda bırakılırsa iki kaynağın her $E$ ölçüm sonucu için olasılığı $\operatorname{Tr}[E R(C)]$ olur. Ayrı çiftlerde hazırlamalar bağımsız olduğundan $N$ çiftin birleşik durumu da her iki kaynakta $R(C)^{\otimes N}$ olur. Çift sayısını artırmak, hatta tüm çiftleri birlikte ölçmek bile iki açıklamayı ayırmaz. Aynı gizli işaret birçok çiftte ortaksa bu çarpım savı kullanılamaz.
+
+$p=0{,}53$, $C=0{,}19$ ve $\delta=0{,}19$ alalım. İkinci kaynağın iki katsayısı $0{,}38$ ve sıfırdır. İlk kaynağın işaretini tahmin etme olasılığı $1/2$ iken ikincide en iyi olasılık $0{,}59483$ olur. Her ikisinde işaretler ayrılmadan ölçülen $\langle Q\rangle\simeq-0{,}13411$ aynıdır. $\delta$ bize ait bir seçimdir. Deneyde kestirilmemiştir.
+
+$\delta\ne0$ ve $0<p<1$ ise iki kaynağı ayırmanın bir yolu, hazırlama işaretini bağımsız olarak kaydedip tahmin sırasında saklamak ve daha sonra tahminle karşılaştırmaktır. Örneğin koşullu ortalamaların farkı ilk kaynakta sıfır, ikinci kaynakta $-2\sqrt2\,\delta\sqrt{p(1-p)}$ olur. Zamansal bir sınama ayrıca işaretin önceden belirlendiğini ve okuyucuya başka yoldan ulaşmadığını güvenceye almalıdır. Bu öneri denetlenebilir bir hazırlama düzeneği içindir. Mevcut bozon verisinde böyle bir işaret bulunduğunu varsaymıyoruz.
+
+\begin{table}[!htbp]\centering\small
+\caption{İşaretler saklandığında aynı çift durumunu veren iki kuramsal kaynak. Son sütun, önceden kaydedilen işaretle doğrulanabilecek en iyi tahmin başarısıdır.}
+\label{origins}
+\begin{tabular}{lrrrr}\toprule
+Kaynak & $c_+$ & $c_-$ & $\langle Q\rangle$ & $P_{\rm opt}$\\\midrule
+İşaretten bağımsız & $0{,}19$ & $0{,}19$ & $-0{,}13411$ & $0{,}50000$\\
+İşarete bağlı & $0{,}38$ & $0$ & $-0{,}13411$ & $0{,}59483$\\\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{0.91\linewidth}\footnotesize Bu tabloda $\langle Q\rangle$ için seçtiğimiz faz uzlaşımı kullanılmıştır. Sabit $J_x$ eksenlerinde iki girişim katsayısının da işareti ters çevrilirse ortalama işaret değiştirir. $|c_+-c_-|$ değişmediğinden $t_{\rm tag}$ ve $P_{\rm opt}$ aynı kalır. Denklem \eqref{neg} de yalnız $|k|$ içerir.\end{minipage}
+\end{table}
+
+\section{Eski kayıtlarla ayırt edilemeyen iki ortam}
+Tablo \ref{origins} bir okumanın geçmişle ilişkisini gösterir. Şimdi bu ilişkinin ne zaman bir seçimi değiştirdiğini soralım.
+
+Bir arşivci dört kaydın tamamı için tek bir yöntem seçiyor. Ücretsiz yöntem $G$ referans olsun. $m$ özel kaydın her biri ücretli $T$ yöntemine dört puan avantaj sağlıyor. Yöntemin grup başına bedeli $f$. Ön çalışmanın 128 yapay grubu, yalnızca $(m,f)=(1,8),(1,16),(3,8),(3,16)$ çiftlerinden oluşur. Sıklıklar sırasıyla 39, 30, 25 ve 34'tür. Her satırda iki puandan da $G$ puanını çıkarınca $T$'nin göreli getirisi $4m-f$ olur.
+
+Tam iki özel kayıt varsa bunların birbirini tamamlamasına veya engellemesine izin verelim. Eşit olasılıklı iki ortamı $S=+1,-1$ ile gösterelim. Bir oturum boyunca işaret aynı kalsın. Net farkı
+\begin{equation}
+ D_S(m,f)=4m-f+3S\,\mathbf{1}\{m=2\}.
+ \label{net}
+\end{equation}
+olarak tanımlıyoruz. Üç puanlık etkiyi karşılaştırmayı kurmak için seçtik. Geçmişteki 128 sonucun hiçbiri bu etkiyi ölçemez. Aynı dört koşul sonsuza kadar tekrarlansa da iki ortamın bu koşullardaki öngörüleri aynıdır.
+
+$m=0,\ldots,4$ ve $f=0,\ldots,16$ değerlerinin 85 birleşiminde iki ortamın kesin olarak zıt karar gerektirdiği koşullar tam olarak $m=2$ ve $5<f<11$'dir. $f=8$ durumunda $T$'nin sonucu $3S$ olur. Bu tek örneğin sonucunu açıklayacak veya gizleyeceğiz. Örneği puanlamaya katmıyoruz.
+\begin{table}[!htbp]\centering\small
+\caption{İki özel kayıt için net fark ve daha yüksek puan getiren yöntem.}
+\label{fees}
+\begin{tabular}{lrrrrrrr}\toprule
+Bedel & 4 & 6 & 7 & 8 & 9 & 10 & 12\\\midrule
+$D_+$ & 7 & 5 & 4 & 3 & 2 & 1 & $-1$\\
+$D_-$ & 1 & $-1$ & $-2$ & $-3$ & $-4$ & $-5$ & $-7$\\
+$S=+1$ & T&T&T&T&T&T&G\\
+$S=-1$ & T&G&G&G&G&G&G\\\bottomrule
+\end{tabular}
+\end{table}
+İlk tasarımdaki dört ana bedel $I=\{6,7,9,10\}$ olsun. Bir sorun doğuyor. Örneğin sonucu pozitifse sürekli $T$, negatifse sürekli $G$ seçmek bu dört kartın hepsinde en yüksek puanı verir. Bedeli okuma zorunluluğu yoktur. Bu yüzden aynı $m$ için iki uç bedel $O=\{4,12\}$ ekledik. İlkinde her iki ortamda $T$, ikincisinde her iki ortamda $G$ daha iyidir.
+
+\section{Ayırt edilebilen bilgi ve karar}
+\subsection{İki ayrı başarı oranı}
+$A$ ana kartlarda, $B$ uç kartlarda daha iyi seçeneği bulma olasılığı olsun. Her kümede bedelleri kendi içinde eşit, iki ortamı da eşit ağırlıkla alalım. İki kümeye aynı toplam ağırlığı veriyoruz.
+\begin{equation}
+ W=(A+B)/2. \label{balanced}
+\end{equation}
+Yalnız bedeli kullanan bir kuralda $A=1/2$. Yalnız önceki işareti kullanan bir kuralda $B=1/2$. Bu kuralların, işareti ve bedeli görmeden seçilen her karışımında $W\le3/4$. Bu bir anakütle sınırıdır. Bir kişinin puanına uygulanacak bir anlamlılık eşiği vermez.
+
+Sonuç daha geniş bir sınıfı kapsar. $p_{f,s}$, verilen bedel ve işarette $T$ seçme olasılığı olsun. $p_{f,+}-p_{f,-}=d$ bedelden bağımsızsa $A=(1+d)/2$. Uçlarda $p_{4,+}\le1$ ve $p_{12,-}\ge0$ olduğundan
+\begin{equation}
+ B=\tfrac12+\tfrac12(p_{4,+}-p_{12,-}-d)\le 1-d/2.
+ \label{additive}
+\end{equation}
+Böylece yine $W\le3/4$ elde edilir. Bu sınırın aşılması işaretin etkisinin bedele göre değiştiğini gösterir. Tersi zorunlu değildir.
+
+\subsection{Kısmi belleğin keskin sınırı}
+$Z$, karar anında işarete ilişkin erişilebilir kaydın tamamı olsun. İşaret verildiğinde $Z$'nin yasası bedelden bağımsızdır. Seçici yalnız $Z$, bedel ve bağımsız rastgelelik kullanır. $P_+$ ve $P_-$ iki kayıt dağılımı, $t$ toplam değişim uzaklığı olsun.
+\begin{equation}
+ t=\sup_E |P_+(E)-P_-(E)|,\qquad
+ A_{\max}=\frac{1+t}{2},\qquad W_{\max}=\frac{3+t}{4}.\label{tv}
+\end{equation}
+Her ana bedelde $T$ seçilen bölgeye $E$ dersek başarı $[1+P_+(E)-P_-(E)]/2$ olur. En iyi bölge, ortak bir ölçüye göre ilk yoğunluğun ikinciden büyük olduğu yerdir. Rastgeleleştirme daha yüksek sonuç veremez. Bu, eşit önselli ikili sınamanın bilinen özdeşliğidir \cite{wu}. Uç kartlarda yalnız bedeli okuyarak $B=1$ elde etmek her zaman mümkündür. Böylece \eqref{tv} sağlanır. Bu koşullarda $t\ge\max(0,4W-3)$ gözlenen anakütle başarısından gereken ayırt edilebilirliğe bir alt sınır verir.
+
+Burada kısmi bellek geçmişteki her ayrıntının belli bir yüzdesinin kaldığı anlamına gelmez. $t$ yalnız seçtiğimiz iki başlangıcın, erişilebilir kayıtlarla ne kadar ayırt edilebildiğini ölçer. İşaret her yeni kartta bağımsız olarak yeniden çekilseydi, eski işaretin kusursuz kaydı bile yeni işaret hakkında bilgi vermezdi.
+
+\section{Aynı doğruluk, farklı getiri}
+Bir hata bir kartta bir, başka bir kartta beş puana mal olabilir. Deneyleri karşılaştırırken hangi kararın verileceği önemlidir \cite{blackwell}. Şimdi yalnız dört ana kartta seçim başına beklenen net getiriyi en yüksek kılalım. $G$ sıfır verir. $u=\mathbb E[S\mid Z]$ ise $T$'nin koşullu getirisi $8-f+3u$ olur. Seçici bunun pozitif olduğu yerde $T$'yi alır. Eşitlikte $G$'yi seçelim.
+İki ortamın eşit karışımı altında $\mathbb E[u]=0$ ve $\mathbb E|u|=t$. İkinci özdeşlik $u=(p_+-p_-)/(p_++p_-)$ ifadesini karışım yoğunluğuyla çarparak çıkar. Burada $p_\pm$ kayıt yoğunluklarıdır. $[x]_+=\max(0,x)$ yazıp karşılıklı bedelleri eşleştirirsek
+\begin{align}
+ \tfrac14\sum_{f\in I}[8-f+3u]_+&=\tfrac32 u+h(|u|),\nonumber\\
+ h(x)&=\tfrac14\left[\max(1,3x)+\max(2,3x)\right].\label{function}
+\end{align}
+En yüksek beklenen getiri $V=\mathbb E[h(|u|)]$ olur. $h$ dışbükeydir. Jensen eşitsizliği alt sınırı, $h$'nin iki uç noktasını birleştiren doğru üst sınırı verir.
+\begin{equation}
+ h(t)\le V\le(1-t)h(0)+t h(1)=\frac{3(1+t)}4.\label{value}
+\end{equation}
+İki sınır da her $t$ için erişilebilirdir. Simetrik hata olasılığı $e=(1-t)/2$ olan bir okumada $|u|=t$ sabittir. Diğer uçta kayıt $t$ olasılıkla doğru işareti verir, kalan durumda silinme bildirir. Bu kez $|u|$ yalnızca 0 ve 1 değerlerini alır. Silinme bildirimi, o kararda kayda ne kadar güvenilebileceğini de anlatır.
+\begin{figure}[!htbp]\centering
+\includegraphics[width=0.87\linewidth]{results/value_TR.pdf}
+\caption{Aynı ayırt edilebilirlikte en iyi beklenen getirinin alabileceği değerler. $t=1/2$ için iki sınırda da en yüksek ana kart başarısı $3/4$'tür.}
+\label{figvalue}
+\end{figure}
+
+Örneğin bir işaret dörtte bir olasılıkla ters okunuyorsa $t=1/2$ olur. $f=6$ iken olumsuz bir okuma bile $T$ için $2-3/2=1/2$ puanlık koşullu kazanç bırakır. $T$'yi seçen kişi bu durumda daha sık yanılır, fakat doğru olduğunda daha çok kazanır. Tablo \ref{policies} bu farkı gösteriyor. Şekil \ref{figvalue} aynı $t$ için silinmenin getiri üstünlüğünü veriyor.
+\begin{table}[!htbp]\centering\small
+\caption{Simetrik okuma hatası $e=1/4$. Getiri yalnız ana kartlar üzerinden hesaplanır.}
+\label{policies}
+\begin{tabular}{lrrrr}\toprule
+Karar kuralı & $A$ & $B$ & $W$ & Getiri\\\midrule
+Yalnız bedel, $f<8$ ise $T$ & $1/2$ & 1 & $3/4$ & $3/4$\\
+Yalnız okunan işaret & $3/4$ & $1/2$ & $5/8$ & $3/4$\\
+Ana kartta işaret, uçta bedel & $3/4$ & 1 & $7/8$ & $3/4$\\
+Koşullu getiriyi en yüksek kıl & $5/8$ & 1 & $13/16$ & $7/8$\\\bottomrule
+\end{tabular}
+\end{table}
+İki işaret ve altı bedel için $2^{12}=4096$ belirlenimci eşleme vardır. Hatasız okumada bunların 16'sı dört ana kartı kusursuz yanıtlar. Uç bedellerde de kusursuz olan yalnız bir eşleme kalır. Bu, davranış tablosunun tekliğidir. Aynı tabloyu farklı fiziksel düzenekler uygulayabilir. Ayrıca üç çıktılı iki dağılımın olasılıklarını $1/12$ adımla taradık. Her dağılım için 91 seçenekten oluşan $8281$ sıralı çiftin tümü \eqref{value} sınırları içinde kaldı.
+
+\section{Bilgiyi taşıyan fiziksel ayrım}
+\subsection{Bir spin ve çevresi}
+Bir elektronun spinini iki düzeyli bir sistem olarak düşünelim. $X$ ve $Z_0$ iki Pauli operatörü olsun. Kayıt değişkeni $Z$ ile karışmaması için ikinci operatörü alt indisle yazıyoruz. İşareti $X$ ekseninin iki zıt durumuna kodlayalım. Çevreyle etkileşim $Z_0$ özdurumlarını korusun. İlk çevre durumunu yazmadan etkileşimi
+\begin{equation}
+ |0\rangle\mapsto|0\rangle|e_0\rangle,\qquad
+ |1\rangle\mapsto|1\rangle|e_1\rangle,\qquad
+ \langle e_1|e_0\rangle=\eta\in[0,1].\label{environment}
+\end{equation}
+biçiminde alalım. Normları bir olan çevre durumları üzerinden iz alınınca köşegen dışı terimler $\eta$ ile çarpılır \cite{preskill}. Her adımda aynı biçimde hazırlanmış bağımsız bir çevreyle $n$ etkileşimden sonra
+\begin{equation}
+ \rho_s^{(n)}=\tfrac12(I_2+s\eta^n X),\qquad
+ \tfrac12\|\rho_+^{(n)}-\rho_-^{(n)}\|_1=\eta^n.\label{spin}
+\end{equation}
+Burada $s=\pm1$, $I_2$ birim matristir. $X$ okuması $t=\eta^n$ ile \eqref{tv} değerine ulaşır \cite{watrous}. $Z_0$ okuması bu kodda işareti hiç ayıramaz. Başlangıçta işaret $Z_0$ özdurumlarına yazılsaydı aynı etkileşim altında tam korunurdu.
+
+Bilgi nereye gider? Çevreyi de tutarsak iki ortak saf durum birbirine diktir. Her birinin çevreye indirgenmiş durumu aynıdır. $\eta=0$ ve $n\ge1$ iken spin de tek başına iki işareti ayıramaz. Ayrımın bütünü spin ile çevre arasındaki bağıntılarda kalır. Bu sonuç, her adımda aynı etkileşimle elde edilir. Hangi özelliğin kaldığını kodlama, etkileşim ve erişilen gözlenebilir belirler.
+
+\subsection{Kozmolojik aday olarak alanın fazı}
+Makale 83'teki faz modelinde bir aksiyon alanının fazı ile olaylar arasındaki faz kaymaları ele alınmıştı \cite{p83,marsh}. Orada bir olaydan diğerine geçiş ile bir kozmolojik döngüden diğerine geçiş farklı ölçeklerdir. Şimdi aynı istatistiksel geçişi, başlangıç eksenini iki olasılıkla sınırlayarak inceleyelim. $S=+1$ için $\theta_0=0$, $S=-1$ için $\theta_0=\pi/2$ olsun. Eksen $\pi$ modunda okunuyor.
+
+Bir adımda $r$ olasılıkla eksen korunup iki yönden biri eşit olasılıkla seçilsin. Kalan olasılıkla faz bağımsız ve düzgün yenilensin. $n\ge1$ için ilk harmonik unutulur. İkincisi
+\begin{equation}
+ \mathbb E[\cos(2\theta_n)\mid S]=r^n S,\qquad
+ P_s^{(n)}=t\,\delta_{\theta_0(s)}+(1-t)\,U_\pi,\qquad t=r^n.\label{axis}
+\end{equation}
+bağıntısını sağlar. Burada $U_\pi$ eksenler üzerinde düzgün dağılımdır. Eksen bir kez yenilendiğinde önceki eksenden bağımsızlaşır. Hiç yenilenmeme olasılığı $r^n$ olduğundan \eqref{axis} çıkar.
+
+İki başlangıç ekseninin çevresinde, her biri düzgün ölçüde $q$ payı kaplayan iki ayrık pencere açalım. Dışarı düşen okumayı belirsiz sayalım. $0\le q\le1/2$. Doğru pencereye düşme olasılığı $t+(1-t)q$, karşı pencereye düşme olasılığı $(1-t)q$ olur. İkisinden birine düşme olasılığı $a_q=t+2q(1-t)$'dir. Belirsiz okumaları da saydığımızda toplam değişim uzaklığı hâlâ $t$'dir. Pencere içinde $a_q>0$ için $|u|=t/a_q$, dışarıda $|u|=0$. Dolayısıyla
+\begin{equation}
+ V=\frac34+\frac{[3t-a_q]_++[3t-2a_q]_+}{4}.\label{window}
+\end{equation}
+Bu ifade $a_q=0$ için de geçerlidir. Bilginin beklenen getiriyi artırması için tam koşul $t>q/(1+q)$ olur. $q=1/2$ için $X$ spin okumasıyla aynı ikili istatistik elde edilir. $q=0$ tam eksen saptamayı gerektiren ideal sınırdır. İki fiziksel taşıyıcıyı özdeş saymıyoruz.
+
+Örneğin $r=0{,}8$ ve sekiz geçiş için $t\simeq0{,}16777$ kalır. $q=1/2$ iken $V=0{,}75$, $q=1/8$ iken $V\simeq0{,}78187$ olur. İkinci okumada bazı sonuçları belirsiz olarak işaretlemek, geriye kalan sonuçlara daha fazla güvenmeyi sağlar. Belirsiz kartlar da ortalamaya dahildir. Eşik arşivdeki bedellerden gelir. Bir kozmolojik sabit değildir.
+
+\section{Bozon örneğinin seçimlere etkisi}
+\subsection{İşareti okumanın getirisi}
+Aşağıdaki hesapta \eqref{pair}'deki simetrik kodlamaya dönüyoruz. Denklem \eqref{mixture}'deki iki kaynak farklı bir sınama içindi. Burada tek çiftin işaretini bir oturumun ortamı olarak kullanıyoruz.
+
+Her yapay oturumda bir okuma yaptık. Dört ana kartın hepsinde aynı işaret tahmini kullanılıyor. Uçlarda yalnız bedel yeterlidir. Merkez örnekte $\lambda=1$ için en iyi ortak okuma ana başarıyı $0{,}5000$'den $0{,}5948$'e çıkarır. Bu artışın beklenen getiriyi değiştirmesi zorunlu değildir. Her pozitif ölçüm elemanı $E$ için $a_E=\langle L|E|L\rangle$, $b_E=\langle P|E|P\rangle$ yazalım. Pozitiflikten $|\langle L|E|P\rangle|\le\sqrt{a_Eb_E}$. Olasılığı pozitif bir sonuç için
+\begin{equation}
+ |\mathbb E[S\mid E]|\le
+ \frac{2|k|\sqrt{a_Eb_E}}{p a_E+(1-p)b_E}\le |\lambda C|.\label{post}
+\end{equation}
+Son eşitsizlik aritmetik ve geometrik ortalamalardan gelir. Merkez örnekte $0{,}19<1/3$ olduğu için, tek bir çift üzerinde hiçbir ölçüm dört ana bedelde beklenen getiriyi $3/4$ üzerine çıkaramaz. Bu sınama $C$'nin tüm güven bölgesine genellenemez.
+
+\begin{table}[!htbp]\centering\small
+\caption{Merkez örnek için yapay sonuçlar. $K$ bir okumayla doğru bulunan işaret sayısıdır. Son sütun 100\,000 bağımsız binom tekrarında $K\ge74$ oranıdır.}
+\label{trials}
+\begin{tabular}{lrrrr}\toprule
+Okuma & $\lambda$ & Kuramsal $A$ & İlk $K/128$ & Tekrar oranı\\\midrule
+Tek parçacık & 1 & $0{,}5000$ & $77/128$ & $0{,}04671$\\
+İki yerel sonuç & 1 & $0{,}5671$ & $85/128$ & $0{,}43675$\\
+Ortak okuma & 1 & $0{,}5948$ & $87/128$ & $0{,}68684$\\
+Ortak okuma & $1/2$ & $0{,}5474$ & $82/128$ & ---\\
+Ortak okuma & 0 & $0{,}5000$ & $77/128$ & ---\\\bottomrule
+\end{tabular}
+\end{table}
+Her eski grup numarasına yeni ve bağımsız bir yapay işaret atadık. Eski getiri hiçbir işareti ele vermez. İlk koşuda farklı okumalar karşılaştırma amacıyla aynı rastgele sayıları kullanıyor. Oturum sayısı 128'dir. Dört yanıtı ayrı denemeler saymadık. Tek yönlü $K\ge74$ kuralında bilgi yokken yanlış alarm olasılığı $0{,}04635$'tir. Ana koşulda ($\lambda=1$, ortak okuma) güç $0{,}68409$'dur. İlk koşuda kontrol de eşiği geçti. Bu yüzden sonradan ayrıca yapılan bağımsız tekrarları Tablo \ref{trials}'te veriyoruz. Bu sayımlar, girilen dağılımları denetler. Çarpıştırıcıda bellek gözlendiği sonucunu vermez.
+
+\subsection{Dolanıklık gerekli mi?}
+Ters yönde bir denetim için her tarafta yalnız iki düzey kullanalım. $\Pi_{ij}=|ij\rangle\langle ij|$ olsun.
+\begin{equation}
+ \sigma_+=\tfrac12(\Pi_{00}+\Pi_{11}),\quad
+ \sigma_-=\tfrac12(\Pi_{01}+\Pi_{10}),\quad
+ \sigma_s(v)=\tfrac{1+v}{2}\sigma_s+\tfrac{1-v}{2}\sigma_{-s}.
+ \label{sep}
+\end{equation}
+$0\le v\le1$ için durumlar çarpım durumlarının karışımlarıdır ve tekil marjinalleri aynıdır. İki sonucun eşit olup olmadığına bakmakla $t=v$ elde edilir. $v=1$ iken dolanıklık sıfır olsa da $A=W=1$ olur. Buna karşılık \eqref{neg}'de dolanıklık sürerken $A=1/2$ olabilir. Dolanıklık, seçtiğimiz işaretin okunması için tek başına ne gerekli ne de yeterlidir. İkinci bir kontrolde eski işareti her okumadan bağımsız ve adil yeni bir işaretle değiştirdik. Beklenen $A=1/2$ ve uçlarda bedeli kullanan kural için $W=3/4$ bulundu. Sonlu bir karıştırmada tam eşitlik beklenmez.
+
+\section{Kısmi bellek hangi koşullarda ispatlanır?}
+\subsection{İki taraflı ölçüt}
+İki geçmişten birini eşit olasılıkla seçelim. Başlangıçta bunları kusursuz ayırabildiğimizi varsayalım. Sabit bir okuma düzeninde sonuç dağılımları $P_+$ ve $P_-$ olsun. Bu okumaya göre \emph{kısmi} bellekten $0<t<1$ olduğunda söz edeceğiz. Bir özelliğin kusursuz korunup başkasının silinmesi de seçiciliktir. Bunun tek bir özellik için $0<t<1$ vermesi gerekmez.
+
+\textbf{Önerme.} Sonlu sonuç kümesinde sabit bir tahmin kuralının gerçek doğruluğu $a$ olsun. İki dağılımın her birinde ortak olarak bulunan bir alt dağılımın kütlesi $\omega$ olsun. O zaman
+\begin{equation}
+ 2a-1\le t=1-\sum_y\min\{P_+(y),P_-(y)\}\le1-\omega.\label{witness}
+\end{equation}
+\textbf{İspat.} Sol taraf \eqref{tv}'den gelir. Ortadaki eşitlik için her sonuçta $|x-y|=x+y-2\min(x,y)$ yazıp toplayalım. Ortak kütle en çok minimumların toplamıdır. Böylece $a>1/2$ ve $\omega>0$ birlikte kısmi belleği ispatlar. Tersine $0<t<1$ ise en iyi kararı ve noktasal minimumu seçerek iki koşulu da sağlarız.
+
+Bu sonuç seçilmiş okuma için kesindir. Kötü bir ölçüm tam belleği kısmi gösterebilir. Deneyde $a$ ve $\omega$ için örnek oranlarını doğrudan kullanmak yerine eşzamanlı alt güven sınırları gerekir. Örneğin bağımsız ve eşit önselli sınama çiftlerinde $a$ için tek yönlü binom alt sınırı, her koşullu hücre için de ayrı binom alt sınırları kurulabilir. Hücre sınırlarının noktasal minimumları toplanır. Toplam hata bütçesini tüm bu sınırlara bölmek birlikte geçerlilik verir. Kural önceden sabitlenir. $128$ yapay oturum bu deneyin yerini tutmaz.
+
+\subsection{Bir işareti daha kaç adım okuyabiliriz?}
+İşarete göre değişmeyen bir kanal uygulansın. Yan bilgi veya yeni bir işaret girişi olmasın. $t_n$ adım sonundaki durumların klasik toplam değişim ya da kuantum iz uzaklığı olsun. Çıkış ölçümünü kanalla birleştirerek girişte izin verilen bir ölçüm elde ederiz. Dolayısıyla ayırt etme başarısı artamaz \cite{watrous}.
+\begin{equation}
+ W-\tfrac34\le\tfrac14 t_n\le\tfrac14 t_0.\label{contract}
+\end{equation}
+Her adımda durum $1-r$ olasılıkla aynı bağımsız dağılımdan yenileniyorsa iki dağılımın farkında ortak terim silinir. Kalan kanalın daralmasıyla $t_n\le r^nt_0$ bulunur. Ayrı eksenler için \eqref{axis} eşitlik sağlar. $r=0{,}8$ ve $n=8$ için $t_n=0{,}16777$ dolayında, en iyi dengeli doğruluk ise yaklaşık $0{,}79194$'tür. Aynı eksenin karşıt yönlerini kodlarsak ilk adımda $t_n=0$ olur. Toplam 72 dağılım çifti ve 576 karar tablosunu tam kesirlerle sınadık.
+
+Yenileme oranı sabitse $0<r<1$ için sonlu adımda kalan bilgi, sonsuz adım sınırında yok olur. Başlangıçsız bir dizide bir önceki olayın izi ile sonsuz uzak geçmişin izi ayrılmalıdır. Bir sınır aşımı, önce kanalın eksiksizliğini, yan bilgiyi ve hata modelini yeniden sınamayı gerektirir.
+
+\subsection{Zamansal deneyin farkı}
+Bir girdinin daha sonra okunması, aradaki sürecin Markov özelliğini yitirmesini gerektirmez. Bir Markov zinciri de girdinin izini şu anki durumla iletebilir. Daha güçlü soruda aradaki sistemi aynı durumda yeniden hazırlarız. Eski işlemler yine geleceği etkiliyor mu? Bu noktada ara müdahaleye dayalı Markov ölçütü önemlidir \cite{pollock}. Guo ve arkadaşlarının foton deneyinde belirli ara ölçümler geçmişle gelecek arasındaki bağıntıyı silebilmiştir \cite{guo}. Bu deney zaman sırasını sınamanın fiziksel bir örneğidir. Bozon çiftinin açısal dağılımında aynı müdahale yapılmamıştır.
+
+\section{Aynı yasa mı, aynı geçmiş mi?}
+\subsection{Dizinin verdiği koşullar}
+İlk makalede ayrılan fiziksel ve felsefi sorulara dönelim \cite{p1}. Konformal geçişte bir iz üretmekle o izi geçişten taşıyan bir serbestlik derecesi bulmak farklı hesaplardır \cite{p3,p4,p10}. Sınırın iki yanında enerji kalması, önceki uzaysal örüntünün de taşındığını tek başına göstermez. Eşleme koşulu, sonraki bileşenin fiziksel yorumunu dahi değiştirebilir \cite{p19,p22}.
+
+Aksiyon alanı bu ayrımı somutlaştırır. Tek adyabatik kipte korunabilen eğrilik pertürbasyonu ile bir soğurmadan çıkan faz pertürbasyonunun aktarım katsayıları farklı olabilir \cite{p61,p62,p63}. Olayların ağırlıklı toplamı, yükün hangi alana geçtiğine ve hareket sonrasındaki eşlemeye bağlıdır \cite{p64,p65}. Momentumun sıfır veya sabit olması fazın da sabit kalmasına yetmez. Işınım ve kalan potansiyel de hesaba girer \cite{p68,p70,p73}. Yeniden ısınmada iki bileşenin başlangıç farkı kısmen sönebilir \cite{p75}. Radyonun kalan salınımı ile ağır kipler aktarım tarihine duyarlıdır \cite{p79,p80}. Bu mekanizmaların hiçbiri tek başına bir tam kozmolojik çevrim boyunca ölçülmüş işaret vermez.
+
+Makale 83'teki eşit yön olasılıkları altında doğrusal faz yanıtının varyansı $r$'yi ayırmaz. En az iki ağırlık sıfırdan farklıysa standartlaştırılmış dördüncü moment $r$ ile kesin artar. Bu sonuç Makale 83'teki (4.5) denkleminde pozitif ağırlıklı kuvvetlerin toplamından çıkar \cite{p83}. Bu, belirli bir aile içinde bir parametreyi belirler. Aynı anda üretilen iki eksen ortak bir kaynakla aynı uç dağılımını verebilir. Denklem \eqref{mixture} benzer bir belirsizliği çiftin bütün ölçümlerine taşır.
+
+\subsection{Kuralın aynılığından ne çıkar?}
+Ölçülebilir bir etkin parametre iki değer alabilsin. $g_i=g_*+\gamma S_i$ ve $\gamma\ne0$ olsun. $S_1$ adil seçilsin. Adım başına $c$ olasılıkla işaret kopyalansın, diğer durumda yeniden adil çekilsin. Bir sonrakinin aynı olma olasılığı $c+(1-c)/2$ olduğundan
+\begin{equation}
+ \Pr(S_1=\cdots=S_n)=\left(\frac{1+c}{2}\right)^{n-1}.\label{persistent}
+\end{equation}
+Sekiz dönemde bağımsız çekilişte olasılık $1/128$'dir. Kusursuz kopyalama ile bir kez seçilip her dönemde ortak kalan değer aynı diziyi verir. Bu iki açıklamayı yalnızca aynılığı gözleyerek ayıramayız. Sayı, iki değerli bir modelin olasılığıdır. Evrenin rastlantıyla oluşmasının olasılığı değildir.
+
+TH-000 açısından değişmeden kalan kural, o kurala uyan geçmişlerden hangisinin gerçekleştiğini tek başına söylemez. Farklı kuralları karşılaştırıyorsak gözlem kural hakkında bilgi verebilir. Döngüler arasındaki farkı taşıyabilecek şey değişen durumdur. Önceki durum bir sonraki etkin parametreyi belirlese bile hangi durumun hangi parametreye dönüştüğünü açıklayan bir bağıntıya hâlâ ihtiyaç vardır. Başlangıcı olmayan bir zincirde de bu soru kalır \cite{p82}.
+
+\subsection{Kayıt yeni bir sonucu belirliyor mu?}
+Şimdi adil $S_i$ ile birbirinden ve $S_i$'den bağımsız iki gürültü işareti $N,V_0$ alalım. Ortalamaları $\tau,\beta\in[0,1]$ olsun. Okunabilen klasik kayıt $M=S_i N$ olsun. İki yapı kuralım.
+\begin{equation}
+ \mathrm{I}:\ S_{i+1}=M V_0,\qquad
+ \mathrm{II}:\ S_{i+1}=S_i N V_0.\label{paths}
+\end{equation}
+Doğal akışta iki model aynı $(S_i,M,S_{i+1})$ üçlüsünü verir. Her ikisinde $\mathbb E[S_iS_{i+1}]=\tau\beta$ olur. Yalnızca $M$'yi dışarıdan değiştirip diğer değişkenleri üreten mekanizmaları koruyalım \cite{pearl}.
+\begin{equation}
+ \mathbb E[g_{i+1}\mid\mathrm{do}(M=+1)]-
+ \mathbb E[g_{i+1}\mid\mathrm{do}(M=-1)]
+ =\begin{cases}2\gamma\beta&\mathrm{I},\\0&\mathrm{II}.\end{cases}\label{do}
+\end{equation}
+İkinci yapıda çıktı değişmeden kalır, çünkü aynı girdiler kaydı kullanmadan da çıktıya ulaşır. $\beta>0$ olduğunda müdahale iki modeli ayırır. $\tau=0$ ve $\beta>0$ durumunda eski işareti okumak olanaksızdır, ama yeni bir değer yazmak ilk yapıda yine etkili olur. Bilginin korunması ile kayda müdahale edebilmek ayrı özelliklerdir.
+
+\subsection{Kozmolojik sınama}
+Önce belirli bir geçiş geometrisinde fiziksel bir alan değişkeni, bir kesit ve sonraki gözlenebilir nicelik seçilmelidir \cite{marsh,bounce}. Örneğin sabit yoğunluk kesitinde görünen değişkenleri eşleyip yalnız aday fazı değiştirerek tam bir döngünün iki çözümü karşılaştırılabilir. Kısıtlar iki hazırlamaya da izin vermelidir. Adım küçültüldüğünde ve kip sayısı artırıldığında kalan fark, önce indirgenmiş durum tanımını sınar. Böyle bir tam çevrim hesabı burada yapılmamıştır.
+
+Bir sonraki denetim, aynı anda hazırlanan ortak kaynak ile aktarımı ayırabilecek bağımsız tarihlemedir. Makale 83'ün dört kayıtlı, çapraz hatasız ve Gauss faz yayılımlı modelinde ikinci ve dördüncü harmoniklerden elde edilen $Q_2,Q_4$ ile altıncı harmonik önceden sınanabilir. O makalenin kazançları giderilmiş oranlarıyla $Q_6^3Q_2^5=Q_4^8$ olmalıdır \cite{p83}. Bu eşitliğin bozulması o özel modeli zorlar. Sağlanması tek başına olayların sırasını belirlemez. Başka bir kozmolojik öneride, Planck ve WMAP verilerinde aranan düşük varyanslı halkalar ve Hawking noktaları, olağandışı sıcaklık bölgeleri hesaba katıldığında ilgili taramada anlamlı sonuç vermemiştir \cite{bodnia}. Bu arama burada kurulan faz modelini doğrudan sınamaz.
+
+\section{Karar deneyi ve iradenin sınırı}
+Makaleyle verilen iki dildeki çevrimdışı form bir pilot önerisidir. Katılımcı verisi toplanmadı. İlk tasarımda 32 seçim vardı. İşaretin tek başına yeterli olduğu fark edilince iki uç bedel her iki tura da eklendi. Böylece oturumda 36 seçim ve puanlanmayan bir örnek bulunur.
+
+Önce dört eski durum dörder kez karışık sırada sunulur. Bu 16 alıştırmada yalnız seçilen yöntemin sonucu görünür. Sonra geri bildirim olmadan 10 seçim yapılır. Altısı $I$ ve $O$ kartlarıdır. Kalan dört kontrol $(m,f)=(1,3),(1,5),(3,11),(3,13)$ puana girmez. Aradaki örnekte $m=2,f=8$ için $T$ sonucu gösterilir ya da saklanır. Ortam işareti ile gösterme kararı birbirinden bağımsız, eşit olasılıkla ve oturum başında birer kez atanır. Aynı 10 seçim yeniden karıştırılarak sunulur.
+
+Her kişinin ilk tam oturumunda $d$ ana doğruluğun son ve ilk değerleri arasındaki fark olsun. $j=1$ örneğin gösterilmesini, $j=0$ saklanmasını göstersin. Birincil karşılaştırma
+\begin{equation}
+ \Delta=\tfrac12\sum_{s=\pm1}(\overline d_{s,1}-\overline d_{s,0}).\label{contrast}
+\end{equation}
+olarak tanımlanır. $W$ ikincil bir ölçüdür. Katılım öncesinde örneklem büyüklüğü, eksik oturumlar ve ön bilgi için kurallar belirlenmelidir. Dört gruptan biri boşsa karşılaştırma raporlanmaz. Tek bir kişinin puanı bir anlamlılık sınaması sağlamaz. Gösterilen sonucun dikkati de değiştirebileceği hesaba katılmalıdır. Deney, örneği göstermenin toplam etkisini sınar.
+
+Yeni bilgiyle daha iyi seçim yapan bir kişiyle aynı yanıtları veren otomatik bir düzenek kurulabilir. Bu nedenle kararın girdilere duyarlılığı ile karar verenin bilinçli iradesi ayrı sorulardır \cite{p84,p85}. Bir alt düzeyde gözlenen seçiciliği üst düzey bir iradeye bağlamak, bu düzenekten farklı bir öngörü gerektirir.
+
+\section{Sonuç}
+CERN çalışması, parçacıkların ayrı ayrı okunmasında kaybolabilecek bir ayrımın ortak ölçümde nasıl aranacağını düşünmek için somut bir örnek sunuyor. Başlıktaki sorunun yanıtını \eqref{mixture} belirliyor. Önceden kaydedilmiş bir işaret ya da onun yerini tutacak bağımsız bir gözlem olmadan aynı çift verisi iki geçmişle de uyumludur. İşaret her çift için bağımsız ve adil seçilirse bu eşdeğerlik her örneklem büyüklüğünde sürer.
+
+Tek bir geçmişte tüm çiftler aynı işareti paylaşırsa durum değişir. Koşullu olarak bağımsız çiftlerden, uygun bir ölçüm ve $0<p<1$ altında, $C+s\delta$ kestirilebilir. Ancak $C$ bağımsız olarak bilinmiyorsa işaretten bağımsız bir kaynak da $C^\prime=C+s\delta$ seçimiyle aynı veriyi verir. Bu durumda katsayının ne kadar hassas ölçüldüğü ile kökeninin belirlenip belirlenemediği ayrı sorulardır.
+
+İki geçmişin erişilebilir dağılımları kısmen örtüşüyorsa ve aynı değilse, seçilen okuma için kısmi bellek ispatlanır. Faz örneği bunun nasıl gerçekleştiğini gösterir. Evrenimiz için açık kalan adım, farklı geçmişleri fiziksel olarak tanımlamak ve günümüze kadar taşınmış, başka kaynaklardan ayırt edilebilir bir kayıt bulmaktır. TH-000 kapsamında durumun bıraktığı iz, o durumu taşıyan kuralın kökeni sorusunu açık bırakır. Bir yaratıcıya olasılık atamıyoruz.
+
+\section*{Katkı beyanı}
+Makalenin hazırlanmasında yapay zeka araçları da kullanılmıştır.
+\begin{thebibliography}{99}\small
+\bibitem{p82} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417053}{Cyclic Cosmology Series 82} (2026).
+\bibitem{p83} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417909}{Cyclic Cosmology Series 83} (2026).
+\bibitem{p84} T. Hakani, \href{https://doi.org/10.5281/zenodo.25419558}{Cyclic Cosmology Series 84} (2026).
+\bibitem{p85} T. Hakani, \href{https://doi.org/10.5281/zenodo.25421878}{Cyclic Cosmology Series 85} (2026).
+\bibitem{atlas} ATLAS Collaboration, \href{https://doi.org/10.1103/y1nh-1b82}{Measurements of $Z$-boson pair entanglement in decays of Higgs bosons at the ATLAS experiment}, \href{https://arxiv.org/abs/2603.26463}{arXiv:2603.26463} (2026).
+\bibitem{cms} CMS Collaboration, \href{https://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/HIG-25-011/CMS-PAS-HIG-25-011_Table_003.pdf}{CMS-PAS-HIG-25-011, Table 3}, \href{https://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/HIG-25-011/index.html}{Figure 12}, preliminary (2025).
+\bibitem{gao} L. Gao for CMS, \href{https://indico.cern.ch/event/1598890/contributions/7072496/attachments/3273321/5848087/report.pdf}{Blois meeting, slides 10--11}, 12 May 2026.
+\bibitem{watrous} J. Watrous, \href{https://cs.uwaterloo.ca/~watrous/TQI/TQI.double.pdf}{The Theory of Quantum Information}, Theorem 3.4 (2018).
+\bibitem{peres} A. Peres, \href{https://arxiv.org/abs/quant-ph/9604005}{Separability criterion for density matrices}, Phys. Rev. Lett. 77, 1413 (1996).
+\bibitem{hjw} L. P. Hughston, R. Jozsa and W. K. Wootters, \href{https://doi.org/10.1016/0375-9601(93)90880-9}{A complete classification of quantum ensembles having a given density matrix}, Phys. Lett. A 183, 14--18 (1993).
+\bibitem{wu} Y. Wu, \href{https://www.stat.yale.edu/~yw562/teaching/598/lec04.pdf}{ECE 598, Lecture 4}, Theorem 4.2 (2016).
+\bibitem{blackwell} D. Blackwell, \href{https://doi.org/10.1214/aoms/1177729032}{Equivalent comparisons of experiments}, Ann. Math. Statist. 24, 265--272 (1953).
+\bibitem{preskill} J. Preskill, \href{https://www.preskill.caltech.edu/ph219/chap3_15.pdf}{Lecture notes for Physics 219, chapter 3}, Sec. 3.4.2.
+\bibitem{marsh} D. J. E. Marsh, \href{https://arxiv.org/abs/1510.07633}{Axion cosmology}, Phys. Rep. 643, 1--79 (2016).
+\bibitem{pollock} F. A. Pollock et al., \href{https://doi.org/10.1103/PhysRevLett.120.040405}{Operational Markov condition for quantum processes}, Phys. Rev. Lett. 120, 040405 (2018).
+\bibitem{guo} Y. Guo et al., \href{https://doi.org/10.1103/PhysRevLett.126.230401}{Experimental demonstration of instrument-specific quantum memory effects and non-Markovian process recovery for common-cause processes}, Phys. Rev. Lett. 126, 230401 (2021).
+\bibitem{p1} T. Hakani, \href{https://doi.org/10.5281/zenodo.24534634}{Cyclic Cosmology Series 1} (2026).
+\bibitem{p3} T. Hakani, \href{https://doi.org/10.5281/zenodo.24535059}{Cyclic Cosmology Series 3} (2026).
+\bibitem{p4} T. Hakani, \href{https://doi.org/10.5281/zenodo.24621881}{Cyclic Cosmology Series 4} (2026).
+\bibitem{p10} T. Hakani, \href{https://doi.org/10.5281/zenodo.24636084}{Cyclic Cosmology Series 10} (2026).
+\bibitem{p19} T. Hakani, \href{https://doi.org/10.5281/zenodo.24658321}{Cyclic Cosmology Series 19} (2026).
+\bibitem{p22} T. Hakani, \href{https://doi.org/10.5281/zenodo.24660214}{Cyclic Cosmology Series 22} (2026).
+\bibitem{p61} T. Hakani, \href{https://doi.org/10.5281/zenodo.25229569}{Cyclic Cosmology Series 61} (2026).
+\bibitem{p62} T. Hakani, \href{https://doi.org/10.5281/zenodo.25232420}{Cyclic Cosmology Series 62} (2026).
+\bibitem{p63} T. Hakani, \href{https://doi.org/10.5281/zenodo.25232356}{Cyclic Cosmology Series 63} (2026).
+\bibitem{p64} T. Hakani, \href{https://doi.org/10.5281/zenodo.25279360}{Cyclic Cosmology Series 64} (2026).
+\bibitem{p65} T. Hakani, \href{https://doi.org/10.5281/zenodo.25285955}{Cyclic Cosmology Series 65} (2026).
+\bibitem{p68} T. Hakani, \href{https://doi.org/10.5281/zenodo.25319757}{Cyclic Cosmology Series 68} (2026).
+\bibitem{p70} T. Hakani, \href{https://doi.org/10.5281/zenodo.25323646}{Cyclic Cosmology Series 70} (2026).
+\bibitem{p73} T. Hakani, \href{https://doi.org/10.5281/zenodo.25330323}{Cyclic Cosmology Series 73} (2026).
+\bibitem{p75} T. Hakani, \href{https://doi.org/10.5281/zenodo.25376613}{Cyclic Cosmology Series 75} (2026).
+\bibitem{p79} T. Hakani, \href{https://doi.org/10.5281/zenodo.25409094}{Cyclic Cosmology Series 79} (2026).
+\bibitem{p80} T. Hakani, \href{https://doi.org/10.5281/zenodo.25410877}{Cyclic Cosmology Series 80} (2026).
+\bibitem{pearl} J. Pearl, \href{https://doi.org/10.1214/09-SS057}{Causal inference in statistics. An overview}, Stat. Surv. 3, 96--146 (2009).
+\bibitem{bounce} R. Brandenberger and P. Peter, \href{https://arxiv.org/abs/1603.05834}{Bouncing cosmologies. Progress and problems}, Found. Phys. 47, 797--850 (2017).
+\bibitem{bodnia} E. Bodnia et al., \href{https://arxiv.org/abs/2208.06021}{The quest for CMB signatures of conformal cyclic cosmology}, arXiv:2208.06021.
+\end{thebibliography}

@@ -1,0 +1,347 @@
+\title{The CERN boson study\\A countdown to a glimpse of partial memory?}
+\author{Tolga Hakani}
+\maketitle
+\setlength{\emergencystretch}{3em}
+\hyphenpenalty=10000\relax
+\begin{abstract}
+Can spin correlations in a pair of bosons reveal a trace of an earlier preparation? In our example the pair data alone cannot settle this question. We prove that a source carrying a partially readable sign and a source independent of the sign can give the same quantum state when preparation labels are unavailable. For illustrative parameters from a preliminary CMS report, ideal sign discrimination succeeds with probabilities of $59.48\%$ and $50\%$. These accuracies are model predictions. The ATLAS entanglement evidence does not distinguish the histories. If the readout distributions have total variation distance $t$, the maximum balanced accuracy in our six-condition decision task is $(3+t)/4$. Equal accuracies can yield different payoffs. In a phase model, direction is lost while axis information is partly retained. We then give an intervention distinguishing two models in which a record either determines a later effective parameter or merely correlates with it. The calculations are theoretical and synthetic. We perform no collider event reanalysis and report no participant data or observational trace from a prior cosmic cycle.
+\end{abstract}
+\noindent\textbf{Keywords} Partial memory, boson entanglement, causality, cyclic cosmology.
+
+\section{The joint record of two bosons}
+Imagine a joint feature in the products of a decay at CERN. Does it describe how the particles were prepared together, or can it also reveal a value selected at an earlier event? Testing the second possibility requires us to specify what would change under different histories in the same apparatus. Section \ref{sec:pair} compares the two questions using the same density matrix. A glimpse of memory in the title means a distinction accessible to a specified measurement.
+
+A past event can change a decision we make today. The event must leave a trace, the trace must reach us, and the decision must depend on it. Two events governed by the same law need satisfy none of these conditions. Repeated coin tosses can follow the same probability law while the most recent toss tells us nothing about the preceding one.
+
+The Rule Priority Hypothesis (TH-000) distinguishes explaining a state by its predecessor and a law from justifying the law itself \cite{p82}. Paper 83 showed how a phase can lose its orientation while retaining its axis \cite{p83}. Papers 84 and 85 studied when a record capable of correcting an error would be selected \cite{p84,p85}. Here we ask which choices can change in response to retained information.
+
+We formulate the same mathematical question in two settings. In an experiment we know where the archive is incomplete and can disclose a new outcome. In cosmology we cannot prepare the past state ourselves. We must establish what the transfer mechanism preserves and whether a different source could reproduce the same observations.
+
+\section{Information held jointly by two particles}\label{sec:pair}
+\subsection{Experimental input and additional assumptions}
+The ATLAS and CMS experiments at CERN examined spin correlations of two bosons in $H\to ZZ^*\to4\ell$ decays \cite{atlas,cms}. A complementary ATLAS test using the full angular distribution and Standard Model assumptions about the decays disfavored the separable-state hypothesis by $4.7$ standard deviations relative to the entangled Standard Model hypothesis. The expected significance was $4.9$ standard deviations. The measurements agree with the Standard Model. They do not show that one particle delivered a record of the past to the other.
+
+We use the $(f_L,C_{\parallel})$ scan in the preliminary CMS report. For the fit corresponding to Figure 12, Table 3 gives the longitudinal fraction $p=f_L=0.53^{+0.06}_{-0.07}$ and the coefficient connecting longitudinal and transverse amplitudes $C=C_{\parallel}=0.19^{+0.46}_{-0.45}$ \cite{cms,gao}. We impose $f_\perp=0$ as a restriction of our two-component model below. The $95\%$ profile interval $[-0.68,1.00]$ for $C$ includes zero. We use the central values only as a calculation point. The significance reported by ATLAS cannot be assigned to the departure of this coefficient from zero.
+
+\subsection{Where is the sign encoded?}
+Use three helicities for each spin. Let $|L\rangle=|00\rangle$ and $|P\rangle=(|{+}{+}\rangle+|{-}{-}\rangle)/\sqrt{2}$. We introduce two possible signs and additional damping. The signs do not represent two event classes observed in the experiment.
+\begin{align}
+ \rho_s={}&p|L\rangle\langle L|+(1-p)|P\rangle\langle P|
+ -s k\left(|L\rangle\langle P|+|P\rangle\langle L|\right),\nonumber\\
+ k={}&\lambda C\sqrt{p(1-p)},\qquad s=\pm1,\quad 0\le\lambda\le1.\label{pair}
+\end{align}
+The factor $\lambda$ reduces only the interference between $L$ and $P$. Flipping the sign of the local $|0\rangle$ component on one side with probability $(1-\lambda)/2$ implements this transformation. It preserves the relative phase of the two transverse terms within $P$.
+
+Trace distance is half the sum of the absolute eigenvalues of the state difference. With equal priors the best success probability is half the sum of one and this distance \cite{watrous}. Each particle has reduced state $\operatorname{diag}((1-p)/2,p,(1-p)/2)$, independent of $s$. The only potentially nonzero eigenvalues of the difference of the two states are $\pm2|k|$. The joint trace distance and optimal equal-prior discrimination probability are
+\begin{equation}
+ t_{\rm pair}=2|k|,\qquad P_{\rm opt}=\tfrac12+|k|.\label{joint}
+\end{equation}
+The ideal readout in the basis $(|L\rangle\pm|P\rangle)/\sqrt2$ attains this value. Information is also accessible by multiplying the results of two separate $J_x$ measurements. The entries of $J_x$ between adjacent helicities are $1/\sqrt{2}$ and its other entries vanish. For $Q=J_x\otimes J_x$ we have $\langle Q\rangle_s=-s\sqrt2 k$ and $\langle Q^2\rangle_s=(1+p)/2$. Since the outcomes are $-1,0,1$, these two moments determine the distribution. Its total variation distance between signs is $t_{\rm pair}/\sqrt2$. For $k>0$, $Q=-1$ favors the guess $s=+1$. For $Q=0$ we guess with equal probabilities. Both readouts are ideal operations distinct from detector event reconstruction.
+
+The magnitudes of the negative eigenvalues after partial transposition on the second particle are $(1-p)/2,|k|/\sqrt2,|k|/\sqrt2$, allowing zero terms. A negative eigenvalue suffices to certify entanglement \cite{peres}. Thus
+\begin{equation}
+ \mathcal N=\frac{\|\rho_s^{\mathrm{T}_2}\|_1-1}{2}
+ =\frac{1-p}{2}+\sqrt{2}|k|.\label{neg}
+\end{equation}
+At the central benchmark with $\lambda=0$, we have $\mathcal N=0.235$ while $\rho_+=\rho_-$. Entanglement survives. No trace of the encoded sign remains. Removing every off-diagonal term would also destroy entanglement in this example.
+
+\subsection{Identical measurement statistics, different histories}
+Different preparations can give the same density matrix. For a general classification of pure-state ensembles see \cite{hjw}. Our contribution is to quantify this ambiguity in the boson example with two explicit preparations and a decision task.
+
+Averaging the two signs in \eqref{pair} equally cancels the interference term. This mixture cannot represent a sample fitted to the nonzero CMS central coefficient. For a stronger test, let $R(c)$ denote \eqref{pair} with $s\lambda C$ replaced by $c$. For $|c|\le1$ this matrix is physical since the determinant of its two-dimensional block is $p(1-p)(1-c^2)\ge0$.
+
+An independent fair sign is chosen in advance for every pair. The first source always prepares $R(C)$ independently of the sign. It never encodes the sign. The second prepares $R(C+s\delta)$, where $|\delta|\le1-|C|$. Affine dependence on the coefficient gives
+\begin{equation}
+ \tfrac12 R(C+\delta)+\tfrac12 R(C-\delta)=R(C),\qquad
+ t_{\rm tag}=2|\delta|\sqrt{p(1-p)}.\label{mixture}
+\end{equation}
+Here $t_{\rm tag}$ is the trace distance of the two sign-conditioned states in the second source. In the first it is zero. With the sign record withheld, both sources give probability $\operatorname{Tr}[E R(C)]$ for every measurement effect $E$. Because preparations on distinct pairs are independent, the joint state for $N$ pairs is $R(C)^{\otimes N}$ for either source. Increasing the sample size or even measuring all pairs collectively cannot distinguish these explanations. A sign shared across many pairs would invalidate this product argument.
+
+Set $p=0.53$, $C=0.19$ and $\delta=0.19$. The second source has coefficients $0.38$ and zero. Optimal sign discrimination succeeds with probability $1/2$ for the first source and $0.59483$ for the second. Both give the same untagged $\langle Q\rangle\simeq-0.13411$. We chose $\delta$. It was not estimated by the experiment.
+
+For $\delta\ne0$ and $0<p<1$, one way to distinguish the sources is to keep an independent record of the preparation sign, hide it during prediction and compare it with the prediction afterwards. For example, the difference of conditional means is zero for the first source and $-2\sqrt2\,\delta\sqrt{p(1-p)}$ for the second. A temporal test also has to ensure that the sign is set in advance and cannot reach the reader through another path. This proposal requires controlled preparations. We assume no such label in the existing boson data.
+
+\begin{table}[!htbp]\centering\small
+\caption{Two theoretical sources with identical untagged pair states. The last column gives the best prediction accuracy that could be checked against a prior sign record.}
+\label{origins}
+\begin{tabular}{lrrrr}\toprule
+Source & $c_+$ & $c_-$ & $\langle Q\rangle$ & $P_{\rm opt}$\\\midrule
+Independent of sign & $0.19$ & $0.19$ & $-0.13411$ & $0.50000$\\
+Depends on sign & $0.38$ & $0$ & $-0.13411$ & $0.59483$\\\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{0.91\linewidth}\footnotesize We use our stated phase convention for $\langle Q\rangle$. At fixed $J_x$ axes, reversing both interference coefficients reverses the mean. The quantities $t_{\rm tag}$ and $P_{\rm opt}$ are unchanged since $|c_+-c_-|$ stays fixed. Equation \eqref{neg} also depends on $k$ only through $|k|$.\end{minipage}
+\end{table}
+
+\section{Two environments indistinguishable from the archive}
+Table \ref{origins} relates a reading to its past. We next ask when this relation changes a choice.
+
+An archivist selects one method for all four records in a group. The free method $G$ is the reference. Each of $m$ special records gives the paid method $T$ a four-point advantage. The fee per group is $f$. The 128 synthetic groups of the preliminary study contain only the pairs $(m,f)=(1,8),(1,16),(3,8),(3,16)$, with frequencies 39, 30, 25 and 34 respectively. Subtracting the score of $G$ from both scores in each row gives the relative payoff $4m-f$ for $T$.
+
+Allow exactly two special records to complement or interfere with each other. Let $S=+1,-1$ denote two equally likely environments. The sign stays fixed throughout a session. Define the net difference by
+\begin{equation}
+ D_S(m,f)=4m-f+3S\,\mathbf{1}\{m=2\}.
+ \label{net}
+\end{equation}
+We chose the three-point effect to construct the comparison. None of the 128 past outcomes can measure it. Even an infinite repetition of the four historical settings would give identical predictions in both environments at those settings.
+
+Among the 85 combinations of $m=0,\ldots,4$ and $f=0,\ldots,16$, the environments call for strictly opposite choices exactly when $m=2$ and $5<f<11$. At $f=8$ the outcome of $T$ is $3S$. We will disclose or withhold the result of this single example. The example does not contribute to the score.
+\begin{table}[!htbp]\centering\small
+\caption{Net differences and the higher-scoring method for two special records.}
+\label{fees}
+\begin{tabular}{lrrrrrrr}\toprule
+Fee & 4 & 6 & 7 & 8 & 9 & 10 & 12\\\midrule
+$D_+$ & 7 & 5 & 4 & 3 & 2 & 1 & $-1$\\
+$D_-$ & 1 & $-1$ & $-2$ & $-3$ & $-4$ & $-5$ & $-7$\\
+$S=+1$ & T&T&T&T&T&T&G\\
+$S=-1$ & T&G&G&G&G&G&G\\\bottomrule
+\end{tabular}
+\end{table}
+Write $I=\{6,7,9,10\}$ for the four core fees in the initial design. A problem arises. Always choosing $T$ after a positive example and $G$ after a negative one yields the highest score on all four cards. This requires no attention to the fee. We therefore added two outer fees $O=\{4,12\}$ with the same $m$. Both environments favor $T$ at the first and $G$ at the second.
+
+\section{Distinguishable information and choice}
+\subsection{Two accuracy measures}
+Let $A$ and $B$ denote the probabilities of choosing the better option on the core and outer cards, respectively. Average uniformly over the fees within each set and equally over the two environments. Give each set equal total weight.
+\begin{equation}
+ W=(A+B)/2. \label{balanced}
+\end{equation}
+A fee-only rule has $A=1/2$. A rule using only the preceding sign has $B=1/2$. Every mixture of the two chosen before observing the sign or fee satisfies $W\le3/4$. This is a population bound. It supplies no significance threshold for an individual score.
+
+The result extends to a larger class. Let $p_{f,s}$ be the probability of choosing $T$ at the given fee and sign. If $p_{f,+}-p_{f,-}=d$ is independent of the fee, then $A=(1+d)/2$. At the outer fees $p_{4,+}\le1$ and $p_{12,-}\ge0$, so
+\begin{equation}
+ B=\tfrac12+\tfrac12(p_{4,+}-p_{12,-}-d)\le 1-d/2.
+ \label{additive}
+\end{equation}
+This again gives $W\le3/4$. Exceeding the bound implies that the effect of the sign varies with the fee. The converse need not hold.
+
+\subsection{A sharp bound for partial memory}
+Let $Z$ be the complete record available about the sign at decision time. Conditional on the sign, its law is independent of the fee. The selector uses only $Z$, the fee and independent randomness. Write $P_+$ and $P_-$ for the two record distributions and $t$ for their total variation distance.
+\begin{equation}
+ t=\sup_E |P_+(E)-P_-(E)|,\qquad
+ A_{\max}=\frac{1+t}{2},\qquad W_{\max}=\frac{3+t}{4}.\label{tv}
+\end{equation}
+If $E$ is the region where $T$ is chosen at a core fee, accuracy is $[1+P_+(E)-P_-(E)]/2$. An optimal region is where the first density exceeds the second relative to a common measure. Randomization cannot improve it. This is the standard equal-prior binary testing identity \cite{wu}. At the outer fees, using the fee alone always achieves $B=1$, proving \eqref{tv}. Under these conditions $t\ge\max(0,4W-3)$ bounds the required distinguishability from below given population accuracy.
+
+Partial memory here does not mean that some percentage of every past detail survives. The quantity $t$ measures how well the accessible record distinguishes two specified preparations. If the sign were redrawn independently for each new card, even a perfect record of the previous sign would convey no information about the new one.
+
+\section{Equal accuracy, different payoffs}
+A mistake may cost one point in one decision and five in another. The decision problem matters in comparing experiments \cite{blackwell}. We now maximize the expected net payoff per choice over the four core cards only. Method $G$ yields zero. Writing $u=\mathbb E[S\mid Z]$, the conditional payoff of $T$ is $8-f+3u$. The selector takes $T$ when this is positive. Let ties go to $G$.
+Under the equal mixture of the two environments, $\mathbb E[u]=0$ and $\mathbb E|u|=t$. The latter identity follows by multiplying $u=(p_+-p_-)/(p_++p_-)$ by the mixture density, where $p_\pm$ are the record densities. Write $[x]_+=\max(0,x)$ and pair fees on opposite sides of 8. Then
+\begin{align}
+ \tfrac14\sum_{f\in I}[8-f+3u]_+&=\tfrac32 u+h(|u|),\nonumber\\
+ h(x)&=\tfrac14\left[\max(1,3x)+\max(2,3x)\right].\label{function}
+\end{align}
+The optimal expected payoff is $V=\mathbb E[h(|u|)]$. The function $h$ is convex. Jensen's inequality gives the lower bound and the chord through the two endpoints gives the upper bound.
+\begin{equation}
+ h(t)\le V\le(1-t)h(0)+t h(1)=\frac{3(1+t)}4.\label{value}
+\end{equation}
+Both bounds are attainable for each $t$. A symmetric readout with error probability $e=(1-t)/2$ has constant $|u|=t$. At the other extreme the record gives the correct sign with probability $t$ and reports an erasure otherwise. Now $|u|$ takes only the values 0 and 1. The erasure flag conveys how much the record can be trusted on that decision.
+\begin{figure}[!htbp]\centering
+\includegraphics[width=0.87\linewidth]{results/value_EN.pdf}
+\caption{Range of optimal expected payoffs at fixed distinguishability. Both bounds allow a maximum core accuracy of $3/4$ at $t=1/2$.}
+\label{figvalue}
+\end{figure}
+
+For example, a sign reversed with probability one quarter gives $t=1/2$. At $f=6$, even a negative reading leaves a conditional gain of $2-3/2=1/2$ points for $T$. Taking $T$ in this case is wrong more often but pays more when right. Table \ref{policies} illustrates the difference. Figure \ref{figvalue} shows the payoff advantage of an erasure flag at the same $t$.
+\begin{table}[!htbp]\centering\small
+\caption{Symmetric error $e=1/4$. Payoffs are averaged over core cards only.}
+\label{policies}
+\begin{tabular}{lrrrr}\toprule
+Decision rule & $A$ & $B$ & $W$ & Payoff\\\midrule
+Fee alone, take $T$ if $f<8$ & $1/2$ & 1 & $3/4$ & $3/4$\\
+Read sign alone & $3/4$ & $1/2$ & $5/8$ & $3/4$\\
+Sign on core, fee on outer cards & $3/4$ & 1 & $7/8$ & $3/4$\\
+Maximize conditional payoff & $5/8$ & 1 & $13/16$ & $7/8$\\\bottomrule
+\end{tabular}
+\end{table}
+There are $2^{12}=4096$ deterministic maps for two signs and six fees. With error-free readout, 16 answer all four core cards perfectly. Only one is also perfect at the outer fees. This is uniqueness of a response table. Different physical mechanisms can implement the same table. We also scanned pairs of three-output distributions on a probability mesh of $1/12$. All $8281$ ordered pairs from 91 choices on each side respected \eqref{value}.
+
+\section{The physical distinction carrying the information}
+\subsection{A spin and its environment}
+Consider an electron spin as a two-level system. Let $X$ and $Z_0$ be Pauli operators. The subscript distinguishes the latter from the record $Z$. Encode the sign in opposite states along the $X$ axis. Let the interaction with the environment preserve the eigenstates of $Z_0$. Suppressing the initial environment state, write the interaction as
+\begin{equation}
+ |0\rangle\mapsto|0\rangle|e_0\rangle,\qquad
+ |1\rangle\mapsto|1\rangle|e_1\rangle,\qquad
+ \langle e_1|e_0\rangle=\eta\in[0,1].\label{environment}
+\end{equation}
+The environment states have unit norm. Tracing over them multiplies the off-diagonal entries by $\eta$ \cite{preskill}. After $n$ interactions with independent, identically prepared environments,
+\begin{equation}
+ \rho_s^{(n)}=\tfrac12(I_2+s\eta^n X),\qquad
+ \tfrac12\|\rho_+^{(n)}-\rho_-^{(n)}\|_1=\eta^n.\label{spin}
+\end{equation}
+Here $s=\pm1$ and $I_2$ is the identity. Reading $X$ attains \eqref{tv} with $t=\eta^n$ \cite{watrous}. Reading $Z_0$ cannot distinguish the sign in this encoding. Had we encoded it in eigenstates of $Z_0$, the same interaction would have preserved it perfectly.
+
+Where does the information go? If we keep the environments, the joint pure states remain orthogonal. Their reduced environment states are identical. When $\eta=0$ and $n\ge1$, the spin alone also cannot distinguish the signs. The full distinction survives in correlations between spin and environments. The interaction is the same at every step. Encoding, interaction and the accessible observable determine which feature survives.
+
+\subsection{A field phase as a cosmological candidate}
+The phase model in Paper 83 involved an axion field phase and shifts between events \cite{p83,marsh}. The interval between events and the interval between cosmic cycles are different scales. Consider the same statistical transition with the initial axis restricted to two possibilities. Let $\theta_0=0$ for $S=+1$ and $\theta_0=\pi/2$ for $S=-1$. Read the axis modulo $\pi$.
+
+At each step, preserve the axis with probability $r$ and choose either orientation with equal probability. Otherwise redraw the phase independently and uniformly. For $n\ge1$ the first harmonic is lost. The second satisfies
+\begin{equation}
+ \mathbb E[\cos(2\theta_n)\mid S]=r^n S,\qquad
+ P_s^{(n)}=t\,\delta_{\theta_0(s)}+(1-t)\,U_\pi,\qquad t=r^n.\label{axis}
+\end{equation}
+Here $U_\pi$ is uniform on the space of axes. A single refresh makes the axis independent of the old one. The probability of no refresh is $r^n$, giving \eqref{axis}.
+
+Place disjoint windows around the two initial axes, each covering a fraction $q$ of the uniform measure. Report an inconclusive reading outside both windows, with $0\le q\le1/2$. The probabilities of the correct and opposite windows are $t+(1-t)q$ and $(1-t)q$. A reading falls in either window with probability $a_q=t+2q(1-t)$. Including inconclusive readings, the total variation distance is still $t$. Inside a window $|u|=t/a_q$ for $a_q>0$, and outside $|u|=0$. Hence
+\begin{equation}
+ V=\frac34+\frac{[3t-a_q]_++[3t-2a_q]_+}{4}.\label{window}
+\end{equation}
+The expression also covers $a_q=0$. Information increases the expected payoff precisely when $t>q/(1+q)$. For $q=1/2$ the binary statistics coincide with those of the spin readout along $X$. The ideal limit $q=0$ requires exact axis detection. We make no identification of the physical carriers.
+
+For example, $r=0.8$ and eight transitions leave $t\simeq0.16777$. At $q=1/2$ we obtain $V=0.75$, and at $q=1/8$ we obtain $V\simeq0.78187$. Flagging some readings as inconclusive permits greater confidence in the remaining ones. Inconclusive cases still enter the average. The threshold comes from the archive fees. It has no status as a cosmological constant.
+
+\section{How the boson example affects choices}
+\subsection{The value of reading the sign}
+We return to the symmetric encoding in \eqref{pair}. The two sources in \eqref{mixture} served a different test. Here the sign of a single pair sets the environment for one session.
+
+Each synthetic session uses one reading. All four core cards use the same sign estimate. The fee suffices at the outer cards. At the central benchmark with $\lambda=1$, optimal joint readout raises core accuracy from $0.5000$ to $0.5948$. This need not change the expected payoff. For each positive measurement effect $E$ write $a_E=\langle L|E|L\rangle$, $b_E=\langle P|E|P\rangle$. Positivity gives $|\langle L|E|P\rangle|\le\sqrt{a_Eb_E}$. For an outcome of positive probability,
+\begin{equation}
+ |\mathbb E[S\mid E]|\le
+ \frac{2|k|\sqrt{a_Eb_E}}{p a_E+(1-p)b_E}\le |\lambda C|.\label{post}
+\end{equation}
+The last inequality follows from the arithmetic and geometric means. At the central benchmark $0.19<1/3$, so no measurement on a single pair can raise expected payoff above $3/4$ at the four core fees. This result does not extend to the entire confidence region for $C$.
+
+\begin{table}[!htbp]\centering\small
+\caption{Synthetic results at the central benchmark. $K$ counts correct signs, one readout per session. The final column gives the frequency of $K\ge74$ in 100\,000 independent binomial replicates.}
+\label{trials}
+\begin{tabular}{lrrrr}\toprule
+Readout & $\lambda$ & Theoretical $A$ & First $K/128$ & Replicate rate\\\midrule
+One particle & 1 & $0.5000$ & $77/128$ & $0.04671$\\
+Two local results & 1 & $0.5671$ & $85/128$ & $0.43675$\\
+Joint readout & 1 & $0.5948$ & $87/128$ & $0.68684$\\
+Joint readout & $1/2$ & $0.5474$ & $82/128$ & ---\\
+Joint readout & 0 & $0.5000$ & $77/128$ & ---\\\bottomrule
+\end{tabular}
+\end{table}
+We assigned a fresh independent synthetic sign to each historical group identifier. The old payoff does not reveal it. The first run uses common random numbers across readouts for comparison. We count 128 sessions. Four responses from one reading do not constitute independent trials. Under the one-sided rule $K\ge74$, the false alarm probability without information is $0.04635$. Power in the primary condition ($\lambda=1$, joint readout) is $0.68409$. The control also crossed the threshold in the first run. Table \ref{trials} therefore includes additional independent replications conducted afterwards. These counts check the specified distributions. They do not establish a memory signal at a collider.
+
+\subsection{Is entanglement necessary?}
+For a converse check use only two local levels on each side. Write $\Pi_{ij}=|ij\rangle\langle ij|$.
+\begin{equation}
+ \sigma_+=\tfrac12(\Pi_{00}+\Pi_{11}),\quad
+ \sigma_-=\tfrac12(\Pi_{01}+\Pi_{10}),\quad
+ \sigma_s(v)=\tfrac{1+v}{2}\sigma_s+\tfrac{1-v}{2}\sigma_{-s}.
+ \label{sep}
+\end{equation}
+For $0\le v\le1$ the states are mixtures of product states and have the same local marginals. Checking whether the two outcomes match gives $t=v$. At $v=1$ entanglement vanishes while $A=W=1$. In \eqref{neg} entanglement can persist with $A=1/2$. Entanglement alone is neither necessary nor sufficient for reading our chosen sign. As a second control, we replaced the original label by a fresh fair sign independent of each reading. The expected scores are $A=1/2$ and, with fee-based outer choices, $W=3/4$. A finite shuffle need not give exact equality.
+
+\section{Under what conditions can partial memory be proved?}
+\subsection{A two-sided criterion}
+Choose one of two pasts with equal probabilities. Suppose they were perfectly distinguishable at preparation. Let $P_+$ and $P_-$ be the output laws of a fixed readout. We call the memory of this distinction \emph{partial} for this readout when $0<t<1$. Retaining one feature perfectly while losing another is also selective. It need not yield $0<t<1$ for a single feature.
+
+\textbf{Proposition.} On a finite outcome set let $a$ be the population accuracy of a fixed prediction rule. Suppose a subdistribution common to both laws has mass $\omega$. Then
+\begin{equation}
+ 2a-1\le t=1-\sum_y\min\{P_+(y),P_-(y)\}\le1-\omega.\label{witness}
+\end{equation}
+\textbf{Proof.} The left side follows from \eqref{tv}. Sum $|x-y|=x+y-2\min(x,y)$ over outcomes to obtain the identity. The common mass cannot exceed the sum of minima. Hence $a>1/2$ and $\omega>0$ together prove partial memory. Conversely, if $0<t<1$, the optimal rule and the pointwise minimum meet both requirements.
+
+This result is exact for the specified readout. A poor measurement can make perfect retention look partial. An experiment requires simultaneous lower confidence limits for $a$ and $\omega$ in place of raw sample proportions. For independent test pairs with fair labels one can use a one-sided binomial lower limit on $a$ and separate binomial lower limits for each conditional cell. Sum the pointwise minima of the cell limits. Dividing the error budget among all limits gives joint coverage. Fix the rule beforehand. The $128$ artificial sessions cannot substitute for this experiment.
+
+\subsection{How many more steps can a sign survive?}
+Apply the same channel to either preparation, without side information or a fresh input of the label. Let $t_n$ be the total variation or quantum trace distance of the states after the last step. Composing an output measurement with the channel gives an allowed measurement on the input. Discrimination accuracy therefore cannot increase \cite{watrous}.
+\begin{equation}
+ W-\tfrac34\le\tfrac14 t_n\le\tfrac14 t_0.\label{contract}
+\end{equation}
+If every step independently redraws the state from a common distribution with probability $1-r$, the common term cancels in the difference. Contraction under the remaining channel gives $t_n\le r^nt_0$. Distinct axes in \eqref{axis} attain equality. For $r=0.8$ and $n=8$, $t_n$ is about $0.16777$ and optimal balanced accuracy is about $0.79194$. Encoding opposite directions on one axis instead gives $t_n=0$ from the first step. We checked 72 distribution pairs and 576 decision tables in exact rational arithmetic.
+
+For constant $0<r<1$, information retained after finitely many steps vanishes in the infinite-step limit. A beginningless series can carry a trace of its immediate predecessor without retaining a trace from the infinitely remote past. A violation of the bound would first require checking channel completeness, side information and the error model.
+
+\subsection{What a temporal experiment adds}
+Reading an earlier input does not require a non-Markovian process. A Markov chain can convey its input through the current state. A stronger question is whether earlier operations affect the future after the intermediate system is prepared again in the same state. This is where the operational Markov criterion matters \cite{pollock}. In a photonic experiment Guo and collaborators showed that certain intermediate measurements could erase correlations between history and future \cite{guo}. This provides a physical example of testing temporal structure. The angular distribution of the boson pair involves no such intervention.
+
+\section{The same law or the same past?}
+\subsection{Conditions from the series}
+We return to the physical and philosophical questions distinguished in the first paper \cite{p1}. Generating an imprint at a conformal transition and identifying a degree of freedom that can carry it across the transition require separate calculations \cite{p3,p4,p10}. The survival of energy need not imply the survival of an earlier spatial pattern. Matching conditions can even change the physical interpretation of the resulting component \cite{p19,p22}.
+
+The axion field makes this distinction concrete. A curvature perturbation that can survive in the single adiabatic mode and a phase perturbation emerging from an absorption can have different transfer coefficients \cite{p61,p62,p63}. The weighted sum over events depends on the destination of the charge and the matching after the motion \cite{p64,p65}. A vanishing or constant momentum need not freeze a phase. Radiation and a residual potential also enter \cite{p68,p70,p73}. In reheating, an initial composition difference can decay partially \cite{p75}. Residual radion oscillations and heavy modes are sensitive to transfer history \cite{p79,p80}. None of these mechanisms alone supplies a measured label spanning an entire cosmic cycle.
+
+Under the fair orientation choices in Paper 83 the variance of the linear phase response does not discriminate $r$. With at least two nonzero weights the standardized fourth moment increases strictly with $r$. This follows from the positively weighted powers in equation (4.5) of Paper 83 \cite{p83}. This identifies a parameter within one family. Two axes produced simultaneously by a common source can give the same endpoint law. Equation \eqref{mixture} extends a similar ambiguity to every measurement on a pair.
+
+\subsection{What follows from an invariant rule?}
+Let a measurable effective parameter have two possible values, $g_i=g_*+\gamma S_i$ with $\gamma\ne0$. Draw $S_1$ fairly. At each step copy the sign with probability $c$ and otherwise redraw fairly. The next sign is unchanged with probability $c+(1-c)/2$, giving
+\begin{equation}
+ \Pr(S_1=\cdots=S_n)=\left(\frac{1+c}{2}\right)^{n-1}.\label{persistent}
+\end{equation}
+Over eight epochs independent draws give probability $1/128$. Perfect copying and one shared draw kept fixed throughout give the same sequence. Observed constancy alone cannot distinguish them. The number applies to a binary model. It assigns no probability to a universe arising by chance.
+
+For TH-000 a rule shared by every admissible history does not itself identify which history occurred. Observations can inform us about a law when alternative laws are compared. A varying state can carry the distinction between cycles. Even if a previous state determines the next effective parameter, a relation specifying how the state maps to the parameter is still required. This question survives in a chain without a first moment \cite{p82}.
+
+\subsection{Does the record determine a new outcome?}
+Now consider a fair $S_i$ and two signs $N,V_0$ independent of one another and of $S_i$, with means $\tau,\beta\in[0,1]$. Let $M=S_i N$ be the accessible classical record. Consider two structures.
+\begin{equation}
+ \mathrm{I}:\ S_{i+1}=M V_0,\qquad
+ \mathrm{II}:\ S_{i+1}=S_i N V_0.\label{paths}
+\end{equation}
+Under natural evolution both produce the same triple $(S_i,M,S_{i+1})$ and $\mathbb E[S_iS_{i+1}]=\tau\beta$. Intervene on $M$ alone, leaving the mechanisms generating the other variables intact \cite{pearl}.
+\begin{equation}
+ \mathbb E[g_{i+1}\mid\mathrm{do}(M=+1)]-
+ \mathbb E[g_{i+1}\mid\mathrm{do}(M=-1)]
+ =\begin{cases}2\gamma\beta&\mathrm{I},\\0&\mathrm{II}.\end{cases}\label{do}
+\end{equation}
+In the second structure the same inputs reach the output without using the record. For $\beta>0$ the intervention separates the two. If $\tau=0$ and $\beta>0$, reading the old sign is impossible, yet writing a new value still has an effect in the first structure. Retention and causal control of a record are distinct properties.
+
+\subsection{A cosmological test}
+First specify a physical field variable, a hypersurface and a later observable in a definite transition geometry \cite{marsh,bounce}. For example, match the visible variables on a constant-density slice and change only the candidate phase. Compare two solutions through one complete cycle. Both preparations must satisfy the constraints. A difference that survives time-step refinement and the addition of modes first tests the adequacy of the reduced state. We have not computed such a complete cycle.
+
+The next check requires independent timing capable of separating simultaneous preparation by a common source from transfer. In the four-record model of Paper 83 with no cross errors and Gaussian phase spread, the second and fourth harmonics give $Q_2,Q_4$ for a held-out test of the sixth. In the gain-cancelling ratios of that paper, $Q_6^3Q_2^5=Q_4^8$ must hold \cite{p83}. A failure challenges that particular model. Agreement alone does not date the events. In a separate cosmological proposal, a search for low-variance circles and Hawking points in Planck and WMAP data found no significant signal after accounting for unusual temperature spots \cite{bodnia}. That search does not directly test our phase model.
+
+\section{The decision experiment and the limits of inference about volition}
+The bilingual offline form accompanying this paper is a proposed pilot. No participant data were collected. The first design had 32 choices. After finding that the sign alone sufficed, we added both outer fees to both rounds. A session now contains 36 choices and one unscored example.
+
+The four historical settings first appear four times each in shuffled order. Only the chosen score appears in these 16 practice trials. Next come 10 choices without feedback. Six belong to $I$ and $O$. The other four controls $(m,f)=(1,3),(1,5),(3,11),(3,13)$ do not enter the score. The intervening example shows or conceals the result of $T$ for $m=2,f=8$. The sign and disclosure status are assigned independently and fairly once at the start of each session. The same 10 choices appear again in a fresh order.
+
+For each person's first complete session let $d$ denote final minus initial core accuracy. Let $j=1$ indicate disclosure and $j=0$ concealment. The primary contrast is
+\begin{equation}
+ \Delta=\tfrac12\sum_{s=\pm1}(\overline d_{s,1}-\overline d_{s,0}).\label{contrast}
+\end{equation}
+The score $W$ is secondary. Specify sample size, handling of incomplete sessions and prior exposure before recruitment. If any of the four cells is empty the contrast is withheld. One individual score provides no significance test. Showing the outcome may change attention as well. The experiment measures the total effect of disclosure.
+
+An automatic device can reproduce the responses of a person whose choices improve with new information. Sensitivity to inputs and conscious volition of the selector are therefore separate questions \cite{p84,p85}. Attributing lower-level selectivity to a higher will requires a prediction that distinguishes it from the device.
+
+\section{Conclusion}
+The CERN work gives a concrete setting in which a joint measurement could reveal a distinction lost in single-particle readings. Equation \eqref{mixture} answers the question in the title. Without a prior label or an independent substitute, the same pair data are compatible with two histories. If the sign is drawn independently and fairly for each pair, this equivalence holds at every sample size.
+
+A single history in which all pairs share one sign changes the inference. Given conditionally independent pairs, an appropriate measurement and $0<p<1$, we can estimate $C+s\delta$. However, if $C$ is not independently known, a sign-independent source with $C^\prime=C+s\delta$ gives the same data. The precision of an estimated coefficient and the identifiability of its origin are separate questions.
+
+If the accessible distributions of two histories overlap and differ, partial memory is proved for that readout. The phase example shows how this can happen. For our universe the missing step is to specify physically distinct histories and find a record carried to the present that can be distinguished from other sources. Within TH-000 a trace of a state leaves open the origin of the rule transmitting it. We assign no probability to a creator.
+
+\section*{Contribution statement}
+Artificial intelligence tools were also used in preparing this paper.
+\begin{thebibliography}{99}\small
+\bibitem{p82} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417053}{Cyclic Cosmology Series 82} (2026).
+\bibitem{p83} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417909}{Cyclic Cosmology Series 83} (2026).
+\bibitem{p84} T. Hakani, \href{https://doi.org/10.5281/zenodo.25419558}{Cyclic Cosmology Series 84} (2026).
+\bibitem{p85} T. Hakani, \href{https://doi.org/10.5281/zenodo.25421878}{Cyclic Cosmology Series 85} (2026).
+\bibitem{atlas} ATLAS Collaboration, \href{https://doi.org/10.1103/y1nh-1b82}{Measurements of $Z$-boson pair entanglement in decays of Higgs bosons at the ATLAS experiment}, \href{https://arxiv.org/abs/2603.26463}{arXiv:2603.26463} (2026).
+\bibitem{cms} CMS Collaboration, \href{https://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/HIG-25-011/CMS-PAS-HIG-25-011_Table_003.pdf}{CMS-PAS-HIG-25-011, Table 3}, \href{https://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/HIG-25-011/index.html}{Figure 12}, preliminary (2025).
+\bibitem{gao} L. Gao for CMS, \href{https://indico.cern.ch/event/1598890/contributions/7072496/attachments/3273321/5848087/report.pdf}{Blois meeting, slides 10--11}, 12 May 2026.
+\bibitem{watrous} J. Watrous, \href{https://cs.uwaterloo.ca/~watrous/TQI/TQI.double.pdf}{The Theory of Quantum Information}, Theorem 3.4 (2018).
+\bibitem{peres} A. Peres, \href{https://arxiv.org/abs/quant-ph/9604005}{Separability criterion for density matrices}, Phys. Rev. Lett. 77, 1413 (1996).
+\bibitem{hjw} L. P. Hughston, R. Jozsa and W. K. Wootters, \href{https://doi.org/10.1016/0375-9601(93)90880-9}{A complete classification of quantum ensembles having a given density matrix}, Phys. Lett. A 183, 14--18 (1993).
+\bibitem{wu} Y. Wu, \href{https://www.stat.yale.edu/~yw562/teaching/598/lec04.pdf}{ECE 598, Lecture 4}, Theorem 4.2 (2016).
+\bibitem{blackwell} D. Blackwell, \href{https://doi.org/10.1214/aoms/1177729032}{Equivalent comparisons of experiments}, Ann. Math. Statist. 24, 265--272 (1953).
+\bibitem{preskill} J. Preskill, \href{https://www.preskill.caltech.edu/ph219/chap3_15.pdf}{Lecture notes for Physics 219, chapter 3}, Sec. 3.4.2.
+\bibitem{marsh} D. J. E. Marsh, \href{https://arxiv.org/abs/1510.07633}{Axion cosmology}, Phys. Rep. 643, 1--79 (2016).
+\bibitem{pollock} F. A. Pollock et al., \href{https://doi.org/10.1103/PhysRevLett.120.040405}{Operational Markov condition for quantum processes}, Phys. Rev. Lett. 120, 040405 (2018).
+\bibitem{guo} Y. Guo et al., \href{https://doi.org/10.1103/PhysRevLett.126.230401}{Experimental demonstration of instrument-specific quantum memory effects and non-Markovian process recovery for common-cause processes}, Phys. Rev. Lett. 126, 230401 (2021).
+\bibitem{p1} T. Hakani, \href{https://doi.org/10.5281/zenodo.24534634}{Cyclic Cosmology Series 1} (2026).
+\bibitem{p3} T. Hakani, \href{https://doi.org/10.5281/zenodo.24535059}{Cyclic Cosmology Series 3} (2026).
+\bibitem{p4} T. Hakani, \href{https://doi.org/10.5281/zenodo.24621881}{Cyclic Cosmology Series 4} (2026).
+\bibitem{p10} T. Hakani, \href{https://doi.org/10.5281/zenodo.24636084}{Cyclic Cosmology Series 10} (2026).
+\bibitem{p19} T. Hakani, \href{https://doi.org/10.5281/zenodo.24658321}{Cyclic Cosmology Series 19} (2026).
+\bibitem{p22} T. Hakani, \href{https://doi.org/10.5281/zenodo.24660214}{Cyclic Cosmology Series 22} (2026).
+\bibitem{p61} T. Hakani, \href{https://doi.org/10.5281/zenodo.25229569}{Cyclic Cosmology Series 61} (2026).
+\bibitem{p62} T. Hakani, \href{https://doi.org/10.5281/zenodo.25232420}{Cyclic Cosmology Series 62} (2026).
+\bibitem{p63} T. Hakani, \href{https://doi.org/10.5281/zenodo.25232356}{Cyclic Cosmology Series 63} (2026).
+\bibitem{p64} T. Hakani, \href{https://doi.org/10.5281/zenodo.25279360}{Cyclic Cosmology Series 64} (2026).
+\bibitem{p65} T. Hakani, \href{https://doi.org/10.5281/zenodo.25285955}{Cyclic Cosmology Series 65} (2026).
+\bibitem{p68} T. Hakani, \href{https://doi.org/10.5281/zenodo.25319757}{Cyclic Cosmology Series 68} (2026).
+\bibitem{p70} T. Hakani, \href{https://doi.org/10.5281/zenodo.25323646}{Cyclic Cosmology Series 70} (2026).
+\bibitem{p73} T. Hakani, \href{https://doi.org/10.5281/zenodo.25330323}{Cyclic Cosmology Series 73} (2026).
+\bibitem{p75} T. Hakani, \href{https://doi.org/10.5281/zenodo.25376613}{Cyclic Cosmology Series 75} (2026).
+\bibitem{p79} T. Hakani, \href{https://doi.org/10.5281/zenodo.25409094}{Cyclic Cosmology Series 79} (2026).
+\bibitem{p80} T. Hakani, \href{https://doi.org/10.5281/zenodo.25410877}{Cyclic Cosmology Series 80} (2026).
+\bibitem{pearl} J. Pearl, \href{https://doi.org/10.1214/09-SS057}{Causal inference in statistics. An overview}, Stat. Surv. 3, 96--146 (2009).
+\bibitem{bounce} R. Brandenberger and P. Peter, \href{https://arxiv.org/abs/1603.05834}{Bouncing cosmologies. Progress and problems}, Found. Phys. 47, 797--850 (2017).
+\bibitem{bodnia} E. Bodnia et al., \href{https://arxiv.org/abs/2208.06021}{The quest for CMB signatures of conformal cyclic cosmology}, arXiv:2208.06021.
+\end{thebibliography}
