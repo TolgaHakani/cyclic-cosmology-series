@@ -1,0 +1,7 @@
+key,omega,sigma,source,locator
+Planck,0.02237,0.00015,https://arxiv.org/pdf/1807.06209,Eq. 24 (TT TE EE lowE lensing)
+Planck_Yfree,0.02230,0.00020,https://arxiv.org/pdf/1807.06209,Table 5 YP row
+Pisanti,0.02233,0.00036,https://arxiv.org/pdf/2011.11537,Table 3 D-3nu (no CMB prior)
+Pitrou,0.02195,0.00022,https://arxiv.org/pdf/2011.11320,Eq. 9 (BBN only)
+Schoeneberg,0.02218,0.00055,https://arxiv.org/pdf/2401.15054,Eq. 5.1 (PDG abundances)
+Schoeneberg_alt,0.02231,0.00055,https://arxiv.org/pdf/2401.15054,Eq. 5.2 (deuterium data of Ref. 34)
