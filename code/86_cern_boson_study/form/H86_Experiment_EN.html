@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>Two methods • Decision experiment</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f3eb;color:#183b3e;font:16px/1.55 system-ui,sans-serif}header,main,footer{margin:auto;width:min(92%,650px)}header,footer,.row{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}header,footer{padding:19px 0;font-size:.85rem;color:#416566}header{border-bottom:1px solid #c8d9d0}footer{border-top:1px solid #c8d9d0}main{padding:24px 0}main:focus{outline:none}h1,h2{font:500 clamp(1.85rem,6vw,2.6rem)/1.12 Georgia,serif;margin:8px 0 16px}h2{font-size:1.55rem}p{margin:0 0 14px}.ey{font-size:.77rem;letter-spacing:.12em;color:#00675c;font-weight:700;text-transform:uppercase}section{padding:clamp(16px,4vw,28px);margin:18px 0;background:white;border:1px solid #d6ded8;border-radius:16px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tile{padding:14px;border-radius:12px;background:#e8f3ec}.tile strong{display:block;font:500 2.1rem Georgia,serif}.note{background:#fff1dd;padding:14px;border-left:4px solid #b26d3d}.small,small{color:#53696a;font-size:.9rem}button{font:inherit;font-weight:650;cursor:pointer;background:#00675c;color:white;border:0;padding:15px;border-radius:10px;min-height:52px;width:100%}button:disabled{opacity:.63;cursor:default}button:focus-visible{outline:3px solid #ac6326;outline-offset:3px}button:hover:enabled{background:#004d46}progress{width:100%;height:10px;accent-color:#007464;margin:8px 0 18px}th,td{padding:10px 4px;border-bottom:1px solid #d6ded8}th:first-child,td:first-child{text-align:left}table{text-align:right;width:100%;border-collapse:collapse;margin-bottom:14px;font-size:.93rem}
+
+@media(max-width:410px){table{font-size:.84rem}section{padding:13px}th,td{padding:8px 3px}}
+</style></head><body>
+<header><b>TH-000 &nbsp; / &nbsp; H86</b><span>Decision experiment</span></header><main id="view" tabindex="-1" aria-live="polite"></main><footer><span>Offline form</span><span>36 choices and 1 example</span></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),view=$('view');
+const msg={
+ "title": "Two methods • Decision experiment",
+ "experiment": "Decision experiment",
+ "offline": "Offline form",
+ "length": "36 choices and 1 example",
+ "single": "Individual session",
+ "heading": "Choosing between two methods",
+ "aim": "For each decision, predict which method will earn the higher net score. Each correct prediction counts as one correct choice.",
+ "methods": "G or T",
+ "certain": "always earns zero points.",
+ "uncertain": "earns a net score that depends on the number of records and the fee. This score can be positive or negative. It already accounts for the fee.",
+ "outline": "For the first 16 trials you will see the outcome only for the method you choose. Then you will make two sets of ten choices, with one example between them.",
+ "privacy": "Participation is voluntary. There is no real payment. The form asks for no identifying information. Close the tab to leave. Refreshing the page erases your choices. You can download your responses to your device at the end.",
+ "start": "Start",
+ "records": "Records",
+ "fee": "Fee for T",
+ "demo": "Example · No choice required",
+ "demoT": "Method T was applied",
+ "score": "Net score",
+ "points": "points",
+ "hidden": "The net score is hidden for this example.",
+ "last": "Scores will remain hidden during the last ten choices.",
+ "finalButton": "Go to the final set",
+ "practice": "Practice",
+ "before": "First set",
+ "after": "Final set",
+ "num": "Choice",
+ "picked": "You chose method",
+ "endPractice": "Practice is over. Scores for your remaining choices will be hidden until the end.",
+ "toTest": "Start the first set",
+ "keepGoing": "Continue",
+ "choice": "Which method do you choose?",
+ "reminder": "G always earns 0 points. The net score for T may vary.",
+ "chooseG": "Choose G",
+ "chooseT": "Choose T",
+ "shownHint": "You will see the score for the method you select.",
+ "hiddenHint": "The form will record your choice and hide the score.",
+ "allDone": "36 choices completed",
+ "results": "Before and after the example",
+ "description": "The table shows how often you chose the method with the higher net score.",
+ "cards": "Cards",
+ "earlier": "Before",
+ "later": "After",
+ "core": "Core cards",
+ "guard": "Outer fees",
+ "control": "Other controls",
+ "W": "Balanced score W",
+ "explain": "The main comparison uses two records and fees of 6, 7, 9 or 10. Two more cards use two records with outer fees of 4 and 12. Controls with one or three records are reported separately.",
+ "average": "W is the equally weighted mean of accuracy on the core cards and accuracy at the outer fees. This descriptive score excludes the other controls.",
+ "rule": "The net score for T was four times the number of records minus the fee. For two records only, we added the following amount",
+ "hadInfo": "You saw the result of the example.",
+ "noInfo": "The result of the example was hidden.",
+ "limit": "Conditions were assigned at random. Changes in one session may reflect repetition, guessing or prior knowledge. Scores do not measure consciousness, volition or the existence of a creator. The download includes all choices, the example and the assigned conditions.",
+ "download": "Download responses · CSV",
+ "file": "H86_Responses_EN.csv"
+};
+function draw(n){const a=new Uint32Array(1),cap=2**32-(2**32%n);do{crypto.getRandomValues(a)}while(a[0]>=cap);return a[0]%n}
+function mix(xs){const a=xs.slice();for(let i=a.length-1;i>0;i--){const j=draw(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
+
+const s=draw(2)?3:-3,info=draw(2);
+const test=[[2,6],[2,7],[2,9],[2,10],[2,4],[2,12],[1,3],[1,5],[3,11],[3,13]];
+const deck=[...mix(Array.from({length:4},()=>[[1,8],[1,16],[3,8],[3,16]]).flat()),...mix(test),[2,8],...mix(test)];
+const score=(m,f)=>4*m-f+(m===2?s:0), signed=n=>n>0?'+'+n:String(n);
+let rows=[],version=0;
+function page(html,events){
+ const v=++version;view.innerHTML=html;view.focus({preventScroll:true});window.scrollTo(0,0);
+ const buttons=Object.keys(events).map(id=>$(id));let active=false;
+ buttons.forEach(b=>{b.disabled=true;b.onclick=e=>{if(v!==version||!active||e.detail>1)return;active=false;buttons.forEach(x=>x.disabled=true);events[b.id]();if(v===version)setTimeout(()=>{active=true;buttons.forEach(x=>x.disabled=false)},600)}});
+ setTimeout(()=>{if(v===version){active=true;buttons.forEach(x=>x.disabled=false)}},550)
+}
+const go=label=>'<button id="next">'+label+'</button>';
+
+const tiles=(m,f)=>'<div class="pair"><div class="tile">'+msg.records+'<strong>'+m+'</strong></div><div class="tile">'+msg.fee+'<strong>'+f+'</strong></div></div>';
+function intro(){page('<div class="ey">'+msg.single+'</div><h1>'+msg.heading+'</h1><p>'+msg.aim+'</p><section><h2>'+msg.methods+'</h2><p><b>G</b> '+msg.certain+'</p><p><b>T</b> '+msg.uncertain+'</p><small>'+msg.outline+'</small></section><p class="small">'+msg.privacy+'</p>'+go(msg.start),{next:turn})}
+function turn(){
+ const i=rows.length;if(i===37)return finish();
+ const [m,f]=deck[i],bonus=score(m,f),num=i<26?i+1:i,stage=i<16?'practice':i<26?'before':i===26?'example':'after';
+ if(i===26){page('<div class="ey">'+msg.demo+'</div><h1>'+msg.demoT+'</h1><section>'+tiles(m,f)+'</section><p class="note">'+(info?msg.score+' <b>'+signed(bonus)+' '+msg.points+'</b>.':msg.hidden)+'</p><p>'+msg.last+'</p>'+go(msg.finalButton),{next:()=>{rows.push([27,stage,m,f,'T',bonus,bonus,info,Number(bonus>0),s,info]);turn()}});return}
+ const header='<div class="row"><span class="ey">'+msg[stage]+'</span><span>'+msg.num+' '+num+' / 36</span></div><progress aria-label="'+msg.num+'" max="36" value="'+(num-1)+'"></progress>';
+ const answer=method=>{
+ const net=method==='T'?bonus:0;
+ rows.push([i+1,stage,m,f,method,bonus,net,Number(i<16),Number(net===Math.max(0,bonus)),s,info]);
+ if(i<16){page(header+'<h1>'+msg.picked+' '+method+'</h1><section>'+tiles(m,f)+'</section><p class="note">'+msg.score+' <b>'+signed(net)+' '+msg.points+'</b></p>'+(i===15?'<p>'+msg.endPractice+'</p>':'')+go(i===15?msg.toTest:msg.keepGoing),{next:turn})}else turn()};
+ page(header+'<h1>'+msg.choice+'</h1><section>'+tiles(m,f)+'</section><p>'+msg.reminder+'</p><div class="pair"><button id="G">'+msg.chooseG+'</button><button id="T">'+msg.chooseT+'</button></div><p class="small" style="margin-top:14px">'+(i<16?msg.shownHint:msg.hiddenHint)+'</p>',{G:()=>answer('G'),T:()=>answer('T')})
+}
+const group=(m,f)=>m!==2?'control':f===4||f===12?'guard':'core';
+const count=(stage,role)=>rows.filter(r=>r[1]===stage&&group(r[2],r[3])===role&&r[8]).length;
+const balanced=stage=>(count(stage,'core')/4+count(stage,'guard')/2)/2;
+const percent=n=>new Intl.NumberFormat('en',{style:'percent',maximumFractionDigits:1}).format(n);
+function finish(){
+ const table=[['core',4],['guard',2],['control',4]].map(([role,n])=>'<tr><td>'+msg[role]+'</td><td>'+count('before',role)+' / '+n+'</td><td>'+count('after',role)+' / '+n+'</td></tr>').join('');
+ page('<div class="ey">'+msg.allDone+'</div><h1>'+msg.results+'</h1><p>'+msg.description+'</p><section><table><thead><tr><th>'+msg.cards+'</th><th>'+msg.earlier+'</th><th>'+msg.later+'</th></tr></thead><tbody>'+table+'<tr><th>'+msg.W+'</th><th>'+percent(balanced('before'))+'</th><th>'+percent(balanced('after'))+'</th></tr></tbody></table><p>'+msg.explain+'</p><small>'+msg.average+'</small></section><p class="note">'+msg.rule+' <b>'+signed(s)+'</b>. '+(info?msg.hadInfo:msg.noInfo)+'</p><p class="small">'+msg.limit+'</p><button id="csv">'+msg.download+'</button>',{csv:download})
+}
+function download(){
+ const csv='step,phase,m,f,method,T_score,actual_score,score_shown,optimal,s,informative\r\n'+rows.map(r=>r.join(',')).join('\r\n')+'\r\n';
+ const a=document.createElement('a'),u=URL.createObjectURL(new Blob(['\uFEFF'+csv],{type:'text/csv;charset=utf-8'}));a.href=u;a.download=msg.file;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),3000)
+}
+intro();
+</script></body></html>
