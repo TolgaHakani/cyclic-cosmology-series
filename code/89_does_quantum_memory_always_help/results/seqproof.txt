@@ -1,0 +1,3 @@
+PASS. det(xI+3(W-D)) identity by rational interpolation.
+Degree bounds: 8, 8, 4. Exact evaluations: 405
+Fixed final X only. Classical data only after the third record.
