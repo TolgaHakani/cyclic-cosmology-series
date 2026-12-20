@@ -1,0 +1,3 @@
+s,initial_seed,first_K,threshold,reject,repeat_seed,repeats,positive_fraction,reject_fraction,exact_probability
+0.8,87001,504,539,0,88001,1500,0.500116536458,0.048,0.0488118163762
+1,87002,544,539,1,88002,1500,0.552151041667,0.948666666667,0.953526534862
