@@ -1,0 +1,2 @@
+All four 2 x 2 determinants, 4 x 4 polynomial identity and trace checked exactly.
+At p=2/3, the normalized branch bound is 1-r^2*(1-r^2)/12.

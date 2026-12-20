@@ -1,0 +1,3 @@
+Direct Born comparison rows: 39 max error: 1.6653345369377348e-16
+Random protocols: 500 channel values per protocol: 4
+Max score minus branch bound: -0.18705792347168665

@@ -1,0 +1,8 @@
+N = 20000 seed = 9001
+max errors: POVM, physical contraction, convex expression, a+b-1, b-1/2, -lambda_min(W-D), -lambda_min(Wprime-D)
+[1.11022794e-15 8.88314248e-16 4.44089210e-16 0.00000000e+00
+ 1.11022302e-16 3.37034410e-16 4.16333634e-17]
+projective min eig (W, Wprime) = [-3.37034410e-16 -4.16333634e-17]
+trine min eig (W, Wprime) = [0.02978703 0.02978703]
+rank-one min eig (W, Wprime) = [0.00050504 0.00039707]
+rank-two min eig (W, Wprime) = [0.09736322 0.09423934]

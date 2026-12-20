@@ -1,0 +1,2 @@
+maximum absolute phase map error: 1.3877794367910836e-15
+minimum slack eigenvalue: 0.09725238454055281
