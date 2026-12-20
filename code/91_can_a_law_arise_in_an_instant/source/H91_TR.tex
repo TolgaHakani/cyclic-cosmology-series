@@ -1,0 +1,673 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,graphicx}
+\usepackage[left=24mm,right=24mm,top=21mm,bottom=23mm]{geometry}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdfauthor={Tolga Hakani}}
+\captionsetup{hypcap=false,font=small,labelfont=bf,labelsep=period,skip=5pt}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.65em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{0.8em}{0.55em}
+\titlespacing*{\subsection}{0pt}{0.65em}{0.25em}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\renewcommand{\arraystretch}{1.16}
+\linespread{1.12}
+\raggedbottom
+\renewcommand{\abstractname}{Öz}
+\renewcommand{\refname}{Kaynaklar}
+\renewcommand{\tablename}{Tablo}
+\renewcommand{\figurename}{Şekil}
+\title{İradesizlik anlık fizik yasası oluşturabilir mi?\\[3pt]\large İlk yasanın bağlayıcılığı ve yaratıcı irade}
+\author{Tolga Hakani}
+\date{\normalsize Döngüsel Kozmoloji Serisi \quad 91 \qquad Kural Önceliği Hipotezi (TH-000)}
+\begin{document}
+\maketitle
+\begin{abstract}
+İlk fizik yasası bir anda bütün içeriğiyle geçerli olduysa bu olay daha önceki bir fizik yasasına başvurmadan açıklanabilir mi? Bir yasanın ne zaman geçerli olduğunu, hangi durumları mümkün kıldığını ve geçerliliğinin dayanağını ayrı ayrı inceliyoruz. İlk yasayı önceki bir fiziksel geçişle türetme girişiminin hangi koşulda kendi öncülünü bozduğunu gösteriyoruz. Buradan yaratıcı iradeye uzanan koşullu bir sav kuruyoruz. İlk yasanın açıklamasız bir olgu olarak kalamayacağı ve zaman dışı kişisel olmayan bir temelin yetersiz olacağı ayrıca gerekçelendirilmelidir. Ana çıkarımda olasılık kullanmıyoruz. TH-kubit önermesi, belirli bir simetriyle birbirine dönüşen iki durumu ayırmada erişilebilir ölçüm farkını, aygıtın simetriye duyarlılığı ve durumların iz uzaklığı cinsinden verir. Başlangıçları farklı iki kübit evriminde iz uzaklığı sürenin üçte birinde $0{,}230616$ iken sonda sıfırdır. Ayrı bir gözlem incelemesinde kozmik mikrodalga arka plan sıcaklığına ait 18 ölçüm diliminin farklı başlangıç biçimlerini ayıramadığı bir örnek veriyoruz. Karar kuralları, özel oranlar ve kısmi bellek hesapları, davranıştan kaynağa geçişin sınırlarını gösteriyor.
+\end{abstract}
+\section{Bir an ve bir yasa}
+İlk ölçümde bir fiziksel bağıntı buluyoruz. Aynı bağıntı sonraki ölçümlerde de geçerli çıkıyor. Ölçüm dizisi ne kadar geriye giderse gitsin, bağıntının ilk kez ne zaman geçerli olduğunu nasıl belirleyebiliriz?
+
+Başlıktaki \emph{anlık} sözcüğü oluşumun süresini niteler. İlk anda yasa bütünüyle geçerlidir ve daha sonra da sürebilir. Öğrenme, tekrar ve bilgi birikimi bu varsayımın dışındadır. \emph{İradesizlik} bir varlığın adı değildir. Bir açıklamada amaç edinen, gerekçeleri kavrayan ve onlara göre belirleyen bir özneye yer verilmemesini anlatır.
+
+Makale 82'nin 12. bölümünde fiziksel bütünün dayanağı ile ilk zamanı ayrılmıştı \cite{h82}. Burada ilk geçerlilik anının gözlemden çıkarılıp çıkarılamayacağını soruyoruz. Ele aldığımız soru, bir yasanın ilk andan itibaren henüz gerçekleşmemiş bütün durumları bile nasıl bağlayabildiğidir.
+
+\newpage
+\section{İlk yasanın işleyişi ve geçerliliği}
+Bir cismin gerçekleşmiş yörüngesini, başka koşullarda izlemesine izin verilecek yörüngelerden ayıralım. Yasa için ikinci, daha güçlü anlamı kullanıyoruz. Yasaları düzenliliklerin en iyi özeti sayan bir yaklaşım bu başlangıç noktasına itiraz edebilir \cite{laws}. Bağlayıcılık burada fiziksel olanakların sınırlanmasıdır.
+
+$X$ durumlar kümesi, $C_*$ aralarındaki bağıntı, $H(C,t)$ ise $C$ bağıntısının $t$ anında fiziksel olarak geçerli olduğu önermesi olsun. İlk anda bağıntının tanım alanındaki bütün durumlar için belirli olduğunu varsayalım.
+\begin{equation}\label{instant}
+ \mathcal A_*(x)=\{y\in X:C_*(x,y)\},\qquad
+ H(C_*,t_*)\ \land\ \forall t<t_*\,\neg H(C_*,t).
+\end{equation}
+İlk ifade hangi ardılların mümkün olduğunu söyler. İkinci ifade geçerliliğin sol sınırını verir. $\forall t\ge t_*\,H(C_*,t)$ kalıcılık savıdır ve ilk iki ifadeden çıkmaz. Bir ilişkinin matematiksel tanımı da onun doğada yürürlükte olduğunu göstermez.
+
+\subsection{Zamanın ilk anı mı, yasanın ilk anı mı?}
+Zamanın tanım alanı $[t_*,\infty)$ ise daha önceki anlara ilişkin evrensel ifade boş küme üzerinde doğrudur. Öncesinde yasasız geçen bir süre bulunmaz. Zaman daha geriye uzanıyorsa \eqref{instant} yalnızca bu belirli yasanın daha önce yürürlükte olmadığını söyler. Başka bir fizik yasasının bulunmadığını söylemek daha güçlü bir varsayımdır.
+
+\textbf{Görüş.} İlk anda gerçekleşmemiş durumların bile nasıl davranacağının belirli olması, fiilî olayların dizisinden daha fazla açıklama gerektirir. Bir öznenin bütün koşulları tek tasarı içinde belirlemesi bu bütünlüğe aday bir açıklamadır.
+
+\textbf{Karşı görüş.} Bir ilişkinin kapsamı, onu bir öznenin düşündüğünü gerektirmeyebilir. Yapısal bir zorunluluk da gerçekleşmemiş durumları kısıtlayabilir. Tartışmanın belirleyici sorusu, fiziksel bağlayıcılığın yalnız bir failden gelip gelemeyeceğidir.
+
+Bu yüzden yasayı bir anda edinmeyi, hazır yasalar arasından yalnızca birini seçme sorusuna indirgemiyoruz. Hazır bir liste, yasaların mümkün içeriklerini baştan kabul eder. Listenin nasıl fiziksel gerçeklik kazandığı ayrıca sorulabilir.
+
+\newpage
+\section{Önceden işleyen hiçbir fizik yasasına başvurmamak}
+\textbf{Araştırma öncülü.} İlk bağlayıcı fizik yasası bütün içeriğiyle bir anda geçerlilik kazanıyorsa, onun oluşumunu açıklamak üzere daha önce işleyen hiçbir fizik yasası kullanılamaz. Peki bu koşul altında kişisel olmayan bir açıklama yeterli olabilir mi?
+
+Bu, açıklamanın hangi kaynaklara başvurabileceğini sınırlayan bir öncüldür. Daha önce bir yasa bulunduğuna dair kanıtımızın olmaması, hiçbir yasa bulunmadığının kanıtı sayılmaz. Sıcak Büyük Patlama ile zamanın ilk anının özdeş olduğunu da varsaymıyoruz. İlkine ilişkin kozmolojik bulgular, bütün yasaların ilk kez ne zaman geçerli olduğunu söylemez \cite{nasa,philcos}.
+
+$O$ ilk yasanın tek anda yürürlüğe girmesi, $P$ bu olayı yöneten önceden geçerli bir fiziksel ilkenin bulunması, $D$ olayın böyle bir önceki dinamikle türetilmesi olsun. $D$'nin anlamı gereği
+\begin{equation}\label{prior}
+ D\Rightarrow P,\qquad (O\land\neg P)\Rightarrow\neg D.
+\end{equation}
+\textbf{Geçişi tarif eden kural.} Bir boş durum simgesi $\bot$ kullanıp $U(\bot)=C_*$ yazalım. $U$ olayı önceden yöneten bir işleyişse $P$ doğrudur. Yalnızca gözlemcinin yazdığı bir bağıntıysa olayı yeniden betimler. $U$ ile $C_*$ birlikte geçerlilik kazanıyorsa ilk soru bu kez ikisinin birlikteliğine yönelir. Zaman dışı bir temele başvuran ise o temelin fiziksel bağlayıcılığı nasıl sağladığını açıklamalıdır.
+
+\textbf{Zaman, matematik ve fizik birlikte başlıyorsa.} Zamanın ilk anı varsa ondan önce işleyen bir saat kullanamayız. Matematiksel yapıların fiziksel örneklerinin de ilk anda gerçekleştiğini ekleyebiliriz. Matematiksel doğruların kendilerinin o anda doğru olmaya başladığı savı daha güçlüdür. Aşağıdaki mantık, bir gözlemcinin öncülleri arasındaki ilişkiyi inceler. Mantık simgelerine geçmişte doğayı yöneten bir güç atfetmez.
+
+Aynı sorgulama irade açıklaması için de geçerlidir. Bir öznenin isteğinin fiziksel geçerlilik kazanması ayrıca bir yasa gerektiriyorsa ilk soru geri döner. İstemenin doğrudan kurucu bir edim olduğu ileri sürülürse bu kurucu gücün niçin yalnız bir özneye ait olabileceği gösterilmelidir.
+
+\newpage
+\section{Yaratıcı irade savı tam olarak ne gerektirir?}
+\textbf{Savın güçlü biçimi.} Fiziksel bütün gerçekten başka türlü olabilirse, bir gerekçeye dayanarak alternatiflerden birini gerçekleştirmek, seçilen düzeni zorunlu kılmadan açıklamanın bir yolu olabilir. Buradaki yaratıcı irade, kurallara uyarak bir aygıt yapan bir failden daha güçlü bir kavramdır. Yasanın kendisine fiziksel geçerlilik kazandıran bir özne kastedilir.
+
+$E$ ilk geçerliliğin yeterli bir açıklaması bulunması, $I$ iradeli bir kaynağın bu geçerliliği temellendirmesi, $N$ kişisel olmayan ve önceki fizik yasasına başvurmayan yeterli bir açıklama bulunması olsun. $B=O\land\neg P$ kısaltmasını kullanalım. Şu üç ek öncülü ele alıyoruz.
+\begin{equation}\label{bridge}
+ B\Rightarrow E,\quad (B\land E)\Rightarrow(I\lor N),\quad
+ B\Rightarrow\neg N
+ \qquad\vdash\qquad B\Rightarrow I .
+\end{equation}
+\textit{Kanıt.} $B$ kabul edilince ilk öncülden $E$, ikinciden $I\lor N$, üçüncüden $\neg N$ gelir. Böylece $I$ çıkar. İkinci öncül açıklamaların bu iki başlık altında tüketildiğini kabul eder. İlk ve üçüncü öncüller \eqref{prior} ile kanıtlanmış değildir. \hfill$\square$
+
+\textbf{İki sınama.} $B$ doğru iken $E,I,N$ yanlış olabilir. Bu, ilk geçerliliği açıklamasız bir olgu sayan mantıksal atamadır. Birinci ek öncülü reddeder. İkinci atamada $B,E,N$ doğru ve $I$ yanlıştır. Zaman dışı, kişisel olmayan bir temel yeterli sayılır. Bu atama üçüncü ek öncülü reddeder. İkisi de önceki fizik yasasını kullanmaz. Bu atamalar, alternatiflerin tutarlı fizik kuramları olarak kurulduğunu değil, çıkarımın hangi öncüle ihtiyaç duyduğunu gösterir.
+
+\textbf{Eksiksiz mantık denetimi.} \eqref{prior} için $O,P,D$ değişkenlerinin 8 doğruluk atamasını, \eqref{bridge} için $B,E,I,N$ değişkenlerinin 16 atamasını taradık. Her iki çıkarımda da bütün öncüller doğruyken sonucun yanlış olduğu satır sayısı sıfırdır. İkinci çıkarımda ek öncülleri sırayla tek tek çıkardığımızda her defasında bir karşı örnek bulunur. $B,E,I,N$ sırasıyla bunlar $1000$, $1100$ ve $1101$'dir. Ortadaki satır, açıklama bulunmasına karşın önerilen ikili ayrımın onu kapsamaması durumudur. Satırların sayısı bir inancın olasılığını ölçmez.
+
+Bir yasanın fiilî tarihin her anında geçerli olması, bütün olanaklı tarihlerde geçerli olmasını gerektirmez. Aynı zaman alanına sahip iki matematiksel tarihten birinde $q(t)=e^{-t}$, diğerinde $q(t)=e^{-2t}$ alınabilir. Her birinde oran sabittir. Matematiksel seçeneklerin gerçekten fiziksel seçenek olması da ayrıca savunulmalıdır.
+
+Bu noktada ana mantıksal çıkarım tamamlanır. İzleyen hesaplar, farklı kaynakların gözlemsel olarak ayrılıp ayrılamayacağına ilişkin yardımcı sınamalardır. Hiçbiri ilk yasayı üretmek için kullanılan bir süreç değildir.
+
+\newpage
+\section{Kübit hangi başlangıç farkını kaydedebilir?}
+Bir yasayı ilk kez var eden nedeni ölçemiyoruz. Buna karşılık bir etkileşimin ilk anda tam şiddetle başlaması ile bu şiddete zamanla ulaşması arasındaki farkı ölçülebilir bir soruya çevirebiliriz. Bu sınamada $t<0$ için bir dinamik tanımlamıyoruz. $t=0$'da hazırlanan aynı kübitten yola çıkıyoruz. Hesap $t\ge0$ için kuantum mekaniğini kullanır. Kuantum mekaniğinin kendi kökenini açıklamaz.
+\begin{equation}\label{spin}
+ |+\rangle=\frac{|0\rangle+|1\rangle}{\sqrt2},\quad
+ H_j(t)=\frac{\hbar\omega}{2}f_j(u)Z,\quad u=t/\tau,\quad
+ Z=\operatorname{diag}(1,-1),\quad \omega\tau=\pi .
+\end{equation}
+Yalıtılmış kübit için $0\le u\le1$ aralığında üç açılış biçimi tanımlayalım. Sonrasında üçünde de $f=1$ olsun.
+\begin{equation}\label{three}
+ f_A=1,\qquad f_B=4u-3u^2,\qquad f_C=u.
+\end{equation}
+A hemen tam değerden başlar. B sıfırdan başlar, $u=2/3$'te $4/3$ olur ve 1'e döner. C sıfırdan 1'e doğrusal çıkar. B'nin geçici olarak 1'i aşmasına özellikle izin verdik. Aynı sürede A'nın biriktirdiği fazı yakalamak için buna gerek vardır. Sürekli ve $0\le f\le1$ koşulunu sağlayan bir profil bir aralık boyunca 1'in altındaysa integrali daha küçüktür.
+
+Bütün Hamiltonyenler aynı $Z$ matrisinin katlarıdır. Dolayısıyla $[H_j(t),H_j(t^\prime)]=0$ olur. Schrödinger denkleminin çözümü ortak bir faz çarpanı dışında
+\begin{equation}\label{phasess}
+ |\psi_j(u)\rangle=\frac{|0\rangle+e^{i\theta_j(u)}|1\rangle}{\sqrt2},\qquad
+ (\theta_A,\theta_B,\theta_C)=\pi\,(u,\,2u^2-u^3,\,u^2/2).
+\end{equation}
+Bu fazları doğrudan sınamak için ayrı hazırlamalarda $X$ ve $Y$ Pauli ölçümleri yapılabilir. Beklenen değerler $\cos\theta_j$ ve $\sin\theta_j$'dir. Tek bir kübiti süreç boyunca tekrar tekrar ölçmek evrimi değiştirebilir. Karşılaştırma her ölçüm anı için ayrı hazırlamayı gerektirir.
+
+A ve B, $u=1$'de aynı evrim operatörüne sahiptir. Bu eşitlik başlangıçta başka bir kübit durumu seçilse de sürer. Arada kayıt tutulmamışsa sonradan yalnız kübiti inceleyerek iki açılışın hangisinin gerçekleştiği anlaşılamaz.
+
+\newpage
+\section{Ara ölçümün belirleyici olduğu an}
+İki yoğunluk matrisi arasındaki iz uzaklığı, tek bir ölçüm olayının olasılıkları arasındaki mümkün en büyük farktır \cite{watrous}. Saf durumlar için iç çarpımdan
+\begin{equation}\label{td}
+ D_{Aj}=\tfrac12\|\rho_A-\rho_j\|_1
+ =\sqrt{1-|\langle\psi_A|\psi_j\rangle|^2}
+ =\left|\sin\frac{\theta_A-\theta_j}{2}\right|.
+\end{equation}
+A ile B için farkın fazı $\pi u(1-u)^2$ olur. Türev $\pi(1-u)(1-3u)$ olduğundan en büyük uzaklık $u=1/3$'te, $\sin(2\pi/27)=0{,}230616\ldots$ değerindedir. Son anda $D_{AB}=0$ iken $D_{AC}=1/\sqrt2$ olur.
+\begin{center}
+\includegraphics[width=0.94\linewidth]{qubit_TR.pdf}
+\captionof{figure}{İz uzaklığı. Düz çizgide son ölçüm bütün ayrımı kaybeder. Kesikli çizgi, ayrımın korunduğu kontrol hesabıdır.}
+\end{center}
+\textbf{Sayısal denetim.} Üç Schrödinger denklemini DOP853 ile çözüp 601 eşit aralıklı noktada yoğunluk matrislerini ve iz uzaklıklarını karşılaştırdık. Kapalı ifadelerden en büyük mutlak sapma $4{,}1\times10^{-13}$'ten küçüktü. Her noktada $\rho_A-\rho_j$'nin pozitif özuzayına izdüşümün bu farkı verdiğini ayrıca sınadık.
+
+\textbf{Sınanabilir sonuç.} Eşit sıklıkta iki hazırlama için en iyi tek ölçüm başarısı $(1+D)/2$'dir. A ile B için $t=\tau/3$ anında \%61{,}53, $t=\tau$ anında \%50 bulunur. A ile C son anda \%85{,}36 verir. Bu son sayı ilerideki bellek hesabıyla aynı olsa da görev farklıdır. Ölçülen ayrım etkileşim geçmişine aittir. Aynı Hamiltonyene farklı kaynak adları vermek iz uzaklığı üretmez.
+
+Bunlar kuramsal sonuçlar ve sayısal denetimlerdir. Bir donanım ölçümü ya da ilk fizik yasasının oluşumuna ilişkin bir gözlem yapılmadı.
+
+\newpage
+\section{Dört modelin gözlenebilir sonuçları}
+İlk yasanın kaynağını bir sıcaklık ölçümünden çıkarmayacağız. Daha sınırlı bir soruyu sınayabiliriz. Kozmik mikrodalga arka planının sıcaklığı, genişlemeyle birlikte aynı bağıntıyı izliyor mu? Serbest yayılan fotonların frekansı ölçek çarpanının tersiyle değişir. Kara cisim dağılımında $h\nu/(k_B T)$ korunursa $T$ de aynı şekilde değişir. Bu koşullarda $T(z)=T_0(1+z)$ elde edilir \cite{hurier,saro,ruchika}.
+\begin{equation}\label{obs}
+ x_i=\ln(1+z_i),\quad y_i=\ln\frac{T_i}{T_0(1+z_i)},\quad
+ y_i=b_i x_i+\epsilon_i,\quad \epsilon\sim\mathcal N(0,C).
+\end{equation}
+Burada $b$ sapma üssüdür. Kaynaklardaki $1-\beta$ gösterimiyle $b=-\beta$ olur. Aşağıda $s$ örnek model genişliği, $\mathbf x$ ise $x_i$ sütunudur. Hata ve model katsayılarını bağımsız alıyoruz.
+\begin{center}\small
+\begin{tabular}{@{}cll@{}}\toprule
+Model & Varsayım & $y$ kovaryansı $\Sigma$\\\midrule
+$G$ & İradeli kaynak bu ölçeklemeyi amaçlar, $b=0$ & $C$\\
+$R$ & Her dilimde bağımsız $b_i\sim\mathcal N(0,s^2)$ & $C+s^2\operatorname{diag}(x_i^2)$\\
+$F$ & Tek seferde belirlenen ortak $b\sim\mathcal N(0,s^2)$ & $C+s^2\mathbf x\mathbf x^\top$\\
+$L$ & Kişisel olmayan adyabatik yasa, $b=0$ & $C$\\\bottomrule
+\end{tabular}
+\captionof{table}{Dört koşullu model. Ortalamalar sıfırdır. Bu seçenekler bütün olası açıklamaları tüketmez.}
+\end{center}
+$G$'nin amacı araştırmacı tarafından kondu. Yaratıcının varlığı tek başına $b=0$ sonucunu vermez. $R$ farklı dönemlerdeki net sapmaların bağımsızlığına dayanır. $F$ tek bir sayıyı bütün geçmişe uygular. $L$ ölçülen rejimin standart dinamiğini kullanır. Her biri bir düzenlilik varsayar. $G$ ve $L$ aynı veri dağılımını verir. Bu gözlenebilir için her $y$'de
+\begin{equation}\label{equivalence}
+ \frac{p(y\mid G)}{p(y\mid L)}=1,\qquad
+ \ell_M=-\tfrac12\left[\ln\det\Sigma_M+y^\top\Sigma_M^{-1}y\right]+\mathrm{const}.
+\end{equation}
+\textbf{Kalıcılık denetimi.} Dört girdili bir kuralın yanıtlarını ilk anda kaydetmekle, her yanıtı ilk sorulduğunda kaydetmeyi karşılaştırdık. Her iki düzende de bir kez kaydedilen yanıt sabittir. Altı sorudan oluşan $4^6=4096$ dizinin her birinde, dört bitten oluşan 16 olası tabloyu ayrı ayrı taradık. Her düzen için 65536 çalıştırmada çıktı dizilerinin sayımları eşleşti. İkinci düzende her yeni girdi, sıradaki kullanılmamış biti alır. Bunun tek seferde atamadan farkı bitlerin sırasını değiştirmektir. Bu denetim iki kayıt yöntemini karşılaştırır. İkisinde de önceden verilmiş bir kayıt kuralı vardır.
+
+Denklem \eqref{equivalence}, iki açıklamanın belirlediğimiz ölçüm altında ayırt edilemeyeceğinin kanıtıdır. İradenin varlığına veya yokluğuna eşit olasılık verilmiş değildir. Sonraki sayfadaki oranlar model öngörülerinin yoğunluklarını karşılaştırır.
+
+\newpage
+\section{Kozmik sıcaklık ölçümleriyle karşılaştırma}
+Hurier ve arkadaşlarının \cite{hurier} 3. ve 4. tablolarından 813 kümenin yer aldığı 18 dolu dilimin etkin kırmızıya kaymasını, sıcaklığını ve hatalarını aldık. Veri birimi dilimdir. $T_0=2{,}726$ K ve $\sigma_0=0{,}001$ K aldık. İstatistiksel hatalar $d_i$ bağımsız, sistematik hatalar $u_i$ kaynakta belirtildiği gibi tam bağlıdır. İlk mertebede
+\begin{equation}\label{cov}
+ C_{ij}=\delta_{ij}(d_i/T_i)^2+(u_i/T_i)(u_j/T_j)+(\sigma_0/T_0)^2 .
+\end{equation}
+\begin{center}
+\includegraphics[width=0.91\linewidth]{cmb_TR.pdf}
+\captionof{figure}{Noktalar dilim sıcaklıklarıdır. Çubuklar bir istatistiksel standart sapmayı, çizgi adyabatik ölçeklemeyi gösterir. Ortak hata hesapta tutulmuştur.}
+\end{center}
+$b=0$ için $y^\top C^{-1}y=15{,}684$ elde ettik. 18 serbestlik dereceli yaklaşık üst kuyruk $0{,}615$'tir. Ortak bir üs serbest bırakılırsa $\hat b=(\mathbf x^\top C^{-1}y)/(\mathbf x^\top C^{-1}\mathbf x)=-0{,}0113\pm0{,}0219$ çıkar. Kaynağın kendi yöntemiyle $\beta=0{,}009\pm0{,}017$ bulunmuştur. Burada yuvarlanmış dilim özetleriyle çalışıyoruz. Gökyüzü haritalarını yeniden çözümlemedik.
+\begin{center}\small
+\begin{tabular}{@{}rrrrr@{}}\toprule
+$s$ & $\ell_G-\ell_R$ & $\ell_G-\ell_F$ & $\ell_F-\ell_R$ & $\ell_G-\ell_L$\\\midrule
+0{,}005&-0{,}00375&0{,}01886&-0{,}02260&0\\
+0{,}010&-0{,}01248&0{,}07190&-0{,}08438&0\\
+0{,}020&-0{,}01583&0{,}24324&-0{,}25907&0\\
+0{,}050&0{,}58717&0{,}80271&-0{,}21553&0\\
+0{,}100&3{,}51188&1{,}41639&2{,}09549&0\\
+0{,}200&10{,}14061&2{,}08762&8{,}05299&0\\\bottomrule
+\end{tabular}
+\captionof{table}{Doğal logaritma farkları. Genişlikler duyarlılık sınamasıdır.}
+\end{center}
+$s=0{,}10$ için $G$ ve $L$ yoğunlukları $R$'nin 33{,}51 katıdır. $s=0{,}02$ için oran 0{,}984 olur. Dolayısıyla ilk sayıyı iradeye özgü bir kanıt sayamayız.
+
+\newpage
+\section{Bir anda başlama gözlemden okunabilir mi?}
+Büyük $z$ daha erken zaman demektir. $u=x-\ln(1+z_c)$ alalım. $z_c$'den sonra yerel sapma sıfır, öncesinde $b_{\rm old}$ ise sürekli bir sıcaklığın logaritmik kalıntısı için $y=b_{\rm old} [u]_+$ elde edilir. Ani değişen, sıcaklığın kendisi değil, yerel eğimdir. Geçişten önceki bu örnek dinamiği yalnız çözünürlük denetiminde kullanıyoruz.
+$[u]_+$ yerine şu sürekli türevli işlevi koyarsak yerel eğim sonlu bir aralıkta değişir.
+\begin{equation}\label{ramp}
+ h_w(u)=\begin{cases}0&u\le -w,\\ (u+w)^2/(4w)&-w<u<w,\\ u&u\ge w.\end{cases}
+\end{equation}
+\begin{center}
+\includegraphics[width=0.94\linewidth]{onset_TR.pdf}
+\captionof{figure}{Birim sapma için iki kuramsal eğri. Noktalar en yakın iki dilimin yatay konumunda hesaplanan model değerleridir. Gölge, iki modelin ayrıştığı bölgedir.}
+\end{center}
+\textbf{Karşı örnek.} $z_c=0{,}40$ ve $w=0{,}015$ seçelim. Eğriler $0{,}379157<z<0{,}421158$ içinde ayrışır. En yakın merkezler $0{,}377$ ve $0{,}428$'dir. Dolayısıyla 18 merkezde fark tam sıfırdır. Merkezde, yani $u=0$'da fark $w/4=0{,}00375$ olur. Bu aralığı bilerek iki merkezin arasına yerleştirdik. Gerçek bir geçiş bulmadık. Tam dilim içi dağılımlar kullanılırsa eşitlik bozulabilir.
+
+$z_c\ge0{,}972$ ise verilerde geçişin önüne düşen bir merkez kalmaz. $z_c=0{,}40$ sabitken en iyi erken eğim $0{,}132\pm0{,}127$'dir. $z_c$'yi seçerek bir keşif iddiası kuramayız. Gözlenen düzenin nasıl başladığı konusunda verinin erişimi, gözlenen düzenin kendisine ilişkin erişiminden daha dardır.
+
+\newpage
+
+\section{Aynı davranışı üreten açıklamalar}
+İlk yasanın kaynağına ilişkin soruyu şimdi daha dar bir düzeyde soralım. Başka bir hedef verildiğinde aracını değiştiren bir sistemde bu uyum, iradeyi belirlemeye yeter mi? Buradan itibaren $G$ bir hedefi simgeler.
+
+Bir sonucun $G$ koşuluna uyum derecesini $V_G$ ile gösterelim. Bu işlevi tanımlayabilmemiz, koşulu bir öznenin seçtiğini göstermez. Gözlenen seçimin bir değer sırasını, bir olasılık dağılımını veya bir gerekçeyi ne ölçüde belirlediğini ayrı ayrı sorabiliriz.
+
+\subsection{Sıralamadan olasılığa}
+$V_G(A)>V_G(C)$ ve $V_G(B)>V_G(C)$, ilk iki seçeneği sıralamaz. Daha güçlü $A>B>C$ sırası bile seçim sıklıklarını belirlemez. Luce modelinde kümeden bağımsız pozitif ağırlıklar için \cite{luce}
+\begin{equation}\label{luce}
+ P(i\mid S)=\frac{w_i}{\sum_{j\in S}w_j}, \qquad
+ \frac{P(B\mid S)}{P(C\mid S)}=\frac{w_B}{w_C} \quad(B,C\in S).
+\end{equation}
+Varsayımsal iki satır düşünelim. Üç seçenek varken $(P_A,P_B,P_C)=(0{,}70,0{,}20,0{,}10)$, ilk seçenek kaldırıldığında $(P_B,P_C)=(0{,}90,0{,}10)$ olsun. Öndeki seçenekler sırayla $A$ ve $B$'dir. Buna rağmen $B/C$ oranı 2'den 9'a çıkar. İlk satıra tam uyan kural ikincide $B$ için $2/3$ verir. Hata $7/30$'dur.
+
+\textbf{İki satıra en iyi ortak uyum.} İlk satırda $B,C$ çiftinin toplam kütlesi $r$, çift içindeki $B$ payı $p$, ikinci satırdaki $B$ payı $q$ olsun. Modelin ortak payı $t$ ve ilk satırdaki çift kütlesi $s$ olsun. Toplam değişim uzaklığı, mutlak olasılık farkları toplamının yarısıdır. $s$'yi $r$'den uzaklaştırmak, çift içindeki mutlak hataların toplamını en çok $|s-r|$ azaltabilir. $A$'daki hata da tam bu kadardır. Dolayısıyla $s=r$ bir en iyi seçimdir. Kalan iki hatayı eşitlersek
+\begin{equation}\label{tv}
+ \min_{0\le t\le1}\max\{r|t-p|,|t-q|\}=\frac{r|p-q|}{1+r}=\frac7{130},
+ \qquad t=\frac{rp+q}{1+r}=\frac{11}{13}.
+\end{equation}
+Küme değiştiğinde ağırlıkların da değişmesine izin veren $(7,2,1)$ ve $(9,1)$ listeleri iki satırı aynen üretir. Karşı örnek sabit ağırlıkları eler. Başka bir otomatik kural yeterlidir.
+
+\subsection{Çıktıdan kaynağa}
+Sonlu sayıda seçeneğe olasılık veren her model için $[0,1)$ aralığını bu olasılıklar uzunluğunda parçalara ayırabiliriz. Düzgün bir sayının düştüğü parçayı bildiren işlem aynı dağılımı verir. Koşullara erişilebilir geçmiş de eklenebilir. Her geçmişte koşullu dağılımlar eşitse çarpım kuralı gereği sonlu kayıtların dağılımları da aynıdır. Her iki tarafta pozitif olasılıklı bir kaydın olabilirlik oranı 1 olur. Bir taraf henüz dağılım vermiyorsa oran tanımsızdır.
+
+Bu işlem dağılımı girdi olarak ister. Onu hesaplamanın maliyetini açıklamaz. Bir tabloyu sonradan kopyalamaktan daha güçlü bir karşı örnek için aşağıda kısa bir kuralı doğrudan fiziksel denklemlerden çıkarıyoruz.
+
+\textbf{Eşit değerde iki seçenek.} İki seçenek aynı puanı alırsa listedeki ilkini seçen bir program kurasız karar verir. Sırayı tersine çevirdiğimizde seçimi de değişir. Yerlerini değiştirsek bile aynı nesneyi seçiyorsa bu kez nesneyi tanıtan bir özelliğe erişip erişmediğini araştırırız. Eşit puan, kullanılabilecek bütün bilgilerin eşit olduğu anlamına gelmez.
+
+
+
+\newpage
+
+\section{Aynı hedef, iki genişleme geçmişi}
+Düz, tek bileşenin baskın olduğu bir Friedmann evreninde ölçek çarpanı 1'den $R>1$'e çıksın. Madde için $m=3/2$, ışınım için $m=2$ alıyoruz. Başlangıç genişleme hızı $H_i$ iki örnekte aynıdır. Arka plan, enerji yoğunluğunun sırasıyla $a^{-3}$ ve $a^{-4}$ ile ölçeklendiği standart çözümdür \cite{quevedo}. Kozmik zaman cinsinden
+\begin{equation}\label{time}
+ H(a)=H_i a^{-m},\qquad J=H_i\Delta t=\int_1^R a^{m-1}\,da=\frac{R^m-1}{m}.
+\end{equation}
+Seyrek bir parçacık türü sabit $\Gamma$ hızıyla bozunsun. Oluşan türlerden yalnız birini sayıyoruz. Her bozunma bu türden bir kararlı ürün veriyor. Başlangıçta ürün yoktur. Sayılar eşhareketli hacimde tutulur. Ürünlerin enerjisi, geri tepkisi, ters süreç ve yeni ana parçacık üretimi hesaba katılmaz. Bozunma denkleminin kullanımı için bkz. \cite{ichiki}. Sağ kalan pay $x$ için
+\begin{equation}\label{decay}
+ \gamma=\frac{\Gamma}{H_i},\qquad \frac{dx}{da}=-\gamma a^{m-1}x,\qquad
+ x(1)=1,\qquad x(R)=e^{-\gamma J}.
+\end{equation}
+İki bağımsız çekilişte türlerin farklı gelme olasılığı $2x(1-x)$'tir. Bizim seçtiğimiz ilk hedef bu olasılığı artırmaktır. Puanı $F=4x(1-x)$ olarak ölçekliyoruz. Kusursuz denge $x=1/2$'de sağlanır. İki yol, $\gamma_A=0{,}10$ ve $\gamma_B=0{,}15$ olan iki ayrı deney düzenidir. Hiçbir parçacığın kendi bozunma hızını seçtiği varsayılmamaktadır.
+
+\begin{center}
+\includegraphics[width=0.96\linewidth]{scores_TR.pdf}
+\captionof{figure}{A ve B puanları. $R=4$ için madde (M) ve ışınım (I) süreleri kesişimin farklı yanlarında kalır. Sürekli çizgi A'yı, kesikli çizgi B'yi gösterir.}
+\end{center}
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrc@{}}\toprule
+Arka plan & $J$ & $x_A$ & $x_B$ & $F_A$ & $F_B$ & Seçim\\\midrule
+Madde & 4{,}66667 & 0{,}62709 & 0{,}49659 & 0{,}93539 & 0{,}99995 & B\\
+Işınım & 7{,}50000 & 0{,}47237 & 0{,}32465 & 0{,}99695 & 0{,}87701 & A\\\bottomrule
+\end{tabular}
+\captionof{table}{İki yol da açıkken aynı karışım hedefi için kazanan hız.}
+\end{center}
+Işınım örneğinde aynı genişleme için daha uzun süre geçer. Hızlı bozunma dengeyi aşar. İki geçmişte en iyi araç böylece değişir. Her iki hesapta da hedefi araştırmacı belirler.
+
+
+
+\newpage
+
+\section{Amaç puanı kararı ne zaman etkiler?}
+$0<\gamma_A<\gamma_B$ ve $J>0$ olsun. Karşılaştırma için üç kural tanımlayalım. $U$ yalnız $F$'yi en büyük yapar. $Q_c$ önce $x_i\ge c$ koşulunu uygular, ardından uygun yollar arasında en yüksek $F$'yi seçer. $S_c$ ise uygun olduğu sürece B'yi, aksi halde uygunsa A'yı seçer. Son iki kuralda uygun seçenek yoksa sonuç $N$'dir. Puan eşitliğinde $U$ ve $Q_c$ için A önceliklidir. Burada $0<c<1$.
+
+\subsection{Tek geçiş ve tam karar kuralı}
+$x_A>x_B$ olduğundan puan farkının işaretini son çarpan belirler.
+\begin{equation}\label{difference}
+ F_A-F_B=4(x_A-x_B)(1-x_A-x_B).
+\end{equation}
+$x_A+x_B$ sürekli olarak 2'den 0'a kesin azalır. Dolayısıyla tek bir pozitif $J_*$ vardır. Uygunluk sürelerini ve kritik payı
+\begin{equation}\label{critical}
+ e^{-\gamma_A J_*}+e^{-\gamma_B J_*}=1,\qquad
+ J_i=\frac{-\ln c}{\gamma_i},\qquad c_*=e^{-\gamma_B J_*}.
+\end{equation}
+olarak tanımlayalım. $J_B<J_A$ olduğundan B uygunsa A da uygundur. Böylece
+\begin{equation}\label{rule}
+ Q_c(J)=
+ \begin{cases}
+ N & J>J_A,\\
+ B & J\le J_B,\ J<J_*,\\
+A & \text{diğer durumlarda}.
+ \end{cases}
+\end{equation}
+Bu ifade, her iki fiziksel puanı yeniden hesaplamadan aynı seçimi verir. Merkez hızlarda $J_*=5{,}623991486\ldots$ ve $c_*=0{,}430159709\ldots$ elde edilir. $z=e^{-0{,}05J_*}$ yazılırsa $z^2+z^3=1$ ve $c_*=z^3$ olur. Eşik, seçilen iki hızın oranına bağlıdır.
+
+\subsection{İki farklı karşılaştırma}
+\textbf{Önerme 1.} $[s]_+=\max(s,0)$ olsun. $Q_c$ ile $U$ arasındaki gerçek A/B değişimlerinin ve $Q_c$ ile $S_c$ arasındaki farkların, tüm pozitif sürelerdeki uzunlukları sırasıyla
+\begin{equation}\label{lengths}
+ L_U=[\min(J_A,J_*)-J_B]_+,\qquad L_S=[J_B-J_*]_+,\qquad L_U L_S=0.
+\end{equation}
+\textit{Kanıt.} $U$ B'yi seçerken $Q_c$ ancak $J_B<J<J_*$ ve $J\le J_A$ ise A'ya döner. $N$ yanıtı bu sayıma girmez. $S_c$ ile fark için B uygun olmalı, puan A'yı seçmelidir. Bu, tam olarak $J_*\le J\le J_B$ aralığıdır. İki aralığın aynı $c$ için birlikte pozitif uzunluğu olamaz. \hfill$\square$
+
+$c>c_*$ için $Q_c=S_c$. Eşitlikte yalnız $J=J_*$ noktasında bağ çözme farkı kalır. $c<c_*$ ise $S_c$ pozitif uzunluklu bir aralıkta yanılır. Bu ayrımın kaynağı, hangi rakibin sınandığıdır. Sınırlı bir taramada her aralık ayrıca tarama penceresiyle kesiştirilmelidir.
+
+\textbf{Tarama çözünürlüğü.} $c<c_*$ için $L_S=\ln(c_*/c)/\gamma_B$ olur. Merkez hızlarda $c=0{,}43$ alındığında fark aralığı yaklaşık $5{,}623991$'den $5{,}626467$'ye uzanır. Genişliği yalnız $0{,}002476$'dır. Dolayısıyla $0{,}01$ adımlı bir tarama bu ayrımı tümüyle kaçırabilir. Bir sonraki tablodaki sıfırın yorumunu bu hesap belirler.
+
+
+
+\newpage
+
+\section{Eşik taraması ve iki girdinin ayrı sınanması}
+Merkez hızlarda $J=2,2{,}01,\ldots,8$ için 601 nokta aldık. $c=0{,}55$ iken $J_B=3{,}985580$ ve $J_A=5{,}978370$ olur. $Q_c$ sırasıyla 199 B, 199 A ve 203 N üretir. $U$ ile 164 yol değişimi ve 203 uygun seçenek yokluğu, toplam 367 fark verir.
+\begin{center}
+\includegraphics[width=0.93\linewidth]{paths_TR.pdf}
+\captionof{figure}{İlk satır $U$, ortadaki iki satır $Q_c$, son satır $S_{0{,}40}$ seçimidir. Renkli aralıkların yanında harfler de kararı verir.}
+\end{center}
+\begin{center}\small
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+$c$ & A & B & N & $U$ ile A/B değişimi & $S_c$ ile fark\\\midrule
+0{,}60 & 170&141&290&170&0\\
+0{,}55 & 199&199&203&164&0\\
+0{,}50 & 231&263&107&100&0\\
+0{,}45 & 266&333&2&30&0\\
+0{,}43 & 238&363&0&0&0\\
+0{,}42 & 238&363&0&0&16\\
+0{,}40 & 238&363&0&0&48\\
+0{,}35 & 238&363&0&0&137\\\bottomrule
+\end{tabular}
+\captionof{table}{İlk üç sayım $Q_c$ içindir. Son iki sütun ayrı rakipleri sınar.}
+\end{center}
+$c=0{,}43$ kritik payın hemen altındadır. Fark aralığı ilk uygun ızgara noktasından önce kapanır. Buna karşılık $c=0{,}40$ için $J=5{,}63$ ile $6{,}10$ arasında 48 nokta vardır. Örneğin $J=6$ iken her iki yol da uygundur. $F_A=0{,}99047$ ve $F_B=0{,}96508$ olduğundan $Q_c$ A'yı, $S_c$ B'yi seçer.
+
+\textbf{Sağlamlık.} $\gamma_A\in\{0{,}09,0{,}10,0{,}11\}$, $\gamma_B\in\{0{,}135,0{,}150,0{,}165\}$ ve $c\in\{0{,}50,0{,}55,0{,}60\}$ için 27 tarama yaptık. Toplam 16\,227 noktada \eqref{rule} ile doğrudan puan hesabı arasında fark yoktur. Tarama başına $U$ ile 54--251 yol değişimi vardır. Bu taramaların hepsinde $c\ge 1/2$ olduğundan B uygunsa $x_A+x_B>1$ ve B zaten üstündür. Sonradan eklenen düşük eşik taramasını ayrıca verdik.
+
+$F^3$ ve $F+10$ aynı sıralamayı verir. Bu gözlem sayısal ölçeğin tek olmadığını gösterir. Davranıştan ödül işlevini çıkarmayı amaçlayan ters pekiştirmeli öğrenmede de çözümün tekliği çevre ve kısıtlar hakkındaki varsayımlara bağlıdır \cite{cao,schlag}. Burada yalnız iki yolun sıralamasını kullanıyoruz. Bir puan işlevi tek olarak belirlense bile onu kimin veya neyin belirlediği ayrıca araştırılmalıdır.
+
+
+
+\newpage
+
+\section{Hedef ile kabul eşiği birlikte gerekli mi?}
+Önceki hesap bir zayıflığı ortaya çıkardı. $c=0{,}55$ seçimi, her iki yol uygunken hangi hedefin izlendiğini anlamamıza izin vermez, çünkü yalnızca denge hedefini kullandık. B önceliği bu hedefi zaten taklit eder. Şimdi aynı arka planda iki farklı talimat verelim. Birinde iki çekilişte türlerin farklı olması, diğerinde aynı olması istensin. İkinci talimat puan sırasını tersine çevirir.
+
+\subsection{Çapraz sınama}
+Arka plan madde, $R=4$ ve $J=14/3$ olsun. $h$ kabul eşiğini, $g$ hedefi belirleyen iki bağımsız ve eşit olasılıklı bittir. $h=0$ için $c=0{,}40$, $h=1$ için $c=0{,}55$ seçiyoruz. Hedef işlevleri
+\begin{equation}\label{objectives}
+ V_0(x)=2x(1-x),\qquad V_1(x)=x^2+(1-x)^2=1-V_0(x).
+\end{equation}
+$x_A=0{,}62709$ ve $x_B=0{,}49659$ olduğundan gevşek eşikte her iki yol, sıkı eşikte yalnız A uygundur. Gevşek eşikte $V_0$ için B, $V_1$ için A kazanır.
+\begin{center}
+\begin{tabular}{@{}llll@{}}\toprule
+Kabul payı & Uygun yollar & Farklı tür $(g=0)$ & Aynı tür $(g=1)$\\\midrule
+$0{,}40\ (h=0)$ & A, B & B & A\\
+$0{,}55\ (h=1)$ & A & A & A\\\bottomrule
+\end{tabular}
+\captionof{table}{Dört hücreli yeni düşünce deneyi. Aynı sütunda eşik, aynı satırda hedef değişir.}
+\end{center}
+\textbf{Önerme 2.} Bu düzenlemede yalnız $g$'yi veya yalnız $h$'yi gören bir karar vericinin ulaşabileceği en yüksek ortalama başarı $3/4$'tür. Her iki girdiyi alan bir VEYA kapısı kusursuzdur.
+
+\textit{Kanıt.} Bir girdiyi gizleyince görünür girdinin bir değerinde iki olası yanıt aynı, diğerinde karşıttır. Koşullu en iyi başarılar 1 ve $1/2$ olur. Hep A demek ortalama sınırı sağlar. Rastgele karışım bu sınırı yükseltemez. A için 1, B için 0 kodlandığında doğru yanıt $h\lor g$'dir. \hfill$\square$
+
+\subsection{Sürekli bir sağlamlık aralığı}
+Hızların bağımsız olarak merkezlerinden \%10 ayrılmasına izin verelim. Tabloyu koruyan yeterli koşullar $x_A>0{,}55>x_B>0{,}40$ ve $x_A+x_B>1$'dir. Her pay kendi hızıyla azalır. En olumsuz uçları alarak aşağıdaki açık aralığı buluruz. $J_*(a,b)$, \eqref{critical} içindeki kökün hızlara bağımlılığını gösterir.
+\begin{equation}\label{robust}
+ \frac{-\ln 0{,}55}{0{,}135}<J<
+ \min\left\{\frac{-\ln 0{,}55}{0{,}11},\frac{-\ln 0{,}40}{0{,}165},J_*(0{,}11,0{,}165)\right\}.
+\end{equation}
+Uçlar yaklaşık $4{,}428422$ ve $5{,}112720$'dir. $14/3$ içeridedir. Süre bu aralıkta kaldığında iki girdiyi ayrı ayrı göz ardı eden kuralları eleyebiliriz. Hedefi ve sınırı seçen öznenin kimliği açık kalır. Bu ek sınama, ilk protokol tamamlandıktan sonra tasarlandı.
+
+
+
+\newpage
+
+\section{Arka plan değiştiğinde kararın yönü}
+Bu kez kabul eşiğini kaldırıp $R=4$ değerini sabit tutuyoruz. Arka planı $b=0$ (madde) veya $b=1$ (ışınım) belirler. Bağımsız, adil $b,g$ bitlerinin ikisi de karar öncesinde görülür. $(b,g)$ sırası $00,01,10,11$ iken doğru yanıtlar B, A, A, B olur. A'yı 1 ile gösterince bu, özel VEYA işlemi $b\oplus g$'dir.
+
+\subsection{Aynı yön sınıfı}
+$p(b,g)$ A'yı seçme olasılığı, $d_b=p(b,1)-p(b,0)$ hedefi değiştirmenin etkisi olsun. Dört hücrenin ortalamasından
+\begin{equation}\label{bound}
+ q=\tfrac14[1-p(0,0)+p(0,1)+p(1,0)+1-p(1,1)]
+   =\tfrac12+\tfrac14(d_0-d_1).
+\end{equation}
+$d_0d_1\ge0$ ise fark en çok 1 olur. $q\le3/4$ keskindir. Gerçekten $b\lor g$ yalnız $11$ hücresinde yanılır. Olası 16 deterministik karar tablosunun 14'ü bu sınıftadır. Girdilerin yalnız birini kullananlar burada $1/2$ başarı verir. Tablo 6'daki örnekler bu ayrımı sınar.
+
+Güncel girdiler görülmeden seçilen karışımlar da sınırı korur. Serbest kuralların karışım payı $\alpha$ ise $q\le3/4+\alpha/4$ olur. Buna göre $\alpha\ge\max(0,4q-3)$, modeldeki karışım için bir alt sınırdır. Bilinç miktarı ölçmez. Öte yandan $(d_0,d_1)=(1,0)$ ve $(0,-1)$ olan iki kuralın eşit karışımı $(1/2,-1/2)$ verir. Karışımın işaretlerine tek başına bakmak yanıltıcıdır.
+
+\subsection{Kayıtlı tohumlarla sayısal denetim}
+İlk 128 yapay karar, 9103 tohumu ile kod denetimidir. Sonraki üç kol için yöntemi yerel bir dosyaya yazıp yeni tohumu kaydettik. Her kolda 128 taze bit çifti kullandık. Bağımsız bir ön kayıt siciline başvurmadık. \eqref{decay} denklemini 512 ve 2048 adımlı dördüncü derece Runge--Kutta yöntemiyle çözdük. Etiketler iki çözümde aynı kaldı. Kapalı çözüme göre en büyük mutlak pay hatası $1{,}02\times10^{-12}$'nin altındaydı.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrl@{}}\toprule
+Kol & Hep A & VEYA & Özel VEYA & Puan & Süre eşiği & Dört yanıt\\\midrule
+İlk $R=4$ &55&93&128&128& --- &BAAB\\
+$R=4$ &63&89&128&128&128&BAAB\\
+$R=3$ &64&99&67&128&128&BABA\\
+$R=5$ &66&31&66&128&128&ABAB\\\bottomrule
+\end{tabular}
+\captionof{table}{Her satır 128 yapay karar içerir. Çizgi, ilk denetimde o kuralın çalıştırılmadığını gösterir. Son sütun dört olası girdiyi eksiksiz tarar.}
+\end{center}
+Diğer ölçeklerde yalnız $g$ yeterlidir. $R$'yi bilen bir sistem $J>J_*$ bilgisini bir bitte saklayıp $g$ ile özel VEYA işlemi yapabilir. Eşit puanda A seçilir. Ölçeği görmeyen sabit tablonun kaybı, bilgi erişimi farkını da içerir.
+
+
+
+\newpage
+\section{Özel oranlar bir kaynak belirler mi?}
+İki bozunma hızı için \eqref{critical} eşitliğine dönelim. $r=\gamma_B/\gamma_A>1$, $a=x_A(J_*)$ ve $b=x_B(J_*)$ olsun. Puanlar eşitken $a+b=1$, $b=a^r$ olur. Sağ kalan payların oranını $d=a/b$ yazarsak
+\begin{equation}\label{plast}
+ a=\frac d{1+d},\qquad b=\frac1{1+d},\qquad
+ r=\frac{\ln(1+d)}{\ln(1+1/d)} .
+\end{equation}
+Merkez hızlarda $r=3/2$ için $d^3=d+1$ elde edilir. Pozitif kök plastik sabittir. $r=2$ için $d^2=d+1$ ve pozitif kök altın orandır \cite{numbers}. İkisi de verilen modelden cebirsel olarak çıkar. Her $d>1$ için \eqref{plast} ile uygun bir hız oranı seçilebilir.
+\begin{center}\small
+\begin{tabular}{@{}rrrr@{}}\toprule
+$r$ & $J_*$ & $d$ & $c_*$\\\midrule
+1{,}500000&5{,}623991&1{,}324718&0{,}430160\\
+2{,}000000&4{,}812118&1{,}618034&0{,}381966\\
+5{,}142311&2{,}763505&3{,}141593&0{,}241453\\\bottomrule
+\end{tabular}
+\captionof{table}{$\gamma_A=0{,}10$. Son satır $\pi$ elde etmek üzere ters hesaplanmıştır.}
+\end{center}
+\textbf{Ölçüt bozulduğunda.} Bir kararın dayandığı değerin ölçülen karşılığını yitirmesine örnek olarak $V=2x(1-x)$ alalım. İki etiket aynı $e$ oranında ters çevrilirse gözlenen puan $\widetilde V=e+(1-2e)V$ olur. $e<1/2$ için sıralama korunur. Sınırda bilgi silinir. Üstünde sıralama tersine döner.
+
+Yalnız B'de farklı türlerin $e$ payı aynı diye kaydedilirse $\widetilde V_B=(1-e)V_B$ olur. $J=14/3$ için $(V_A,V_B)=(0{,}467697,0{,}499977)$. Eşik $1-V_A/V_B=0{,}064563$'tür. $e=0{,}10$ iken gözlenen B puanı $0{,}449979$'a iner. Puanların eşit olduğu süre de $4{,}118658$'e kayar.
+
+$J\in\{14/3,7{,}5\}$, $e\in\{0,0{,}10\}$ ve iki hedefle sekiz durum oluşur. Ham puan altısında, $e$'yi bilen otomatik düzeltme sekizinde doğru seçer. Düzeltme, B puanını $1-e$'ye bölüp sonra hedefi uygular. Hatanın giderilmesi hedefin nereden geldiğini açıklamaz.
+
+\newpage
+
+\section{Kısmi bellek ve sonradan belirlenen soru}
+Arka plan ve hedefle ilgili karar görevinde hangi karşılaştırmanın yapılacağı kayıt sırasında biliniyordu. Şimdi düzeni değiştiriyoruz. Kaynak iki bağımsız adil bit alır. $b$ arka planı, $v$ iki olası son ölçekten hangisinin kullanılacağını kodlar. Yalnız bir klasik bit veya bir kübit saklanabilir. Ardından kaynak verisine erişim kesilir. Önceden paylaşılmış dolanıklık ve ek iletişim yoktur. Okuyucu bağımsız adil soru biti $j$ ve hedef biti $g$ alır.
+\begin{center}
+\includegraphics[width=0.93\linewidth]{memory_TR.pdf}
+\captionof{figure}{Bilginin akışı. Hedef biti $g$ okunan tek yanıtın nasıl yorumlanacağını belirler.}
+\end{center}
+$j=0$ için $R=4$ kullanılır. $j=1$ ise $v=0$ için $R=3$, $v=1$ için $R=5$ seçilir. Okuyucuya bu son iki durumda gerçek $R$ verilmez. Doğru yanıtı hesaplayan sistem seçimden önce bilgi sızdırmaz. Tablo 6'nın son sütununa göre $s_0=b$, $s_1=v$ olmak üzere doğru karar biti $y=s_j\oplus g$ olur. Bu indirgeme, bilinen $2\to1$ rastgele erişim kodunu verir \cite{qrac}.
+
+\subsection{Klasik sınır}
+Sabit $g$ için son terslemeyi geri alalım. İki bellek değeri, en fazla iki ayrı tahmin çifti belirler. Dört olası girdiden en az ikisi tam olarak geri kurulamaz. Dolayısıyla sekiz bit sorusunun en az ikisinde hata vardır. İlk biti saklayıp diğerini sabit tahmin etmek $3/4$'e ulaşır. Paylaşılan, girdilerden bağımsız rastgelelik bu ortalamayı yükseltmez. Tüm $16\times256=4\,096$ deterministik kodlayıcı ve çözücü çiftinin taranması, 16 girdide en çok 12 doğru verdi.
+
+\subsection{Kübit protokolü}
+$X$ ve $Z$ Pauli matrisleri, $I$ birim matris olsun. Bloch vektörünü $\eta\in[0,1]$ ile küçülten bir kanaldan sonra durum ve ortalama başarı
+\begin{equation}\label{qrac}
+ \rho_{bv}=\tfrac12\!\left[I+\frac{\eta}{\sqrt2}\left((-1)^b X+(-1)^v Z\right)\right],
+ \qquad P_\eta=\tfrac12(1+\eta/\sqrt2).
+\end{equation}
+$j=0$ için $X$, $j=1$ için $Z$ ölçülür. Her yönde doğru işaretin beklenen yanlılığı $\eta/\sqrt2$ olduğundan \eqref{qrac} elde edilir. Yalnız sorulan bit okunur. İdeal kübitin \%85{,}36 başarısı klasik sınırı 10{,}36 yüzde puan aşar. Eşitlik $\eta=1/\sqrt2$'dedir. Bu bölümdeki klasik sınır bellek kapasitesinden, \eqref{bound} ise hedef etkisinin yönünden gelir.
+
+\textbf{Gürültü örneği.} $\eta=0{,}80$ için aynı protokolün başarısı yaklaşık \%78{,}28, $\eta=0{,}50$ için \%67{,}68 olur. İkinci durumda ilk biti kusursuz saklayan klasik yöntem daha başarılıdır. Burada kısmi bellek, iki girdinin her birine sonradan sınırlı doğrulukla erişilebilmesini anlatır. Bir döngüden diğerine bilgi aktarımı varsaymadık.
+
+
+
+\newpage
+
+\section{Bir sınırı aşmak hangi iddiayı destekler?}
+\subsection{İki ayrı tek örneklem sınaması}
+Her turda geçmişe koşullu başarı olasılığı en çok $p_*$ ise $n$ turdaki başarı sayısının üst kuyruğu $\operatorname{Bin}(n,p_*)$ kuyruğuyla sınırlıdır. Her turda taze düzgün bir sayıyı koşullu başarı olasılığıyla karşılaştırarak başarı göstergesini oluşturabiliriz. Aynı sayı $p_*$ ile karşılaştırıldığında gösterge küçülmez. Bu eşleme, geçmişe erişimin tek başına sınırı neden bozmadığını gösterir.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Sınanan sınıf & $n$ & $k$ & Kuyruk $(k-1)$ & Kuyruk $(k)$ & Güç\\\midrule
+Aynı yön, $R=4$ &128&108&0{,}013261&0{,}007271&0{,}98389\\
+Bir klasik bit &256&209&0{,}010922&0{,}007197&0{,}95825\\\bottomrule
+\end{tabular}
+\captionof{table}{Sınırda $p_*=3/4$ için en az $k$ doğruya ait tek yönlü \%1 eşiği. Güç, sırasıyla bağımsız $0{,}90$ ve $P_1$ başarı olasılıklarıyla hesaplandı.}
+\end{center}
+İlk satırın birincil kolu 128 doğru verdi. Etiketi de yanıtı da aynı model ürettiğinden bu bir hesap denetimidir. $R=3,5$ için aynı yön sınırı geçerli değildir. İkinci satır gelecekteki bir aygıt deneyi içindir. Erişim kısıtları ve taze girdiler her tur sağlanmalıdır. Hiçbir satırda irade bir sıfır hipotezi değildir.
+
+\subsection{İki aygıt koşulunun karşılaştırılması}
+Ayrı bir plan için $p_0=P_{0{,}80}=0{,}78284271\ldots$ ve $p_1=p_0+\delta$ alalım. Her çift, koşul başına bir bağımsız Bernoulli denemesinden oluşsun. Çiftler de bağımsızdır. Uyuşmaz çift sayısı $M$, bunların içinde yalnız ikinci koşulun başardığı çift sayısı $K$ olsun. O zaman
+\begin{equation}\label{mcnemar}
+ d=p_1(1-p_0)+p_0(1-p_1),\qquad M\sim{\rm Bin}(n,d),\qquad
+ K\mid M\sim{\rm Bin}\!\left(M,\frac{p_1(1-p_0)}{d}\right).
+\end{equation}
+Eşitlik altında koşullu olasılık $1/2$'dir. Tek yönlü tam McNemar sınamasının \cite{mcnemar} her $M$ için ret olasılığını $M$'nin dağılımı üzerinden topladık. Eşleme burada hesap tercihidir. Bağımsız ölçümlerde başka tasarımlar daha verimli olabilir.
+\begin{center}\small
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+$\delta$ & Eşdeğer $\Delta\eta$ & Çift & Deneme & Güç & Eşitlikte ret\\\midrule
+0{,}02&0{,}05657&10\,800&21\,600&0{,}90046&0{,}00957\\
+0{,}03&0{,}08485&4\,800&9\,600&0{,}90482&0{,}00937\\
+0{,}05&0{,}14142&1\,700&3\,400&0{,}90910&0{,}00894\\\bottomrule
+\end{tabular}
+\captionof{table}{100 çiftlik adımlarda \%90 güce ilk ulaşan büyüklükler. $\delta$ değerleri varsayımsaldır.}
+\end{center}
+$\Delta\eta=2\sqrt2\,\delta$ aynı farkı tek başına üretir. Kanalı ayrıca ölçmeden farkın nedenini belirleyemeyiz. Donanımda deney yapılmadı.
+
+
+
+\newpage
+\section{İlk yasanın belirlenmesi ve TH-kubit}
+\subsection{İlk yasanın geçerliliğini ne açıklayabilir?}
+\textbf{Tezimiz.} İlk fizik yasasının bir anda bütün içeriğiyle geçerlilik kazanmasını, o içeriği belirleyen ve ona fiziksel geçerlilik veren yaratıcı bir iradeye bağlıyoruz. Bu savda iradenin açıklaması gereken iki ayrı olgu vardır. Neden başka türlü bir bağıntı yerine bu bağıntı geçerlidir? Matematiksel olarak yazılabilen bu bağıntı, doğada gerçekleşebilecek olayları nasıl sınırlar?
+
+\textbf{Bir anda kazanılan geçerlilik.} $t_*$ anında tek bir olay gerçekleşse bile bir yasanın kapsamı bu olayı aşabilir. Örneğin bir fiziksel sistem yalnızca $x_0$ durumunda hazırlanmış olsun. İki bağıntı $x_0$ için aynı ardıllara izin verirken başka bir $x_1$ için ayrışabilir.
+\begin{equation}\label{untested}
+ \mathcal A_1(x_0)=\mathcal A_2(x_0),\qquad
+ \mathcal A_1(x_1)\ne\mathcal A_2(x_1).
+\end{equation}
+$x_0$'daki kaydı ne kadar hassas tutarsak tutalım, yalnız mümkün ardılları kaydederek $x_1$'de hangi kısıtın geçerli olduğunu öğrenemeyiz. İlk olay ile ilk yasa arasında bu anlamda bir kapsam farkı vardır. İlk olayı üretmekle bütün olası hazırlamalara ilişkin hükmü açıklama görevleri burada ayrılır.
+
+\textbf{Geçişi belirleyen kuralı kim veya ne belirler?} Yasaları değiştiren üst kural sorunu, evrilen yasalar için de incelenmiştir \cite{meta}. Burada tek bir anı ele alıyoruz. Bir açıklama $U(\bot)=C_*$ yazdığında ilk yasanın içeriğini $U$'ya yerleştirebilir. Bu durumda neden $C_*$ sorusu, neden tam bu sonucu veren $U$ sorusuna dönüşür. $U$ daha önce işliyorsa \eqref{prior} gereği ilk yasayı açıklama koşulu bozulur. $U$ aynı anda başlıyorsa açıklanması istenen bütün artık $(U,C_*)$ çiftidir. Yalnızca $U$'ya bir ad vermek çiftin neden geçerli olduğunu çözmez.
+
+\textbf{Önceliğin anlamı.} Zaman da ilk yasayla başlıyorsa iradeyi daha eski bir saat anına yerleştiremeyiz. TH-000 kapsamında savunduğumuz öncelik açıklama sırasıdır. Geçerli bir yasa belirli fiziksel süreçleri açıklayabilir. Bu süreçlerin aynı yasanın ilk geçerliliğini bağımsız olarak açıkladığını söylemek için, türetmede söz konusu yasaya nerede başvurulduğunu göstermek gerekir.
+
+Bu sonuç, irade görüşünü de sınar. Bir öznenin yalnızca bir bağıntıyı düşünmesi, o bağıntının doğada geçerli olmasını sağlamaz. Tezimizdeki yaratma, tasarlanan içeriğe geçerlilik veren edimdir. Böyle bir edimin varlığı tezin savunulması gereken kısmıdır.
+
+\newpage
+\subsection{Ayrım içermeyen bir açıklamanın sınırı}
+\textbf{Curie ilkesinin uygulanması \cite{kaba}.} Bir açıklamanın bütün girdilerini aynı bırakan bir dönüşüm, açıklanmak istenen iki sonucu birbirine götürüyorsa, o dönüşüme uyan tek değerli bir kural bu iki sonuçtan birini tek başına belirleyemez.
+
+$x$ açıklamaya verilen bütün bilgiyi, $S$ olası sonuçları, $F$ tek bir sonuç veren kuralı göstersin. $g$ hem girdiler hem sonuçlar üzerinde etki etsin. Dönüşüme uyma koşulu, girdiyi dönüştürüp kuralı uygulamakla, kuralı uygulayıp çıktıyı dönüştürmenin aynı sonucu vermesidir.
+\begin{equation}\label{fixedpoint}
+ gx=x,\qquad F(gx)=gF(x)\quad\Longrightarrow\quad
+ F(x)=gF(x).
+\end{equation}
+\textit{Kanıt.} İlk eşitliği ikinciye yerleştirmek yeterlidir. Buna göre çıktı, girdiyi sabit tutan her dönüşüm altında sabit kalmalıdır. $S=\{C_1,C_2\}$ ve $gC_1=C_2$, $gC_2=C_1$ ise böyle bir çıktı yoktur. Daha genel olarak, izin verilen dönüşümlerin ortak sabit noktası yoksa bu türden bir tekil belirleme olanaksızdır. \hfill$\square$
+
+\textbf{Eksiksiz tarama.} $n$ etiketi bütün permütasyonlarla değiştirdik. İlk denetimde girdi tek ve değişmezdir. İkincisinde girdiye bir etiket ekledik. Bu kez dönüşüm o etiketi de değiştirir. Denetlenen kural sayıları sırasıyla $n$ ve $n^n$'dir.
+\begin{center}\small
+\begin{tabular}{@{}rrrrr@{}}\toprule
+$n$ & Tek girdi & Koşulu sağlayan & Etiketli girdi & Koşulu sağlayan\\\midrule
+2 & 2 & 0 & 4 & 2\\
+3 & 3 & 0 & 27 & 1\\
+4 & 4 & 0 & 256 & 1\\
+5 & 5 & 0 & 3125 & 1\\\bottomrule
+\end{tabular}
+\captionof{table}{Bütün dönüşümler altında \eqref{fixedpoint} içindeki $F(gx)=gF(x)$ eşitliğini sağlayan kurallar. Etiketli durumda $gx=x$ koşulu yalnız etiketi koruyan dönüşümler için geçerlidir.}
+\end{center}
+Etiketli durumda verilen etiketi döndüren kural yeterlidir. İki etiket varsa diğer etiketi döndürmek de mümkündür. Böylece girdiye ayırıcı bilgi eklemenin sonucu değiştirebildiğini doğrudan denetledik. Bu bilgi bir hedef, bir yön ya da kişisel olmayan bir sınır koşulu olabilir.
+
+Buradaki $S$, açıklamaları karşılaştıran araştırmacının yazdığı kümedir. Doğanın ilk anda önünde hazır bir liste bulduğunu kabul etmiyoruz. Gerçek yasaların böyle bir dönüşümle birbirine gittiği gösterilmedikçe önerme, onların kökeni hakkında doğrudan bir sonuç vermez.
+
+\newpage
+\subsection{TH-kubit önermesi}
+Karşıt yönlerde dönen iki kübitin fiziksel olarak farklı olmasıyla, bir aygıtın bu farkı okuyabilmesi ayrı sorulardır. \textbf{TH-kubit}, TH-000 çerçevesinde bu ayrımı sınamak için kullandığımız önermenin adıdır. Ölçüm kısıtları altında durum ayırt etme ve kuantum referans sistemleri üzerine çalışmalardan yararlanıyoruz \cite{mww,ms,watrous}.
+
+İki boyutta $\rho_+$ ve $\rho_-$ durumlarını birbirine götüren üniter bir $U$ dönüşümü verilsin. $U^2=I$ ve $\rho_-=U\rho_+U^\dagger$ olsun. Ölçümün iki sabit yanıt etiketi vardır. İlk yanıtı temsil eden operatörü $M$ ile gösterelim. İkinci yanıtın operatörü $I-M$'dir. $M$ için, yönler değiştirildiğinde ilk yanıtın olasılığında meydana gelebilecek en büyük değişimi
+\begin{equation}\label{asym}
+ a(M)=\|M-U^\dagger M U\|_\infty,\qquad 0\le M\le I
+\end{equation}
+olarak tanımlıyoruz. Buradaki norm, Hermit matrisin özdeğerlerinin en büyük mutlak değeridir. Bir aygıt sınıfı için izin verilen üst sınır $0\le r\le 1$ olsun. $r$ bir ölçüm kısıtıdır. Bir irade ölçüsü değildir.
+
+\textbf{Önerme (TH-kubit).} Tek bir kopyada $a(M)\le r$ koşulunu sağlayan bütün iki sonuçlu ölçümler arasında, aynı yanıtın iki hazırlamadaki olasılıkları arasındaki en büyük mutlak fark $K_r$ şu eşitliği sağlar.
+\begin{equation}\label{thkubit}
+ \boxed{K_r=\max_{\substack{0\le M\le I\\a(M)\le r}}
+ |\operatorname{Tr}(M\Delta)|=rD},\qquad
+ \Delta=\rho_+-\rho_-,\quad D=\tfrac12\|\Delta\|_1 .
+\end{equation}
+\textit{Kanıt.} $U\Delta U^\dagger=-\Delta$ olduğundan izin verilen her ölçüm için
+\begin{equation}\label{ineq}
+ |\operatorname{Tr}(M\Delta)|
+ =\tfrac12|\operatorname{Tr}[(M-U^\dagger MU)\Delta]|
+ \le \tfrac12 a(M)\|\Delta\|_1\le rD.
+\end{equation}
+Eşitlik için $S=\operatorname{sgn}(\Delta)$ alalım. Pozitif, sıfır ve negatif özdeğerlere sırasıyla $1,0,-1$ atanır. $U^\dagger S U=-S$ ve $\operatorname{Tr}(S\Delta)=\|\Delta\|_1$ olur. $M_r=(I+rS)/2$ geçerli bir ölçüm elemanıdır. $a(M_r)\le r$ ve $\operatorname{Tr}(\Delta)=0$ olduğundan $M_r$ sınıra ulaşır. Durumlar özdeşse iki taraf da sıfırdır. \hfill$\square$
+
+\textbf{Sabit etiket koşulu.} $r=0$ ise her sonuç etiketi için $U^\dagger M U=M$ geçerlidir. Bir dönüşüm iki etiketi kendi aralarında değiştirebiliyorsa bütün aygıt simetrik sayılabilse bile tek bir etiket bu koşulu sağlamayabilir. Bu nedenle kısıtı aygıtın dış görünüşüne değil, seçilen sonucun olasılığına uyguluyoruz.
+
+Eşitlik, izin verilen sınıfın en iyi elemanı içindir. Her aygıtın aynı başarıyı göstereceği anlamına gelmez. Kanıt sonlu boyutta da geçerlidir. Aşağıdaki kübit örneği için yönü hangi ölçümün okuyacağı açıkça belirlenebilir.
+
+\newpage
+\subsection{Karşıt dönüşler ve ölçüm zamanı}
+\eqref{spin} içindeki $|+\rangle$ durumunu her denemede yeniden hazırlayalım. Bu kez iki sabit Hamiltonyenin işaretleri zıttır. $\tau$ süresinde toplam dönüş açısının büyüklüğü $\omega\tau=\pi$ olsun. Eksenler iki denemede aynı laboratuvar referansına bağlıdır.
+\begin{equation}\label{signed}
+ H_\pm=\pm\frac{\hbar\omega}{2}Z,\quad
+ \rho_\pm(u)=\tfrac12[I+\cos(\pi u)X\pm\sin(\pi u)Y],\quad u=t/\tau .
+\end{equation}
+$XZX=-Z$ ve $X|+\rangle=|+\rangle$ olduğundan $U=X$ iki geçmişi değiştirir. $\Delta=\sin(\pi u)Y$ olup $0\le u\le1$ için
+\begin{equation}\label{curve}
+ K_r(u)=r|\sin(\pi u)|,\qquad M_r=(I+rY)/2 .
+\end{equation}
+\begin{center}
+\includegraphics[width=0.93\linewidth]{thkubit_TR.pdf}
+\captionof{figure}{TH-kubit için erişilebilir en büyük olasılık farkı. Sürenin yarısında yükseklik $r$'dir. Başlangıç ve sonda her üç eğri sıfırda birleşir.}
+\end{center}
+\textbf{Kontrol.} Yarı yolda ideal $Y$ ölçümü iki yönü tek denemede tam ayırır. $X$ ölçümü her anda aynı dağılımı verir. $Z$ ölçümünde de fark sıfırdır, üstelik $a((I+Z)/2)=1$'dir. Demek ki tam duyarlılık bile doğru eksenin yerini tutmaz. Eşit önselli yönleri ayırt etme başarısı en çok $(1+K_r)/2$'dir. $r=0{,}5$ için yarı yolda \%75, sonda \%50 olur. Buradaki \%75 ile iki bitten birini okuma görevindeki klasik sınır farklı nedenlerle ortaya çıkar.
+
+\textbf{Anlık açılışa uygulama.} \eqref{phasess} içindeki A ve B için ölçüm anını önceden seçelim. $N(\phi)=X\cos\phi+Y\sin\phi$ ve $\phi=(\theta_A+\theta_B)/2$ olsun. Bu anda $U=N(\phi)$ iki durumu değiştirir. İki fazın açıortayına dik eksen farkı okur.
+\begin{equation}\label{maponset}
+ M_r=\tfrac12[I+rN(\phi+\pi/2)],\qquad
+ K_r^{AB}(u)=r\left|\sin\!\left(\tfrac{\pi}{2}u(1-u)^2\right)\right|.
+\end{equation}
+Böylece $r>0$ için en iyi an $\tau/3$ olarak kalır. En büyük fark $r\sin(2\pi/27)$'dir. 601 zamanda beş $r$ değeri için matrislerle doğruladık. Eksen, önceden bilinen iki profile göre ayarlanır.
+
+\textbf{Sayısal denetim.} Sayısal çözümleri 601 anda kapalı ifadelerle karşılaştırdık. En büyük sapma $5\times10^{-13}$'ün altındaydı. 323 ölçüm ayarını bu zamanların her birinde denedik. Toplam 194123 karşılaştırmada sınır aşılmadı. Ayrıca 2 ile 5 arasında değişen boyutlarda 1280 hesapla üst sınıra ulaşılabildiğini sınadık. Bunlar hesap denetimidir. Fiziksel aygıtta ölçüm yapılmadı.
+
+\newpage
+\section{Sonuç}
+\subsection{Yaratıcı irade lehine sav}
+\textbf{Başlığa yanıtımız.} İlk fizik yasası tek bir anda eksiksiz geçerlilik kazandıysa, bu geçerliliği daha önce işleyen bir mekanizmanın eseri saymak sorumuzu yanıtsız bırakır. Mekanizmanın da ne yapabileceğini belirleyen bir ilke vardır. Savunduğumuz görüş, ilk yasanın içeriği ile o içeriğin doğadaki bağlayıcılığının aynı yaratıcı iradede temellendiğidir. Doğa yasalarından yaratıcıya giden savın örnekleri vardır \cite{foster}. Burada üç gerekçeyi öne çıkarıyoruz.
+
+\textbf{Birincisi, kapsam.} İlk olayın gerçekleşmesi yalnız o olayın mümkün olduğunu gösterir. Bir yasa, henüz karşılaşılmamış koşullarda neyin mümkün olacağını da sınırlar. \eqref{untested} bu farkı iki hazırlama üzerinden gösterir. Bir tasarı, ayrı ayrı denenmemiş koşulları tek bir ilkeye göre değerlendirebilir. İrade görüşünün önerdiği açıklama, yasanın bu bütünlüğünün daha ilk anda nasıl belirli olabileceğine yöneliktir.
+
+\textbf{İkincisi, belirleme.} Eğer fiziksel bakımdan farklı iki düzen gerçekten mümkünse, ortak özelliklerini sıralamak hangisinin gerçekleştiğini açıklamaz. \eqref{fixedpoint} bunun kesin bir örneğidir. Bir öznenin belirli bir gerekçeyi benimsemesi seçenekler arasında ayrım sağlayabilir. Bunun açıklama değeri taşıması için gerekçeyi gerçekleşmiş sonuca bakmadan ifade edebilmemiz gerekir. Gerçekleşen her düzen için sonradan tam onu amaçlayan bir irade tanımlarsak sav hiçbir düzeni diğerine tercih etmiş olmaz.
+
+\textbf{Üçüncüsü, geçerlilik.} Bir denklemin çözümünü yazmak o çözümü doğada gerçekleştirmez. TH-000 içindeki önerimiz, bir tasarının içeriğini ve onu gerçekleştirme edimini aynı kaynakta ele alır. Bu yüzden yaratıcı iradeyi evrenin içinde daha eski bir aygıt gibi kullanmıyoruz. Geçerlilik veren edim ayrıca bir fizik yasasına ihtiyaç duyarsa önerimiz de geçiş kuralına yönelttiğimiz itirazla karşılaşır.
+
+\textbf{En güçlü itiraz.} Eşit seçeneklerde iradenin yeterli gerekçe olup olmadığı Leibniz ile Clarke arasında tartışılmıştı \cite{lc}. Kişisel olmayan bir yapı da ayrım sağlayabilir. Üstelik her bakımdan simetrik koşullarda gerekçeleri de simetrik olan bir fail, simetriye uyan tek değerli bir seçim yapıyorsa aynı matematiksel sınıra tabidir. Bu sınırı yalnız karşı görüşe uygulayamayız. Tezimizin ayırt edici iddiası, gerekçe benimseme ve fiziksel geçerlilik verme gücünün bir öznede birleşmesidir. Bu gücün yalnız bir özneye ait olabileceği \eqref{bridge} içinde ayrıca savunulması gereken adımdır.
+
+\newpage
+\subsection{Simetri itirazına TH-kubit ile yanıt}
+\textbf{Bir yön seçmek ve seçilen yönü tanımak.} İki seçenek yer değiştirdiğinde adil bir kuranın dağılımı aynı kalır. Yine de her çekilişte tek sonuç çıkar. Bu, \eqref{fixedpoint} ile uyumludur. Orada tek değerli bir kuralın hangi sonucu belirleyebileceğini sorduk. \emph{Kura, hangi dönüşün gerçekleştiğini gösterebilir mi?}
+
+\textbf{TH-kubit'in yanıtı.} \eqref{signed} içindeki karşıt dönüşlerin tam yarısında $\rho_\pm=(I\pm Y)/2$ ve $D=1$ olur. Durumlar birbirine diktir. Buna karşın iki dönüş yer değiştirdiğinde seçilen sonuç etiketinin ölçüm operatörü aynı kalıyorsa $r=0$ alınabilir. \eqref{thkubit} uyarınca $K_0=0$ olur. \emph{Fiziksel ayrım en büyük değerindeyken bile ölçüm o ayrımı tümüyle gizleyebilir.}
+
+İki yönü eşit ağırlıkla hazırlayalım. Her eksen için ayrı kübitlerde $+1$ sonucunun koşullu olasılıklarını $p_+$ ve $p_-$ ile gösterelim. Alt indis, uygulanan dönüşün işaretidir.
+\begin{center}\small
+\begin{tabular}{@{}ccccc@{}}\toprule
+Ölçüm & $p_+$ & $p_-$ & Birleşik olasılık & $|p_+-p_-|$\\\midrule
+$X$ & $1/2$ & $1/2$ & $1/2$ & $0$\\
+$Y$ & $1$ & $0$ & $1/2$ & $1$\\
+$Z$ & $1/2$ & $1/2$ & $1/2$ & $0$\\\bottomrule
+\end{tabular}
+\captionof{table}{$t=\tau/2$ anında ideal ölçüm. Üç eksende de toplam dağılım aynıdır. Yalnız $Y$ sonucu dönüşün işaretini kesin olarak verir.}
+\end{center}
+$X$ dönüşümü altında $Y$ ölçümünün iki etiketi yer değiştirir. Yönü okuyabilmek için laboratuvarda hangi ucun $+Y$ olduğunu sabit tutarız. $Z$ ölçümünde de etiketler yer değiştirir, fakat bu eksen iki durumu ayırmaz. Dolayısıyla etiketin değişmesi tek başına yetmez.
+
+\textbf{Okumaya kura eklersek.} Ölçüm $+1$ verdiğinde $a$, $-1$ verdiğinde $b$ olasılıkla ilk yönü bildirelim. Kura dönüşün işaretine ilişkin ek bilgi kullanmasın. Her iki hazırlamada aynı $a,b\in[0,1]$ kullanıldığında ilk yönü bildirme olasılıkları $q_\pm$ şu bağıntıyı sağlar.
+\begin{equation}\label{readout}
+ q_\pm=b+(a-b)p_\pm,\qquad
+ |q_+-q_-|=|a-b|\,|p_+-p_-|\le rD .
+\end{equation}
+Böylece $p_+=p_-$ ise bu koşulları sağlayan her kurada $q_+=q_-$ kalır. Hep aynı yönü bildirmek bile mümkündür. Bu yanlılık, hangi yönün uygulandığı hakkında bilgi vermez.
+
+\textbf{Sayısal sınama.} $a$ ve $b$ için 0 ile 1 arasında eşit aralıklı 11'er değer aldık. Üç eksende, 601 anda ve 121 kura ayarında yapılan $218\,163$ hesapta \eqref{readout} sınırı aşılmadı. Hesap, bir ölçümden sonra yapılan işlemi sınar. Evrenin ilk anında kura çekildiğini varsaymaz.
+
+\textbf{İlk yasaya dönüş.} Bir kura tek bir düzen seçebilir. Hangi düzenlerin seçilebildiğini, çekilişin hangi kurala uyduğunu ve sonucun neden doğayı bağladığını açıklamak ayrıca gerekir. Olasılık kuralı ilk yasayla aynı anda geçerlilik kazanıyorsa ikisinin birlikte geçerliliği açıklama bekler. TH-000, belirli bir düzeni gerekçeyle seçme ve ona geçerlilik verme edimlerini aynı öznede birleştirir. Bu görüş de hangi gerekçenin hangi düzeni öne çıkardığını sonuçtan bağımsız olarak göstermelidir.
+
+\newpage
+\subsection{Sınamaların gösterdiği ve açık bıraktığı}
+\textbf{Ölçümün zamanı ve yönü.} İlk kübit hesabında aynı sona ulaşan iki açılış için en büyük iz uzaklığı $t=\tau/3$ anında $0{,}230616$'dır. TH-kubit örneğinde zıt dönüşler $t=\tau/2$ anında birbirine dik iki durum verir. Doğru eksende tam ayrım mümkündür. Aynı anda $X$ ölçümü hiçbir ayrım vermez. Her iki hesapta da son durum tek başına geçmişi belirleyemez. Farklı en iyi zamanlar, ölçüm tasarımının sınanan fiziksel modele bağlı olduğunu gösterir.
+
+\textbf{Kozmoloji ve bellek.} Sıcaklık için ele aldığımız $G$ ve $L$ açıklamaları, gözlem hataları küçülse bile aynı bağıntıyı öngördükleri sürece bu ölçümle ayrılamaz. Ayrı bir örnekte ani ve sürekli değişen iki eğim 18 dilim merkezinde çakışır. Burada aradaki bir ölçüm ayrım yaratabilir. İlk durumda öngörüyü, ikincisinde örneklemeyi değiştirmek gerekir. Bellek hesabındaki \%75 ve \%85{,}36 sınırları ise hangi bilginin okunabildiğini sınar. Hiçbiri bir yaratıcıya olasılık vermez.
+
+\textbf{Bir sonraki deney.} Dönüş işareti okuyucudan gizlenerek her süre için ayrı kübitler hazırlanabilir. Önceden belirlenen $0,\tau/2,\tau$ anlarında, aynı laboratuvar eksenlerinde $X,Y,Z$ ölçümleri ayrı gruplara uygulanır. Önce bağımsız aygıt kalibrasyonuyla $a(M)$ ve belirsizliği belirlenir. İdeal modelde yarı yoldaki fark $Y$ için 1, $X$ ve $Z$ için 0'dır. Son anda kalıcı bir fark, eşit büyüklükte zıt dönüşler ve yalıtım koşullarını sorgulatır. Bir uyumsuzlukta öncelikle hazırlama, zamanlama ve ölçüm hataları araştırılmalıdır.
+
+\textbf{Tez için belirleyici sınama.} İki açıklama için de aynı hazırlamadan her ölçüm anında aynı $\rho(t)$ çıkıyorsa farkı okuyacak bir kübit ölçümü yoktur. Fark yalnız ara zamanda doğuyorsa \eqref{maponset} hangi anda ve hangi eksende aranacağını gösterir. Deneydeki yön bilgisi laboratuvar referansından gelir. Bu referansı ilk yasanın kaynağına ilişkin bağımsız kanıt sayamayız. Önce yaratıcı irade savından, aynı fiziksel koşullarda rakibinin vermediği bir öngörü türetmemiz gerekir.
+
+\textbf{Özgünlük.} Bildiğimiz kadarıyla bu çalışmanın özgün katkısı, ilk fizik yasasının bir anda geçerlilik kazanması sorununu, TH-kubit önermesiyle aynı son duruma ulaşan iki evrimin hangi koşullarda ayırt edilebildiği sorusuyla birlikte ele almasıdır.
+
+\textbf{Son hüküm.} TH-kubit'in simetri itirazına yanıtı kesindir. Sabit sonuç etiketine ait ölçüm iki yönü ayırmıyorsa, yön hakkında ek bilgi almayan hiçbir kura bu ayrımı geri getiremez. İlk yasanın kökenine ilişkin savımız ayrı bir gerekçeye dayanır. Bir olasılık kuralının işleyişi, o kuralın neden fiziksel olarak geçerli olduğunu tek başına açıklamaz. İlk yasanın gerçekte bir anda oluştuğu, kişisel olmayan her açıklamanın imkânsızlığı ve yaratıcı iradenin varlığı bu sonuçlardan çıkmaz. Savımızı ilerletecek belirleyici adım, yaratıcı irade görüşünün rakiplerinden farklı olarak hangi fiziksel sonucu neden beklediğini gözlemden önce ortaya koymaktır.
+
+\newpage
+\section*{Hesapların yeniden üretilmesi}
+\texttt{sh code/reproduce.sh} 12 betiği çalıştırır ve 27 çıktıyı karşılaştırır. \texttt{symmetry} ve \texttt{th\_kubit} simetri ve ölçüm denetimlerini içerir. \texttt{logic} doğruluk atamalarını sınar. \texttt{qubit\_onset} ilk kübit hesabını, \texttt{cosmos} sıcaklık verilerini, \texttt{formation} kalıcılık kontrollerini, \texttt{ratios} özel oranları içerir. Karar ve bellek sınamaları \texttt{original}, \texttt{extension} ve \texttt{boundary} dizinlerindedir. İkinci örneklem tohumu 9003518178616406222'dir. Düşük eşikler ve çapraz sınama keşifseldir. Tablolarda yuvarlama yapılmıştır.
+
+\textbf{Katkı beyanı.} Makalenin hazırlanmasında yapay zeka araçları da kullanılmıştır.
+
+\begingroup\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{1.5pt}\setlength{\parskip}{0pt}
+\bibitem{h82} T. Hakani (2026). Kural Her Döngüde Aynıysa Rastlantı mı, Yaratılmışlık mı? Döngüsel Kozmoloji Serisi, Makale 82, özellikle Böl. 12 ve 13.
+\bibitem{laws} \href{https://plato.stanford.edu/entries/laws-of-nature/}{Laws of Nature}. \emph{Stanford Encyclopedia of Philosophy}.
+\bibitem{nasa} NASA Science. \href{https://science.nasa.gov/universe/overview/}{Universe overview}.
+\bibitem{philcos} \href{https://plato.stanford.edu/archives/spr2025/entries/cosmology/}{Philosophy of Cosmology}. \emph{Stanford Encyclopedia of Philosophy} (Spring 2025).
+\bibitem{watrous} J. Watrous (2018). \href{https://cs.uwaterloo.ca/~watrous/TQI/TQI.double.3.pdf}{The Theory of Quantum Information}, Chap. 3. Cambridge University Press.
+\bibitem{hurier} G. Hurier, N. Aghanim, M. Douspis and E. Pointecouteau (2014). Measurement of the $T_{\rm CMB}$ evolution from the Sunyaev--Zel'dovich effect. \href{https://doi.org/10.1051/0004-6361/201322632}{\emph{Astronomy \& Astrophysics} 561, A143}, Tables 3 and 4.
+\bibitem{saro} A. Saro et al. (2014). \href{https://arxiv.org/abs/1312.2462}{Constraints on the CMB temperature evolution using multiband measurements of the Sunyaev--Zel'dovich effect with the South Pole Telescope}. arXiv:1312.2462.
+\bibitem{ruchika} Ruchika et al. (2025). \href{https://arxiv.org/abs/2505.02909}{Resilience and implications of adiabatic CMB cooling}. arXiv:2505.02909.
+\bibitem{numbers} E. W. Weisstein. \href{https://mathworld.wolfram.com/PisotNumber.html}{Pisot Number}, \href{https://mathworld.wolfram.com/PlasticConstant.html}{Plastic Constant}. \emph{MathWorld}.
+\bibitem{luce} R. D. Luce (2008). Luce's choice axiom. \emph{Scholarpedia} 3(12), 8077. \href{https://doi.org/10.4249/scholarpedia.8077}{doi:10.4249/scholarpedia.8077}.
+\bibitem{quevedo} F. Quevedo (2002). Lectures on string/brane cosmology. \href{https://arxiv.org/abs/hep-th/0210292}{arXiv:hep-th/0210292}, Table 1.
+\bibitem{ichiki} K. Ichiki, M. Oguri and K. Takahashi (2004). WMAP constraints on decaying cold dark matter. \href{https://arxiv.org/abs/astro-ph/0403164}{arXiv:astro-ph/0403164}.
+\bibitem{cao} H. Cao, S. N. Cohen and {\L}. Szpruch (2021). Identifiability in inverse reinforcement learning. \emph{Advances in Neural Information Processing Systems} 34. \href{https://arxiv.org/abs/2106.03498}{arXiv:2106.03498}.
+\bibitem{schlag} A. Schlaginhaufen and M. Kamgarpour (2023). \href{https://proceedings.mlr.press/v202/schlaginhaufen23a.html}{Identifiability and generalizability in constrained inverse reinforcement learning}. \emph{PMLR} 202, 30224--30251.
+\bibitem{qrac} A. Ambainis, D. Leung, L. Mancinska and M. Ozols (2008). Quantum random access codes with shared randomness. \href{https://arxiv.org/abs/0810.2937}{arXiv:0810.2937}, Sect. 3.3.1, Eq. (48) and Theorem 3.
+\bibitem{mcnemar} M. W. Fagerland, S. Lydersen and P. Laake (2013). The McNemar test for binary matched-pairs data: mid-p and asymptotic are better than exact conditional. \emph{BMC Medical Research Methodology} 13, 91. \href{https://doi.org/10.1186/1471-2288-13-91}{doi:10.1186/1471-2288-13-91}.
+\bibitem{meta} R. M. Unger and L. Smolin (2014). \href{https://doi.org/10.1017/CBO9781139696487.015}{Approaches to solving the meta-law dilemma}. \emph{The Singular Universe and the Reality of Time}, Ch. 6. Cambridge University Press.
+\bibitem{kaba} S.-O. Kaba and S. Ravanbakhsh (2023). \href{https://arxiv.org/abs/2312.09016}{Symmetry breaking and equivariant neural networks}. arXiv:2312.09016, Proposition 1.
+\bibitem{mww} W. Matthews, S. Wehner and A. Winter (2009). \href{https://arxiv.org/abs/0810.2327}{Distinguishability of quantum states under restricted families of measurements with an application to quantum data hiding}. \emph{Communications in Mathematical Physics} 291, 813--843.
+\bibitem{ms} I. Marvian and R. W. Spekkens (2013). \href{https://arxiv.org/abs/1312.0680}{Modes of asymmetry: the application of harmonic analysis to symmetric quantum dynamics and quantum reference frames}. arXiv:1312.0680.
+\bibitem{foster} J. Foster (2004). \href{https://doi.org/10.1093/0199250596.001.0001}{The Divine Lawmaker: Lectures on Induction, Laws of Nature, and the Existence of God}. Oxford University Press.
+\bibitem{lc} G. W. Leibniz and S. Clarke (1715--1716). \href{https://www.earlymoderntexts.com/assets/pdfs/leibniz1715.pdf}{Leibniz--Clarke correspondence}. Early Modern Texts, Clarke's second reply and Leibniz's fourth paper.
+\end{thebibliography}
+\endgroup
+\end{document}
