@@ -1,0 +1,3 @@
+B u_max, D_max, P_max, D_end 0.3333333333 0.2306158707 0.6153079354 0.0000000000
+C u_max, D_max, P_max, D_end 1.0000000000 0.7071067812 0.8535533906 0.7071067812
+601 time samples; matrix, integration and trace distance errors < 1e-10
