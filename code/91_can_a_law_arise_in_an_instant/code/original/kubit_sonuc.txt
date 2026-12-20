@@ -1,0 +1,10 @@
+Klasik kodlayıcı ve çözücü sayısı 4096 en yüksek isabet 12 /16
+eta=0.000000000 başarı=0.500000000 aktarım farkı=-25.000000 yüzde puan
+eta=0.500000000 başarı=0.676776695 aktarım farkı=-7.322330 yüzde puan
+eta=0.650000000 başarı=0.729809704 aktarım farkı=-2.019030 yüzde puan
+eta=0.707106781 başarı=0.750000000 aktarım farkı=+0.000000 yüzde puan
+eta=0.750000000 başarı=0.765165043 aktarım farkı=+1.516504 yüzde puan
+eta=0.800000000 başarı=0.782842712 aktarım farkı=+3.284271 yüzde puan
+eta=0.900000000 başarı=0.818198052 aktarım farkı=+6.819805 yüzde puan
+eta=1.000000000 başarı=0.853553391 aktarım farkı=+10.355339 yüzde puan
+n, k, P0(K>=k), P0(K>=k-1), ideal güç 256 209 0.007197177501051551 0.010922230196857223 0.9582513860919709

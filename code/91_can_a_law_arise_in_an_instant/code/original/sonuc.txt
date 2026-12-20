@@ -1,0 +1,17 @@
+m=1.5 u=4.666666667 xA=0.627089085 xB=0.496585304 FA=0.935393458 FB=0.999953359 fark=-0.064559902
+m=2.0 u=7.500000000 xA=0.472366553 xB=0.324652467 FA=0.996945570 FB=0.877012971 fark=0.119932599
+RK4 en büyük mutlak hata, x = 1.65e-13
+Geçiş 5.623991486459236
+Ortak çarpan 0.7498655315278981 1.2051410328126932
+Bağımsız yüzde 10 hız değişiminin sekiz köşesi doğru.
+Örnek olasılıklar, en küçük en büyük hata 0 3/10
+Örnek olasılıklar, en küçük en büyük hata 1/10 1/4
+Örnek olasılıklar, en küçük en büyük hata 3/5 0
+Sabit ağırlık, en iyi t ve en küçük azami uzaklık 11/13 7/130
+Bağlama duyarlı kural ABC ('7/10', '1/5', '1/10')
+Bağlama duyarlı kural BC ('9/10', '1/10')
+Sabit yön, köşe sayısı ve en iyi başarı 14 3/4
+Binom 128 107 3/4 0.013260976125329681
+Binom 128 108 3/4 0.0072708379467411755
+Binom 128 108 9/10 0.9838947838799698
+Yapay örnek, tohum 9103. Her zaman A, VEYA, puan, özel VEYA: [55, 93, 128, 128]
