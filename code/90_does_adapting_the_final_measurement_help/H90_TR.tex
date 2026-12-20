@@ -1,0 +1,318 @@
+\title{Son Ölçümü Değiştirmek İşe Yarar mı?\\Ardışık Okumada Kuantum Belleğin Sınırı}
+\author{Tolga Hakani}
+\maketitle
+\begin{abstract}
+Dört kübitlik bir kayıttan üç hız yasasını ayırt etmeye çalışan alıcı, üçüncü kaydı işledikten sonra yalnız klasik bilgi saklayabiliyor. Dördüncü kayıtta hangi ölçümü yapacağını önceki sonuçlara göre seçerse daha sık doğru karar verebilir mi? Eşit önsellerde, tek kübitlik depolarizasyon kanalı için en yüksek başarıyı bütün kanal katsayılarında hesaplıyoruz. Sabit bir son $X$ ölçümü aynı başarıya ulaşıyor. Buna karşılık üçüncü kayıtla kanal çıktısını dördüncü kayıt gelene dek saklamak, belirli bir aralıkta daha yüksek başarı sağlıyor.
+\end{abstract}
+
+\section{Soru ve sonuç}
+Makale 89, son kayıtta sabit $X$ ölçümü için klasik başarıyı geçme eşiğini $2/3$ olarak buldu. Aynı çalışmanın 6. bölümünde son ölçümün önceki sonuçlara göre seçilebildiği durum açık kaldı \cite[s.~8]{h89}. Klasik sonuçların ileriye aktarıldığı ardışık durum ayırımı için genel çerçeve Croke, Barnett ve Weir'de bulunabilir \cite[\S V.A]{cbw}. Nakahira, Kato ve Usuda genel ikil problemi verir \cite{nku}. Burada sınırı her gönderici dalı için açıkça kuruyoruz.
+
+\paragraph{Kaynak.}
+Başlangıç açısı çemberde düzgün, ondan bağımsız hızın momentleri $\mathbb E e^{in\Omega}=q^{|n|}$ olsun. Her adımda $s_0$ olasılıkla açı hız kadar ilerler ve hız korunur. Diğer durumda açı bağımsız ve düzgün seçilir. Bu yenilenmede $\mathsf K$ hızı korur, $\mathsf R$ ise $a_0$ olasılıkla hızı başlangıç dağılımından yeniden çeker. $\mathsf Y$ yasası $a_0/2$ olasılıkla hızın işaretini çevirir. Belirtilen değişiklik gerçekleşmezse hız aynı kalır. Üç yasadan biri eşit olasılıkla seçilir. $0,d,d+g,2d+g$ anlarında aynı geçmişten kaynağı bozmadan hazırlanan kübitler ve ayırt edilebilirlik ölçeği \cite{h89}
+\begin{equation}
+\sigma(\phi)=\frac{I+v(X\cos\phi+Y\sin\phi)}2,\qquad
+T=\frac{v^4 s_0^{2d}(1-q^{2d})}{16}
+  \big[1-\{1-a_0(1-s_0)\}^g\big]
+\end{equation}
+ile verilir. Burada $0<s_0,q,v\leq 1$ ve $0\leq a_0\leq1$ alınır. Zaman aralıkları $d\geq1$ ve $g\geq0$ tam sayıdır.
+
+\paragraph{Okuma.}
+Gönderici ilk iki kaydı birlikte işleyebilir. Alıcıya sınırsız klasik bilgi ve tek kullanımlık
+$\mathcal D_p(B)=pB+(1-p)\operatorname{Tr}(B)I/2$ kanalından bir kübit yollar, $0\leq p\leq1$. Alıcı kanal çıktısı ile üçüncü kaydı birlikte ölçer. Ardından yalnız klasik veri tutar. Dördüncü kübitin ölçümünü bütün bu veriye göre seçebilir. Önceden paylaşılmış dolanıklık, geri bildirim ve kanal ortamına erişim yoktur. Her deneme bir kararla biter.
+
+\paragraph{Önerme.} $T>0$ için $P_{\text{başarı}}=(1+TS)/3$ yazalım. En yüksek ardışık puan
+\begin{equation}
+\boxed{\displaystyle S_{\text{uyarlamalı}}^{*}(p)= S_{\rm sabit\,X}^{*}(p)
+= \max\{1,3p/2\}.}
+\end{equation}
+Dolayısıyla klasik başarı ancak $p>2/3$ iken aşılır. $T=0$ için üç durum aynı ve başarı $1/3$ olur.
+
+\paragraph{Zaman aralığı ile okuma gürültüsünün ayrımı.}
+$g$ iki kayıt çifti arasındaki süredir. (1) uyarınca diğer değişkenler sabitken $g$ arttıkça $T$ azalmaz. Buna karşılık $p$ kanalın Bloch vektörünü ne ölçüde koruduğunu gösterir. Model $p$ ile $g$ arasında bir bağıntı varsaymaz. Ölçüm tercihi, kaynağın açısal hızını değiştirmez.
+
+
+\section{Gönderici ve son ölçüm}
+\paragraph{İki mantıksal kübit.}
+$\rho_j=\mathbb E_j\bigotimes_{i=1}^4\sigma(\phi_i)$ olsun. Dört bitlik ikili sırada
+$A'=|5\rangle\langle10|+|10\rangle\langle5|$ ve
+$B'=|6\rangle\langle9|+|9\rangle\langle6|$ yazalım. Makale 89'daki kaynak özdeşliği
+\begin{equation}
+\rho_{\mathsf K}-\rho_{\mathsf R}=TB',\qquad
+\rho_{\mathsf Y}-\rho_{\mathsf R}=T(A'+B')/2
+\end{equation}
+olduğundan her bir kayıt çiftinde yalnız $|01\rangle,|10\rangle$ altuzayı puana katkı verir. Bunları sırayla $|0\rangle,|1\rangle$ sayıp her mantıksal kübite $U=\operatorname{diag}(1,i)H$ baz değişimini uygulayalım. $H=(X+Z)/\sqrt2$ olup $U$ altında $X,Y,Z$ sırasıyla $Z,X,Y$ olur. Karar etkilerini bu altuzaya kısıtlayıp $E_j$ ile gösterelim. Eşit önsellerde ortak durumun katkısı $1/3$'tür. $XX=X\otimes X$ kısaltmasıyla
+\begin{equation}
+S=\tfrac14\sum_j\operatorname{Tr}(E_j C_j),\qquad
+C_{\mathsf K}=ZZ+XX,\quad C_{\mathsf R}=-C_{\mathsf K},\quad C_{\mathsf Y}=ZZ-XX .
+\end{equation}
+Bu işlem yalnızca farkları temsil eder. Alıcının üçüncü ve dördüncü kayıtları birlikte ölçmesine izin vermez.
+
+\paragraph{Tek Kraus dalı.}
+Göndericinin her Kraus etiketini alıcıya bildirmek üst sınır için yeterlidir. Mantıksal girişe kısıtlanmış matrisler $K_\ell$ için $\sum_\ell K_\ell^\dagger K_\ell=I$. $w_\ell=\operatorname{Tr}(K_\ell^\dagger K_\ell)/2$ alırsak $\sum_\ell w_\ell=1$. Sıfır ağırlıkları atıp bir dalda $M=K_\ell/\sqrt{w_\ell}$ yazalım. $XZ$ düzleminde eksenleri döndürerek $M^\dagger M=I+aZ'+bY$, $a\geq0$, $a^2+b^2\leq1$ elde ederiz. $MZ'M^\dagger=aI+\boldsymbol u\cdot\boldsymbol\sigma$ ve $MX'M^\dagger=\boldsymbol v\cdot\boldsymbol\sigma$ için
+\[
+a^2x^2- |x\boldsymbol u+y\boldsymbol v|^2
+=\det[M(xZ'+yX')M^\dagger]=-(1-a^2-b^2)(x^2+y^2).
+\]
+Dolayısıyla vektörler diktir ve uzunlukları $\sqrt{1-b^2}$ ile $\sqrt{1-a^2-b^2}$ olur. $b^2=1$ dalının katkısı sıfırdır, bu dalı atarız. Diğer dallarda çıktı eksenlerini bu vektörlere yöneltelim ve $w_\ell\sqrt{1-b^2}$ çarpanını ayıralım. Kanal dönmelerle değişmeli olduğundan
+\begin{align}
+r&=a/\sqrt{1-b^2},\quad k=\sqrt{1-r^2},\quad t=pk,\quad B=rI+pZ,\notag\\
+A&=B\otimes Z+tX\otimes X,\quad
+h_\theta=B\otimes(\cos\theta\, Z+\sin\theta\,X)
++tX\otimes(\sin\theta\,Z-\cos\theta\,X)
+\end{align}
+ile üç puan matrisi $A,-A,h_\theta$ olur. Burada iki mantıksal eksen takımı birlikte döner. Bu dönüş $ZZ+XX$'i korurken $ZZ-XX$'i iki kat açıyla döndürür \cite[\S5.1]{h89}.
+
+\paragraph{Koşullu son karar.}
+Bu dalda kanal çıktısı ile üçüncü kaydın ortak ölçüm etkileri $L_m$ olsun. Her $m$ için dördüncü kübitteki sonuçları kararlarına göre gruplayınca $F_{j|m}\succeq0$ ve $\sum_j F_{j|m}=I$ elde edilir. Böylece rastgele kararlar ve ikiden fazla sonucu olan ölçümler de kapsanır. Sabit $m$ için $z_j=\langle0|F_{j|m}|1\rangle$ tanımlayalım. Pozitiflikten $|z_j|\leq\sqrt{(F_{j|m})_{00}(F_{j|m})_{11}}\leq\operatorname{Tr}(F_{j|m})/2$ gelir. O halde
+\begin{equation}
+\sum_j z_j=0,\qquad \sum_j|z_j|\leq1.
+\end{equation}
+
+
+\section{Her son ölçüm için ortak üst sınır}
+Dördüncü kübitin kısmi izinde $|01\rangle\langle10|$ terimi $z_j|0\rangle\langle1|$ olur. Dolayısıyla $z_j=c+id'$ ise başlangıçtaki mantıksal $X,Y$ sırasıyla $cX-d'Y$ ve $d'X+cY$ verir. $U$ dönüşümünden sonra bu işlem $z_j\ne0$ için $XZ$ düzleminde $-\arg z_j$ kadar dönüş ve $|z_j|$ ile çarpmadır.  İki düzlem dönüşünün sırası sonucu etkilemez. Üçüncü kübitin bazını $U$ ve dala ait düzlem dönüşüyle seçebiliriz. Bunun için dördüncü kübite erişmek gerekmez.
+
+$(|00\rangle,|11\rangle,|01\rangle,-|10\rangle)$ sırasına geçip her iki blokta $H$ uygulayalım. Doğrudan çarpımla $I\otimes Y$ bu bazda $Y\otimes I$ olur. Böylece son ölçümün dönüşü ilk çarpanda etkir. $N(z)=\operatorname{Re}(z)Z+\operatorname{Im}(z)X$ ve
+\[
+G=pI+rX,\qquad Q=G+tZ,\qquad P=G-tZ
+\]
+tanımlarıyla, son ölçümden önce $A=Z\otimes Q$ ve $h_\theta=N(e^{i\theta})\otimes P$ olur. Son ölçümü hesaba katınca $m$ sonucu için geriye
+\begin{equation}
+D_m=N(\alpha)\otimes Q+N(\beta)\otimes P,\qquad
+\alpha=\overline{z_{\mathsf K}-z_{\mathsf R}},\qquad
+\beta=e^{i\theta}\overline{z_{\mathsf Y}}
+\end{equation}
+kalır. (6) gereği $|\alpha|+|\beta|\leq1$ ve $|\beta|\leq1/2$. İkinci sınır $|z_{\mathsf Y}|=|z_{\mathsf K}+z_{\mathsf R}|\leq1-|z_{\mathsf Y}|$ eşitsizliğinden gelir.
+
+\paragraph{Dışbükey ayrıştırma.}
+$h=|\beta|$, $u=\alpha/(1-h)$ ve $h>0$ için $v_1=\beta/h$ alalım. $h=0$ ise $v_1=1$ seçilebilir. $|u|\leq1$ ve $|v_1|=1$ olduğundan
+\begin{equation}
+D_m=(1-2h)N(u)\otimes Q
+   +2h\,\frac{N(u)\otimes Q+N(v_1)\otimes P}{2}.
+\end{equation}
+Birim diskteki $u$, çember üzerindeki iki zıt noktanın dışbükey birleşimidir. Bu yüzden iki terimde de $|u|=1$ durumuna bakmak yeterlidir. Ölçüm sonucuna göre açı değişebildiğinden \emph{bütün} yönler için aynı üst sınıra ihtiyacımız var.
+
+\paragraph{Ortak matris.}
+$p=2/3$ iken $W=I\otimes W_0$, $W_0=I+(2rX+kZ)/3$ seçelim. İlk çarpanın dönmeleri $W$'yi korur. $3(W_0-Q)=I-rX-kZ$ ve $3(W_0+Q)=5I+5rX+3kZ$ pozitif yarı tanımlıdır. Böylece $W\succeq N(u)\otimes Q$ elde edilir. İkinci terimde $G$ ve $tZ$ önündeki iki Pauli vektörü, iki birim vektörün yarı toplamı ile yarı farkıdır. Diktirler ve uzunluklarının kareleri toplamı birdir. Dönüşle $D_*=u_1 Z\otimes G+u_2 X\otimes tZ$, $u_1^2+u_2^2=1$ biçimine geliriz. $z=u_1^2$ için Makale 89'daki özdeşliği kullanalım \cite[Eş.~(6.4)]{h89}.
+\begin{align}
+\det[xI+3(W-D_*)]&=x^4+12x^3+2(22+r^2-13zr^2)x^2\notag\\
+&\quad+12(4+r^2-5zr^2)x+5r^2(1-z)[8-(3+5z)r^2].
+\end{align}
+Katsayılar negatif olamaz. Pozitif kök bulunmadığından $W-D_*\succeq0$ ve sonuçta her $m$ için $W\succeq D_m$. $L_m$'leri de aynı baza taşıyarak $\sum_m L_m=I$ ve $\operatorname{Tr}W=4$ ile
+\begin{equation}
+S=\sum_\ell w_\ell\sqrt{1-b_\ell^2}\,\tfrac14\sum_m\operatorname{Tr}(L_{m|\ell}D_{m|\ell})
+\leq\sum_\ell w_\ell=1
+\end{equation}
+buluruz. Sürekli sonuçlar için aynı eşitsizlik toplamların yerine integral alınarak geçerlidir.
+
+
+\section{Tam başarı eğrisi ve birlikte okumanın değeri}
+$p\leq2/3$ için alıcı, $\mathcal D_{2/3}$ çıkışına $\mathcal D_{3p/2}$ uygulayarak istenen kanalı elde eder. Bu nedenle (10) geçerlidir. Dört kayıtta $X$ ölçüp işaretlerin çarpımı pozitifse $\mathsf K$, negatifse $\mathsf R$ seçmek (3) gereği $S=1$ verir.
+
+$p=1$ için (4)'teki matrisler Bell bazında köşegendir. Ortak $ZZ,XX$ özdeğerlerini $z,x=\pm1$ alalım. Dört özdurumda $\max\{z+x,-z-x,z-x\}$ değerlerinin toplamı altıdır. Böylece bütün kayıtlara ortak erişim bile $S\leq3/2$ verir. $2/3\leq p\leq1$ aralığında
+\[
+\mathcal D_p=3(1-p)\mathcal D_{2/3}+(3p-2)\mathcal D_1.
+\]
+Seçilen protokolü sabit tuttuğumuzda tek kanal kullanımının puanı bu karışıma göre doğrusaldır. Protokol $p$ bilinerek seçilmiş olsa da iki uç sınır her protokol için geçerlidir. Dolayısıyla $S\leq3(1-p)+(3p-2)3/2=3p/2$.
+
+Bu değere ulaşmak için gönderici ilk iki kaydın tek uyarımlı altuzayını $U$ ile bir kübite kodlar, bu altuzayın dışında $\mathsf R$ kararı verir. Alıcı üçüncü kübite $U$ uygular ve bu kübit ile kanal çıktısında $ZZ$ ve $XX$'i birlikte ölçer (Bell ölçümü). Dördüncü kayıttaki sabit $X$ ölçümü $\xi=\pm1$ verince $\xi(z+x),-\xi(z+x),\xi(z-x)$ arasından en büyük olanın yasasını seçer. Son işaretin değişmesi Bell etiketlerini yer değiştirir. İki işarette de azami değerlerin toplamı altıdır. $r=0$ için kanal tüm puanları $p$ ile çarpar ve $S=3p/2$ elde edilir. Böylece (2) kanıtlanır.
+
+\paragraph{Üçüncü kaydı saklamanın kazancı.}
+Alıcı kanal çıktısı ile üçüncü kaydı dördüncü gelene dek tutabilirse Makale 89'un zayıf ön ölçümü, $p\leq1/\sqrt2$ için
+\[
+S_{\text{zayıf}}=\tfrac12\big(p+1/\sqrt{1-p^2}\big)
+\]
+verir \cite[Eş.~(4.3)]{h89}. $p_0+1/\sqrt{1-p_0^2}=2$ denkleminin kökü $p_0\simeq0{,}663468$'dir. $p_0<p<1/\sqrt2$ için bu puan hem $1$'i hem $3p/2$'yi aşar. İlk eşitsizlik artanlıktan, ikincisi $1-4p^2(1-p^2)=(1-2p^2)^2>0$ olmasından gelir. Bu aralıkta birlikte okumanın kesin bir kazancı vardır. Genel birlikte okuma optimumu bu hesapla belirlenmez.
+
+\paragraph{Sayısal denetim.}
+$(s_0,q,v,a_0,d,g)=(4/5,3/4,9/10,1/2,2,3)$ için $T=0{,}00311155425$. $p=2/3$ iken en iyi ardışık başarı $0{,}334370518083$, birlikte okumayla erişilen başarı $0{,}334374826265$ olur. Klasik okumaya göre milyon denemede beklenen ek doğru karar sayısı sırasıyla sıfır ve yaklaşık $4{,}31$'dir.
+
+\texttt{born90.py} üç kaynak ve 13 kanal değerinde klasik ve Bell kararlarını fiziksel durumlar üzerinden Born kuralıyla hesapladı. Formüllerle mutlak fark $10^{-12}$ altında kaldı. \texttt{adaptive90\-check.py}, 20\,000 örnekte (7) ve (8)'i aynı toleransla doğruladı. Bu kontroller model içindedir. Sonuç eşit önseller ve üçüncü kayıttan sonra yalnız klasik veri tutma koşuluyla sınırlıdır.
+
+\section{Sonuç}
+Üçüncü kayıttan sonra yalnız klasik bilgi tutabilen bir alıcı için son ölçümü önceki sonuçlara göre seçmek ek başarı sağlamaz. Dört kayıtlı bu modelde, eşit önseller ve $T>0$ için sabit bir $X$ ölçümüyle en yüksek ardışık puan olan $\max\{1,3p/2\}$ değerine ulaşılır. Klasik okuma ancak $p>2/3$ iken aşılır.
+
+Kanal çıkışı ve üçüncü kayıt, dördüncü kayıt gelene kadar kuantum belleğinde tutulabiliyorsa $p_0<p<1/\sqrt{2}$ aralığında uygun bir ortak ölçüm her ardışık protokolden daha iyi sonuç verir. Bu nedenle bu aralıkta kuantum bilgisini korumanın sağlayacağı kazancı sınamayı öneriyoruz. Birlikte ölçümün genel optimumu açık kalmaktadır.
+
+Dört kayıt neden önemlidir? (3)'teki her terimde iki bit dizisi dört konumun her birinde farklıdır. Herhangi bir kaydı dışarıda bırakmak bu terimlerin kısmi izini sıfırlar. Dolayısıyla kalan üç kaydın ortak durumu her üç yasa için aynıdır. Daha fazla kaydın başarıyı nasıl değiştireceği ayrı bir sorudur.
+
+
+\appendix
+\setcounter{equation}{0}
+\renewcommand{\theequation}{A.\arabic{equation}}
+\section{Orta Şiddette Bir Ön Ölçümün Bedeli}
+Eşit önselli üç hız yasasını ayırt ederken, göndericinin ölçüm kuvvetini yanlış
+seçmesi başarıyı ne kadar düşürür? Üçüncü kaydın ardından yalnız klasik bilgi
+tutan ve dördüncü ölçümü buna göre seçen alıcı için kaybın bir alt sınırını
+vereceğiz. Kanal, Bloch vektörünü $p\in[0,1]$ ile çarpan tek kullanımlık
+depolarizasyon kanalıdır. Ayırt edilebilirlik ölçeği $T>0$ için başarı
+$P_{\rm succ}=(1+TS)/3$ biçimindedir. Klasik puan $1$'dir.
+
+\subsection{Tek işlem elemanına indirgeme}
+
+İki kayıtlı her blokta $|01\rangle,|10\rangle$ mantıksal bazını kullanıyoruz.
+$X,Y,Z$ Pauli matrisleri, $I$ birim matristir. Yan yana yazılan iki Pauli
+matrisi tensör çarpımını göstersin. Mantıksal bazda
+$U=\operatorname{diag}(1,i)H$ dönüşümünden ($H$ Hadamard matrisi) ve
+iki yanda aynı düzlemsel dönmeden sonra karar matrisleri
+\[
+ C_K=ZZ+XX,\qquad C_R=-C_K,\qquad
+ C_Y=\cos\theta\,(ZZ-XX)+\sin\theta\,(ZX+XZ)
+\]
+olur. Burada $\theta$ ortak dönme açısının iki katıdır. Önce, göndericinin
+tek bir dalında $M^\dagger M=I+rZ$, $0\le r\le1$ olsun. Çıkıştaki üniter
+dönüşümü alıcıya bırakarak $M=\sqrt{I+rZ}$ seçebiliriz. Dalın girdiye
+taşınan karar etkileri $E_j$ ile normalize puanı
+\begin{equation}
+ B=\sum_{j=K,R,Y}E_j=(I+rZ)\otimes I,\qquad
+ S_r(p)=\tfrac14\sum_j\operatorname{Tr}(E_j C_j)
+ \label{eq:dal}
+\end{equation}
+şeklindedir. Dal ağırlığı bu puana henüz katılmamıştır.
+
+$k=\sqrt{1-r^2}$, $t=pk$, $G=pI+rX$, $Q=G+tZ$, $P=G-tZ$ ve
+$\sigma(u)=u_1Z+u_2X$ tanımlayalım. İletilen kübit ile üçüncü kayıt üzerindeki ölçümün her sonucu için son kübitteki
+kararlar $F_j=\lambda_j I+x_jX+y_jY+q_jZ$ etkileriyle verilsin.
+$v_j=(x_j,y_j)$ için $|v_j|\le\lambda_j$, $\sum_j v_j=0$ ve
+$\sum_j\lambda_j=1$. Son kübitin kısmi izinde mantıksal $X,Y$ sırasıyla
+$x_jX+y_jY$ ve $-y_jX+x_jY$ olur. Üçüncü kübite $U$ dönüşümünü uygulayıp
+$|00\rangle,|11\rangle,|01\rangle,-|10\rangle$ sırasındaki iki parite
+bloğunda ayrı ayrı $H$ kullanınca erken sonucun puan matrisi
+\[
+ D=\sigma(\alpha)\otimes Q+\sigma(\beta)\otimes P,\quad
+ \alpha=v_K-v_R,\quad \beta=R_\theta v_Y
+\]
+olur. $R_\theta$ düzlemde dönmedir. $b=|\beta|\le1/2$ ve
+$|\alpha|\le1-b$. Dolayısıyla $D$, birim $n,m$ için
+\begin{equation}
+ \sigma(n)\otimes Q,\qquad
+ \tfrac12[\sigma(n)\otimes Q+\sigma(m)\otimes P]
+ \label{eq:uc}
+\end{equation}
+matrislerinin dışbükey karışımıdır. İki türe $1-2b$ ve $2b$ ağırlıklarını
+verip $n$'yi ortalaması $\alpha/(1-b)$ olacak şekilde seçmek yeterlidir.
+$b>0$ ise $m=\beta/b$ alınır. Ortak bir $W\succeq D$ bulursak erken
+ölçümün etkileri birime toplandığından $S_r(p)\le\operatorname{Tr}W/4$ olur.
+
+
+\subsection{Eşikte daha küçük izli üst sınır}
+
+Bu bölümde $p=2/3$ olsun. $y=r^2$, $h=1-y=k^2$ ve $e=1/4$ ile
+\[
+ W=I\otimes W_0,\qquad
+ 3W_0=(3-eyh)I+r(2+2eh)X+kZ
+\]
+seçelim. İlk çarpandaki dönmeler $W$'yi değiştirmez. (\ref{eq:uc}) içindeki
+ilk tür için $W_0\succeq\pm Q$ yeterlidir. İkinci türde
+$(n+m)/2$ ve $(n-m)/2$ dik olup uzunluklarının kareleri toplamı birdir.
+Uygun bir dönmeyle bu matris
+\[
+ D_* = u_1 Z\otimes G+u_2 X\otimes tZ,\qquad u_1^2+u_2^2=1
+\]
+olur. $u_2=0$ için $W_0\succeq\pm G$ gerekir. İki koşulu birlikte
+doğrulayalım. $F=Q,G$ için sırasıyla $s_F=16,24$ tanımlarsak
+\begin{align*}
+ \det[3(W_0-F)]&=eyh[2-eh(4-y)],\\
+ \det[3(W_0+F)]&=h[s_F-30ey-e^2yh(4-y)].
+\end{align*}
+İzler pozitiftir. Köşeli ayraçlar sırasıyla en az $2-4e$ ve
+$16-30e-4e^2$ olduğundan her iki determinant da negatif olamaz.
+
+$w=u_2^2$ ve $\chi_w(x)=\det[xI+3(W-D_*)]$ yazalım. Determinantın
+açılımı $e=1/4$ için
+\begin{align*}
+ \chi_w(x)-\chi_0(x)
+ &= wy\big[26x^2+(36+11y+13y^2)x\big]+25y^2w^2\\
+ &\quad+2wyh\left[\frac{5y}{2}
+              +\frac{h}{16}(13y^2+68y+32)\right]
+\end{align*}
+verir. $x>0$ için $\chi_0(x)>0$ ve sağ taraf negatif olamaz.
+Dolayısıyla $W-D_*$ negatif özdeğer taşımaz. İzi alınca
+\begin{equation}
+ S_r(2/3)\le 1-\frac{r^2(1-r^2)}{12}.
+ \label{eq:esik}
+\end{equation}
+Bu katsayının en iyi olduğunu ileri sürmüyoruz. Ekteki
+\texttt{seq\_gap\_check.py} determinantları ve iz bağıntısını tam cebirle denetler.
+
+\subsection{Kanalın iki uç değeri}
+
+$p=0$ için $Q=P=rX$ olur. (\ref{eq:uc}) içindeki her matrisin operatör
+normu en fazla $r$ olduğundan $S_r(0)\le r$.
+
+$p=1$ için $\Pi$, $ZZ=+1$, $XX=-1$ ortak özvektörünün $C_Y$ ile aynı
+dönmeye uğramış izdüşümü olsun. Dönmüş Bell bazında $C_K,C_R,C_Y$ için
+köşegen üçlüleri $(2,-2,0)$, $(0,0,2)$, $(0,0,-2)$ ve $(-2,2,0)$
+olur. Her Bell vektöründe $B$ beklentisi birdir. Her vektör için en büyük katsayıyı
+alırsak üst sınır $(2+2+0+2)/4=3/2$ olur. $\Pi$ üzerinde $Y$ dışında
+bir kararın, dik tümleyende ise $Y$ kararının maliyeti en az $2/4$'tür.
+Böylece
+\begin{equation}
+ \tfrac32-S_r(1)\ge
+ \tfrac12\operatorname{Tr}\big[E_Y(I-\Pi)+(B-E_Y)\Pi\big].
+ \label{eq:ikili}
+\end{equation}
+
+
+$0\le E_Y\le B$ altında $E_Y=\sqrt{B}L\sqrt{B}$, $0\le L\le I$
+yazılabilir. Bu gösterim tekil $B$ için de desteğe kısıtlanarak geçerlidir.
+$J=\sqrt{B}(2\Pi-I)\sqrt{B}$ olsun. (\ref{eq:ikili}) sağındaki minimum,
+$L$'yi $J$'nin pozitif özuzayına izdüşüm seçerek elde edilir ve
+$(\operatorname{Tr}B-\|J\|_1)/4$ olur. Burada $\|\cdot\|_1$ iz normudur.
+
+$\Pi=|\psi\rangle\langle\psi|$ ve $A=Z\otimes I$ yazalım. Maksimum
+dolanıklık nedeniyle $\langle\psi|A|\psi\rangle=0$ olur.
+$|\psi\rangle,A|\psi\rangle$ bazında $A$ ile $2\Pi-I$ sırasıyla $X$ ve
+$Z$ olduğundan $J$ bu altuzayda $\sqrt{I+rX}\,Z\sqrt{I+rX}=kZ$ olur.
+Dik tümleyende $J=-B$ ve özdeğerleri $-1\pm r$'dir. Böylece
+$\|J\|_1=2+2k$ ve $S_r(1)\le1+k/2$ bulunur.
+
+\subsection{Tüm dallar için kayıp ve eşitlik}
+
+Kanal tek kez kullanıldığından, verilen $p$ için seçilmiş bir protokolün
+işlemlerini sabit tutup kanal katsayısını değiştirirsek puan afin değişir.
+$S_*(p)=\max(1,3p/2)$ tanımlayalım. Uç sınırları (\ref{eq:esik}) ile
+birleştirince $S_*(p)-S_r(p)\ge L_p(r)$ bulunur. Burada
+\begin{equation}
+ L_p(r)=
+ \begin{cases}
+ (1-3p/2)(1-r)+(3p/2)\,r^2k^2/12, &0\le p\le 2/3,\\[2pt]
+ 3(1-p)\,r^2k^2/12+(3p-2)(1-k)/2, &2/3\le p\le1 .
+ \end{cases}
+ \label{eq:kayip}
+\end{equation}
+
+Genel gönderici işlemini etiketleri alıcıya bildirilen tek Kraus
+elemanlarına ayıralım. Mantıksal girdideki her $K_\ell$ için
+$w_\ell=\operatorname{Tr}(K_\ell^\dagger K_\ell)/2$ ve
+$M_\ell=K_\ell/\sqrt{w_\ell}$ alalım. Sıfır ağırlıklar atılır,
+$\sum_\ell w_\ell=1$ olur. Düzlemde uygun eksenlerle, dal indisini
+geçici olarak kaldırarak,
+$M^\dagger M=I+aZ+cY$ yazabiliriz. $a\ge0$ ve $a^2+c^2\le1$'dir.
+$MZM^\dagger=aI+u\cdot\boldsymbol\sigma$ ve
+$MXM^\dagger=v\cdot\boldsymbol\sigma$ için
+$\det[M(sZ+tX)M^\dagger]=-(1-a^2-c^2)(s^2+t^2)$ özdeşliği
+$u\perp v$, $|u|^2=1-c^2$, $|v|^2=1-a^2-c^2$ verir.
+Çıkış eksenlerini bu vektörlere göre seçince $d=\sqrt{1-c^2}$ çarpanı
+ve $r=a/d$ ile Ek A.1’deki gerçek dal elde edilir. $d=0$ ise katkı
+sıfırdır ve $r=0$ seçilebilir. Sonuç olarak
+\begin{equation}
+ S_*(p)-S(p)\ge\sum_\ell w_\ell
+ \big[(1-d_\ell)S_*(p)+d_\ell L_p(r_\ell)\big].
+\end{equation}
+
+Klasik okuma ile Bell ölçümü sırasıyla $1$ ve $3p/2$ verdiğinden
+$S_*$ erişilebilirdir. Eşitlik için pozitif ağırlıklı her dalda $c_\ell=0$
+gerekir. $p<2/3$ iken $r_\ell=1$ (görüntüsü tek boyutlu işlem elemanı),
+$p>2/3$ iken $r_\ell=0$ (üniterin katı) zorunludur. Eşikte yalnız
+$r_\ell\in\{0,1\}$ kalır. Sürekli sonuçlarda koşullar hemen her dal için
+geçerlidir. Bunlar göndericinin tek işlem elemanına ayrılmış dalları için gerekli
+koşullardır. Alıcının da uygun karar ölçümünü seçmesi gerekir.
+
+\paragraph{Katkı beyanı.} Makalenin hazırlanmasında yapay zeka araçları da kullanılmıştır.
+\begin{thebibliography}{9}
+\bibitem{h89} T. Hakani, \emph{Kuantum Belleği Her Zaman Üstünlük Sağlar mı?} Döngüsel Kozmoloji Serisi 89, sürüm 1.0 (2026).
+\bibitem{cbw} S. Croke, S. M. Barnett ve G. Weir, Optimal sequential measurements for bipartite state discrimination, Phys. Rev. A \textbf{95}, 052308 (2017).
+\bibitem{nku} K. Nakahira, K. Kato, ve T. S. Usuda, Generalized bipartite quantum state discrimination problems with sequential measurements, Phys. Rev. A \textbf{97}, 022340 (2018).
+\end{thebibliography}
