@@ -1,0 +1,342 @@
+\title{Does Quantum Memory Always Give an Advantage?\\The depolarization threshold for distinguishing three velocity laws}
+\author{Tolga Hakani}
+\maketitle
+\setlength{\emergencystretch}{3em}
+\hyphenpenalty=10000
+\begin{abstract}
+A quantum memory can preserve some entanglement and still perform no better than the best classical record in a particular decision. We distinguish three equally likely velocity laws using four qubits prepared from one history. Unlimited classical data and a single use of a depolarizing qubit channel connect the first two records to the last two. Each pair permits joint local processing. If the source distinguishes the three laws, an advantage is possible exactly when the Bloch-vector retention factor $p$ exceeds the root of $p_0+1/\sqrt{1-p_0^2}=2$ in $[0,1)$. The root is about $0.663468$. A weak preliminary measurement and a conditional final measurement yield a gain above the threshold. At and below it we give an upper bound covering all encodings. Part of the proof uses integer interval arithmetic. If the receiver keeps only classical data after the third record and makes a fixed $X$ measurement on the fourth, the threshold is $2/3$. For two examples with unequal priors we also show that matching joint success requires a noiseless quantum message of dimension four.
+\end{abstract}
+\noindent\textbf{Keywords} Partial memory, state discrimination, depolarization, weak measurement, interval arithmetic.
+
+\section{Which question should test the memory?}
+We can reset a clock face to a random angle while leaving the mechanism untouched. A separate intervention on the mechanism could redraw the speed or reverse the direction. The reset of the displayed angle alone cannot distinguish these three possibilities. The angular displacements over two separate intervals can help. Paper~87 studied four records carrying this information. Paper~88 examined the value of storing the second record until the next readout \cite{p87,p88}.
+
+We now keep the mechanism and the decision fixed and change only the noise in the instrument. Dephasing preserves one axis perfectly. With an appropriate choice of that axis any positive residual coherence yields a gain \cite{p88}. Depolarization contracts all three axes equally. For instance, a device that retains half the Bloch vector can carry entanglement. Will giving it the second record improve our decision?
+
+Every memory that does not break entanglement admits some game revealing an advantage \cite{rosset}. There are also methods for channel verification with chosen inputs and for quantifying the utility of memory across tasks \cite{graff,zhen,yuan}. Here the experimenter cannot choose the game. The source is fixed, the reward is one per correct guess and every trial ends in a decision. Preserving an unknown state with high average fidelity gives a different objective \cite{waka}. For this three-way decision we find two different thresholds depending on which records the receiver can process together. For each we give an explicit measurement and a matching bound on the onset of advantage.
+
+\section{Source, channel and result}
+\subsection{Four records}
+The initial angle is uniform on a circle. The independent initial angular velocity has moments $\mathbb E e^{ik\Omega}=q^{|k|}$ for $k\in\mathbb Z$. At each step, with probability $s_0$, the angle advances by the current velocity and velocity persists. Otherwise the angle takes an independent uniform value. At such a renewal, law K preserves velocity, R redraws it from the initial distribution with probability $a_0$, and Y reverses its sign with probability $a_0/2$. Velocity persists whenever the specified change does not occur. One law is chosen with equal priors per trial. The source parameters are known and shared.
+
+The times are $(0,d,d+g,2d+g)$ with integers $d\ge1$ and $g\ge0$. Each readout prepares a fresh qubit without disturbing the source. We use $X,Y,Z$ for Pauli matrices and $\mathrm Y$ for the law. We take $0<s_0,q,v\le1$ and $0\le a_0\le1$.
+\begin{equation}\label{preparation}
+ \sigma(\phi)=\tfrac12[I+v(X\cos\phi+Y\sin\phi)],\qquad
+ \rho_j=\mathbb E_j\bigotimes_{i=1}^4\sigma(\phi_i).
+\end{equation}
+Here $\phi_i$ is the angle at readout number $i$. The states are classical mixtures of product states. We use Proposition 1 of Paper~88 \cite{p88}. In binary order with $|5\rangle=|0101\rangle$, define two exchanges.
+\begin{equation}\label{differences}
+\begin{aligned}
+ A_0'&=|5\rangle\langle10|+|10\rangle\langle5|,\qquad
+ B_0'=|6\rangle\langle9|+|9\rangle\langle6|,\\
+ \rho_{\rm K}-\rho_{\rm R}&=TB_0',\qquad
+ \rho_{\rm Y}-\rho_{\rm R}=\tfrac T2(A_0'+B_0'),\\
+ T&=\frac{v^4s_0^{2d}(1-q^{2d})}{16}
+  \left[1-\{1-a_0(1-s_0)\}^g\right].
+\end{aligned}
+\end{equation}
+Each pair has trace distance $T$. A renewal in either outer interval leaves one endpoint angle alone in a uniform average and kills the four-sign term. A middle renewal requires the two signs on each side to cancel. This accounts for the two exchanges. At $T=0$ all success probabilities equal $1/3$. In what follows $T>0$.
+
+\subsection{Readout model}
+The first laboratory receives records $1,2$ and the second receives $3,4$. In this $12|34$ block model each has ideal local operations and ancillas. The receiver may store the channel output and record three without noise until record four arrives. The one-qubit limit applies to transmission across the cut. Only unlimited forward classical information and one qubit sent once through the following channel can cross the cut. There is no preshared entanglement, feedback, error flag, access to the environment or postselection. The parameter $p$ is known. The identity channel is at $p=1$.
+\begin{equation}\label{depol}
+ {\cal D}_p(M)=pM+(1-p)\operatorname{Tr}(M)I/2,\qquad 0\le p\le1 .
+\end{equation}
+Write $P_{\rm succ}$ for the success probability and $S$ for the dimensionless score. The classical and unrestricted joint limits are from Paper~88. The classical strategy ignoring the channel remains available for every $p$.
+\begin{equation}\label{limits}
+ P_{\rm succ}=\tfrac13+\tfrac{T}{3}S,\qquad
+ P_{\rm C}=\tfrac{1+T}{3},\quad S_{\rm C}=1,\qquad
+ P_{\rm J}=\tfrac13+\tfrac T2,\quad S_{\rm J}=\tfrac32 .
+\end{equation}
+
+\textbf{Theorem.} There exists an allowed protocol beating classical success if and only if $p>p_0$. At equality the classical strategy is optimal. The number $p_0$ is the unique root in $[0,1)$ of the following equation.
+\begin{equation}\label{threshold}
+ p_0+\frac{1}{\sqrt{1-p_0^2}}=2,\qquad
+ 0.663467726073<p_0<0.663467726074 .
+\end{equation}
+The left side is strictly increasing. At the stated bracket endpoints the signs of $(2-p)^2(1-p^2)-1$ are positive and negative, respectively. The theorem does not give the full optimal success curve above threshold.
+
+\section{Can the first record be read immediately?}\label{early}
+\subsection{What changed on the clock?}
+Imagine a hand turning through six degrees per minute. The first two readings are $120^\circ$ and $132^\circ$, two minutes apart. We then reset the hand to $30^\circ$. Moving it back does not determine how many degrees per minute the motor will turn from then on. At the same speed the reading two minutes later is $42^\circ$. If we also reverse the motor it is $18^\circ$, and if we set the speed to nine degrees per minute it is $48^\circ$. Only the last two interventions change the mechanism.
+
+The comparison uses $132^\circ-120^\circ$ and the signed displacement in the last interval. We do not divide the adjustment jump by elapsed time and call it motor speed. Neither outer interval contains a reset in this illustration. In the statistical model a new velocity can be close to the old one, or the velocity may persist at a renewal. Moreover, we have four qubits in place of four exact angles. One outcome does not identify the law with certainty.
+
+\subsection{Two logical qubits}
+In each block identify $|01\rangle,|10\rangle$ with logical $|0\rangle,|1\rangle$, respectively. The differences in \eqref{differences} are supported on the product of these two subspaces. With equal priors, subtracting the R contribution from each decision leaves a total common term of $1/3$. Thus we may compress each effect to this product for the upper bound. For attainment, the laboratories may test odd parity locally and return R if either test fails. These trials also count towards total success.
+
+On the two logical qubits, $B_0'=(XX+YY)/2$ and $A_0'+B_0'=XX$, where juxtaposition denotes a tensor product here. Apply $U=\operatorname{diag}(1,i)H$ on each side, where $H$ is the Hadamard matrix. This maps $X$ to $Z$ and $Y$ to $X$. Let the decision effects satisfy $E_j\ge0$ and $\sum_j E_j=I$. Subtracting the same traceless term for each decision gives
+\begin{equation}\label{center}
+\begin{aligned}
+ S &=\tfrac12\operatorname{Tr}\!\left[E_{\rm K}(ZZ+XX)+E_{\rm Y}ZZ\right]
+    =\tfrac14\sum_j\operatorname{Tr}(E_j C_j),\\
+ C_{\rm K}&=ZZ+XX,\qquad C_{\rm R}=-C_{\rm K},\qquad C_{\rm Y}=ZZ-XX .
+\end{aligned}
+\end{equation}
+The same score is possible without holding the first record. Measure $X$ on qubit one. For outcome $\epsilon=\pm1$ apply $\operatorname{diag}(1,\epsilon)X$ to qubit two. The measurement takes $|01\rangle,|10\rangle$ to $|1\rangle/\sqrt2,\epsilon|0\rangle/\sqrt2$, respectively. After correction both branches act as $I/\sqrt2$ on the logical input. Likewise measure $X$ on the fourth qubit and apply $\operatorname{diag}(\xi,1)$ to the third for outcome $\xi$. Summing all four branches preserves the differences exactly. The common state need not be preserved, since normalization fixes its total contribution.
+
+Immediate first readout does not imply that the receiver can also act immediately. Here the correction on qubit three depends on the fourth outcome. Section~\ref{seq} treats a separate model without this wait.
+
+\section{A measurement that crosses the threshold}
+The first laboratory chooses $F=\sqrt{(I+rZ)/2}$ with $0\le r\le1$ and uses Kraus operators $F$ and $FX$. Their effects are $(I\pm rZ)/2$, so no outcome is discarded. In the second branch the receiver applies $X$ to its own logical qubit. Conjugation by $X$ on both sides preserves $ZZ$ and $XX$, so the branches contribute equally to the score. Extract a factor of $1/2$ in each branch.
+\begin{equation}\label{ABC}
+ \begin{aligned}
+ t&=p\sqrt{1-r^2},\qquad s=\sqrt{r^2+t^2},\\
+ A&=(rI+pZ)\otimes Z+t X\otimes X,\qquad
+ h_0=(rI+pZ)\otimes Z-t X\otimes X .
+ \end{aligned}
+\end{equation}
+These are the resulting matrices for K and Y, respectively. For R we obtain $-A$. Indeed, $2FZF=rI+Z$ and $2FXF=\sqrt{1-r^2}X$. The receiver measures the parity of the two qubits and proceeds as follows.
+
+\textit{Even parity.} In the $(|00\rangle,|11\rangle)$ basis the K and Y matrices are $pI+rZ\pm tX$. Measure $X$ in this block and choose K for the positive sign and Y for the negative one. The two traces sum to $2(p+t)$.
+
+\textit{Odd parity.} In the $(|01\rangle,|10\rangle)$ basis we have $A=-pI-rZ+tX$. Choose K on its positive eigenspace and R on the negative one. Either decision is allowed at zero. Since $s\ge p$ the sum is $|{-p+s}|+|{-p-s}|=2s$. This gives the following scores for this scheme and for the Bell scheme at $r=0$.
+\begin{equation}\label{scoreweak}
+ S_{\rm w}(p,r)=\frac{p+t+s}{2},\qquad S_{\rm Bell}(p)=\frac{3p}{2}.
+\end{equation}
+For $0<p<1$ we have $s^2+(1-p^2)t^2/p^2=1$. Cauchy--Schwarz gives $s+t\le1/\sqrt{1-p^2}$. Equality requires $s=\sqrt{1-p^2}$ and $t=p^2/\sqrt{1-p^2}$. This choice is feasible for $p\le1/\sqrt2$. For larger $p$, the maximum on $0\le t\le p$ is at $t=p$. Within this measurement family the choice is
+\begin{equation}\label{rstar}
+ r_{\rm w}^2=\begin{cases}(1-2p^2)/(1-p^2)&p\le1/\sqrt2,\\0&p>1/\sqrt2,\end{cases}
+\quad
+ S_{\rm w}^{*}=\begin{cases}(p+1/\sqrt{1-p^2})/2&p\le1/\sqrt2,\\3p/2&p>1/\sqrt2.\end{cases}
+\end{equation}
+At $p=0$ use \eqref{scoreweak} directly. With the classical alternative one obtains at least $\max(1,S_{\rm w}^{*})$. This proves sufficiency for $p>p_0$. At $p=2/3$ the Bell scheme ties the classical score. Setting $r=1/\sqrt5$ gives $S=1/3+3/(2\sqrt5)>1$.
+
+\section{An upper bound for all encodings}\label{upper}
+It suffices to prove $S\le1$ at $p=p_0$. By applying $\mathcal D_{p/p_0}$ locally the receiver can simulate any smaller $p$. First we reduce the encoding choices to one real parameter and an angle.
+
+\subsection{Complex Kraus operators}
+With no feedback, all first-laboratory operations can be collected into a quantum instrument with a classical outcome. Any later measurements on a retained local ancilla commute with receiver operations. Giving the receiver each Kraus label can only enlarge the strategy class. After restriction to the logical input, a branch is a complex $2\times2$ matrix $K_\ell$. Receiver ancillas are absorbed into the measurement effects for that branch.
+\begin{equation}\label{weights}
+ \sum_\ell K_\ell^\dagger K_\ell=I,\quad
+ w_\ell=\tfrac12\operatorname{Tr}(K_\ell^\dagger K_\ell),\quad
+ \sum_\ell w_\ell=1,\quad M=K_\ell/\sqrt{w_\ell}\quad(w_\ell>0).
+\end{equation}
+The weights need not be the branch probabilities of the actual experiment. They come from the squared norms of the compressed Kraus operators. For continuous outcomes, the same sums become integrals.
+
+Rotate the $XZ$ plane to write $M^\dagger M=I+aZ'+bY$ with $a\ge0$, $a^2+b^2\le1$. Write $MZ'M^\dagger=aI+\boldsymbol u\cdot\boldsymbol\sigma$ and $MX'M^\dagger=\boldsymbol v\cdot\boldsymbol\sigma$. For real $x,y$ we have
+\begin{equation}\label{det}
+ \det[M(x Z'+yX')M^\dagger]=a^2x^2-|x\boldsymbol u+y\boldsymbol v|^2
+ =-(1-a^2-b^2)(x^2+y^2).
+\end{equation}
+Equating coefficients gives $\boldsymbol u\perp\boldsymbol v$, $|\boldsymbol u|^2=1-b^2$, $|\boldsymbol v|^2=1-a^2-b^2$. A branch with $b^2=1$ gives zero score. Otherwise choose the output axes along these orthogonal vectors, completing the frame freely for a zero vector. Since the channel contracts all directions equally, the branch has prefactor $w_\ell\sqrt{1-b^2}$ and $r=a/\sqrt{1-b^2}$.
+
+Rotating the receiver's logical axes together with the input leaves $ZZ+XX$ invariant and rotates $ZZ-XX$ through twice the angle. The three matrices to consider are $A,-A,h_\theta$ for an arbitrary angle $\theta$, with $A$ and $h_0$ from \eqref{ABC}.
+\begin{equation}\label{angle}
+ h_\theta=\cos\theta\,h_0+\sin\theta\,[(rI+pZ)\otimes X+tX\otimes Z].
+\end{equation}
+If for every $r,\theta$ we find a matrix satisfying the next inequalities, positivity and completeness of the receiver effects bound the branch contribution by $w_\ell\sqrt{1-b^2}$. Their sum is at most one. A real upper bound matrix also bounds complex measurements.
+\begin{equation}\label{target}
+ W\succeq A,\qquad W\succeq-A,\qquad W\succeq h_\theta,\qquad
+ \operatorname{Tr}W=4 .
+\end{equation}
+
+\subsection{Six conditions independent of the angle}
+Order the basis as $(|00\rangle,|11\rangle,|01\rangle,-|10\rangle)$ and apply a Hadamard within each parity block. The transformed matrices are
+\begin{equation}\label{blocks}
+ \begin{aligned}
+ Q&=pI+rX+tZ,& P&=pI+rX-tZ,\\
+ A&=Z\otimes Q,& h_\theta&=(\cos\theta\,Z+\sin\theta\,X)\otimes P .
+ \end{aligned}
+\end{equation}
+Here $P$ is a matrix. Write $c=\cos(\theta/2)$ and $d=\sin(\theta/2)$. For real symmetric matrices $V_1,V_2,D$ consider
+\begin{equation}\label{ansatz}
+ W=\begin{pmatrix}c^2V_1+d^2V_2&cdD\\cdD&d^2V_1+c^2V_2\end{pmatrix},
+ \qquad \operatorname{Tr}(V_1+V_2)=4 .
+\end{equation}
+Put $L=V_2-V_1+D$, $A_0=V_1-P$ and $B_0=V_2+P$. It suffices that the following six matrices be positive semidefinite.
+\begin{equation}\label{six}
+ \begin{aligned}
+ &V_2-Q,\quad V_2+Q,\quad &&B=\begin{pmatrix}V_1-Q&D\\D&V_1+Q\end{pmatrix},\\
+ &A_0,\quad H_0=2B_0-L,\quad &&J=\begin{pmatrix}2A_0+L&L\\L&2B_0\end{pmatrix}.
+ \end{aligned}
+\end{equation}
+To see this, put $D_{x,y}=\operatorname{diag}(xI,yI)$. We have $W-A=D_{c,d}BD_{c,d}+\operatorname{diag}(d^2(V_2-Q),c^2(V_2+Q))$. For $W+A$, changing the sign of $Q$ just exchanges the two blocks of $B$. For the remaining inequality set $R=\left(\begin{smallmatrix}c&-d\\d&c\end{smallmatrix}\right)\otimes I$, $u=\sin\theta$, $v_1=\cos\theta$. Direct multiplication gives
+\begin{equation}\label{rot}
+ 2R^{\mathsf T}(W-h_\theta)R =
+ D_{u,v_1}J D_{u,v_1} + \operatorname{diag}(2v_1^2 A_0,u^2 H_0).
+\end{equation}
+This yields \eqref{target} without dividing by a trigonometric factor. We cover the range of $r$ in three pieces. The joins are choices in the proof and have no physical significance.
+
+\subsection{First piece \texorpdfstring{$0\le r\le3/4$}{}}\label{first}
+Here $p=p_0$ and $e=2-p-t-s\ge0$ by \eqref{threshold} and the Cauchy--Schwarz bound preceding \eqref{rstar}. Choose
+\begin{equation}\label{small}
+ \begin{aligned}
+ V_1&=(p+t)I+rX+e(I-Z), & V_2&=sI+\tfrac ps(rX+tZ),\\
+ D&=\operatorname{diag}(0,\kappa),&
+ \kappa&=2\sqrt{(t+e)\left(p+e-\frac{r^2}{p+t}\right)} .
+ \end{aligned}
+\end{equation}
+The trace condition holds by construction. Since $s\ge p$, we have $V_2=|Q|$ and $V_2\pm Q\succeq0$. Also $A_0=\operatorname{diag}(2t,2e)$. For $B$, we have $V_1-Q=\operatorname{diag}(0,2(t+e))$ and $V_1+Q=2\left(\begin{smallmatrix}p+t&r\\r&p+e\end{smallmatrix}\right)$. Delete the zero row and column and take the Schur complement of $2(p+t)$. The remaining diagonals are $2(t+e)$ and $2(p+e-r^2/(p+t))$. Both are positive, since $p^2>1-\sqrt7/4\ge1-\sqrt{1-r^2}$ implies $p(p+t)>r^2$. Their product is $\kappa^2$, giving determinant zero.
+
+We use integer interval arithmetic for $H_0$ and $J$. Set $N=1024$ and $B_s=10^{12}$. For $j=0,\ldots,N-1$, the input for $r$ is the interval $[3j/(4N),3(j+1)/(4N)]$. For $p$ take the closed bracket in \eqref{threshold}. Each interval is stored as two integers divided by $B_s$. In multiplication the minimum of the four endpoint products is rounded down and the maximum up. For division by a positive interval, enclose its reciprocal by rounding outwards and multiply. For $[l,h]/B_s$ the numerators of the square-root bounds are $\lfloor\sqrt{lB_s}\rfloor$ and $\lfloor\sqrt{hB_s}\rfloor+1$.
+
+Evaluate \eqref{small} and \eqref{six} in the order $t,s,e,\kappa$. For each matrix, if the lower bound on the first diagonal is positive, replace the remaining block by $M_{ij}\leftarrow M_{ij}-M_{i1}M_{1j}/M_{11}$. Over the two- and four-dimensional matrices the smallest of the $6144$ lower pivot bounds is $37782130105/B_s>0$. This covers the interior of each interval. The first four conditions, which may be singular, were handled analytically. In particular, $e$ can touch zero.
+
+\subsection{Middle piece \texorpdfstring{$3/4\le r\le89/100$}{}}
+We first treat $p,r,t$ as independent matrix coefficients. Take $\bar p=83/125$ and the exact rationals in Table~\ref{vertices}. The subscripted letters here are table coefficients only.
+\begin{equation}\label{vertex}
+ V_1=fI+a_1 X+b_1 Z,\quad V_2=(2-f)I+c_1 X+d_1 Z,\quad
+ D=\operatorname{diag}(0,k).
+\end{equation}
+\begin{table}[htbp]\centering\small
+\caption{Four vertices for the middle piece. All entries are exact.}\label{vertices}
+\begin{tabular}{rrrrrrrr}\toprule
+ $r$ & $t$ & $f$ & $a_1$ & $b_1$ & $c_1$ & $d_1$ & $k$ \\\midrule
+ $0.75$&$0.4417$&$1.116$&$0.750$&$-0.005$&$0.613$&$0.278$&$0.535$\\
+ $0.80$&$0.4009$&$1.091$&$0.769$&$-0.011$&$0.638$&$0.224$&$0.391$\\
+ $0.85$&$0.3523$&$1.060$&$0.760$&$-0.008$&$0.667$&$0.153$&$0.238$\\
+ $0.89$&$0.3053$&$1.032$&$0.738$&$-0.001$&$0.688$&$0.086$&$0.122$\\\bottomrule
+\end{tabular}
+\end{table}
+
+We evaluated every leading principal minor of \eqref{six} at every vertex as a fraction. The smallest of the $64$ values is $1033650544221/10^{16}$. The conditions are affine in the coefficients and hold along the line segments between adjacent vertices. For the lines $t=h+mr$ we have $h>0$ and the values of $h^2-m^2-\bar p^2$ are $0.00353169$, $0.00318225$ and $0.0038151025$, respectively. By Cauchy--Schwarz, $h\ge -mr+\bar p\sqrt{1-r^2}$.
+
+In \eqref{blocks}, conjugation by $I\otimes X$ flips only $t$. Conjugation by $Y\otimes Y$ flips only $p$. Applying the same conjugations to $W$ preserves \eqref{target}. Convex combinations of the two signs first reduce $t$ to $p_0\sqrt{1-r^2}$ and then $p$ to $p_0$. The intermediate matrices need not represent physical channels.
+
+\subsection{Last piece \texorpdfstring{$89/100\le r\le1$}{}}
+Return to the original product basis of \eqref{ABC}. Undo the Hadamards in the parity blocks, remove the minus sign on $-|10\rangle$ and use the order $(|00\rangle,|01\rangle,|10\rangle,|11\rangle)$. Take $W=I\otimes I+(p/r)Z\otimes I$. In each parity block of $W\mp A$ and $W-h_0$ the mean of the diagonal entries is one of $1\mp p$. The corresponding determinant is
+\begin{equation}\label{large}
+ (1\mp p)^2-(r\mp p/r)^2-t^2
+ =(1-r^2)(1-p^2-p^2/r^2)\ge0 .
+\end{equation}
+Here we used $(89/100)^2(1-\bar p^2)-\bar p^2=19241/9765625>0$. Applying $e^{-i\theta Y/2}$ to the second qubit takes $h_0$ to $h_\theta$ and leaves $W$ invariant. This proves \eqref{target} on all three pieces. Summing over branches by \eqref{weights} gives $S\le1$ and completes the proof. \hfill$\square$
+
+\section{When the receiver cannot wait for the fourth record}\label{seq}
+Suppose the receiver must measure the channel output and the third record before the fourth arrives. Only classical information can remain after this measurement. The receiver always measures $X$ on the fourth record and may use all classical data for the decision. The sender's constraints are unchanged.
+
+\textbf{Proposition.} With equal priors and $T>0$, this receiver can beat the classical bound if and only if $p>2/3$.
+
+Since the last measurement is fixed we may move it earlier in the calculation. Its outcome must remain unavailable when selecting the measurement on the third record. By Section~\ref{early} the two branches act on the receiver's logical qubit by $I$ or $UZU^\dagger=Y$, up to a common factor $1/\sqrt2$ and a global phase. The second branch reverses the sign of every score matrix in \eqref{center}. This remains true after rotating the $XZ$ plane.
+
+Each measurement outcome on the channel output and record three specifies a pair of guesses, one for each final sign. Randomized rules mix such pairs. After removing the branch weight of Section~\ref{upper}, the score matrix is half the difference between the two guess matrices. Thus the set of possibilities is
+\begin{equation}\label{seqchoices}
+ 0,\qquad \pm A,\qquad \pm(A+h_\theta)/2,\qquad \pm(A-h_\theta)/2 .
+\end{equation}
+At $p=2/3$ use the basis of \eqref{blocks} and put $k=\sqrt{1-r^2}$ and $G=pI+rX$. Consider the following matrix of trace four.
+\begin{equation}\label{seqW}
+ W=I\otimes W_0,\qquad W_0=I+\tfrac{2r}{3}X+\tfrac{k}{3}Z .
+\end{equation}
+Both $3(W_0-Q)=I-rX-kZ$ and $3(W_0+Q)=5I+5rX+3kZ$ are positive semidefinite. Thus $W$ dominates the first three choices. For the others write $N_\theta=\cos\theta\,Z+\sin\theta\,X$. The coefficients of $G$ and $tZ$ on the first factor are, up to a common sign, $(Z\pm N_\theta)/2$ and $(Z\mp N_\theta)/2$. The Pauli vectors are orthogonal and their squared lengths sum to one. Complete the frame freely if one vanishes. A rotation of that factor leaves $W$ unchanged and brings each choice to the form
+\begin{equation}\label{seqD}
+ D_* = u_1 Z\otimes G+u_2 X\otimes tZ,\qquad u_1^2+u_2^2=1 .
+\end{equation}
+Expanding the determinant with $z=u_1^2$ gives
+\begin{equation}\label{seqdet}
+\begin{aligned}
+ \det[xI+3(W-D_*)] ={}& x^4+12x^3+2(22+r^2-13zr^2)x^2\\
+ &+12(4+r^2-5zr^2)x+5r^2(1-z)[8-(3+5z)r^2] .
+\end{aligned}
+\end{equation}
+Every coefficient is nonnegative for $0\le z,r^2\le1$. The absence of a positive root excludes any negative eigenvalue of $W-D_*$. This bounds the score by one for every choice in \eqref{seqchoices}. Additional local noise covers smaller $p$. The classical rule using all four $X$ outcomes remains available.
+
+Conversely, at $r=0$ perform the Bell measurement before the fourth record arrives. For a negative final sign the missing $Y$ correction reverses the signs of both $ZZ$ and $XX$. This only permutes the Bell labels, so $S=3p/2$ is achieved without repeating the measurement. This proves the proposition. \hfill$\square$
+
+In the interval $p_0<p\le2/3$ the block model therefore offers an advantage while this sequential readout cannot. We leave open the more general sequential model in which prior outcomes may determine the last measurement.
+
+\section{Entanglement, decision success and a numerical check}
+A channel breaks entanglement if it makes every input entangled with a reference separable \cite{eb}. Applying \eqref{depol} to one half of a Bell pair gives $p|\Phi^+\rangle\langle\Phi^+|+(1-p)I/4$. The smallest eigenvalue of its partial transpose is $(1-3p)/4$. For two qubits positive partial transpose is equivalent to separability \cite{ppt}. Hence the channel is entanglement breaking exactly for $p\le1/3$. For $1/3<p\le p_0$ the channel can preserve entanglement in a Bell pair. It cannot improve the classical score in the three-way decision considered here.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth]{figures/threshold_EN.pdf}
+\caption{Top, the $12|34$ block model with right endpoints included in the first two regions. Below, scores relative to the classical bound. Bell readout is also available in the sequential model with fixed final $X$. Multiplying the ordinate by $T/3000$ gives the difference in success probability. The blue curve is an achievable value.}\label{fig}
+\end{figure}
+
+The reference parameters of Paper~88 give the following trace distance.
+\begin{equation}\label{base}
+ (s_0,q,v,a_0,d,g)=(4/5,3/4,9/10,1/2,2,3),\qquad T=\frac{12446217}{4000000000}.
+\end{equation}
+At $p=2/3$ the classical rule succeeds with probability $0.334370518083$. The weak measurement raises this to $0.334374826265$. This adds about $4.31$ expected correct decisions per million independent trials. Detecting such a small change reliably would require a separate sample-size calculation.
+
+We used $13$ channel coefficients for each of three source settings. The second setting is $(2/3,1/3,3/5,2/5,1,2)$ and the third is the reference with $g=0$. We built the $16\times16$ states by summing source paths and computed outcomes by the Born rule. Both the parity projection and immediate first readout agreed with \eqref{scoreweak} to within $10^{-12}$ in all $39$ comparisons. We separately tested Bell readout before the fourth record in the same $39$ cases and recovered $1/3+pT/2$ to the same tolerance. Sections~\ref{upper} and~\ref{seq} give the upper bounds covering all encodings.
+
+\section{Does one qubit suffice if the priors change?}\label{prior}
+In this section alone we switch to noiseless communication. Each laboratory can operate jointly on its pair. Keep equal priors for K and R and lower the prior of Y. This changes which law is selected at the start of a trial. Conditional on Y, the probability of reversing at a renewal remains $a_0/2$. The mechanism is unchanged.
+\begin{equation}\label{priors}
+ \pi_{\rm K}=\pi_{\rm R}=\pi=\frac1{2+\nu},\qquad
+ \pi_{\rm Y}=\nu\pi,\qquad \delta=1-\nu,\qquad 0\le\nu\le1 .
+\end{equation}
+Classical success is $P_{\rm C}(\nu)=\pi(1+T)$. Since no prior exceeds $\pi$, multiplying the uniform classical bound by $3\pi$ gives an upper bound. Deciding between K and R by the product of four $X$ signs, never guessing Y, attains it. The common state now has decision-dependent weight, so \eqref{center} cannot be used directly.
+
+\subsection{Joint measurement and the dimension bound}
+Let $B_\pm$ project onto $(|6\rangle\pm|9\rangle)/\sqrt2$, respectively, and set $\tau=T/2$. On the full $16$-dimensional space, using \eqref{differences} gives
+\begin{equation}\label{nonuniform}
+ \begin{aligned}
+ W_\nu&=\tau(A_0'-(B_0')^2)-\delta\rho_{\rm Y},\\
+ \frac{P_{\rm succ}-P_{\rm C}(\nu)}{\pi}
+ &=\operatorname{Tr}(E_{\rm Y} W_\nu)
+  -T\operatorname{Tr}(E_{\rm K}B_-+E_{\rm R}B_+).
+ \end{aligned}
+\end{equation}
+For the rest of this section we use the reference parameters from Paper~88. We verified $\rho_{\rm Y}\succ mI$, $m=0.036$, by successive Schur complements in exact fractions. Write $|j+\rangle=(|j\rangle+|15-j\rangle)/\sqrt2$. On every unit vector orthogonal to $|5+\rangle$ the expectation of $W_\nu$ is at most $-\delta m$, because $|5+\rangle$ is the only positive eigendirection of $A_0^\prime$. By the min--max principle this also bounds every eigenvalue of $W_\nu$ except the largest. The three-dimensional subspace with $j=5,6,3$ in that order is invariant. Global phase shifts separate different excitation numbers, and reflection separates even and odd combinations under a simultaneous bit flip. The code also tests invariance directly. With $M_+$ the restriction of $\rho_{\rm Y}$ to this space, we have
+\begin{equation}\label{pluseig}
+ W_\nu\big|_+=\operatorname{diag}(\tau,-\tau,0)-\delta M_+,\qquad
+ P_{\rm J}(\nu)=P_{\rm C}(\nu)+\pi[\lambda]_+ .
+\end{equation}
+Here $\lambda$ is the largest eigenvalue of the displayed three-dimensional matrix and $[x]_+=\max(x,0)$. On the orthogonal complement $W_\nu$ is negative semidefinite. Choose Y on the positive eigenvector if present, K on the rest of this subspace and R outside. This eliminates the penalty in \eqref{nonuniform} and attains the bound. With no positive eigenvalue the classical decision suffices.
+
+Allow one quantum message of dimension $D_m$. When $\lambda>0$, let $u_+$ be its unit eigenvector and let $\sigma_i$ be the Schmidt coefficients of $u_+$ across $12|34$ in decreasing order. Put $w=\sum_{i>D_m}\sigma_i^2$. Each $E_{\rm Y}$ is a sum of outer products of vectors of Schmidt rank at most $D_m$. Indeed, decompose the receiver effect into rank-one terms and pull each vector back through $(K_\ell^\dagger\otimes I)$. A local map cannot increase Schmidt rank.
+
+For any such unit vector $v_0$, $q_0=|\langle u_+|v_0\rangle|^2\le1-w$. Projecting onto the first-side support of $v_0$ retains at most the sum of the largest $D_m$ eigenvalues of the reduced state of $u_+$. All other eigenvalues of $W_\nu$ are at most $-\delta m$, so the expectation is bounded by $\lambda q_0-\delta m(1-q_0)$. Using $1-q_0\ge wq_0/(1-w)$ and $\langle u_+|E_{\rm Y}|u_+\rangle\le1$ gives
+\begin{equation}\label{dim}
+ P_{D_m}(\nu)\le P_{\rm C}(\nu)+\pi
+ \left[\lambda-\frac{\delta m w}{1-w}\right]_+ .
+\end{equation}
+For a lower bound, test for a single excitation on both sides, transmitting the first logical qubit when the first test succeeds. When both succeed use the leading $2\times2$ block in \eqref{pluseig} for the first two $|j+\rangle$ directions. Choose Y on its positive eigendirection if present, K on the remainder of these two directions and R outside. For largest block eigenvalue $\lambda_2$, this gives $P_{\rm C}(\nu)+\pi[\lambda_2]_+$. This protocol processes the first two records together.
+
+\subsection{Two examples}
+The first example uses $\pi_{\rm Y}=1/3-0.005$ and $\pi_{\rm K}=\pi_{\rm R}=403/1200$. In the second $\nu=2433/2500$. Both rows use the same source parameters. Table~\ref{priorstab} rounds the bounds outwards and the joint and classical values to the nearest displayed digit.
+\begin{table}[htbp]\centering\small
+\caption{Noiseless channel. The subscripts of $P_2$ and $P_3$ give the message dimension.}\label{priorstab}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{crrrr}\toprule
+$\nu$ & $P_{\rm C}$ & Bounds on $P_2$ & Upper bound on $P_3$ & $P_{\rm J}$\\
+\midrule
+ $394/403$ & $0.336878297$ & $0.336944293$--$0.336949756$ & $0.336952470$ & $0.336955131$\\
+ $2433/2500$ & $0.337384486$ & $P_2=P_{\rm C}$ & $P_3=P_{\rm C}$ & $0.337385656$\\
+\bottomrule\end{tabular}
+\end{table}
+
+To verify the numbers we built $M_+$ from \eqref{preparation} in exact fractions. For each of the three- and two-dimensional blocks $B_*$ we first tested whether $-B_*$ was positive definite. If so, the positive part of the largest eigenvalue is zero. Otherwise we bisected $[0,2\tau]$ eighty times using the positive-definiteness test for $xI-B_*$. Writing $u_+$ proportional to $(1,\beta,\gamma)$ gives two linear equations for $\beta,\gamma$ from the last two rows. Their determinant is positive and increases with $x$. The Cramer numerators are affine in $x$. Endpoint bounds verify $|\gamma|<1-|\beta|$. The singular values of the coefficient matrix are proportional to $|1+\beta|,|1-\beta|,|\gamma|,|\gamma|$. Thus
+\begin{equation}\label{tail}
+ \sigma_3^2=\sigma_4^2=\frac{\gamma^2}{2(1+\beta^2+\gamma^2)} .
+\end{equation}
+For the two rows respectively, $\sigma_4^2\ge 0.009760401604$ and $\sigma_4^2\ge 0.012212739496$. In the first row a perfect qubit helps but falls short of the joint optimum. In the second, even a three-dimensional message cannot beat the classical score. A four-dimensional message transmits the first two qubits intact. Thus in both examples the smallest message dimension for exact joint optimality is four. It is two at equal priors. These are specific examples. We have not computed a new depolarization threshold for general priors.
+
+\section{Partial memory and the Rule Priority Hypothesis}
+Three different experiments are suggested by the clock. Is there a surviving relation between the displacements before and after adjustment? Which physical variable carries it? Does accessing it improve the decision at hand? Paper~83 connects the first two questions to transfer and readability \cite{p83}. The third also requires a specification of the receiver and the decision objective.
+
+A two-stage test can separate a trace in the source from the gain due to extra memory. First run separate calibration trials with known laws K and R. Measure $X$ on each record and call the product of the four signs $C$. By \eqref{differences} this gives a direct way to estimate $T$.
+\begin{equation}\label{calibration}
+ \mathbb E_{\rm K}C-\mathbb E_{\rm R}C
+ =\operatorname{Tr}[X^{\otimes4}(\rho_{\rm K}-\rho_{\rm R})]=2T .
+\end{equation}
+Then hide the law labels, use equal priors and vary only the receiver coefficient $p$ in the three-way task. At $p=1/2$, for example, $T$ remains positive. A classical reader already beats a random guess. What vanishes is the \emph{additional} gain from the quantum memory. A separate experiment can test \eqref{scoreweak} above $p_0$. A reliable violation below threshold would call for checks of channel calibration, label leakage and physical resources crossing the time cut.
+
+A cosmological application would have to distinguish a mode inherited from the preceding phase from the same mode excited afresh during transfer \cite{p75,p79}. The former requires a variable defined on both sides of the transition, the latter an independent excitation calculation. The explanations must also predict different distributions for present observables. Here $p$ characterizes a readout device. We have supplied no physical mapping from $p$ to a fraction of information carried between cosmic cycles.
+
+The Rule Priority Hypothesis (TH-000) distinguishes the derivation of a state from previous states from the justification of the rule used in that derivation \cite{p82}. In this calculation one update rule can generate many histories. Repeated application of a rule alone does not specify what information about the past survives. Conversely, a record's failure to help a decision does not show that the rule or the past is absent. Connecting the origin of the rule to purposive selection would require distinct observational predictions for that view and its rivals \cite{p84}. The priors on the velocity laws do not quantify those philosophical positions. This work assigns no probability to a creator.
+
+\section{Conclusion and reproduction}
+With equal priors and $T>0$, a single use of the depolarizing channel improves the classical decision exactly for $p>p_0$ in the block model and for $p>2/3$ with the sequential receiver and fixed final $X$. Entanglement of a Bell pair can survive for $p>1/3$. The question posed affects both the threshold and the memory dimension needed for exact optimality. The full optimum above threshold and additional local storage errors remain open.
+
+The code checks the intervals and vertices with \texttt{certificate.py} and identity \eqref{seqdet} with \texttt{seqproof.py}. The scripts \texttt{born89.py} and \texttt{seqborn.py} compute probabilities directly. The code for varying priors is \texttt{priors89.py}. Run \texttt{sh reproduce.sh} to compare the outputs with the archive. All examples are generated from the model. No laboratory or sky data were used.
+
+\section*{Contribution statement}
+Artificial intelligence tools were also used in preparing this paper.
+\begin{thebibliography}{99}\small\setlength{\itemsep}{3pt}
+\bibitem{p87} T. Hakani, \href{https://doi.org/10.5281/zenodo.25426731}{What Does the Fourth Record Tell Us?}, Cyclic Cosmology Series 87 (2026).
+\bibitem{p88} T. Hakani, \href{https://doi.org/10.5281/zenodo.25451041}{What Changes When We Keep the Second Record?}, Cyclic Cosmology Series 88 (2026).
+\bibitem{rosset} D. Rosset, F. Buscemi and Y.-C. Liang, \href{https://arxiv.org/abs/1710.04710}{A resource theory of quantum memories and their faithful verification with minimal assumptions}, arXiv:1710.04710, Corollary 1.
+\bibitem{graff} F. Graffitti et al., \href{https://doi.org/10.1103/PhysRevLett.124.010503}{Measurement-Device-Independent Verification of Quantum Channels}, Phys. Rev. Lett. 124, 010503 (2020).
+\bibitem{zhen} Y.-Z. Zhen et al., \href{https://doi.org/10.1103/PhysRevA.101.062301}{Unified approach to witness non-entanglement-breaking quantum channels}, Phys. Rev. A 101, 062301 (2020).
+\bibitem{yuan} X. Yuan et al., \href{https://doi.org/10.1038/s41534-021-00444-9}{Universal and operational benchmarking of quantum memories}, npj Quantum Inf. 7, 108 (2021).
+\bibitem{waka} H. Wakamura, R. Kawakubo and T. Koike, \href{https://doi.org/10.1103/PhysRevA.96.022325}{State protection by quantum control before and after noise}, Phys. Rev. A 96, 022325 (2017).
+\bibitem{eb} M. Horodecki, P. W. Shor and M. B. Ruskai, \href{https://doi.org/10.1142/S0129055X03001709}{Entanglement breaking channels}, Rev. Math. Phys. 15, 629--641 (2003).
+\bibitem{ppt} M. Horodecki, P. Horodecki and R. Horodecki, \href{https://arxiv.org/abs/quant-ph/9605038}{Separability of mixed states: necessary and sufficient conditions}, Phys. Lett. A 223, 1--8 (1996).
+\bibitem{p83} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417909}{Cyclic Cosmology Series 83} (2026).
+\bibitem{p75} T. Hakani, \href{https://doi.org/10.5281/zenodo.25376613}{Cyclic Cosmology Series 75} (2026).
+\bibitem{p79} T. Hakani, \href{https://doi.org/10.5281/zenodo.25409094}{Cyclic Cosmology Series 79} (2026).
+\bibitem{p82} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417053}{Cyclic Cosmology Series 82} (2026).
+\bibitem{p84} T. Hakani, \href{https://doi.org/10.5281/zenodo.25419558}{Cyclic Cosmology Series 84} (2026).
+\end{thebibliography}
