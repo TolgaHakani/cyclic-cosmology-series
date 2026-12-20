@@ -1,0 +1,13 @@
+r, midpoint maximum, midpoint success, final maximum 0.0000000000 0.0000000000 0.5000000000 0.0000000000
+r, midpoint maximum, midpoint success, final maximum 0.2500000000 0.2500000000 0.6250000000 0.0000000000
+r, midpoint maximum, midpoint success, final maximum 0.5000000000 0.5000000000 0.7500000000 0.0000000000
+r, midpoint maximum, midpoint success, final maximum 0.7500000000 0.7500000000 0.8750000000 0.0000000000
+r, midpoint maximum, midpoint success, final maximum 1.0000000000 1.0000000000 1.0000000000 0.0000000000
+valid detector settings, setting-time pairs, violations 323 194123 0
+supplementary attainable-bound checks, dimensions 2 through 5 1280
+All checks passed; maximum absolute error below 1e-11
+A/B onset checks: 601 times x 5 sensitivities; maximum contrast error below 1e-12
+Table 11 X p+ p- pooled contrast 0.5000000000 0.5000000000 0.5000000000 0.0000000000
+Table 11 Y p+ p- pooled contrast 1.0000000000 0.0000000000 0.5000000000 1.0000000000
+Table 11 Z p+ p- pooled contrast 0.5000000000 0.5000000000 0.5000000000 0.0000000000
+Eq. (34): axis-time-channel triples, violations 218163 0
