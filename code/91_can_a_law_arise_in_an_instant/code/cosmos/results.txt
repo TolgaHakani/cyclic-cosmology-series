@@ -1,0 +1,25 @@
+Blind illustration, log G/R, G/F, G/L 0.827585093 1.054025101 0
+Number of clusters, bins 813 18
+Main beta_plus, SE, Q0, tail -0.01129403 0.02186256 15.68417707 0.61457810
+s, log G/R, G/F, log F/R 0.00500000 -0.00374536 0.01885893 -0.02260429
+s, log G/R, G/F, log F/R 0.01000000 -0.01248178 0.07190016 -0.08438194
+s, log G/R, G/F, log F/R 0.02000000 -0.01582544 0.24323967 -0.25906511
+s, log G/R, G/F, log F/R 0.05000000 0.58717310 0.80270595 -0.21553285
+s, log G/R, G/F, log F/R 0.10000000 3.51188072 1.41639271 2.09548802
+s, log G/R, G/F, log F/R 0.20000000 10.14060959 2.08762290 8.05298669
+Uniform zc width, log L over integrated transition 0.5 0.4701847
+Uniform zc width, log L over integrated transition 1.0 0.2116937
+Uniform zc width, log L over integrated transition 2.0 0.1002557
+All checks passed
+Distances of the two closest data to hinge: 0.016565017 0.019802627
+z lower, upper for ramp 0.379156715 0.421158290
+Max ramp-step difference at observed centres 0.000000000000
+Difference at the break for amplitude one 0.003750000
+time / absorbed from 0 / still absorbed from 1 0.0 0.000000000 1.000000000
+time / absorbed from 0 / still absorbed from 1 1.0 0.181269247 1.000000000
+time / absorbed from 0 / still absorbed from 1 5.0 0.632120559 1.000000000
+time / absorbed from 0 / still absorbed from 1 20.0 0.981684361 1.000000000
+time / absorbed from 0 / still absorbed from 1 50.0 0.999954600 1.000000000
+s / log L over integrated independent slopes 0.01 0.001664419
+s / log L over integrated independent slopes 0.05 0.075388929
+s / log L over integrated independent slopes 0.1 0.348028241
