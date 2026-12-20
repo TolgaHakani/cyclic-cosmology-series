@@ -1,0 +1,6 @@
+O P D assignments: 8 counterexamples to the prior-law exclusion: 0
+B E I N assignments: 16
+omitted premise none counterexamples 0
+omitted premise 1 counterexamples 1 1000
+omitted premise 2 counterexamples 1 1100
+omitted premise 3 counterexamples 1 1101
