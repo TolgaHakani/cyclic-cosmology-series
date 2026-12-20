@@ -1,0 +1,7 @@
+Approximate design count per arm (rounded up), eta = 1 : 12996110
+Approximate design count per arm (rounded up), eta = 1/2 : 51974425
+PASS: 8 continuous and discrete waiting-time checks.
+PASS: 12 cases, 36 matrices, 36 binary tests, 12 dual checks.
+PASS: 16 XY settings per case, 6 Bell pairs, 200000 equatorial settings.
+PASS: 102 dephasing settings, 101 waiting times.
+T = 12446217/4000000000 P_sep = 4012446217/12000000000 P_joint = 8037338651/24000000000 gain = 4148739/8000000000

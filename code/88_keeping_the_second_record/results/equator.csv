@@ -1,0 +1,3 @@
+method,seed,best_success
+uniform_200000,87,0.334370518083
+differential_evolution,88,0.334370518083
