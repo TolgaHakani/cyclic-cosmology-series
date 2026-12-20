@@ -1,0 +1,351 @@
+\title{What Does the Fourth Record Tell Us?\\What remains in partial memory when a state is erased?}
+\author{Tolga Hakani}
+\maketitle
+\setlength{\emergencystretch}{3em}
+\hyphenpenalty=10000\relax
+\begin{abstract}
+Setting a clock back can reduce the advance between two photographs while leaving its running rate unchanged. We study a related ambiguity in phase records. For a family of processes with matched pair correlations, every joint measurement on up to three qubit preparations at fixed times has the same law. With four preparations, the better of two simple sign measurements attains optimal discrimination over all joint measurements for a specified pair in the family. Reversing direction and drawing a new angular velocity can yield the same decay curve. The second measurement separates these models. We examine ten million synthetic histories across five models. A separate two-record test missed its threshold on the first run despite its high expected power ($p=0.126$). We construct a discrete distribution that reproduces both selected Gaussian-increment observables over the measured range. These results clarify the distinction between persistence of a parameter and an explanation of the law it obeys.
+\end{abstract}
+\noindent\textbf{Keywords} Partial memory, phase renewal, multitime correlation, trace distance, cyclic cosmology.
+
+\section{Does setting a clock back change its rate?}\label{intro}
+We have two photographs of the same clock. An independent reference clock dates them to 06:00 and 08:00. The hands in the photographs show 06:00 and 07:00. Two hours have elapsed and the dial has advanced by just one. Is the clock running slow? There is one reference clock and one clock whose history we seek. A and B are two possible histories of the latter.
+
+\subsection{Two explanations for the same photographs}
+In explanation A the mechanism runs at its normal rate. When the reference reaches 07:00, so does the dial. At that instant we move the display back one hour by hand. The dial reads 06:00 while the reference still reads 07:00. One hour later the reference reads 08:00 and the dial reads 07:00. Both before and after the adjustment the mechanism advances one minute per elapsed minute.
+
+In explanation B nobody touches the hands. The clock runs steadily at half rate from the first photograph onward. At reference time 07:00 the dial reads 06:30. At reference time 08:00 it again reads 07:00. Both explanations fit the first two photographs.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=0.97\linewidth]{figures/clock_EN.pdf}
+\caption{The horizontal axis gives the independent reference time and the vertical axis the dial reading. In A the open circle is the limit just before adjustment and the filled point below it is the first reading after adjustment. The vertical arrow represents moving the hands. The dotted extension shows what the dial would have read without adjustment.}\label{figclock}
+\end{figure}
+
+Take a third photograph at reference time 09:00. The dial reads 08:00 in A and 07:30 in B. If no further adjustment occurs and the mechanism maintains the rate specified in each account, this photograph distinguishes A from B. Moving the hands back changes neither the elapsed time between photographs nor the order of events.
+
+Does seeing 08:00 on the dial at reference time 09:00 prove that someone moved the hands back? In explanation C nobody touches the hands. The clock runs at half rate from 06:00 to 08:00 and at normal rate thereafter. All three photographs agree with A. Had we also taken a photograph at 07:30, we would have seen 06:30 in A and 06:45 in C. This extra photograph separates A from both B and C. Yet another history consistent with all four photographs can still be constructed. Section~\ref{limits} gives another example of distinct processes that agree at the selected intervals.
+
+\subsection{Elapsed time, display and running rate}
+Let $t$ measure hours elapsed since reference time 03:00. The first photograph is taken at $t=3$. The dial reading can be written directly as a number since the example does not cross noon. For $3\le t\le6$ we have
+\begin{equation}
+ y_A(t)=3+t-\mathbf{1}_{\{t\ge4\}},\qquad
+ y_B(t)=6+\tfrac12(t-3).\label{clock}
+\end{equation}
+The indicator $\mathbf{1}$ is zero for $t<4$ and one for $t\ge4$. In A the display jumps at $t=4$. The ideal instantaneous adjustment has no ordinary derivative there. On each open interval $y_A'=1$, whereas $y_B'=1/2$. If a physical adjustment takes several seconds, the motion of the hands during that interval must be recorded separately. In both cases we measure elapsed time with the independent reference clock.
+
+The observed mean advance between photographs equals the mean running rate plus the manual displacement divided by elapsed time. This gives $1-1/2=1/2$ in A and $1/2+0=1/2$ in B. If the adjustment is known, in A we add the hour removed to the hour of displayed advance. Dividing by two hours recovers the normal rate. For longer observations the repeating dial may also require a count of full turns.
+
+\subsection{From photographs to partial memory}
+We could read the dial directly in the photographs. Three photographs sufficed to distinguish A from B. Each qubit preparation will now yield only $+1$ or $-1$ along a chosen axis. The fourth record in the title refers to a fourth qubit prepared from the same history. Learning the outcome distribution requires repeating the experiment over many independent histories.
+
+Paper 83 studied how an axis can survive loss of direction, Papers 84 and 85 studied observationally equivalent selection rules, and Paper 86 considered different preparations with the same mean quantum state \cite{p83,p84,p85,p86}. We now allow access to separate times within a common history. Renewal of a state and updating a parameter that governs its motion are separate assumptions.
+
+Four-time correlations have been studied as probes of dynamical exchange in nuclear magnetic resonance \cite{heuer}. Spin echoes illustrate how the effect of static frequency differences can be reversed \cite{hahn}. Higher-order noise measurements with qubits and the dependence of memory on the measurement procedure have also been studied experimentally \cite{sung,guo}. Our contribution is to compute, within one phase family, the equality of the first three joint states, optimal binary discrimination at the fourth preparation and the ambiguity that remains about the mechanism.
+
+\section{What can be read from a history?}\label{model}
+\subsection{Separate phase and velocity updates}
+From here on $t$ counts steps. Angles are taken modulo $2\pi$. For the unoriented axis of Paper 83 at angle $\theta$ we can set $\phi=2\theta$. In the clock example $\phi$ is the angle of the hour hand itself. Moving it back one hour gives $-\pi/6$. Each independent history begins with uniform $\phi_0$ and independent $\Omega_0$. The angular advance per step is $\Omega_t$. The initial circular density and its moments at integer $k$ are
+\begin{equation}
+ p_q(\omega)=\frac{1-q^2}{2\pi(1-2q\cos\omega+q^2)},\qquad
+ \mathbb E e^{ik\Omega_0}=q^{|k|},\qquad r=sq .\label{poisson}
+\end{equation}
+The moment identity follows by multiplying two geometric series. We take $0<r<1$ and $r\le s\le1$. At $q=1$ we set $\Omega_0=0$ with probability one.
+
+At each step make an independent choice. With probability $s$ set $\phi_{t+1}=\phi_t+\Omega_t$. Otherwise draw $\phi_{t+1}$ independently and uniformly. We call this a renewal. Erasing information about the old angle is a stronger condition than moving the clock back by a known amount. We can undo a known shift. We cannot infer the old angle from a fresh independent one.
+
+First consider a family in which velocity may change only at a renewal. The distribution of the next velocity may depend on the current one. Its random draw is independent of all phases, including the new angle. The velocity kernel preserves $p_q$ and is equivariant under simultaneous sign reversal of both velocities. In the absence of renewal $\Omega_{t+1}=\Omega_t$. For $0\le a\le1$ we use three examples.
+\begin{enumerate}
+\item \textbf{Retention.} The velocity $\Omega$ stays fixed even at a renewal.
+\item \textbf{Redraw.} At a renewal, with probability $a$, replace the velocity with an independent draw from $p_q$. Otherwise the velocity is retained.
+\item \textbf{Reversal.} At a renewal the sign of the velocity flips with probability $a/2$ and otherwise stays unchanged. Its magnitude $|\Omega|$ is conserved.
+\end{enumerate}
+
+\subsection{Exact agreement through three preparations}
+At each chosen time we prepare a fresh qubit using the classical phase. When two preparations at one phase are needed the source produces them separately. No unknown qubit is cloned. Let $X,Y$ be Pauli matrices and $0<v\le1$ the visibility. A measurement does not affect later dynamics. The average of the conditional product at fixed times is specified by
+\begin{equation}
+ \rho(\phi)=\tfrac12[I+v(\cos\phi\,X+\sin\phi\,Y)],\qquad
+ \bar\rho_n=\mathbb E\!\left[\bigotimes_{j=1}^n\rho(\phi_{t_j})\right].\label{state}
+\end{equation}
+This is a mixture of product states indexed by classical phases. It requires no entanglement.
+
+\textbf{Proposition 1.} At common $r,v$ and for $n\le3$, the state $\bar\rho_n$ on a fixed schedule is identical throughout this family even when $s$ differs.
+
+\textit{Proof.} Each local matrix entry carries one of the phase indices $0,+1,-1$. Simultaneous rotation of all phases preserves their joint distribution, so the indices must sum to zero. Through three preparations the only nonconstant term has one plus and one minus. A single renewal in the intervening $d$ steps removes the old angle's contribution on averaging. With no renewal, the velocity remains fixed. Thus
+\begin{equation}
+ \mathbb E e^{i(\phi_{t+d}-\phi_t)}=s^d q^d=r^d,\qquad
+ A_t(d)=\langle X_t X_{t+d}\rangle=v^2 r^d/2.\label{pair}
+\end{equation}
+This determines every entry. Equal matrices give equal probabilities under any joint measurement. \hfill$\square$
+
+The claim applies to passive preparations on a known schedule. Direct access to phases, a sensor that records other harmonics or an intervening control operation changes the problem.
+
+\section{Two observables from four preparations}\label{four}
+\subsection{Varying the intervening wait}
+Choose times $0,d,d+g,2d+g$ in that order. The two outer observation intervals have length $d\ge1$ and the intervening wait is $g\ge0$, both integers. Denote phase changes across the outer intervals by $\Delta_1=\phi_d-\phi_0$ and $\Delta_2=\phi_{2d+g}-\phi_{d+g}$. A string of letters denotes the product of outcomes for that sequence of measurement settings. Each setting sequence is applied to separate histories.
+\begin{align}
+ D_d(g)&=\langle YXYX\rangle-\langle YXXY\rangle
+       =\tfrac{v^4}{2}\mathbb E[\sin\Delta_1\sin\Delta_2],\label{obsD}\\
+ B_d(g)&=\langle XXXX\rangle+\langle YYXX\rangle
+       =\tfrac{v^4}{2}\mathbb E[\cos\Delta_1\cos\Delta_2].\label{obsB}
+\end{align}
+In the first difference the last two settings give a factor $-\sin\Delta_2$. Averaging the remaining $\sin\phi_0\cos\phi_d$ over a common rotation gives $-\sin\Delta_1/2$. In the second sum the first two settings give $\cos\Delta_1$. The remaining product averages to $\cos\Delta_2/2$. Together the two observables expose different sensitivities to direction.
+
+Let $E$ denote the event that neither outer interval contains a renewal. It has probability $s^{2d}$. A renewal in either outer interval introduces an independent uniform phase at an endpoint. Only $E$ contributes to the averages. Writing $\Omega_1,\Omega_2$ for the velocities in those intervals gives
+\begin{equation}
+ C_\pm=\mathbb E[\cos(d(\Omega_2\pm\Omega_1))\mid E],\qquad
+ (D,B)=\frac{v^4s^{2d}}4(C_- - C_+,C_- + C_+).\label{cm}
+\end{equation}
+Holding the outer intervals fixed thus probes how the association between the velocities changes over the wait.
+
+\begin{equation}
+ D_*=\frac{v^4}{4}(s^{2d}-r^{2d}),\qquad
+ C=\frac{v^4r^{2d}}2,\qquad \lambda=1-a(1-s).\label{constants}
+\end{equation}
+\begin{table}[htbp]
+\centering
+\caption{Three velocity laws for the same phase renewal. In every row $D_*$ equals $D_d(0)$.}\label{laws}
+\begin{tabular}{lll}
+\toprule
+Velocity at renewal & $D_d(g)$ & $B_d(g)$ \\
+\midrule
+Retention & $D_*$ & $C+D_*$ \\
+Redraw & $D_*\lambda^g$ & $C+D_*\lambda^g$ \\
+Reversal & $D_*\lambda^g$ & $C+D_*$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Retention gives $C_-=1$ and $C_+=q^{2d}$. In the redraw model the probability of no velocity draw during the intervening $g$ steps is $\lambda^g$. After a draw the two velocities are independent and both cosines have expectation $q^{2d}$. For reversal the expected sign multiplier per step is $1-2(1-s)a/2=\lambda$. The sine carries this sign and the cosine is unchanged. These observations give Table~\ref{laws}.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=0.98\linewidth]{figures/gap_EN.pdf}
+\caption{Common $d=3$, $r=0.72$, $s=0.9$, $v=1$, with $a=1$ in the two models allowing change. Lines are expectations and symbols represent $400\,000$ synthetic histories per model. Reversal rings overlap redraw diamonds on the left and retention squares on the right.}\label{figgap}
+\end{figure}
+
+In Figure~\ref{figgap}, as $g$ increases from $1$ to $32$, $D$ falls from about $0.0882$ to $0.0034$ in both changing models. Over the same span $B$ falls from $0.1579$ to $0.0730$ under redraw and stays at $0.1677$ under reversal. Inferring loss of speed from the first curve alone would misclassify the third row.
+
+\subsection{How does a dial adjustment enter the observables?}
+Suppose a single displacement $c$ adds to all subsequent dial readings without changing the motion. A displacement between the outer intervals affects neither of the first two readings and adds equally to the last two. Both phase differences are unchanged. An adjustment within the first interval instead replaces only $\Delta_1$ by $\Delta_1+c$. Denote the adjusted observables by $D'$ and $B'$.
+\begin{align}
+ D'&=D\cos c+\tfrac{v^4}2\sin c\,\mathbb E[\cos\Delta_1\sin\Delta_2],\nonumber\\
+ B'&=B\cos c-\tfrac{v^4}2\sin c\,\mathbb E[\sin\Delta_1\cos\Delta_2].\label{shift}
+\end{align}
+If simultaneous reversal of both rotations preserves their joint law, the extra terms vanish. For $c=-\pi/6$ the factor is then $\sqrt3/2\simeq0.8660$. This number describes a change of correlation in an ensemble with equal weight for both senses of rotation. It gives no speed ratio for a single wall clock. The extra terms can survive for clocks that run in one direction. Keeping a known adjustment outside both measurement intervals avoids this confounding. Conversely, adding an independent uniform angle inside the first interval and discarding its value renews the phase completely. Even this operation need not affect the velocity.
+
+\section{How much information does the fourth record give?}\label{optimal}
+\textbf{Proposition 2.} Compare two specified velocity laws in the family of Section~\ref{model} at the same $s,q,v,d,g$. Let $\delta$ denote a difference between the two models and $\|\cdot\|_1$ the trace norm. Then
+\begin{equation}
+ \mathcal T=\tfrac12\|\delta\bar\rho_4\|_1
+ =\tfrac14\max\{|\delta D|,|\delta B|\}.\label{distance}
+\end{equation}
+With equal priors the best probability of a correct decision from one four-preparation history is $(1+\mathcal T)/2$ \cite{watrous}. Local Pauli measurements attain this bound.
+
+\textit{Proof.} By Proposition 1 only entries with four nonzero indices can change. After common rotation there are three strings up to reversing all signs. For $(++--)$ no proper partial sum is zero. A renewal would leave at least one independent uniform angle with a nonzero coefficient and hence a zero expectation. With no renewal the absolute coefficient of the velocity is $2d+2g$. The phase average $s^{2d+g}q^{2d+2g}$ is therefore common to both models.
+
+For $(+-+-)$ and $(+--+)$ reflection symmetry makes the averages real. Denote them by $z_+,z_-$ respectively. Equation~\eqref{cm} gives $z_\pm=s^{2d}C_\pm=2(B\mp D)/v^4$. Each connects a binary string to its complement. The two pairs have no string in common. Each changing block of the difference matrix has eigenvalues $\pm v^4|\delta z_\pm|/16$. Thus
+\begin{equation}
+ \mathcal T=\tfrac{v^4}{16}(|\delta z_+|+|\delta z_-|)
+ =\tfrac18(|\delta B-\delta D|+|\delta B+\delta D|).\label{blocks}
+\end{equation}
+This yields \eqref{distance}. For $D$ choose its two strings with equal probability and negate the second product. For $B$ keep both product signs. The probabilities of a positive binary output are $1/2+D/4$ and $1/2+B/4$ respectively. Choosing the larger contrast in advance for the specified pair attains \eqref{distance}. \hfill$\square$
+
+For any two rows of Table~\ref{laws} at common $a$ the distance is $\mathcal T=D_*(1-\lambda^g)/4$. With $r<s<1$, $a>0$ and $g>0$ it lies strictly between zero and one. By the overlap criterion of Paper 86 this gives partial information about which process was selected \cite{p86}. It does not recover the previous value of a renewed phase. When $g=0$ all discrimination between these rows disappears. Values $s=r$, $s=1$ or $a=0$ also remove the contrast.
+
+\textbf{Scope.} Proposition 1 requires common $r$. Proposition 2 also requires common $s$. For different $s$ the $(++--)$ term can change. Four preparations can still help. Two preparations at each of two times give access to $\mathbb E\cos[2(\phi_d-\phi_0)]=s^d q^{2d}$, which at fixed $r$ distinguishes different values of $s$. On the schedule $(0,d,d,2d)$ we have $\mathbb E\cos(\phi_0-2\phi_d+\phi_{2d})=s^{2d}$. The former uses a second harmonic and the latter cancels a constant rotation. Both can be read by expanding in $X,Y$ products and dividing out the known $v^4$. No active echo pulse occurs in the latter protocol.
+
+We verified the first three states on $129$ schedules and checked $30$ four-preparation calculations using exact fractions. For $108$ additional pairwise comparisons of the three velocity laws we constructed the $16\times16$ matrices from path probabilities. We separately computed the Pauli probabilities by backward Fourier propagation. In every case the trace distance equalled the larger binary probability difference.
+
+\section{Testing decay at four scales}\label{scale}
+The angular velocity $\Omega$ determines the dial's advance in one step. The quantity $\kappa_d$ measures how quickly the association between rotations weakens as the wait increases. For positive $D$ define
+\begin{equation}
+ \kappa_d(u,w)=\frac{\ln[D_d(u)/D_d(w)]}{w-u},\quad
+ \kappa_d=\kappa_d(0,16),\quad
+ \Delta\kappa_d=\kappa_d-\kappa_d(16,32).\label{rates}
+\end{equation}
+For the last two rows of Table~\ref{laws}, $\kappa_d=-\ln\lambda$ is independent of the outer interval. Other velocity updates need not have this property.
+
+\subsection{Gaussian increments at every step}
+Now relax the restriction to updates at renewal. After completing each phase step let $\Omega_{t+1}=\Omega_t+\xi_t$. Draw independent increments from $N(0,\sigma^2)$ independently of the initial state and renewals. Write $h=\sigma^2/2$ and $J(d)=\sum_{j=1}^{d-1}j^2$. The initial velocity still has law \eqref{poisson}.
+
+For an uninterrupted interval of length $d$, each of the $t$ preceding increments enters its total phase with coefficient $d$. Coefficients inside that interval descend from $d-1$ to $1$. Multiplication of the independent Gaussian characteristic functions gives
+\begin{equation}
+ A_t(d)=\tfrac12 v^2 r^d\exp\{-h[J(d)+td^2]\}.\label{shiftpair}
+\end{equation}
+An observer who can vary the starting time can therefore test this model against the earlier family with just two preparations. The assumptions of Proposition 1 fail here.
+
+Condition on uninterrupted outer intervals and denote the cosine averages of $\Delta_2-\Delta_1$ and $\Delta_2+\Delta_1$ by $M_-$ and $M_+$. The initial velocity cancels in the difference. Each edge contributes $J(d)$ to the sum of squared coefficients and the middle $g+1$ increments each contribute $d^2$. In the sum the initial velocity has coefficient $2d$. At $g=0$ the increment coefficients descend from $2d-1$ to $1$. Each added step contributes another $d^2$. Hence
+\begin{align}
+ M_-&=\exp\{-h[2J(d)+(g+1)d^2]\},\nonumber\\
+ M_+&=q^{2d}\exp\{-h[J(2d)+gd^2]\},\label{gauss}\\
+ (D,B)&=\tfrac14 v^4s^{2d}(M_--M_+,M_-+M_+).\nonumber
+\end{align}
+Both terms contain the same waiting factor. The decay rate for both $D$ and $B$ is therefore exactly $hd^2$. This result includes the velocity changes within the outer observation intervals.
+
+\subsection{A stationary control matching the first three preparations}
+Can slow changes be separated from dependence on the starting time? Start with a uniform angle $U$. Only at a phase renewal do we add to $U$ an independent Gaussian increment with mean zero and standard deviation $\tau$. Define the velocity and coefficients by
+\begin{equation}
+ e^{i\Omega}=\frac{q+e^{iU}}{1+qe^{iU}},\qquad
+ \left(\frac{q+z}{1+qz}\right)^d=\sum_{n=0}^\infty c_{dn}z^n .\label{moebius}
+\end{equation}
+For $0<q<1$ the series converges absolutely on the unit circle. The angle $U$ stays uniform. The constant term $q^d$ gives \eqref{poisson}. Reversing the sign of $U$ reverses the velocity. The latter remains fixed between renewals. Both propositions therefore cover this control.
+
+The multiplier for the $n$th Fourier term in one step is $L_n=s+(1-s)\exp(-n^2\tau^2/2)$. For the difference of the two velocities, averaging conjugate factors retains matching indices. For the sum it retains only the constant term. We obtain
+\begin{equation}
+ D_d(g)=\frac{v^4s^{2d}}{4}\sum_{n\ge1}c_{dn}^2 L_n^g,\qquad
+ B_d(g)=D_d(g)+\frac{v^4 r^{2d}}{2}.\label{stat}
+\end{equation}
+The modulus of the complex rotation in \eqref{moebius} equals one on the unit circle. By Parseval's identity the weights $w_n=c_{dn}^2/(1-q^{2d})$, $n\ge1$, sum to one. Thus
+\begin{equation}
+ D_d(0)D_d(2g)-D_d(g)^2=D_d(0)^2\operatorname{Var}_{w}(L_n^g)>0.\label{curve}
+\end{equation}
+For $0<s,q<1$ and $\tau,g>0$ there are at least two positive indices with nonzero coefficients. Indeed the uncancelled pole prevents the series from being a polynomial. The corresponding $L_n$ are distinct. The first of two successive equal waits therefore has a higher decay rate than the second.
+
+\subsection{Ten million histories across five models}
+We used $s=0.9$, $q=0.8$ and $v=1$ in five models with two million independent histories each. We chose $a=0.5$ for redraw and reversal, $\sigma=0.03$ for Gaussian increments at every step and $\tau=0.03$ for the stationary control. The fifth model retains velocity. We reused histories within each model for $d=2,3,4,6$ and $g=0,4,8,16,32$. The schedule with $g=0$ requires two separate simultaneous preparations in the middle.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=0.98\linewidth]{figures/scales_EN.pdf}
+\caption{Left, decay rate over the first $16$ steps on a logarithmic axis. Right, difference between the rates in the first and second $16$ steps on a linear axis. Vertical values are multiplied by $10^3$. Lines join theoretical values. Symbols show estimates from simulation means and bars denote one paired standard error. Symbols in the right panel are slightly displaced horizontally for legibility.}\label{figscale}
+\end{figure}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Estimates of $\kappa_d$ from phases. The last column is the control in which velocity changes through small updates only at renewal.}\label{ktable}
+\begin{tabular}{rrrrr}
+\toprule
+$d$ & Redraw & Reversal & Gaussian increments & Stationary control \\
+\midrule
+$2$ & $0.05137$ & $0.05111$ & $0.00178$ & $0.00116$ \\
+$3$ & $0.05111$ & $0.05121$ & $0.00407$ & $0.00183$ \\
+$4$ & $0.05138$ & $0.05094$ & $0.00736$ & $0.00269$ \\
+$6$ & $0.05119$ & $0.05174$ & $0.01618$ & $0.00424$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In Table~\ref{ktable} the first two models both predict $0.05129$ in each row. For retention the expected rate is zero and the estimate at $d=6$ was $0.00033\pm0.00020$. The Gaussian ratio $\kappa_6/\kappa_2$ is $9$ in theory and about $9.10$ in simulation. The corresponding stationary ratio is $3.32$ in theory and about $3.66$ in simulation. At $d=6$ the first and second theoretical rates for the stationary control are $0.00418$ and $0.00235$. The estimated difference $0.00196\pm0.00038$ has the sign predicted by \eqref{curve}.
+
+Uncertainties are one standard error. We collected all sine and cosine products from one history in a single vector. We divided the sample covariance across histories by their number to estimate the covariance of the mean. We propagated it to rates and their contrasts using the corresponding gradients. This local approximation requires positive means sufficiently far from zero.
+
+A single-scale coincidence can also be constructed. Set $a=(1-e^{-9h})/(1-s)\simeq0.04042$ for redraw. At $d=3$ the two mechanisms have identical $D_d(16)/D_d(0)$. At $d=6$ this ratio is $0.93725$ for redraw and $0.77167$ for Gaussian increments. The match concerns the ratio. No matching of the initial amplitudes is assumed.
+
+\section{Which mechanisms can leave the same trace?}\label{limits}
+\subsection{Visibility and mixtures}
+Return to retention of velocity throughout each history. Persistence $S$ and visibility $V$ can vary across histories. Let $SQ=r$ be common and, conditional on $S$, draw the initial velocity from $p_Q$. Assume $V$ is constant within a history and conditionally independent of the phase and velocity process given $S$, with $\mathbb E V^4>0$. Since $B-D=r^{2d}\mathbb E[V^4]/2$ and $B+D=\mathbb E[V^4 S^{2d}]/2$, we have
+\begin{equation}
+ G_d=\frac{B+D}{B-D}=\frac{\mathbb E[V^4(S/r)^{2d}]}{\mathbb E V^4},\qquad
+ G_{2d}-G_d^2=\operatorname{Var}_{V^4}\big[(S/r)^{2d}\big].\label{gain}
+\end{equation}
+The variance uses weights $V^4/\mathbb E V^4$. At $r=0.72$ an equal mixture of $(S,V)=(0.8,1)$ and $(0.98,0.6)$ gives the following differences. For $(2,4)$ we obtain $0.36978$ and for $(3,6)$ we obtain $2.03571$. Setting the second visibility to zero makes both differences vanish. This statistic cannot decide what happens in invisible histories. Equation~\eqref{gain} does not apply to the branches that update velocity.
+
+\subsection{Directed drift with one measurement axis}
+Read a single sign of conditional mean $\cos\phi$ at each phase. Choose the three consecutive time gaps from $(1,1,5)$, $(2,3,2)$, $(3,1,3)$, $(1,3,3)$, $(2,1,4)$ with probabilities given by the absolute values of $w=(1,1,2,-1,-3)$ divided by eight. Multiply the product of the four outcomes by the sign of the chosen weight.
+
+At $r=0.8$, pure renewal gives probability $1/2$ of a positive result and one fixed velocity per history gives $0.5066375$. Consider a walk that at each step, with probability $r$, advances by $\pi/2$ and otherwise renews uniformly. Its positive probability is $0.518688$. These numbers follow by expanding the four cosines in exponentials and retaining terms of zero total index. Directed drift can also produce a positive shift in this test. The three laws in this example do not match on all pair records. Measuring $\langle XY\rangle$ at the first lag reveals the directed motion.
+
+\subsection{An exact match by a discrete distribution}
+Return to independent additive velocity increments at every step. In the sum or difference of the first $d$ rotations and the last $d$ rotations, any increment can appear at most $2d$ times. Thus $D,B$ require only orders $|k|\le2d$ of the characteristic function $\mathbb E e^{ik\xi}$. For an observation starting at the origin with its first increment applied after the first phase step, even $2d-1$ suffices for the increments. The bound $2d$ also covers a later start. This limits the coefficients on which the observations depend. It does not establish that each coefficient can be recovered from data.
+
+For $\xi\sim N(0,\sigma^2)$ apply seven-node Gaussian quadrature to the distribution of $X_c=(1-\cos\xi)/\sigma^2$ \cite{dlmf}. Let $x_j$ be its nodes and $w_j$ its positive weights. Define a new increment law by
+\begin{equation}
+ \Pr\{\xi'=\epsilon\arccos(1-\sigma^2x_j)\}=w_j/2,
+ \quad\epsilon\in\{-1,1\},\quad j=1,\ldots,7 .\label{nodes}
+\end{equation}
+The rule is exact on polynomials through degree $13$. The expression $\cos(k\xi)$, viewed as a function of $\cos\xi$, is a polynomial of degree $k$. Sine expectations vanish by symmetry. The law on $14$ values therefore matches every harmonic from $0$ through $13$. At the chosen $d\le6$, $D$ and $B$ agree for every wait. This equality need not extend to other measurement protocols.
+
+At $\sigma=0.03$ even harmonic $14$ differs by only about $9.54\times10^{-33}$ in absolute value. Access to a harmonic and resolution of two expectations at that harmonic are distinct requirements. The Gaussian factor $\exp[-(\sigma k)^2/2]$ brings $\sigma d$ into the sensitivity calculation alongside visibility and sampling error. Longer outer intervals also reduce $s^{2d}$ in \eqref{gauss}. Increasing the interval alone need not improve discrimination.
+
+\section{What can a finite sample reveal?}\label{sec:counts}
+Given a phase history, we can compute the conditional mean of the measurement outcomes. A simulation can reuse that history on several schedules, correlating errors across points on the curve. An observer obtains a single sign along the chosen axis from each preparation. To account for this distinction we assign each history to just one sequence of measurements below. All results are synthetic. We recorded the first-run designs internally before computation. The theoretical predictions were known and there was no external preregistration.
+
+\subsection{From four signs to one count}
+For each independent history choose $YXYX$ or $YXXY$ with equal probability. Record the product of the four signs for the first sequence and its negative for the second. The resulting sign $Z$ has $\mathbb{E}Z=D_d(g)/2$. In $N$ histories the number $K$ of positive signs obeys
+\begin{equation}
+ \Pr(Z=+1)=\tfrac12+\tfrac14D_d(g),\qquad
+ K\sim\operatorname{Bin}\!\left(N,\tfrac12+\tfrac14D_d(g)\right).
+ \label{cnt:law}
+\end{equation}
+For the primary comparison we set $r=0.8$, $v=1$, $d=g=4$ and $N=1\,024$. Under pure phase renewal $s=r$ and $D_d(g)=0$. At the other endpoint $s=1$ and the angular velocity stays fixed throughout each history. Both endpoints have $A_0(4)=0.2048$, while the second gives $\Pr(Z=+1)=0.55201424$. The smallest integer with upper-tail probability at most $0.05$ under the null is $539$. We reject the null if $K$ reaches this threshold.
+
+\begin{table}[htbp]
+\centering\small
+\caption{First count, exact binomial calculation and rejection frequency over $1\,500$ repetitions per model with fresh phases and measurement signs in each repetition.}\label{cnt:table}
+\begin{tabular}{lrrr}
+\toprule
+Model & First $K$ & Exact rejection probability & Rejection frequency \\
+\midrule
+$s=r$ & $504$ & $4.88\%$ & $4.80\%$ \\
+$s=1$ & $544$ & $95.35\%$ & $94.87\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Power in the second row of Table~\ref{cnt:table} is the probability of rejecting pure renewal using the full sample. This calculation gives no classification accuracy for a single history. In the family with persistent angular velocity, setting $s=0.9$ reduces power to $27.24\%$. At $s=1$, lowering only visibility to $v=0.8$ brings power down to $38.49\%$.
+
+\subsection{Comparing short and long waits}
+Let $M$ denote either $D$ or $B$. For $D$ use the sign above. For $B$ choose $XXXX$ or $YYXX$ with equal probability and take the product in either case. Independently choose a short or long wait with equal probability. After reversing the sign for the long wait, the resulting sign $W$ is positive with probability
+\begin{equation}
+ \Pr(W=+1)=\tfrac12+\tfrac18\big[M_d(1)-M_d(32)\big].
+ \label{cnt:wait}
+\end{equation}
+At $r=0.72$, $s=0.9$, $v=1$, $d=3$ and $a=1$, consider a design with $16\,384$ separate histories for each statistic. Requiring at least $8\,298$ positives gives a false rejection probability of $4.96\%$ at zero difference. If every renewal redraws the velocity, each test has power $85.71\%$. If only direction can change, this power applies to $D$ and the expected difference in $B$ vanishes. These projections control the error rate separately for each test. Any decision combining them needs its own error calculation.
+
+\subsection{Testing the effect of the starting time with two readings}
+Among four candidate intervals, $d=6$ gave the largest expected pair difference under Gaussian increments at every step. For each of $131\,072$ fresh histories we chose $t=0$ or $16$ with equal probability. We retained the product of the two $X$ outcomes for early starts and reversed its sign for late starts. The positive probability is $1/2+[A_0(6)-A_{16}(6)]/4$. This test probes whether the chosen pair correlation changes with the starting time. It cannot identify the physical origin of such a change.
+
+The first run produced $65\,744$ positives, below the one-sided exact binomial threshold of $65\,835$, giving $p=0.126$. None of the other four models crossed the threshold either. The false rejection probability at zero difference is $4.96\%$ and power under Gaussian increments is $87.69\%$. Of $20\,000$ additional counts drawn directly from the binomial distribution with the same success probability, $87.18\%$ reached the threshold. These repetitions illustrate sampling variability. We retain the first run as observed.
+
+\subsection{Comparing scales without dividing by a noisy estimate}
+A logarithmic rate becomes unstable when the estimated $D$ approaches zero. Equal proportional decay at two scales makes the following difference of cross products vanish.
+\begin{equation}
+ T=D_2(16)D_6(0)-D_2(0)D_6(16),\qquad
+ \widehat D_d(g)=4\left[K_{d,g}/N_{d,g}-\tfrac12\right].
+ \label{cnt:cross}
+\end{equation}
+Using \eqref{cnt:law}, we assumed two million independent histories in each of four $(d,g)$ groups, eight million in all. Estimating each factor from a separate group makes $\widehat T$ unbiased. Within each group $\widehat D$ has variance $(4-D^2)/N$. The second moment of a product of independent estimates equals the product of their second moments. Adding the variances of the two products thus gives the sampling variance of $\widehat T$. Sharing histories across groups would require a new variance calculation.
+
+We generated four independent binomial counts in each of $20\,000$ repetitions per model. Under Gaussian increments $T=0.001205$ and the central $95\%$ of estimates lay in $[0.00077,\,0.00164]$. In the stationary control $T=0.000285$ and the interval was $[-0.00016,\,0.00074]$. These are sampling intervals predicted by each model. The inclusion of zero in the second interval shows how this sample size can miss scale dependence.
+
+
+\section{From partial memory to the origin of a rule}\label{cosmo}
+\subsection{What do we track across renewal?}
+Reading a clock does not always tell us whether it has been adjusted. A similar difficulty arises when we consider a universe for which we lack a record of an earlier state. Finding the same relation in successive epochs leaves open which feature of the earlier epoch passed to the later one.
+
+A concrete case sharpens the distinction. A fresh uniform angle carries no direct trace of the previous angle. If an independent fair choice also resets the sign of the velocity, the previous direction is lost. Yet $|\Omega|$ can retain its initial value in each history. What can be known in the next epoch depends on which variable couples to an observable. Including $\Omega$ in the state vector lets us write each example with a fixed transition law. Dependence on the past in the observed angle does not require the transition law of the enlarged state to change over time.
+
+\subsection{What could a physical experiment separate?}
+With a programmable phase source, apply a known display offset during the wait $g>0$ between the second and third preparations. The offset lies outside both outer intervals, so its direct effect in \eqref{shift} vanishes. In the first arrangement the velocity stays fixed. In the second, apply the offset on every trial and draw a fresh velocity from $p_q$ independently of the old one. Make no other update during the wait.
+
+First consider histories with no renewal in either outer interval ($E$). In the second arrangement the two velocities are independent. In each interval the sine of the phase increment has mean zero and its cosine has mean $q^d$. Thus $D_E=0$ and $B_E=v^4 q^{2d}/2$. Measuring these averages requires recording or preventing renewals in the outer intervals.
+
+When we count all histories, a renewal in either outer interval contributes zero on average because the new phase is uniform. Weighting by $P(E)=s^{2d}$ gives $D=0$ and $B=s^{2d}B_E=v^4 r^{2d}/2$. Randomize the choice of arrangement in advance for each history and measure any unintended effect of the offset on the velocity register separately.
+
+An analogous comparison in cyclic cosmology first requires a carrier field or mode, physical clocks on both sides of the transition and a measurable transfer relation. Radion memory in Paper 75 and excitation during transfer in Paper 79 illustrate the need to separate a surviving amplitude from a new source \cite{p75,p79}. We have not assumed that a phase in those models follows our circular law. Treating regions of a single sky as independent histories would require a separate account of shared initial conditions and observational selection. A long record can repeatedly sample the same fixed velocity. For a clock without resets the ensemble average $r^d$ may then be replaced by the history-specific factor $\cos(d\Omega)$.
+
+\subsection{Implications for the Rule Priority Hypothesis}
+The Rule Priority Hypothesis (TH-000) distinguishes how one state follows from another from why the rule used in all transitions holds \cite{p82}. We have inserted a third question. Do apparently identical records tell us which information survived the transition? The answer depends both on the observation protocol and on the processes being compared. Another measurement within a history may provide the missing contrast between two specified mechanisms. A wider class of mechanisms can still offer several explanations of the same data.
+
+Persistence of a parameter does not imply agency on the part of its carrier. Such an inference requires specifying observations on which purposive selection and alternatives requiring no purpose assign different probabilities \cite{p84,p85}. We have constructed no such probability model. The calculations also require no assumption about the possibility of an infinite past. We assign no probability to a creator.
+
+\section{Conclusion}
+The first two photographs left open whether a clock had been set back or was running slow. For restricted phase readings a similar ambiguity can survive every joint measurement through three preparations. A fourth preparation allows a simple sign experiment to attain optimal discrimination in the fixed-parameter comparison. A trace of speed can remain in one observable while information about direction decays in another.
+
+The next observational question is which physical record could independently track the selected variable on both sides of a transition. Until that question is answered, our conclusions concern the distinguishability and equivalences of the specified processes.
+
+\section*{Contribution statement}
+Artificial intelligence tools were also used in preparing this paper.
+\begin{thebibliography}{99}\small
+\bibitem{p75} T. Hakani, \href{https://doi.org/10.5281/zenodo.25376613}{Cyclic Cosmology Series 75} (2026).
+\bibitem{p79} T. Hakani, \href{https://doi.org/10.5281/zenodo.25409094}{Cyclic Cosmology Series 79} (2026).
+\bibitem{p82} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417053}{Cyclic Cosmology Series 82} (2026).
+\bibitem{p83} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417909}{Cyclic Cosmology Series 83} (2026).
+\bibitem{p84} T. Hakani, \href{https://doi.org/10.5281/zenodo.25419558}{Cyclic Cosmology Series 84} (2026).
+\bibitem{p85} T. Hakani, \href{https://doi.org/10.5281/zenodo.25421878}{Cyclic Cosmology Series 85} (2026).
+\bibitem{p86} T. Hakani, \href{https://doi.org/10.5281/zenodo.25422538}{Cyclic Cosmology Series 86} (2026).
+\bibitem{heuer} A. Heuer, \href{https://doi.org/10.1103/PhysRevE.56.730}{Information content of multitime correlation functions for the interpretation of structural relaxation in glass-forming systems}, Phys. Rev. E 56, 730 (1997).
+\bibitem{hahn} E. L. Hahn, \href{https://doi.org/10.1103/PhysRev.80.580}{Spin Echoes}, Phys. Rev. 80, 580 (1950).
+\bibitem{sung} Y. Sung et al., \href{https://doi.org/10.1038/s41467-019-11699-4}{Non-Gaussian noise spectroscopy with a superconducting qubit sensor}, Nature Communications 10, 3715 (2019).
+\bibitem{guo} Y. Guo et al., \href{https://doi.org/10.1103/PhysRevLett.126.230401}{Experimental demonstration of instrument-specific quantum memory effects and non-Markovian process recovery for common-cause processes}, Phys. Rev. Lett. 126, 230401 (2021).
+\bibitem{watrous} J. Watrous, \href{https://johnwatrous.com/wp-content/uploads/TQI.pdf}{The Theory of Quantum Information}, Cambridge University Press, Theorem 3.4 (2018).
+\bibitem{dlmf} NIST, \href{https://dlmf.nist.gov/3.5#v}{Digital Library of Mathematical Functions}, \S 3.5(v)--(vi), Gauss quadrature.
+\end{thebibliography}

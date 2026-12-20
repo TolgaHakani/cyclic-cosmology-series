@@ -1,0 +1,351 @@
+\title{Dördüncü Kayıt Ne Söyler?\\Kısmi bellekte bir durum silindiğinde ne kalır?}
+\author{Tolga Hakani}
+\maketitle
+\setlength{\emergencystretch}{3em}
+\hyphenpenalty=10000\relax
+\begin{abstract}
+Bir saatin ibresini geri almak mekanizmanın hızını değiştirmeden, iki fotoğraf arasında saatin yavaş çalıştığı izlenimini verebilir. Bir faz kaydında buna benzer bir belirsizliği inceliyoruz. Sabit bir takvimde, aynı ikili bağıntıyı veren bir süreç ailesinde üç kübit hazırlamasına kadar bütün ortak ölçüm yasalarının eşit olduğunu gösteriyoruz. Dört hazırlamada iki basit işaret ölçüsünden uygun olanı, belirli bir model çifti için tüm ortak ölçümler arasında en iyi ayrımı sağlar. Yalnız yönü değiştirmekle yeni bir hız seçmek aynı azalma eğrisini verebilir. İkinci ölçü bu iki modeli ayırır. Beş modelde toplam on milyon yapay geçmişi inceliyoruz. İki kayıt kullanan ayrı bir sınamada, beklenen güç yüksek olsa da ilk koşu ret eşiğini geçmedi ($p=0{,}126$). Sonlu aralıklarda Gauss artışının seçilen iki ölçüsünü aynen üreten kesikli bir dağılım kuruyoruz. Sonuçlar, bir parametrenin korunmasıyla o parametrenin uyduğu yasanın açıklanması arasındaki ayrımı belirginleştiriyor.
+\end{abstract}
+\noindent\textbf{Anahtar sözcükler} Kısmi bellek, faz yenilenmesi, çok zamanlı bağıntı, iz uzaklığı, döngüsel kozmoloji.
+
+\section{Saat geri alınınca hızı değişir mi?}\label{intro}
+Elimizde aynı saatin iki fotoğrafı var. Güvenilir bir referans saatine göre ilki 06:00'da, ikincisi 08:00'de çekilmiş. Fotoğraflarda akreple yelkovan önce 06:00'ı, sonra 07:00'yi gösteriyor. İki saat geçmiş, kadran yalnız bir saat ilerlemiş. Saat gerçekten yavaş mı çalışıyor? Burada bir referans saatimiz ve geçmişini öğrenmek istediğimiz tek bir saat var. A ve B, bu ikinci saatin iki olası geçmişidir.
+
+\subsection{Aynı iki fotoğrafın iki açıklaması}
+Açıklama A'da mekanizma normal hızında çalışıyor. Referans 07:00'yi gösterdiğinde kadran da 07:00'ye gelmiş. Tam o anda göstergeyi elle bir saat geri alıyoruz. Kadran 06:00'yı gösterirken referans hâlâ 07:00'yi gösteriyor. Bir saat sonra referans 08:00, kadran 07:00. Ayardan önce de sonra da mekanizma her gerçek dakikada bir dakika ilerlemiştir.
+
+Açıklama B'de kimse göstergeye dokunmuyor. Saat ilk fotoğraftan itibaren sürekli yarı hızda çalışıyor. Referans 07:00'deyken kadran 06:30'da. Referans 08:00'e geldiğinde kadran yine 07:00'de. İlk iki fotoğraf her iki açıklamayla da uyumlu.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=0.97\linewidth]{figures/clock_TR.pdf}
+\caption{Yatay eksende bağımsız referans, düşey eksende kadran okunur. A'da boş daire ayardan hemen önceki sınırı, altındaki dolu nokta ayardan hemen sonraki okumayı gösterir. Dikey ok göstergenin elle çevrilmesidir. Noktalı uzantı, ayar yapılmasaydı saatin göstereceği değerdir.}\label{figclock}
+\end{figure}
+
+Üçüncü fotoğrafı referans 09:00'u gösterdiğinde çekelim. A'da 08:00, B'de 07:30 okunur. Yeni bir ayar yapılmaz ve mekanizma her açıklamada öngörülen hızını korursa bu fotoğraf A ile B'yi ayırır. İbreyi geri almak, fotoğraflar arasında geçen süreyi ya da olayların sırasını değiştirmez.
+
+Peki referans 09:00 iken kadranda 08:00 görmek, ibrenin geri alındığını kanıtlar mı? C açıklamasında ibreye hiç dokunulmasın. Saat 06:00'dan 08:00'e kadar yarı hızda, sonra normal hızda çalışsın. Üç fotoğrafta da A ile aynı değerleri görürüz. Oysa 07:30'da da bir fotoğraf çekseydik A'da 06:30, C'de 06:45 okurduk. Bu ek fotoğraf A'yı hem B'den hem C'den ayırır. Yine de dört fotoğrafın hepsiyle uyumlu başka bir geçmiş kurulabilir. Bölüm~\ref{limits}'te de seçilen aralıklarda aynı sonucu veren farklı süreçlerle karşılaşacağız.
+
+\subsection{Geçen süre, gösterge ve çalışma hızı}
+Referans 03:00'ten itibaren geçen saati $t$ ile ölçelim. İlk fotoğrafta $t=3$ olur. Kadranın gösterdiği saati öğle sınırından geçmeyen bu örnekte doğrudan sayı olarak yazabiliriz. $3\le t\le6$ için
+\begin{equation}
+ y_A(t)=3+t-\mathbf{1}_{\{t\ge4\}},\qquad
+ y_B(t)=6+\tfrac12(t-3).\label{clock}
+\end{equation}
+Denklemde $\mathbf{1}$ simgesi $t<4$ için sıfır, $t\ge4$ için birdir. A'da $t=4$ anında gösterge sıçrar. İdeal anlık ayarın o noktada olağan türevi yoktur. Her iki açık aralıkta $y_A'=1$, B'de $y_B'=1/2$ olur. Gerçek bir ayar birkaç saniye sürerse ibrenin o sıradaki hareketini de ayrıca kaydetmek gerekir. Her iki durumda da süreyi kadrandan bağımsız referans saatiyle ölçeriz.
+
+İlk iki fotoğraf için gözlenen ortalama ilerleme, mekanizmanın ortalama çalışma hızına elle verilen değişimin geçen süreye bölümünün eklenmesiyle bulunur. A'da bu hesap $1-1/2=1/2$, B'de $1/2+0=1/2$ verir. Elle ayarın büyüklüğü bilinirse A'da kadranın gösterdiği bir saatlik artışa geri alınan bir saati ekleriz. İki saate böldüğümüzde normal hız geri gelir. Kadranın her turda aynı gösterime dönmesi daha uzun gözlemlerde tam tur sayısının da bilinmesini gerektirir.
+
+\subsection{Fotoğraftan kısmi belleğe}
+Fotoğraflarda kadranı doğrudan okuduk. Üç fotoğraf A ile B'yi ayırmaya yetti. Bundan sonra her kübit hazırlamasından seçilen bir eksende yalnız $+1$ veya $-1$ alacağız. Başlıktaki dördüncü kayıt, aynı geçmişten elde edilen dördüncü kübit hazırlamasıdır. Sonuçların dağılımını öğrenmek için deneyi çok sayıda bağımsız geçmişte tekrarlamamız gerekir.
+
+Makale 83'te eksen korunurken yönün silinmesi, 84 ve 85'te aynı sonuçları veren seçim kuralları, 86'da aynı ortalama kuantum durumuna ulaşan farklı hazırlamalar incelendi \cite{p83,p84,p85,p86}. Burada aynı geçmişin birbirinden ayrı zamanlarına erişim ekliyoruz. Bir durumun yenilenmesiyle o durumun değişimini belirleyen bir parametrenin güncellenmesini iki ayrı varsayım olarak ele alıyoruz.
+
+Dört zamanlı bağıntılardan dinamik değişim hakkında bilgi çıkarılması daha önce nükleer manyetik rezonans bağlamında incelendi \cite{heuer}. Spin yankısı sabit hız farklarının etkisinin giderilebildiği fiziksel bir örnektir \cite{hahn}. Kübitlerle yüksek dereceli gürültü ölçümü ve belleğin ölçüm düzenine bağımlılığı da deneysel olarak çalışıldı \cite{sung,guo}. Buradaki katkımız belirli bir faz ailesinde ilk üç ortak durumun eşliğini, dördüncü hazırlamadaki en iyi ikili ayrımı ve bu ayrımın mekanizma hakkında bıraktığı belirsizliği birlikte hesaplamaktır.
+
+\section{Bir geçmişten ne okunabilir?}\label{model}
+\subsection{Fazın ve hızın ayrı güncellenmesi}
+Bundan sonra $t$ adım sayısıdır. Açılar $2\pi$ modunda tanımlıdır. Makale 83'teki yönsüz eksenin açısı $\theta$ ise $\phi=2\theta$ alınabilir. Saat örneğinde ise $\phi$ doğrudan akrebin açısıdır. Bir saatlik geri ayar $-\pi/6$ eder. Her bağımsız geçmişe düzgün bir $\phi_0$ ve ondan bağımsız bir $\Omega_0$ verelim. $\Omega_t$ bir adımdaki açısal ilerlemeyi gösterir. İlk hızın çember üzerindeki yoğunluğu ve tamsayı $k$ için momentleri
+\begin{equation}
+ p_q(\omega)=\frac{1-q^2}{2\pi(1-2q\cos\omega+q^2)},\qquad
+ \mathbb E e^{ik\Omega_0}=q^{|k|},\qquad r=sq .\label{poisson}
+\end{equation}
+biçimindedir. İkinci eşitlik iki geometrik serinin çarpımıyla elde edilir. $0<r<1$, $r\le s\le1$ alıyoruz. $q=1$ sınırında $\Omega_0=0$ kesin olarak alınır.
+
+Her adımda bağımsız bir seçimle, $s$ olasılıkla $\phi_{t+1}=\phi_t+\Omega_t$ olur. Diğer durumda $\phi_{t+1}$ bağımsız düzgün bir açıyla değiştirilir. Bu işleme yenilenme diyeceğiz. Yeni açının eski açı hakkında bilgi taşımaması, saati bilinen bir miktar geri almaktan daha güçlü bir koşuldur. Bilinen kaymayı tersine çevirebiliriz. Bağımsız yeni açıdan eskisini çıkaramayız.
+
+Önce yalnız yenilenme anında hızın değişebildiği aileyi kuralım. Yeni hızın olasılık yasası eski hıza bağlı olabilir. Yeni açının değerinden ve diğer fazlardan bağımsız bir rastgele seçim kullanır. Hız geçişi $p_q$ dağılımını korusun ve her iki hızın işaretini birlikte çevirmek geçiş yasasını değiştirmesin. Yenilenme yoksa $\Omega_{t+1}=\Omega_t$. Üç örneği $0\le a\le1$ için şöyle tanımlıyoruz.
+\begin{enumerate}
+\item \textbf{Koruma.} Yenilenmede bile $\Omega$ aynı kalır.
+\item \textbf{Yeniden seçim.} Yenilenmede $a$ olasılıkla $p_q$'dan bağımsız bir hız seçilir. Aksi halde hız korunur.
+\item \textbf{Yön değişimi.} Yenilenmede $a/2$ olasılıkla hızın işareti çevrilir. Kalan olasılıkla işaret korunur. $|\Omega|$ değişmez.
+\end{enumerate}
+
+\subsection{Üç hazırlamaya kadar tam eşlik}
+Her seçilen anda, klasik faza göre yeni bir kübit hazırlıyoruz. Aynı fazla iki hazırlama gerekirse kaynak ikisini ayrı ayrı üretir. Bilinmeyen bir kübit kopyalanmaz. $X,Y$ Pauli matrisleri, $0<v\le1$ görünürlük olsun. Ölçüm sonraki hareketi etkilemez. Sabit zamanlarda koşullu çarpımın ortalaması
+\begin{equation}
+ \rho(\phi)=\tfrac12[I+v(\cos\phi\,X+\sin\phi\,Y)],\qquad
+ \bar\rho_n=\mathbb E\!\left[\bigotimes_{j=1}^n\rho(\phi_{t_j})\right].\label{state}
+\end{equation}
+ile verilir. Bu durum klasik fazlara göre bir ürün durumları karışımıdır. Dolanıklık varsayılmadı.
+
+\textbf{Önerme 1.} Ortak $r,v$ için bu ailede $n\le3$ olduğunda sabit bir takvimde $\bar\rho_n$ aynıdır. Bu sonuç $s$ farklı olsa bile geçerlidir.
+
+\textit{Kanıt.} Her yerel matris elemanı faza $0,+1,-1$ indislerinden biriyle bağlıdır. Tüm açıları birlikte kaydırınca dağılım değişmediğinden indislerin toplamı sıfır olmalıdır. En çok üç hazırlamada sabit terim dışında bir artı ve bir eksi kalabilir. Aradaki $d$ adımda bir kez bile yenilenme olursa eski açının katkısı ortalamada sıfırdır. Yenilenme yoksa hız kesintisiz korunur. Böylece
+\begin{equation}
+ \mathbb E e^{i(\phi_{t+d}-\phi_t)}=s^d q^d=r^d,\qquad
+ A_t(d)=\langle X_t X_{t+d}\rangle=v^2 r^d/2.\label{pair}
+\end{equation}
+Bu, matrisin her elemanını belirler. Aynı matris her ortak ölçümde aynı sonuç olasılıklarını verir. \hfill$\square$
+
+Bu iddia, takvimi bilinen pasif hazırlamalara ilişkindir. Fazın tamamına erişim, başka harmonikleri kaydeden bir algılayıcı ya da arada uygulanan bir müdahale gözlem problemini değiştirir.
+
+\section{Dört hazırlamadan iki ölçü}\label{four}
+\subsection{Aradaki beklemeyi değiştirmek}
+Sırasıyla $0,d,d+g,2d+g$ anlarını seçelim. Burada $d\ge1$ iki dış gözlem aralığının uzunluğu, $g\ge0$ ortadaki beklemedir. Her ikisi de tamsayıdır. İlk ve son aralıktaki faz değişimlerini $\Delta_1=\phi_d-\phi_0$ ve $\Delta_2=\phi_{2d+g}-\phi_{d+g}$ ile gösterelim. Bir harf dizisi o sırada seçilen ölçümlerin sonuç çarpımını gösterir. Her ayar dizisi ayrı geçmişlerde uygulanır.
+\begin{align}
+ D_d(g)&=\langle YXYX\rangle-\langle YXXY\rangle
+       =\tfrac{v^4}{2}\mathbb E[\sin\Delta_1\sin\Delta_2],\label{obsD}\\
+ B_d(g)&=\langle XXXX\rangle+\langle YYXX\rangle
+       =\tfrac{v^4}{2}\mathbb E[\cos\Delta_1\cos\Delta_2].\label{obsB}
+\end{align}
+İlk farkta son iki ölçüm $-\sin\Delta_2$ çarpanını verir. Kalan $\sin\phi_0\cos\phi_d$ çarpımının ortak dönme altındaki ortalaması $-\sin\Delta_1/2$ olur. İkinci toplamda ilk iki ölçüm $\cos\Delta_1$ verir. Son çarpımın ortalaması $\cos\Delta_2/2$ olur. İki ölçüyü birlikte kullanmak, birinin kaybettiği yön bilgisini ötekinin nasıl tamamladığını görmemizi sağlar.
+
+Dış aralıkların ikisinde de yenilenme olmaması olayına $E$ diyelim. Olasılığı $s^{2d}$'dir. Herhangi bir dış aralıkta yenilenme, o aralığın uçlarından birine bağımsız bir düzgün açı getirir. Bu nedenle ortalamalara yalnız $E$ katkı verir. İki aralığın hızlarını $\Omega_1,\Omega_2$ ile gösterirsek
+\begin{equation}
+ C_\pm=\mathbb E[\cos(d(\Omega_2\pm\Omega_1))\mid E],\qquad
+ (D,B)=\frac{v^4s^{2d}}4(C_- - C_+,C_- + C_+).\label{cm}
+\end{equation}
+elde edilir. Dolayısıyla dış aralıkları sabit tutmak, aradaki sürede hızlar arasındaki ilişkinin nasıl değiştiğini ölçer.
+
+\begin{equation}
+ D_*=\frac{v^4}{4}(s^{2d}-r^{2d}),\qquad
+ C=\frac{v^4r^{2d}}2,\qquad \lambda=1-a(1-s).\label{constants}
+\end{equation}
+\begin{table}[htbp]
+\centering
+\caption{Aynı faz yenilenmesine eşlik eden üç hız yasası. $D_*$ her satırda $D_d(0)$'dır.}\label{laws}
+\begin{tabular}{lll}
+\toprule
+Yenilenmede hız & $D_d(g)$ & $B_d(g)$ \\
+\midrule
+Koruma & $D_*$ & $C+D_*$ \\
+Yeniden seçim & $D_*\lambda^g$ & $C+D_*\lambda^g$ \\
+Yön değişimi & $D_*\lambda^g$ & $C+D_*$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Koruma modelinde $C_-=1$ ve $C_+=q^{2d}$ olur. Yeniden seçimde aradaki $g$ adımda hiç hız çekilmemesinin olasılığı $\lambda^g$'dir. Yeni bir hız seçilmişse iki hız bağımsızdır ve iki kosinüsün beklentisi de $q^{2d}$ olur. Yön değişiminde her adımın ortalama işaret çarpanı $1-2(1-s)a/2=\lambda$'dır. Sinüs bu işareti taşır, kosinüs aynı kalır. Böylece Tablo~\ref{laws} elde edilir.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=0.98\linewidth]{figures/gap_TR.pdf}
+\caption{Ortak $d=3$, $r=0{,}72$, $s=0{,}9$, $v=1$ ve değişime izin verilen iki modelde $a=1$. Çizgiler beklentileri, işaretler model başına $400\,000$ yapay geçmişi gösterir. Yön değişiminin halkaları solda yeniden seçimin baklavalarıyla, sağda korumanın kareleriyle çakışır.}\label{figgap}
+\end{figure}
+
+Şekil~\ref{figgap}'de $g$ değeri $1$'den $32$'ye çıkarıldığında son iki modelde de $D$ yaklaşık $0{,}0882$'den $0{,}0034$'e iner. Aynı sırada $B$ yeniden seçimde $0{,}1579$'dan $0{,}0730$'a düşerken yön değişiminde $0{,}1677$'de kalır. İlk eğriye bakarak hızın büyüklüğünün kaybolduğu sonucuna varılsaydı, üçüncü satır yanlış yorumlanacaktı.
+
+\subsection{Bir kadran ayarı bu ölçülere nasıl girer?}
+Bir kez verilen $c$ kadar kaymanın sonraki tüm kadran okumalarına eklendiğini ve hareketi etkilemediğini varsayalım. Kayma iki dış aralığın arasındaysa ilk iki okumaya eklenmez, son iki okumaya birlikte eklenir. Her iki faz farkı da aynı kalır. Ayar ilk aralığın içinde yapılırsa yalnız $\Delta_1$ yerine $\Delta_1+c$ gelir. Ayarlı ölçüleri $D'$ ve $B'$ ile gösterelim.
+\begin{align}
+ D'&=D\cos c+\tfrac{v^4}2\sin c\,\mathbb E[\cos\Delta_1\sin\Delta_2],\nonumber\\
+ B'&=B\cos c-\tfrac{v^4}2\sin c\,\mathbb E[\sin\Delta_1\cos\Delta_2].\label{shift}
+\end{align}
+İki dönüşü birlikte ters çevirmek ortak dağılımı koruyorsa ek terimler sıfırdır. O zaman $c=-\pi/6$ için çarpan $\sqrt3/2\simeq0{,}8660$ olur. Bu sayı tek bir duvar saatinin hız oranı değildir. İki yöndeki dönüşlere eşit ağırlık veren bir toplulukta ölçülen bağıntının oranıdır. Tek yönde dönen saatlerde ek terimler kalabilir. Zamanı bilinen bir ayarı ölçüm aralıklarının dışında tutmak bu karışmayı önler. Tersine, ilk aralığın içinde bağımsız ve düzgün bir açı eklemek, kayma değeri saklanmazsa fazı tümüyle yeniler. Bu işlem yine de hızın değişmesini gerektirmez.
+
+\section{Dördüncü kayıt ne kadar bilgi verir?}\label{optimal}
+\textbf{Önerme 2.} Bölüm~\ref{model}'deki aileden iki belirli hız yasasını aynı $s,q,v,d,g$ ile karşılaştıralım. $\delta$ iki model arasındaki farkı, $\|\cdot\|_1$ iz normunu göstersin. O zaman
+\begin{equation}
+ \mathcal T=\tfrac12\|\delta\bar\rho_4\|_1
+ =\tfrac14\max\{|\delta D|,|\delta B|\}.\label{distance}
+\end{equation}
+Eşit önsel ağırlıklarda tek bir dört hazırlamalı geçmişten en iyi doğru ayırma olasılığı $(1+\mathcal T)/2$'dir \cite{watrous}. Bu sınıra yerel Pauli ölçümleriyle ulaşılır.
+
+\textit{Kanıt.} Önerme 1 gereği değişebilen elemanlarda dört indis de sıfırdan farklıdır. Ortak dönmeden sonra, bütün işaretleri birden çevirmeye kadar üç dizi kalır. $(++--)$ dizisinin hiçbir ara toplamı sıfır değildir. Bir yenilenme, bağımsız düzgün açılardan birinin katsayısını sıfırdan farklı bırakacağından beklentiyi yok eder. Hiç yenilenme yoksa birikmiş hız katsayısının mutlak değeri $2d+2g$ olur. Bu elemanın faz ortalaması $s^{2d+g}q^{2d+2g}$ ile iki modelde ortaktır.
+
+$(+-+-)$ ve $(+--+)$ için işaret simetrisinden dolayı ortalamalar gerçektir. Bunlara sırasıyla $z_+,z_-$ diyelim. Denklem~\eqref{cm} uyarınca $z_\pm=s^{2d}C_\pm=2(B\mp D)/v^4$. Her biri birbirinin tümleyeni olan iki bit dizisi arasında yer alır. İki çiftin ortak bit dizisi yoktur. Fark matrisinin değişen her bloğunun özdeğerleri $\pm v^4|\delta z_\pm|/16$ olduğundan
+\begin{equation}
+ \mathcal T=\tfrac{v^4}{16}(|\delta z_+|+|\delta z_-|)
+ =\tfrac18(|\delta B-\delta D|+|\delta B+\delta D|).\label{blocks}
+\end{equation}
+Buradan \eqref{distance} çıkar. $D$ için iki diziyi eşit olasılıkla seçip ikinci çarpımın işaretini çevirelim. $B$ için her iki çarpımın işaretini koruyalım. Oluşan ikili sonuçlarda pozitif olasılıklar sırasıyla $1/2+D/4$ ve $1/2+B/4$'tür. Model çiftine göre farkı büyük olan ölçüyü önceden seçmek \eqref{distance}'a ulaşır. \hfill$\square$
+
+Tablo~\ref{laws}'te aynı $a$ ile herhangi iki satır arasında $\mathcal T=D_*(1-\lambda^g)/4$ olur. $r<s<1$, $a>0$, $g>0$ için bu sayı sıfırla bir arasındadır. Makale 86'nın örtüşme ölçütüne göre hangi sürecin seçildiği hakkında kısmi bilgi taşır \cite{p86}. Bu bilgi, açının yenilenmeden önceki değerini geri getirmez. $g=0$ ise bu üç satır için tüm ayrım kaybolur. $s=r$, $s=1$ veya $a=0$ da bu karşılaştırmayı etkisiz kılar.
+
+\textbf{Kapsam.} Önerme 1 ortak $r$ ister. Önerme 2 ayrıca aynı $s$'yi gerektirir. Farklı $s$ değerlerinde $(++--)$ terimi değişebilir. Yine dört hazırlama yararlıdır. İki ayrı anda ikişer hazırlamayla elde edilebilen $\mathbb E\cos[2(\phi_d-\phi_0)]=s^d q^{2d}$, sabit $r$ için $s$'yi ayırır. $(0,d,d,2d)$ takviminde $\mathbb E\cos(\phi_0-2\phi_d+\phi_{2d})=s^{2d}$ olur. İlkinde ikinci harmonik, ikincisinde sabit dönüşün iptali kullanılır. Her iki ifade de $X,Y$ çarpımlarına açılıp bilinen $v^4$ çarpanı ayrılarak okunabilir. İkinci ifadede etkin bir yankı darbesi yoktur.
+
+Tam kesirlerle $129$ takvimde ilk üç durumun eşliğini ve $30$ dört hazırlama hesabını denetledik. Ayrıca üç hız yasasının ikili karşılaştırmalarında $108$ ayrı durumda $16\times16$ matrisleri yol olasılıklarından kurduk. Pauli olasılıklarını ters yönde Fourier katsayılarından hesapladık. İz uzaklığı her seferinde büyük olan ikili olasılık farkına eşitti.
+
+\section{Azalma hızını dört ölçekte sınamak}\label{scale}
+Açısal hız $\Omega$, kadranın bir adımdaki ilerlemesini belirler. Bundan sonra kullandığımız $\kappa_d$ ise bekleme süresi arttıkça iki dönüş arasındaki bağıntının ne kadar zayıfladığını ölçer. $D$ pozitifken
+\begin{equation}
+ \kappa_d(u,w)=\frac{\ln[D_d(u)/D_d(w)]}{w-u},\quad
+ \kappa_d=\kappa_d(0,16),\quad
+ \Delta\kappa_d=\kappa_d-\kappa_d(16,32).\label{rates}
+\end{equation}
+tanımını kullanalım. Tablo~\ref{laws}'in son iki satırında $\kappa_d=-\ln\lambda$ dış aralıktan bağımsızdır. Başka bir hız güncellemesi aynı sonucu vermek zorunda değildir.
+
+\subsection{Her adımda Gauss artışı}
+Şimdi yalnız yenilenmede değişme koşulunu kaldıralım. Faz adımı tamamlandıktan sonra $\Omega_{t+1}=\Omega_t+\xi_t$ olsun. Artışlar bağımsız, başlangıçtan ve yenilenmelerden bağımsız olarak $N(0,\sigma^2)$ dağılımından seçilsin. $h=\sigma^2/2$ ve $J(d)=\sum_{j=1}^{d-1}j^2$ yazalım. İlk hızın dağılımı \eqref{poisson} olarak kalır.
+
+Kesintisiz bir $d$ aralığının başlangıcından önceki $t$ artışın her biri toplam faza $d$ katsayısıyla girer. Aralığın içindeki artışların katsayıları $d-1$'den $1$'e iner. Bağımsız Gauss artışlarının karakteristik fonksiyonlarını çarparsak
+\begin{equation}
+ A_t(d)=\tfrac12 v^2 r^d\exp\{-h[J(d)+td^2]\}.\label{shiftpair}
+\end{equation}
+bulunur. Böylece başlangıç zamanını değiştirebilen bir gözlemci iki hazırlamayla bile bu modeli önceki aileden sınayabilir. Önerme 1'in varsayımları burada sağlanmaz.
+
+Dış aralıklar kesintisizken $\Delta_2-\Delta_1$ ve $\Delta_2+\Delta_1$ için kosinüs ortalamalarına $M_-$ ve $M_+$ diyelim. Farkta ilk hız yok olur. İki kenar $J(d)$'şer, ortadaki $g+1$ artış $d^2$'şer verir. Toplamda ilk hızın katsayısı $2d$'dir. $g=0$ için artış katsayıları $2d-1$'den $1$'e iner. Araya giren her adım bir $d^2$ daha ekler. Dolayısıyla
+\begin{align}
+ M_-&=\exp\{-h[2J(d)+(g+1)d^2]\},\nonumber\\
+ M_+&=q^{2d}\exp\{-h[J(2d)+gd^2]\},\label{gauss}\\
+ (D,B)&=\tfrac14 v^4s^{2d}(M_--M_+,M_-+M_+).\nonumber
+\end{align}
+Her iki terim aynı bekleme çarpanını içerir. Bu yüzden hem $D$ hem $B$ için azalma hızı tam olarak $hd^2$ olur. Bu sonuç, hızın dış gözlem aralıklarında da değiştiği güncelleme sırasını içerir.
+
+\subsection{İlk üç hazırlamayı eşleştiren durağan kontrol}
+Yavaş değişim ile başlangıç zamanına bağımlılık birbirinden ayrılabilir mi? Düzgün dağılan bir $U$ açısıyla başlayalım. Yalnız faz yenilendiğinde $U$'ya bağımsız, ortalaması sıfır, standart sapması $\tau$ olan bir Gauss artışı ekleyelim. Hızı
+\begin{equation}
+ e^{i\Omega}=\frac{q+e^{iU}}{1+qe^{iU}},\qquad
+ \left(\frac{q+z}{1+qz}\right)^d=\sum_{n=0}^\infty c_{dn}z^n .\label{moebius}
+\end{equation}
+ile tanımlayalım. $0<q<1$ için seri birim çemberde mutlak yakınsaktır. $U$ her adımda düzgündür. Sabit terim $q^d$ olduğundan \eqref{poisson} sağlanır. $U$'nun işaretini çevirmek hızı da tersine çevirir. Yenilenme dışında hız değişmez. Bu nedenle her iki önerme bu kontrolü de kapsar.
+
+Bir adımda $n$'inci Fourier teriminin çarpanı $L_n=s+(1-s)\exp(-n^2\tau^2/2)$'dir. İki aralığın hızlarının farkı için karşılıklı karmaşık eşlenik terimlerden yalnız eşit indisler, toplamı içinse yalnız sabit terim kalır. Sonuç
+\begin{equation}
+ D_d(g)=\frac{v^4s^{2d}}{4}\sum_{n\ge1}c_{dn}^2 L_n^g,\qquad
+ B_d(g)=D_d(g)+\frac{v^4 r^{2d}}{2}.\label{stat}
+\end{equation}
+olur. Birim çemberde \eqref{moebius}'un solundaki çarpanın mutlak değeri birdir. Parseval özdeşliğiyle $w_n=c_{dn}^2/(1-q^{2d})$, $n\ge1$, toplamı bir olan ağırlıklardır. Buradan
+\begin{equation}
+ D_d(0)D_d(2g)-D_d(g)^2=D_d(0)^2\operatorname{Var}_{w}(L_n^g)>0.\label{curve}
+\end{equation}
+elde edilir. $0<s,q<1$ ve $\tau,g>0$ için seride en az iki farklı pozitif indis sıfırdan farklı katsayı taşır. Gerçekten, paydanın kutbu sadeleşmediği için seri bir polinom olamaz. $L_n$ de bu indislerde farklıdır. Bu, art arda iki eşit beklemede ilk azalma hızının ikinciden büyük olduğunu gösterir.
+
+\subsection{Beş modelde on milyon geçmiş}
+Her biri iki milyon bağımsız geçmiş içeren beş modelde $s=0{,}9$, $q=0{,}8$, $v=1$ aldık. Yeniden seçimde ve yön değişiminde $a=0{,}5$, her adımda Gauss artışında $\sigma=0{,}03$, durağan kontrolde $\tau=0{,}03$ kullandık. Beşinci model hızı aynen korur. $d=2,3,4,6$ ve $g=0,4,8,16,32$ için aynı model içinde aynı geçmişlerden yararlandık. $g=0$ ortada aynı anda iki ayrı hazırlama gerektirir.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=0.98\linewidth]{figures/scales_TR.pdf}
+\caption{Sol panelde ilk $16$ adımdaki azalma hızı logaritmik eksende, sağda ilk ve ikinci $16$ adımın hız farkı doğrusal eksendedir. Düşey değerler $10^3$ ile çarpılmıştır. Çizgiler kuramsal noktaları birleştirir. Simgeler benzetim ortalamalarından tahminleri, çubuklar eşleşik birer standart hatayı verir. Sağda simgeler okunabilmek için yatayda hafifçe kaydırıldı.}\label{figscale}
+\end{figure}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Fazlardan bulunan $\kappa_d$ tahminleri. Son sütun, hızı yalnız yenilenmede küçük adımlarla güncelleyen kontroldür.}\label{ktable}
+\begin{tabular}{rrrrr}
+\toprule
+$d$ & Yeniden seçim & Yön değişimi & Gauss artışı & Durağan kontrol \\
+\midrule
+$2$ & $0{,}05137$ & $0{,}05111$ & $0{,}00178$ & $0{,}00116$ \\
+$3$ & $0{,}05111$ & $0{,}05121$ & $0{,}00407$ & $0{,}00183$ \\
+$4$ & $0{,}05138$ & $0{,}05094$ & $0{,}00736$ & $0{,}00269$ \\
+$6$ & $0{,}05119$ & $0{,}05174$ & $0{,}01618$ & $0{,}00424$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Tablo~\ref{ktable}'de ilk iki modelin beklentisi her satırda $0{,}05129$'dur. Koruma modelinde beklenen sıfır hız için $d=6$'da $0{,}00033\pm0{,}00020$ bulduk. Gauss artışında $\kappa_6/\kappa_2$ kuramda $9$, benzetimde yaklaşık $9{,}10$'dur. Durağan kontrolde aynı oran kuramda $3{,}32$, benzetimde yaklaşık $3{,}66$'dır. Durağan kontrolde $d=6$ için ilk ve ikinci hızın kuramsal değerleri $0{,}00418$ ve $0{,}00235$'tir. Fark tahmini $0{,}00196\pm0{,}00038$ ile \eqref{curve} yönündedir.
+
+Belirsizlikler birer standart hatadır. Aynı geçmişte hesaplanan tüm sinüs ve kosinüs çarpımlarını tek bir vektöre koyduk. Ortalamanın kovaryansını geçmişler arasındaki örnek kovaryansını geçmiş sayısına bölerek hesapladık. Hızlar ve farkları için bu matrisi ilgili türevlerle iki yandan çarptık. Bu yerel yaklaşım pozitif ve sıfırdan yeterince uzak ortalamalar gerektirir.
+
+Tek bir aralıktaki çakışmayı ayrıca kurabiliriz. Yeniden seçimde $a=(1-e^{-9h})/(1-s)\simeq0{,}04042$ alırsak $d=3$'te iki mekanizmanın $D_d(16)/D_d(0)$ oranı aynıdır. $d=6$'da bu oran yeniden seçimde $0{,}93725$, Gauss artışında $0{,}77167$ olur. Eşleşen nicelik orandır. İlk genliklerin de eşleştiğini varsaymadık.
+
+\section{Hangi mekanizmalar aynı izi bırakabilir?}\label{limits}
+\subsection{Görünürlük ve karışım}
+Yalnız her geçmiş boyunca hızın korunduğu dala dönelim. Geçmişten geçmişe $S$ kalıcılığı ve $V$ görünürlüğü değişebilir. Her geçmişte $SQ=r$ ortak olsun ve başlangıç hızı $S$ verildiğinde $p_Q$'dan çekilsin. Aynı geçmişte $V$ sabit, $S$ verildiğinde faz ve hız sürecinden bağımsız, $\mathbb E V^4>0$ olsun. $B-D=r^{2d}\mathbb E[V^4]/2$ ve $B+D=\mathbb E[V^4 S^{2d}]/2$ olduğundan
+\begin{equation}
+ G_d=\frac{B+D}{B-D}=\frac{\mathbb E[V^4(S/r)^{2d}]}{\mathbb E V^4},\qquad
+ G_{2d}-G_d^2=\operatorname{Var}_{V^4}\big[(S/r)^{2d}\big].\label{gain}
+\end{equation}
+elde edilir. Sağdaki varyansta ağırlık $V^4/\mathbb E V^4$'tür. $r=0{,}72$ için eşit paylı $(S,V)=(0{,}8,1)$ ve $(0{,}98,0{,}6)$ karışımında fark $(2,4)$ çifti için $0{,}36978$, $(3,6)$ için $2{,}03571$'dir. İkinci görünürlüğü sıfırlarsak iki fark da sıfır olur. Bu ölçü görünmeyen geçmişler hakkında karar vermez. Hızın yenilendiği dallarda \eqref{gain} kullanılmaz.
+
+\subsection{Tek eksende yönlü sürüklenme}
+Her fazda koşullu ortalaması $\cos\phi$ olan tek işaret okuyalım. Üç ardışık zaman farkını $(1,1,5)$, $(2,3,2)$, $(3,1,3)$, $(1,3,3)$, $(2,1,4)$ seçeneklerinden, sırasıyla $w=(1,1,2,-1,-3)$ ağırlıklarının mutlak değerlerini sekize bölerek seçelim. Dört sonucun çarpımını seçilen ağırlığın işaretiyle çarpalım.
+
+$r=0{,}8$'de saf yenilenme pozitif sonuç için $1/2$, her geçmişe bir sabit hız çekilmesi $0{,}5066375$ verir. Oysa her adımda $r$ olasılıkla $\pi/2$ ilerleyen, aksi halde düzgün yenilenen bir yürüyüşte sonuç $0{,}518688$'dir. Bu sayılar dört kosinüsü üstellere açıp indis toplamı sıfır olan terimleri toplamakla elde edilir. Yönlü sürüklenme de testin pozitif sapmasını üretebilir. Örnekte üç yasanın bütün ikili kayıtları eşleşmez. İlk gecikmede $\langle XY\rangle$ ölçmek yönlü hareketi açığa çıkarır.
+
+\subsection{Kesikli bir dağılımın tam eşleşmesi}
+Her adımda bağımsız toplamsal hız artışlarına dönelim. İlk $d$ adımdaki ve son $d$ adımdaki dönüşlerin toplamında ya da farkında, tek bir artış en çok $2d$ kez yer alabilir. Dolayısıyla $D,B$ yalnız $|k|\le2d$ mertebesindeki $\mathbb E e^{ik\xi}$ değerlerine ihtiyaç duyar. Başlangıçta ilk artış ilk faz adımından sonra gelirse artışlar için $2d-1$ bile yeterlidir. $2d$ daha geç başlayan bir gözlem için de güvenli bir üst sınırdır. Bu bir bağımlılık sınırıdır. Tüm katsayıların veriden tek tek çıkarılabildiğini söylemez.
+
+$\xi\sim N(0,\sigma^2)$ için $X_c=(1-\cos\xi)/\sigma^2$ yasasına yedi düğümlü Gauss integrasyon kuralını uygulayalım \cite{dlmf}. Düğümler $x_j$ ve pozitif ağırlıklar $w_j$ olsun. Yeni bir artış yasasını
+\begin{equation}
+ \Pr\{\xi'=\epsilon\arccos(1-\sigma^2x_j)\}=w_j/2,
+ \quad\epsilon\in\{-1,1\},\quad j=1,\ldots,7 .\label{nodes}
+\end{equation}
+ile tanımlayalım. Kural $13$'üncü dereceye kadar polinomlarda tamdır. $\cos(k\xi)$ ifadesi $\cos\xi$'nin $k$ dereceli bir polinomudur. Simetriden sinüs beklentileri sıfırdır. Böylece $14$ değerli dağılım $0$ ile $13$ arasındaki tüm harmonikleri eşler. Seçilen $d\le6$ için $D$ ve $B$ her beklemede aynıdır. Bu eşitlik başka ölçüm düzenlerine kendiliğinden genişlemez.
+
+$\sigma=0{,}03$ için $14$'üncü harmonikte dahi mutlak fark yaklaşık $9{,}54\times10^{-33}$'tür. Bir harmoniğe erişebilmek ile o harmonikteki iki beklentiyi ayırabilmek farklı gereksinimlerdir. Gauss çarpanı $\exp[-(\sigma k)^2/2]$ olduğundan duyarlılık hesabına $\sigma d$, görünürlük ve örnekleme hatası birlikte girer. Üstelik dış aralık uzadıkça \eqref{gauss}'taki $s^{2d}$ çarpanı küçülür. Aralığı büyütmek tek başına çözüm değildir.
+
+\section{Sonlu örneklemde ne saptanabilir?}\label{sec:counts}
+Bir faz geçmişi biliniyorsa ölçüm sonuçlarının o geçmişteki koşullu ortalaması hesaplanabilir. Bir benzetimde aynı geçmişi birkaç gözlem takviminde kullanmak mümkündür. Böyle elde edilen eğri noktalarının hataları bağıntılıdır. Gözlemci ise bir hazırlamadan seçtiği eksendeki tek işareti alır. Bu farkı hesaba katmak için aşağıda her geçmişi yalnız bir ölçüm dizisine atıyoruz. Tüm sonuçlar yapaydır. İlk koşuların tasarımı hesap öncesinde çalışma kayıtlarına yazıldı. Kuramsal beklentiler biliniyordu ve dışarıda bir ön kayıt yapılmadı.
+
+\subsection{Dört işaretten tek sayım}
+Her bağımsız geçmişte eşit olasılıkla $YXYX$ veya $YXXY$ seçelim. Dört işaretin çarpımını ilk dizide olduğu gibi, ikinci dizide ters işaretle kaydedelim. Elde edilen $Z$ için $\mathbb{E}Z=D_d(g)/2$ olur. $N$ geçmişte pozitif sonuçların sayısı $K$ şu yasaya uyar.
+\begin{equation}
+ \Pr(Z=+1)=\tfrac12+\tfrac14D_d(g),\qquad
+ K\sim\operatorname{Bin}\!\left(N,\tfrac12+\tfrac14D_d(g)\right).
+ \label{cnt:law}
+\end{equation}
+Birincil karşılaştırmada $r=0{,}8$, $v=1$, $d=g=4$ ve $N=1\,024$ seçtik. Saf faz yenilenmesinde $s=r$ ve $D_d(g)=0$ olur. Diğer uçta $s=1$ ve her geçmiş boyunca hız sabittir. İki uçta da $A_0(4)=0{,}2048$ iken ikinci uçta $\Pr(Z=+1)=0{,}55201424$ elde edilir. Sıfır modeli altında üst kuyruk olasılığını en çok $0{,}05$ yapan en küçük tam sayı $539$'dur. $K$ bu sayıya ulaşırsa sıfır modelini reddediyoruz.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Her modelde ilk sayım, tam binom hesabı ve her birinde yeni fazlar ile ölçüm işaretleri üretilen $1\,500$ tekrarda ret oranı.}\label{cnt:table}
+\begin{tabular}{lrrr}
+\toprule
+Model & İlk $K$ & Tam ret olasılığı & Tekrarlarda ret \\
+\midrule
+$s=r$ & $504$ & $\%4{,}88$ & $\%4{,}80$ \\
+$s=1$ & $544$ & $\%95{,}35$ & $\%94{,}87$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Tablo~\ref{cnt:table}'de ikinci satırdaki güç, tüm örneklemle saf yenilenmeyi reddetme olasılığıdır. Tek bir geçmişi doğru sınıflandırma olasılığı bu hesaptan çıkmaz. Hızın korunduğu ailede $s=0{,}9$ alınırsa güç $\%27{,}24$'e düşer. $s=1$ iken yalnız görünürlüğü $v=0{,}8$'e düşürmek gücü $\%38{,}49$'a indirir.
+
+\subsection{Kısa ve uzun beklemeyi karşılaştırmak}
+$M$ ile $D$ ya da $B$ ölçüsünü gösterelim. $D$ için yukarıdaki işareti kullanalım. $B$ için eşit olasılıkla $XXXX$ veya $YYXX$ seçip iki dizide de çarpımı alalım. Bundan bağımsız olarak kısa veya uzun beklemeyi eşit olasılıkla seçelim. Uzun beklemede işareti ters çevirdiğimizde elde edilen $W$ için pozitif sonuç olasılığı şöyle yazılır.
+\begin{equation}
+ \Pr(W=+1)=\tfrac12+\tfrac18\big[M_d(1)-M_d(32)\big].
+ \label{cnt:wait}
+\end{equation}
+Burada $r=0{,}72$, $s=0{,}9$, $v=1$, $d=3$ ve $a=1$ için her ölçüye ayrı $16\,384$ geçmiş ayıran bir tasarım düşünelim. En az $8\,298$ pozitif sonuçla ret kuralı, fark sıfırken $\%4{,}96$ yanlış ret verir. Hız her yenilenmede yeniden seçiliyorsa her sınamanın gücü $\%85{,}71$'dir. Yalnız yön değişebiliyorsa bu güç $D$ için geçerlidir ve $B$ için beklenen fark sıfırdır. Bu tasarım hesabında hata düzeyi her sınama için ayrıdır. İki sınamayı birleştiren bir kararın hata düzeyi ayrıca belirlenmelidir.
+
+\subsection{İki okumayla başlangıç zamanının etkisi}
+Her adımda Gauss artışı olan model için dört aday aralık arasında beklenen ikili farkın en büyük olduğu $d=6$'yı seçtik. Yeni $131\,072$ geçmişin her birinde $t=0$ veya $16$ eşit olasılıkla seçildi. $X$ sonuçlarının çarpımını erken grupta olduğu gibi, geç grupta ters işaretle kaydettik. Pozitif sonuç olasılığı $1/2+[A_0(6)-A_{16}(6)]/4$ olur. Bu sınama, seçilen ikili bağıntının başlangıçla değişip değişmediğini araştırır. Böyle bir değişimin fiziksel kaynağını belirleyemez.
+
+İlk koşuda $65\,744$ pozitif sonuç çıktı. Tek yönlü tam binom sınamasında $65\,835$ eşiğine ulaşılmadı ve $p=0{,}126$ bulundu. Diğer dört modelde de eşik aşılmadı. Başlangıç zamanları arasında fark yokken yanlış ret olasılığı $\%4{,}96$, Gauss artışı altında güç $\%87{,}69$'dur. Aynı başarı olasılığıyla doğrudan binom yasasından çekilen $20\,000$ ek sayımın $\%87{,}18$'i eşiğe ulaştı. Bu tekrarlar örnekleme değişkenliğini gösterir. İlk koşunun sonucu korunmuştur.
+
+\subsection{Gürültülü bir tahmine bölmeden iki ölçeği sınamak}
+Tahmin edilen $D$ sıfıra yaklaşırsa logaritmik hız kararsızlaşır. İki ölçekte aynı oransal azalma şu çapraz çarpım farkını sıfırlar.
+\begin{equation}
+ T=D_2(16)D_6(0)-D_2(0)D_6(16),\qquad
+ \widehat D_d(g)=4\left[K_{d,g}/N_{d,g}-\tfrac12\right].
+ \label{cnt:cross}
+\end{equation}
+Dört ayrı $(d,g)$ grubu için \eqref{cnt:law} uyarınca grupta iki milyon, toplam sekiz milyon bağımsız geçmiş varsaydık. Her çarpanın ayrı bir gruptan tahmin edilmesi $\widehat T$'nin yansız olmasını sağlar. Her grupta $\widehat D$ tahmininin varyansı $(4-D^2)/N$ olur. Bağımsız iki tahminin çarpımının ikinci momenti, ayrı ikinci momentlerinin çarpımıdır. Böylece iki çarpımın varyanslarını toplayarak $\widehat T$ için örnekleme varyansını hesapladık. Bu hesap gruplar arasında ortak geçmiş varsa yeniden yapılmalıdır.
+
+Her modelde $20\,000$ kez dört bağımsız binom sayımı ürettik. Gauss artışı için $T=0{,}001205$ ve tahminlerin ortadaki $\%95$'inin aralığı $[0{,}00077,\,0{,}00164]$ oldu. Durağan kontrolde $T=0{,}000285$ iken aralık $[-0{,}00016,\,0{,}00074]$ çıktı. Bunlar her modelin öngördüğü örnekleme aralıklarıdır. İkinci aralığın sıfırı içermesi, bu örneklemde ölçek bağımlılığının gözden kaçabileceğini gösterir.
+
+
+\section{Kısmi bellekten kuralın kaynağına}\label{cosmo}
+\subsection{Yenilenme sınırında neyi izliyoruz?}
+Bir saatin kadranını okuyarak onun daha önce ayarlanıp ayarlanmadığını her zaman öğrenemeyiz. Aynı güçlük, eski durumuna ilişkin kaydı olmayan bir evreni düşünürken de karşımıza çıkar. Birbirini izleyen iki dönemde aynı ilişkiyi bulursak, önceki dönemin hangi özelliğinin sonrakine geçtiğini ayrıca sormamız gerekir.
+
+Bir örnek bu ayrımı belirginleştirir. Yeni ve bağımsız bir açı seçilince önceki açıdan kalan doğrudan iz silinir. Hızın işareti de adil bir seçimle yeniden belirlenirse eski yön unutulur. Buna karşılık $|\Omega|$ her geçmişte başlangıçtaki değerinde kalabilir. Bir sonraki dönemde neyin bilinebileceği, hangi değişkenin gözleme bağlandığına bağlıdır. $\Omega$'yı durum vektörüne eklersek örneklerin her birini zamandan bağımsız bir geçiş yasasıyla yazabiliriz. Gözlenen açının geçmişe bağımlı olması, genişletilmiş durumun geçiş yasasının zamanla değişmesini gerektirmez.
+
+\subsection{Bir fizik deneyi neyi ayırabilir?}
+Programlanabilir bir faz kaynağında, ikinci ve üçüncü hazırlama arasındaki $g>0$ beklemesinde kadrana bilinen bir kayma verelim. Kayma her iki dış aralığın dışında kaldığından \eqref{shift}'teki doğrudan etkisi yoktur. İlk düzende hız korunur. İkincisinde her denemede kayma anında yeni bir hız seçeriz. Bu hızı $p_q$ dağılımından, önceki hızdan bağımsız olarak çekeriz. Bekleme sırasında başka güncelleme yapılmaz.
+
+Önce her iki dış aralığı da yenilenme olmadan tamamlayan geçmişleri ($E$) ele alalım. İkinci düzende iki hız bağımsızdır. Her aralıkta açısal ilerlemenin sinüs ortalaması sıfır, kosinüs ortalaması $q^d$ olur. Böylece $D_E=0$ ve $B_E=v^4 q^{2d}/2$ buluruz. Bu ortalamaları ölçmek için dış aralıklardaki yenilenmeleri kaydetmek ya da önlemek gerekir.
+
+Dış aralıklardan birinde faz yenilenirse düzgün dağılım nedeniyle ortalama katkı sıfırdır. Tüm denemelerde $P(E)=s^{2d}$ ağırlığıyla $D=0$ ve $B=s^{2d}B_E=v^4 r^{2d}/2$ bulunur. Düzeneği her deneme için önceden rastgele seçmeli ve kaymanın hız kaydına istenmeyen etkisini ayrıca ölçmeliyiz.
+
+Döngüsel bir kozmolojide benzer bir karşılaştırma için önce bir taşıyıcı alan ya da kip, geçişin iki yanındaki fiziksel saatler ve ölçülebilir bir aktarım bağıntısı verilmelidir. Örneğin serinin 75. makalesindeki radyon belleği ve 79. makalesindeki aktarım sırasında uyarılma, eski bir genliği yeni bir kaynaktan ayırmanın neden önemli olduğunu gösterir \cite{p75,p79}. Bu modellerde bir fazın çizdiğimiz çember yasasına uyduğu varsayılmadı. Tek bir gökyüzünün farklı bölgelerini bağımsız geçmişler saymak için ortak başlangıç koşullarının ve gözlem seçiminin etkileri ayrıca hesaplanmalıdır. Tek bir uzun geçmişte aynı sabit hız defalarca örneklenebilir. Yenilenmesiz bir saatte topluluk ortalaması $r^d$ yerine aynı geçmişe özgü $\cos(d\Omega)$ çarpanı görülebilir.
+
+\subsection{Kural Önceliği Hipotezi açısından}
+Kural Önceliği Hipotezi (TH-000), bir durumun önceki durumdan nasıl geldiği ile bütün geçişlerde kullanılan kuralın neden geçerli olduğu sorularını ayırır \cite{p82}. Burada bir üçüncü soruyu araya koyduk. Birbirinin aynısı görünen kayıtlar, geçişte hangi bilginin korunduğunu belirlemeye yeter mi? Cevap hem gözlem düzeneğine hem de karşılaştırılan süreçlere bağlıdır. Aynı geçmiş üzerinde ek bir ölçüm, iki belirli mekanizmanın ayrımını tamamlayabilir. Daha geniş bir mekanizma ailesinde aynı verinin birden çok açıklaması kalabilir.
+
+Bir parametrenin kalıcılığından onu taşıyan yapının irade sahibi olduğu sonucu çıkmaz. Böyle bir çıkarım, amaçlı seçimle amaç gerektirmeyen rakiplerin hangi gözlemlerde farklı olasılıklar verdiğini açıklamayı gerektirir \cite{p84,p85}. Bu çalışmada böyle bir olasılık modeli kurulmadı. Sonsuz geçmişin mümkün olup olmadığına ilişkin kabul de hesaplara girmez. Bir yaratıcıya olasılık atamıyoruz.
+
+\section{Sonuç}
+İki fotoğrafta da aynı okumaları veren iki olası geçmiş kurduk. Birinde gösterge geri alındı, ötekinde mekanizma sürekli yavaş çalıştı. Sınırlı faz okumalarında benzer belirsizlik üç hazırlama boyunca her ortak ölçümde sürebilir. Dördüncü hazırlama, sabit parametreli karşılaştırmada en iyi ayrıma ulaşan basit bir işaret deneyi sağlar. Bir ölçüde silinen yön bilgisinin yanında başka bir ölçüde hızın büyüklüğüne ilişkin iz kalabilir.
+
+Bir sonraki gözlemsel soru, seçilen değişkeni geçişin iki yanında bağımsız olarak hangi fiziksel kaydın izleyebileceğidir. Bu soru yanıtlanana kadar sonuçlarımız, belirtilen süreçlerin nasıl ayırt edilebileceği ve hangi durumlarda aynı kalacağıyla sınırlıdır.
+
+\section*{Katkı beyanı}
+Makalenin hazırlanmasında yapay zeka araçları da kullanılmıştır.
+\begin{thebibliography}{99}\small
+\bibitem{p75} T. Hakani, \href{https://doi.org/10.5281/zenodo.25376613}{Cyclic Cosmology Series 75} (2026).
+\bibitem{p79} T. Hakani, \href{https://doi.org/10.5281/zenodo.25409094}{Cyclic Cosmology Series 79} (2026).
+\bibitem{p82} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417053}{Cyclic Cosmology Series 82} (2026).
+\bibitem{p83} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417909}{Cyclic Cosmology Series 83} (2026).
+\bibitem{p84} T. Hakani, \href{https://doi.org/10.5281/zenodo.25419558}{Cyclic Cosmology Series 84} (2026).
+\bibitem{p85} T. Hakani, \href{https://doi.org/10.5281/zenodo.25421878}{Cyclic Cosmology Series 85} (2026).
+\bibitem{p86} T. Hakani, \href{https://doi.org/10.5281/zenodo.25422538}{Cyclic Cosmology Series 86} (2026).
+\bibitem{heuer} A. Heuer, \href{https://doi.org/10.1103/PhysRevE.56.730}{Information content of multitime correlation functions for the interpretation of structural relaxation in glass-forming systems}, Phys. Rev. E 56, 730 (1997).
+\bibitem{hahn} E. L. Hahn, \href{https://doi.org/10.1103/PhysRev.80.580}{Spin Echoes}, Phys. Rev. 80, 580 (1950).
+\bibitem{sung} Y. Sung et al., \href{https://doi.org/10.1038/s41467-019-11699-4}{Non-Gaussian noise spectroscopy with a superconducting qubit sensor}, Nature Communications 10, 3715 (2019).
+\bibitem{guo} Y. Guo et al., \href{https://doi.org/10.1103/PhysRevLett.126.230401}{Experimental demonstration of instrument-specific quantum memory effects and non-Markovian process recovery for common-cause processes}, Phys. Rev. Lett. 126, 230401 (2021).
+\bibitem{watrous} J. Watrous, \href{https://johnwatrous.com/wp-content/uploads/TQI.pdf}{The Theory of Quantum Information}, Cambridge University Press, Theorem 3.4 (2018).
+\bibitem{dlmf} NIST, \href{https://dlmf.nist.gov/3.5#v}{Digital Library of Mathematical Functions}, \S 3.5(v)--(vi), Gauss quadrature.
+\end{thebibliography}
