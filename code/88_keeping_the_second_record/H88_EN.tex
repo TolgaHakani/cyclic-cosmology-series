@@ -1,0 +1,226 @@
+\title{What Changes When We Keep the Second Record?\\The value of one qubit of memory in distinguishing three velocity laws}
+\author{Tolga Hakani}
+\maketitle
+\setlength{\emergencystretch}{3em}
+\hyphenpenalty=10000\relax
+\begin{abstract}
+When a phase is renewed, the angular velocity may persist, be redrawn or reverse sign. We prepare four qubits from one history and compare these three laws with equal priors and known, shared parameters. For every binary comparison, individual readouts attain the best joint performance. In the three-way decision, success is at most $(1+T)/3$ if only classical information passes from the first two preparations to the last two. Here $T$ is the common pairwise trace distance. We prove the bound using positivity under partial transposition. Allowing one qubit subject only to dephasing, with coherence factor $\eta$, increases optimal success by exactly $\eta T/6$. A simple encoding and a Bell measurement on the middle pair attain this value. In our numerical example the extra gain peaks at the seventh step while total success continues to increase. The information preserved by the source and the ability of the instrument to access it can be tested separately.
+\end{abstract}
+\noindent\textbf{Keywords} Partial memory, quantum state discrimination, dephasing, temporal correlations, Bell measurement.
+
+\section{Different measurements for different questions}
+Set a clock face to a random position while leaving the mechanism running. The new reading may carry no information about the previous position. The distance travelled per unit time can still be the same on both sides of the adjustment. In Paper~87 we studied this distinction in a phase model \cite{p87}. Given two candidate mechanisms in advance, we could reach the optimal decision by reading four preparations individually.
+
+Adding a third candidate changes the problem. A measurement chosen for one pair can erase all contrast for another. What does the observer lose by converting the second qubit to a string of numbers before the third arrives? Each trial provides access to just one history. The observer cannot replay it with a different measurement.
+
+The limitations of local operations for three candidates, despite their sufficiency for two pure states, are known from examples including product states \cite{cdh}. Prior probabilities can change the separation \cite{hk}. Other studies address sequential information gathering with small quantum memory \cite{bc} and the advantage of memory in sensing successive weak phase signals \cite{blue}. Here one classical history generates four-partite mixed states. We apply the noise to the memory between two blocks of readouts. For this model we derive a classical bound and the optimum with noisy memory, together with measurements that attain both.
+
+\section{What does the source retain?}\label{source}
+Let $\phi_0$ be uniform on the circle. The independent initial velocity $\Omega_0$ satisfies $\mathbb{E}\exp(ik\Omega_0)=q^{|k|}$, $k\in\mathbb Z$. For $0<q<1$ its density is $(1-q^2)/[2\pi(1-2q\cos\omega+q^2)]$. At each step we make an independent choice. With probability $s$ the phase advances by $\phi_{t+1}=\phi_t+\Omega_t$ and the velocity stays fixed. Angles are taken modulo $2\pi$. Otherwise $\phi_{t+1}$ is an independent uniform phase. Only in this latter event do we apply the velocity transition in Table~\ref{laws}. The choice does not use the new phase.
+
+\begin{table}[htbp]\centering\small
+\caption{The three laws. The first column gives the symbol in this paper and its code. The second identifies the preliminary model label. The velocity persists whenever the stated change does not occur.}\label{laws}
+\begin{tabular}{cc l l}\toprule
+Law & Earlier & Paper 87 & Velocity at phase renewal \\
+\midrule
+K & H & Retention & Remains unchanged.\\
+R & R & Redraw & Redrawn independently with probability $a$.\\
+Y & F & Reversal & Changes sign with probability $a/2$.\\
+\bottomrule\end{tabular}
+\end{table}
+
+Each redraw uses the initial distribution. Reversal preserves the magnitude of the velocity. All three laws preserve its one-time distribution. One law is drawn with probability $1/3$ at the start of each trial and held fixed throughout. We take $0<s,q,v\le1$ and $0\le a\le1$. At $q=1$ the velocity is zero. All candidates share the known parameters.
+
+The same classical source prepares a fresh qubit at each of four times. The gaps $d\ge1$ and $g\ge0$ are integers. We use Pauli matrices $X,Y,Z$ and visibility $v$. The matrix $Y$ is distinct from the law labelled $\mathrm{Y}$.
+\begin{equation}\label{prep}
+ (t_1,t_2,t_3,t_4)=(0,d,d+g,2d+g),\qquad
+ \sigma(\phi)=\frac{I+v(X\cos\phi+Y\sin\phi)}2 .
+\end{equation}
+The state for law $j$ is $\rho_j=\mathbb E_j[\bigotimes_{m=1}^4\sigma(\phi_{t_m})]$, a classical mixture of product states. Readout leaves the source undisturbed. When $g=0$ the two middle qubits are separately prepared at the same phase. No unknown qubit is copied.
+
+\subsection{The outer intervals and the middle wait}
+Label computational basis vectors by decimal integers starting at $0000$. The operators $A$ and $B$ exchange two disjoint pairs and vanish on the remaining subspace.
+\begin{equation}\label{edges}
+ A=|5\rangle\langle10|+|10\rangle\langle5|,\qquad
+ B=|6\rangle\langle9|+|9\rangle\langle6|.
+\end{equation}
+The following factors help separate source dynamics from the readout.
+\begin{equation}\label{scale}
+ u=q^{2d},\quad \lambda=1-a(1-s),\quad L=\lambda^g,\quad
+ T_0=\frac{v^4s^{2d}(1-u)}{16},\quad T=T_0(1-L).
+\end{equation}
+\textbf{Proposition 1.} The three models satisfy
+\begin{equation}\label{diff}
+ \rho_{\mathrm K}-\rho_{\mathrm R}=TB,\qquad
+ \rho_{\mathrm Y}-\rho_{\mathrm R}=\frac{T}{2}(A+B).
+\end{equation}
+Every distinct pair has trace distance $\frac12\|\rho_i-\rho_j\|_1=T$.
+
+\textit{Proof.} Let $k_m\in\{-1,0,1\}$ be the difference between row and column bits. If $w$ differences are nonzero, the matrix entry is $v^w\mathbb E_j\exp(i\sum_m k_m\phi_{t_m})/16$. The coefficients of each independent uniform angle must sum to zero separately. Two nonzero signs contribute only if opposite, with no renewal in the $h$ intervening steps. Their expectation is $(sq)^h$ under all three laws. An odd number of signs gives zero.
+
+For four signs, a renewal in the first outer interval isolates the initial angle, and a renewal in the last isolates the final angle. Both give zero. Survival on the two outer intervals contributes $s^{2d}$. With no middle renewal all laws follow the same path. With a middle renewal each pair must balance separately. Only $0101\leftrightarrow1010$ and $0110\leftrightarrow1001$ can therefore contribute to differences.
+
+Write $\Omega,\Omega'$ for the velocities in the outer intervals. The two surviving pairs require $C_\pm=\mathbb E\cos[d(\Omega\pm\Omega')]$. The sine terms vanish by reflection symmetry. With balanced signs we can include paths without a middle renewal in the average. They cancel upon subtraction. In R the probability of no velocity redraw during the $g$ middle steps is $L$. After a redraw both cosine expectations are $u$. In Y the mean sign multiplier in one step is $\lambda$, so the probability of an overall reversal is $(1-L)/2$.
+\begin{equation}\label{moments}
+\begin{array}{c|cc}
+ & C_+ & C_-\\ \hline
+ \mathrm K & u&1\\
+ \mathrm R & u& L+(1-L)u\\
+ \mathrm Y & [(1+L)u+1-L]/2 & [1+L+(1-L)u]/2
+\end{array}
+\end{equation}
+Subtracting row R and multiplying by $v^4s^{2d}/16$ gives \eqref{diff}. Each exchange has nonzero eigenvalues $+1,-1$, so all three trace distances coincide. \hfill$\square$
+
+\section{Discriminating a pair and making a three-way decision}\label{bounds}
+Let an outcome $e$ correspond to an effect $E_e\ge0$ with $\sum_e E_e=I$. With equal priors we choose a most likely law at each outcome. The success probability of this measurement is
+\begin{equation}\label{score}
+ P=\frac13\sum_e\max_j \operatorname{Tr}(E_e\rho_j)
+ =\frac13+\frac{T}{3}\sum_e \max\{0,y_e,(x_e+y_e)/2\},
+\end{equation}
+where $x_e=\operatorname{Tr}(E_eA)$ and $y_e=\operatorname{Tr}(E_eB)$. The first term comes from summing the common R contribution over all outcomes.
+
+\subsection{When the pair is specified in advance}
+For two equiprobable states the best success is $(1+T)/2$ \cite{watrous}. Multiplying four individual $X$ signs measures $S=X_1X_2X_3X_4$. Its trace inner product with each of $A$ and $B$ is $2$, so it suffices for K versus R or Y versus R. It gives no contrast between K and Y. Use $Y_1X_2Y_3X_4$ for that pair. Its trace inner products with $A$ and $B$ are $-2$ and $2$, respectively. The difference in positive-outcome probabilities is again $T$. Each comparison attains its own binary bound.
+
+\subsection{Joint measurement}
+\textbf{Proposition 2.} Allowing any joint measurement, the optimum for three candidates is
+\begin{equation}\label{joint}
+ P_{\rm J}=\frac13+\frac{T}{2}.
+\end{equation}
+\textit{Proof.} $A$ and $B$ act on disjoint subspaces and admit a common eigenbasis. We make no such assumption about the $\rho_j$ themselves. On each common eigenvector the diagonal entries of the effects are nonnegative weights that sum to one. Its contribution is therefore bounded by the largest difference on that vector. Y contributes $T/2$ on the positive eigenvector of $A$, and K contributes $T$ on that of $B$. Choosing R on both negative eigenvectors gives zero. The remaining subspace is indifferent to the decision. Measurement in this basis attains the bound. \hfill$\square$
+
+\subsection{The bound imposed by time order}
+Give the first two qubits to one laboratory and the last two to another. The first may send unlimited classical information to the second. There is no preshared entanglement or quantum transmission. Each laboratory can operate jointly on its pair. This includes a device carrying only classical records between the two time blocks.
+
+\textbf{Proposition 3.} If only classical information crosses $12|34$, the best success is
+\begin{equation}\label{sep}
+ P_{\rm C}=\frac{1+T}{3},\qquad P_{\rm J}-P_{\rm C}=\frac{T}{6}.
+\end{equation}
+\textit{Proof.} Every effect attainable by local operations and classical communication (LOCC) is a sum of positive product operators or a limit of such sums. It therefore remains positive under partial transposition $\Gamma$ on the last pair (PPT). Enlarging the measurement class to PPT gives an upper bound \cite{ppt}. This step even allows two-way classical communication.
+
+Drop the outcome index. With $z=E_{66}+E_{99}$, positivity gives $|y|\le 2|E_{69}|\le z$. Partial transposition fixes the diagonal and maps
+\begin{equation}\label{partial}
+ (|01,01\rangle\langle10,10|)^\Gamma=|01,10\rangle\langle10,01|,
+ \qquad A^\Gamma=B .
+\end{equation}
+Applying the same inequality to $E^\Gamma$ yields $|x|\le z$. Thus
+\begin{equation}\label{ineq}
+ \max\{0,y,(x+y)/2\}\le(z+y)/2,\qquad \sum_e z_e=2,\quad \sum_e y_e=0 .
+\end{equation}
+This bounds the sum in \eqref{score} by one. Choose K for a positive product of the four individual $X$ readings and R for a negative product. This saturates the bound. K and Y tie on a positive sign, so a rule that never guesses Y can still maximize average accuracy. The objective places no separate requirement on the accuracy for each class. \hfill$\square$
+
+\section{A measurement requiring just one stored qubit}\label{memory}
+Measure the first qubit in the $X$ basis and keep the result. Store the second until the third arrives. Measure the middle pair in the Bell basis, then read the fourth qubit in the $X$ basis. The Bell measurement returns the signs of the commuting observables $X_2X_3$ and $C=Z_2Z_3$. Multiplying the two outer $X$ signs by the $X_2X_3$ sign gives the outcome of $S$. Group the outcomes by $b,c\in\{-1,1\}$, the signs of $S,C$ respectively.
+\begin{equation}\label{groups}
+ M_{bc}=\tfrac14(I+bS)(I+cC),\quad
+ \operatorname{Tr}(M_{bc}A)=b\,\frac{1-c}{2},\quad
+ \operatorname{Tr}(M_{bc}B)=b\,\frac{1+c}{2}.
+\end{equation}
+The middle bits differ for vectors $5,10$ and agree for $6,9$. The operator $S$ swaps the members of each pair. For $b=-1$ choose R. For $b=+1$ choose K if $c=+1$ and Y if $c=-1$. By \eqref{score} these four groups attain \eqref{joint}. In particular, the cut $13|24$ permits a Bell measurement on $1,3$ within one block, and $14|23$ permits one on $2,3$. In each placement the corresponding parity sign separates the two subspaces. For the pair $1,3$ use the negative of that parity in place of $c$ in the decision rule. Both cuts allow local attainment of the joint optimum.
+
+\subsection{Noise in the memory}
+In addition to unlimited forward classical communication, allow one use of the following single-qubit channel between the blocks.
+\begin{equation}\label{channel}
+ {\cal N}_\eta(\rho)=\eta\rho+(1-\eta)\Delta_Z(\rho),\quad
+ \Delta_Z(\rho)=\frac{\rho+Z\rho Z}{2},\quad 0\le\eta\le1 .
+\end{equation}
+The noise axis is known. Local operations are ideal. There is no further quantum link, preshared entanglement, access to the environment or flag indicating an error. Each trial ends with a decision.
+
+\textbf{Theorem.} Under these assumptions the optimal success is
+\begin{equation}\label{noisy}
+ P_\eta=P_{\rm C}+\eta\frac{T}{6}=\frac13+\frac{(2+\eta)T}{6}.
+\end{equation}
+\textit{Upper bound.} For fixed encoding, decoding and decision rule, success is linear in the channel used once. At $\eta=0$, one can implement $\Delta_Z$ by measuring in the $Z$ basis, sending only the outcome and preparing the corresponding basis state at the receiver \cite{eb}. The simulation holds even if the input is entangled with a local ancilla. The protocol thus reduces to one-way LOCC. At $\eta=1$ the entire procedure is a joint measurement. Each fixed protocol is bounded by $(1-\eta)P_{\rm C}+\eta P_{\rm J}$. Selecting the protocol as a function of $\eta$ preserves this bound.
+
+\textit{Attainment.} Apply a Hadamard gate to the second qubit before and after storage. Since $HZH=X$, the effective error is $X_2$ with probability $p=(1-\eta)/2$. This error preserves the sign of $S$ and reverses the sign of $C$. For grouped probabilities $P_j(b,c)$, \eqref{groups} gives
+\begin{equation}\label{likelihood}
+ P_{\mathrm K}(b,c)-P_{\mathrm R}(b,c)=\frac{bT}{2}(1+\eta c),\qquad
+ P_{\mathrm Y}(b,c)-P_{\mathrm R}(b,c)=\frac{bT}{2}.
+\end{equation}
+The preceding decision rule selects a largest probability in each group. Relative to R the increments are zero for $b=-1$ and respectively $T(1+\eta)/2$ and $T/2$ for $b=+1$. Dividing their sum by three and adding $1/3$ gives \eqref{noisy}. \hfill$\square$
+
+Omitting both Hadamards makes the $Z_2$ error preserve $C$ and reverse $S$. Every distinguishing matrix entry differs in the second bit, so $T$ is replaced by $\eta T$. Success in this direct arrangement is $1/3+\eta T/2$. For $T>0$ it beats the classical bound only when $\eta>2/3$. With encoding every $\eta>0$ gives a gain. The threshold depends on the measurement protocol.
+
+\section{How long should the receiver wait?}\label{wait}
+The single-step velocity retention factor $\lambda$ of the source and the fraction of coherence $\mu$ retained per step by the instrument are separate parameters. Repeated dephasing during storage gives $\eta=\mu^g$. There are no intermediate interventions. Only this composite channel is accessible between the blocks. The gain over classical readout is
+\begin{equation}\label{gain}
+ G(g)=P_{\mu^g}-P_{\rm C}=\frac{T_0}{6}\mu^g(1-\lambda^g).
+\end{equation}
+Assume $T_0>0$ and $0<\lambda,\mu<1$. First treat $g$ as continuous. Up to a positive factor the derivative is $\ln\mu-\lambda^g\ln(\lambda\mu)$. It changes sign once from positive to negative. Hence
+\begin{equation}\label{peak}
+ g_* = \frac{\ln[\ln\mu/\ln(\lambda\mu)]}{\ln\lambda},\qquad
+ g_{\rm opt}\in\{\lfloor g_*\rfloor,\lceil g_*\rceil\}.
+\end{equation}
+The gains at both neighbours must be compared. For example, $\lambda=1/2$ and $\mu=2/3$ give a tie at $g=1$ and $g=2$. For $\mu=1$ the gain is $T/6$. For $\mu=0$ and any positive wait the gain vanishes. At zero wait $T=0$. The records also fail to distinguish the three laws when $a=0$, $s=1$ or $q=1$.
+
+\subsection{Numerical example}
+Take $s=4/5$, $q=3/4$, $v=9/10$, $a=1/2$ and $d=2$. At $g=3$ we obtain $T=12446217/4000000000=0.00311155425$. Table~\ref{numbers} holds the gap fixed and varies the channel. Perfect memory gains $0.051859$ percentage points. Over one million independent trials this corresponds to about $519$ additional correct decisions in expectation.
+
+\begin{table}[htbp]\centering\small
+\caption{Success probabilities at fixed $g=3$. The last column is the probability difference between encoded and classical readout.}\label{numbers}
+\begin{tabular}{crrrr}\toprule
+$\eta$ & Classical & Direct & Encoded & Gain \\
+\midrule
+$0$ & $0.334370518$ & $0.333333333$ & $0.334370518$ & $0.000000000$ \\
+$1/2$ & $0.334370518$ & $0.334111222$ & $0.334629814$ & $0.000259296$ \\
+$2/3$ & $0.334370518$ & $0.334370518$ & $0.334716246$ & $0.000345728$ \\
+$1$ & $0.334370518$ & $0.334889110$ & $0.334889110$ & $0.000518592$ \\
+\bottomrule\end{tabular}
+\end{table}
+
+Now independently set $\mu=0.9$ for the instrument. The source happens to have $\lambda=0.9$ in this example. Writing $x=0.9^g$ gives
+\begin{equation}\label{special}
+ G(g)=\frac{T_0}{6}x(1-x),\qquad
+ P_{\mu^g}=\frac13+\frac{T_0}{6}(2-x-x^2).
+\end{equation}
+The continuous peak lies near $g_*=6.5788$. At $g=6$ and $7$ the gains are $0.000476515$ and $0.000477505$, respectively. Total success increases as $x$ decreases and tends to $1/3+T_0/3$. The two objectives in Figure~\ref{figwait} lead to different experiments. Demonstrating the effect of memory favours seven steps. Maximizing accuracy per trial in this example favours the longest allowed wait. Correct decisions per unit time would require a separate time budget.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth]{figures/wait_EN.pdf}
+\caption{Two views of the same waiting-time scan. Left, the percentage of correct choices among three candidates. Right, the difference between protocols in percentage points. The schedules are integer valued. Connecting lines guide the eye.}\label{figwait}
+\end{figure}
+
+\section{Reproduction and detectability}\label{check}
+\subsection{From path sums to decision probabilities}
+The code builds the density matrices without using \eqref{diff} as input. It assigns a new phase index to each uniform renewal and a new velocity index to every independent draw. A reversal keeps the velocity index and switches the sign of future increments. If every uniform phase has zero total coefficient, the expectation for integer coefficients $n_j$ of the independent velocities is $q^{\sum_j|n_j|}$. Thus the continuous variables are integrated exactly while the discrete event paths are enumerated.
+
+The reference case has $128$, $2187$ and $2187$ paths for K, R and Y, respectively. For $36$ matrices across twelve parameter sets, every difference entry was checked against \eqref{diff} in rational arithmetic. Four boundary cases gave $T=0$. We checked three binary trace distances and $16$ individual $X/Y$ settings in every case. To check the joint optimum we built $U$ from the largest entry on each component in the common eigenbasis of the differences $0$, $TB$ and $T(A+B)/2$. We verified $D-\rho_j/3\ge0$ and $\operatorname{Tr}D=P_{\rm J}$ for $D=(\rho_{\mathrm R}+U)/3$.
+
+Of the six Bell placements in the reference case, the four crossing $12|34$ attained the joint optimum. A scan of $200\,000$ random local equatorial settings and numerical optimization respected the classical bound. Its proof is \eqref{ineq}. For $102$ values of $\eta$ we checked each of the $16$ outcomes against maximum likelihood. The numerical tests use absolute tolerance $10^{-12}$. The waiting table evaluates the closed form at integer gaps from $0$ to $100$. We also checked the discrete peak for eight $(\lambda,\mu)$ pairs. The accompanying script regenerates all eight CSV tables and the summary in a temporary directory and compares them with the archived files.
+
+\subsection{The cost of detecting the gain}
+In a laboratory test, choose a random law for each trial and hide the label from the decision maker. Use independent histories and equal trial counts in the two arms. Reveal the labels after the decisions and count successes. At $g=3$ take $p_0=P_{\rm C}$, $p_1=P_{\rm J}$ and $\bar p=(p_0+p_1)/2$. For two-sided size $0.05$ and power $0.80$, the independent two-proportion normal approximation gives the following count per arm. Here $z_w$ denotes the standard normal quantile of order $w$.
+\begin{equation}\label{size}
+ n\simeq\frac{\left[z_{0.975}\sqrt{2\bar p(1-\bar p)}
+ +z_{0.80}\sqrt{p_0(1-p_0)+p_1(1-p_1)}\right]^2}{(p_1-p_0)^2}.
+\end{equation}
+The estimate is about $13$ million trials. Replacing $p_1$ by $P_{1/2}$ raises it to about $52$ million. These are design estimates. No laboratory data were used. Correlated histories, gate errors, losses or label leakage would need separate treatment. Inferring one fixed unknown law from many copies is also a different problem.
+
+\section{Partial memory and cosmological interpretation}
+Keeping the second qubit leaves unchanged the probability that the source carries its angular velocity forward. Storage lets the instrument read two kinds of information together with the next record. One test would keep the source statistics fixed and vary only the conditions of storage. At fixed $g$, \eqref{noisy} predicts a linear change in encoded success. A slope inconsistent with $T/6$ inferred from independent binary tests would call the combined source and channel assumptions into question. A deviation alone would not identify the failed assumption.
+
+A similar distinction arises in cyclic cosmology between a mode inherited from a preceding phase and the same mode excited afresh during transfer \cite{p75,p79}. An observational application would need a carrier defined on both sides of the transition, observables sensitive to it and a transfer model specifying how readout changes the information. Treating regions of the same sky as independent trials would also require accounting for shared initial conditions. The four-qubit scheme supplies none of those physical identifications.
+
+For the Rule Priority Hypothesis (TH-000), identifying a retained variable and explaining why it obeys a particular rule are separate questions \cite{p82,p83}. The three alternatives here concern only velocity updates. We have not specified different outcome probabilities for purposive selection and rival accounts \cite{p84}. Our calculation assigns no probability to a creator.
+
+\section{Conclusion}
+For this family, knowing an optimal local setting for every pair does not settle the three-way decision in a single trial. With the specified dephasing model the exact return from retaining the second record as a qubit is $\eta T/6$. The accuracy achieved with one physical source depends on what the receiver stores. This is why the wait maximizing the gain can differ from the wait maximizing decision accuracy.
+
+\section*{Contribution statement}
+Artificial intelligence tools were also used in preparing this paper.
+\clearpage
+\begin{thebibliography}{99}\small
+\bibitem{p87} T. Hakani, \href{https://doi.org/10.5281/zenodo.25426731}{What Does the Fourth Record Tell Us?}, Cyclic Cosmology Series 87 (2026).
+\bibitem{cdh} E. Chitambar, R. Duan and M.-H. Hsieh, \href{https://arxiv.org/abs/1308.1737}{When Do Local Operations and Classical Communication Suffice for Two-Qubit State Discrimination?}, IEEE Trans. Inf. Theory 60, 1549--1561 (2014).
+\bibitem{hk} D. Ha and Y. Kwon, \href{https://doi.org/10.1038/s41534-021-00415-0}{Quantum nonlocality without entanglement: explicit dependence on prior probabilities of nonorthogonal mirror-symmetric states}, npj Quantum Inf. 7, 81 (2021).
+\bibitem{bc} R. Blume-Kohout, S. Croke and M. Zwolak, \href{https://doi.org/10.1038/srep01800}{Quantum data gathering}, Sci. Rep. 3, 1800 (2013).
+\bibitem{blue} J. Blue, Z. E. Chin, V. S. Oros and I. L. Chuang, \href{https://arxiv.org/abs/2610.03659}{Quantum Codeword Sensing}, arXiv:2610.03659 (2026).
+\bibitem{watrous} J. Watrous, \href{https://johnwatrous.com/wp-content/uploads/TQI.pdf}{The Theory of Quantum Information}, Cambridge University Press, Theorem 3.4 (2018).
+\bibitem{ppt} D. Ha and J. S. Kim, \href{https://doi.org/10.1103/PhysRevA.107.052410}{Bipartite quantum state discrimination and decomposable entanglement witness}, Phys. Rev. A 107, 052410 (2023).
+\bibitem{eb} M. Horodecki, P. W. Shor and M. B. Ruskai, \href{https://doi.org/10.1142/S0129055X03001709}{Entanglement Breaking Channels}, Rev. Math. Phys. 15, 629--641 (2003).
+\bibitem{p75} T. Hakani, \href{https://doi.org/10.5281/zenodo.25376613}{Cyclic Cosmology Series 75} (2026).
+\bibitem{p79} T. Hakani, \href{https://doi.org/10.5281/zenodo.25409094}{Cyclic Cosmology Series 79} (2026).
+\bibitem{p82} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417053}{Cyclic Cosmology Series 82} (2026).
+\bibitem{p83} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417909}{Cyclic Cosmology Series 83} (2026).
+\bibitem{p84} T. Hakani, \href{https://doi.org/10.5281/zenodo.25419558}{Cyclic Cosmology Series 84} (2026).
+\end{thebibliography}

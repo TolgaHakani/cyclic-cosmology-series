@@ -1,0 +1,226 @@
+\title{İkinci Kaydı Saklamak Neyi Değiştirir?\\Üç hız yasasını ayırt ederken tek kübitlik belleğin değeri}
+\author{Tolga Hakani}
+\maketitle
+\setlength{\emergencystretch}{3em}
+\hyphenpenalty=10000\relax
+\begin{abstract}
+Bir faz yenilendiğinde açısal hız korunabilir, yeniden seçilebilir ya da işaret değiştirebilir. Tek bir geçmişten dört kübit hazırlayıp bu üç yasayı eşit önseller ve bilinen ortak parametrelerle karşılaştırıyoruz. Her ikili problemde tek tek okumalar en iyi ortak ölçüme ulaşır. Üçlü kararda ise ilk iki hazırlamayla son ikisi arasında yalnız klasik bilgi taşınırsa başarı olasılığı en çok $(1+T)/3$ olur. Burada $T$ üç çiftin ortak iz uzaklığıdır. Bu sınırı pozitif kısmi transpoz koşuluyla kanıtlıyoruz. Arada yalnız faz sönümüne uğrayan tek bir kübit taşınabilirse, kalan tutarlılık $\eta$ için en iyi başarı tam $\eta T/6$ artar. Basit bir kodlama ve orta iki kübitin Bell ölçümü bu değeri verir. Sayısal örnekte belleğin sağladığı ek kazanç yedinci adımda en yüksek değerini alırken toplam başarı artmayı sürdürür. Kaynağın koruduğu bilgi ile ölçüm cihazının bu bilgiye erişimi ayrı ayrı sınanabilir.
+\end{abstract}
+\noindent\textbf{Anahtar sözcükler} Kısmi bellek, kuantum durumlarını ayırt etme, faz sönümü, zaman bağıntıları, Bell ölçümü.
+
+\section{İki soru için iki farklı ölçüm}
+Bir saatin kadranını rastgele bir konuma getirip mekanizmayı çalışır durumda bırakalım. Yeni gösterge, önceki konum hakkında bilgi vermeyebilir. Buna karşılık birim zamanda alınan yol, ayarın iki yanında aynı kalabilir. Makale~87'de bu ayrımı bir faz modeliyle inceledik \cite{p87}. İki olası mekanizmayı önceden belirlediğimizde dört hazırlamayı ayrı ayrı okuyarak en iyi karara ulaşabildik.
+
+Üçüncü bir aday eklediğimizde güçlük değişir. Bir çift için seçtiğimiz ölçüm, başka bir çiftin bütün farkını silebilir. Deneyci, ikinci kübiti henüz üçüncü gelmeden bir sayı dizisine dönüştürürse ne kaybeder? Her denemede yalnız bir geçmişe erişir. Başka bir ölçüm düzenini aynı geçmişte yeniden deneme olanağı yoktur.
+
+İki saf durumu ayırt etmede başarılı olan yerel işlemlerin üç adayda yetersiz kalabileceği, çarpım durumlarını da içeren örneklerden biliniyor \cite{cdh}. Başlangıç olasılıkları bu ayrımı değiştirebilir \cite{hk}. Küçük bir kuantum belleğiyle örneklerden sırayla bilgi toplama \cite{bc} ve art arda gelen zayıf faz sinyallerinde belleğin sağladığı kazanç \cite{blue} da incelendi. Burada aynı klasik geçmişin ürettiği dört parçalı karışık durumlar üzerinde çalışıyoruz. Gürültüyü iki okuma bloğu arasındaki belleğe uyguluyoruz. Bu model için klasik sınırı, gürültülü belleğin en iyi başarısını ve her iki değeri veren ölçümleri birlikte çıkaracağız.
+
+\section{Kaynak hangi bilgiyi koruyor?}\label{source}
+Açı $\phi_0$ çemberde düzgün dağılsın. Ondan bağımsız ilk hız $\Omega_0$ için $\mathbb{E}\exp(ik\Omega_0)=q^{|k|}$, $k\in\mathbb Z$ olsun. $0<q<1$ için bu dağılımın yoğunluğu $(1-q^2)/[2\pi(1-2q\cos\omega+q^2)]$ olur. Her adımda bağımsız bir seçim yapıyoruz. $s$ olasılıkla açı $\phi_{t+1}=\phi_t+\Omega_t$ biçiminde ilerler ve hız sabit kalır. Açıları $2\pi$'ye göre alıyoruz. Geri kalan olasılıkla $\phi_{t+1}$ bağımsız düzgün bir açıyla yenilenir. Yalnız bu ikinci olayda Tablo~\ref{laws}'deki hız geçişini uyguluyoruz. Seçimlerde yeni açı kullanılmaz.
+
+\begin{table}[htbp]\centering\small
+\caption{Üç yasa. İlk sütun metinde ve kodda kullanılan simgeyi verir. İkinci sütunda ön hesaptaki karşılığı bulunur. Belirtilen değişim olmazsa hız korunur.}\label{laws}
+\begin{tabular}{cc l l}\toprule
+Yasa & Ön hesap & Makale 87 & Faz yenilendiğinde hız \\
+\midrule
+K & H & Koruma & Aynı kalır.\\
+R & R & Yeniden seçim & $a$ olasılıkla bağımsız yeniden çekilir.\\
+Y & F & Yön değişimi & $a/2$ olasılıkla işaret değiştirir.\\
+\bottomrule\end{tabular}
+\end{table}
+
+Yeniden seçimde hız ilk dağılımdan çekilir. Yön değişiminde hızın büyüklüğü korunur. Üç yasa da tek zamandaki hız dağılımını korur. Bir yasa her denemenin başında $1/3$ olasılıkla seçilir ve deneme boyunca sabittir. $0<s,q,v\le1$, $0\le a\le1$ alıyoruz. $q=1$ sınırında hız sıfırdır. Bilinen parametreler bütün adaylarda aynıdır.
+
+Dört zamanda aynı klasik kaynaktan yeni birer kübit hazırlanır. $d\ge1$ ve $g\ge0$ tam sayıdır. $X,Y,Z$ Pauli matrislerini, $v$ görünürlüğü gösterir. Denklemdeki $Y$ matrisi ile model etiketi $\mathrm{Y}$ farklıdır.
+\begin{equation}\label{prep}
+ (t_1,t_2,t_3,t_4)=(0,d,d+g,2d+g),\qquad
+ \sigma(\phi)=\frac{I+v(X\cos\phi+Y\sin\phi)}2 .
+\end{equation}
+Yasa $j$ için durum $\rho_j=\mathbb E_j[\bigotimes_{m=1}^4\sigma(\phi_{t_m})]$ olur. Bu, çarpım durumlarının klasik karışımıdır. Okuma kaynağı etkilemez. $g=0$ ise ortadaki iki kübit aynı fazdan ayrı ayrı hazırlanır. Bilinmeyen bir kübitin kopyalanması gerekmez.
+
+\subsection{Dış aralıklar ile orta bekleme}
+İkili taban vektörlerini $0000$'dan başlayarak onluk sayıyla etiketleyelim. $A$ ve $B$ iki ayrı vektör çiftinde yer değiştirir ve kalan altuzayda sıfırdır.
+\begin{equation}\label{edges}
+ A=|5\rangle\langle10|+|10\rangle\langle5|,\qquad
+ B=|6\rangle\langle9|+|9\rangle\langle6|.
+\end{equation}
+Şu çarpanlar kaynak ile okuma düzenini ayırmayı kolaylaştırır.
+\begin{equation}\label{scale}
+ u=q^{2d},\quad \lambda=1-a(1-s),\quad L=\lambda^g,\quad
+ T_0=\frac{v^4s^{2d}(1-u)}{16},\quad T=T_0(1-L).
+\end{equation}
+\textbf{Önerme 1.} Üç modelin farkları
+\begin{equation}\label{diff}
+ \rho_{\mathrm K}-\rho_{\mathrm R}=TB,\qquad
+ \rho_{\mathrm Y}-\rho_{\mathrm R}=\frac{T}{2}(A+B).
+\end{equation}
+biçimindedir. Her iki model arasındaki iz uzaklığı $\frac12\|\rho_i-\rho_j\|_1=T$ olur.
+
+\textit{İspat.} Satır ve sütun bitlerinin farkı $k_m\in\{-1,0,1\}$ olsun. $w$ sıfır olmayan farkların sayısıysa ilgili matris elemanı $v^w\mathbb E_j\exp(i\sum_m k_m\phi_{t_m})/16$ olur. Her bağımsız düzgün açının katsayıları ayrı ayrı sıfıra toplanmalıdır. İki sıfır olmayan işarette yalnız karşıt işaretler katkı verir. Aralarındaki $h$ adımda hiç yenilenme olmaması gerekir. Beklenti üç yasada da $(sq)^h$ olur. Tek sayıda işaretin katkısı sıfırdır.
+
+Dört işarette ilk dış aralıkta yenilenme ilk açıyı, son dış aralıkta yenilenme son açıyı tek bırakır. Bu yolların katkısı sıfırdır. İki dış aralıkta da yenilenme olmaması $s^{2d}$ çarpanını verir. Ortada hiç yenilenme yoksa bütün yasalar aynı yolu izler. Ortada yenilenme varsa ilk ikili ve son ikili kendi içinde dengelenmelidir. Böylece farklarda yalnız $0101\leftrightarrow1010$ ve $0110\leftrightarrow1001$ kalır.
+
+Dış aralıklardaki hızlara $\Omega,\Omega'$ diyelim. Kalan iki çift için $C_\pm=\mathbb E\cos[d(\Omega\pm\Omega')]$ gerekir. İlk hız yasası simetrik olduğundan sinüs terimleri kaybolur. Dengelenmiş işaretlerde ortada yenilenmeyen yolları da ortalamaya dahil edebiliriz. Fark alınca bu yollar birbirini götürür. R'de aradaki $g$ adımda hızın bir kez bile yeniden çekilmemesinin olasılığı $L$'dir. Yeniden çekilmişse iki kosinüs beklentisi de $u$ olur. Y'de tek adımın ortalama işaret çarpanı $\lambda$ olduğundan son işaretin ilkinden farklı olma olasılığı $(1-L)/2$'dir.
+\begin{equation}\label{moments}
+\begin{array}{c|cc}
+ & C_+ & C_-\\ \hline
+ \mathrm K & u&1\\
+ \mathrm R & u& L+(1-L)u\\
+ \mathrm Y & [(1+L)u+1-L]/2 & [1+L+(1-L)u]/2
+\end{array}
+\end{equation}
+R satırını çıkarıp $v^4s^{2d}/16$ ile çarpmak \eqref{diff}'ü verir. Her değiş tokuşun sıfırdan farklı özdeğerleri $+1,-1$ olduğundan üç iz uzaklığı eşittir. \hfill$\square$
+
+\section{Bir çifti ayırmak ve üçlü karar vermek}\label{bounds}
+Bir ölçümün sonucu $e$, $E_e\ge0$ etkisine karşılık gelsin ve $\sum_e E_e=I$ olsun. Eşit önsellerde her sonuç için en olası modeli seçiyoruz. Böyle bir ölçümün başarı olasılığı
+\begin{equation}\label{score}
+ P=\frac13\sum_e\max_j \operatorname{Tr}(E_e\rho_j)
+ =\frac13+\frac{T}{3}\sum_e \max\{0,y_e,(x_e+y_e)/2\},
+\end{equation}
+olur. Burada $x_e=\operatorname{Tr}(E_eA)$ ve $y_e=\operatorname{Tr}(E_eB)$. İlk terim, her sonuçta ortak olan R olasılığının toplamından gelir.
+
+\subsection{Aday çifti önceden biliniyorsa}
+İki eşit önselli durum için en iyi başarı $(1+T)/2$ olur \cite{watrous}. $S=X_1X_2X_3X_4$ ölçüsünü dört ayrı $X$ işaretini çarparak elde edebiliriz. Hem $A$ hem de $B$ ile iz çarpımı $2$ olduğundan K ile R veya Y ile R arasında bu ölçü yeterlidir. K ile Y arasında ise hiçbir fark vermez. Bu çift için $Y_1X_2Y_3X_4$ kullanalım. $A$ ve $B$ ile iz çarpımları sırasıyla $-2$ ve $2$ olur. Böylece ilgili çiftte pozitif sonuç olasılıklarının farkı yine $T$'dir. Her üç karşılaştırma da kendi ikili üst sınırına ulaşır.
+
+\subsection{Ortak ölçüm}
+\textbf{Önerme 2.} Üçlü karar için tüm ortak ölçümler arasında en yüksek başarı aşağıdaki gibidir.
+\begin{equation}\label{joint}
+ P_{\rm J}=\frac13+\frac{T}{2}.
+\end{equation}
+\textit{İspat.} $A$ ve $B$ ayrık iki altuzay üzerinde etkir. İkisini birlikte köşegenleştirebiliriz. Bunu $\rho_j$'lerin kendileri için varsaymıyoruz. Her ortak özvektörde etkilerin köşegen girdileri negatif olmayan ve toplamı bir olan ağırlıklardır. Dolayısıyla bir özvektörden alınabilecek katkı, o özvektördeki en büyük farkla sınırlıdır. $A$'nın artı özvektöründe Y'nin katkısı $T/2$, $B$'ninkinde K'nın katkısı $T$ olur. İki eksi özvektörde R'yi seçmek sıfır katkı verir. Kalan altuzayda üç seçim eşdeğerdir. Bu özbazı ölçmek üst sınırı gerçekleştirir. \hfill$\square$
+
+\subsection{Zaman sırasının koyduğu sınır}
+İlk iki kübiti bir laboratuvara, son ikisini başka bir laboratuvara verelim. İlk laboratuvar ikinciye sınırsız klasik bilgi gönderebilir. Başlangıçta paylaşılan dolanıklık ve arada kuantum iletimi yoktur. Her laboratuvar kendi ikilisinde ortak işlem yapabilir. Bu düzen, iki zaman bloğu arasından yalnız klasik kayıt geçebilen bir cihazı kapsar.
+
+\textbf{Önerme 3.} $12|34$ ayrımında yalnız klasik bilgi geçerse aşağıdaki sınır elde edilir.
+\begin{equation}\label{sep}
+ P_{\rm C}=\frac{1+T}{3},\qquad P_{\rm J}-P_{\rm C}=\frac{T}{6}.
+\end{equation}
+\textit{İspat.} Yerel işlemler ve klasik iletişim (LOCC) kullanıldığında her etki pozitif çarpım operatörlerinin toplamı ya da bu toplamların limitidir. Dolayısıyla son iki kübitte kısmi transpoz $\Gamma$ alındığında da pozitiftir (PPT). PPT ölçümlerine genişletme bir üst sınır verir \cite{ppt}. Bu adım, iki yönlü klasik iletişim için bile geçerlidir.
+
+Sonuç indisini atalım. $z=E_{66}+E_{99}$ için pozitiflik $|y|\le 2|E_{69}|\le z$ verir. Kısmi transpoz köşegeni korur ve
+\begin{equation}\label{partial}
+ (|01,01\rangle\langle10,10|)^\Gamma=|01,10\rangle\langle10,01|,
+ \qquad A^\Gamma=B .
+\end{equation}
+eşlemesini yapar. Aynı eşitsizliği $E^\Gamma$ için yazınca $|x|\le z$ çıkar. Şimdi
+\begin{equation}\label{ineq}
+ \max\{0,y,(x+y)/2\}\le(z+y)/2,\qquad \sum_e z_e=2,\quad \sum_e y_e=0 .
+\end{equation}
+Böylece \eqref{score}'deki toplam biri aşmaz. Dört ayrı $X$ okumasının çarpımı artıysa K'yı, eksiyse R'yi seçmek sınıra ulaşır. Artıda K ve Y eşit olasılıklıdır. Bu nedenle Y'yi hiç seçmeyen bir kural da en iyi ortalamayı verebilir. Bu, her sınıftaki başarıyı ayrı ayrı en yükseğe çıkarma koşulunun bulunmadığını hatırlatır. \hfill$\square$
+
+\section{Tek bir kübitin yeterli olduğu ölçüm}\label{memory}
+Birinci kübiti $X$ bazında ölçüp sonucu saklayalım. İkinci kübiti üçüncü gelene kadar tutalım. Sonra orta ikiliyi Bell bazında, en son da dördüncü kübiti $X$ bazında ölçelim. Bell ölçümü, birbiriyle değişmeli $X_2X_3$ ile $C=Z_2Z_3$ gözlenebilirlerinin işaretlerini birlikte verir. Dıştaki iki $X$ işaretini $X_2X_3$ işaretiyle çarpmak $S$ sonucunu verir. Dört gruba ayrılan sonuçlar için $b,c\in\{-1,1\}$ sırasıyla $S,C$ işaretleri olsun.
+\begin{equation}\label{groups}
+ M_{bc}=\tfrac14(I+bS)(I+cC),\quad
+ \operatorname{Tr}(M_{bc}A)=b\,\frac{1-c}{2},\quad
+ \operatorname{Tr}(M_{bc}B)=b\,\frac{1+c}{2}.
+\end{equation}
+Gerçekten, $5,10$ vektörlerinin orta bitleri farklı, $6,9$ vektörlerininki aynıdır. $S$ her çifti kendi içinde değiştirir. $b=-1$ için R kararı verilir. $b=+1$ ise $c=+1$ için K, $c=-1$ için Y seçilir. \eqref{score}'e göre bu dört grup \eqref{joint}'ye ulaşır. Özellikle $13|24$ ayrımında $1,3$ ve $14|23$ ayrımında $2,3$ aynı blokta ölçülebilir. Her iki yerleşimde de ölçülen çiftin $ZZ$ işareti iki altuzayı ayırır. $1,3$ çifti için karar kuralında $c$ yerine bu işaretin tersini kullanırız. Bu kesimlerde ortak optimuma yerel olarak erişilebilir.
+
+\subsection{Belleğin gürültüsü}
+İki zaman bloğu arasında sınırsız klasik iletişime ek olarak bir kez şu tek kübit kanalını kullanabilelim.
+\begin{equation}\label{channel}
+ {\cal N}_\eta(\rho)=\eta\rho+(1-\eta)\Delta_Z(\rho),\quad
+ \Delta_Z(\rho)=\frac{\rho+Z\rho Z}{2},\quad 0\le\eta\le1 .
+\end{equation}
+Gürültü ekseni biliniyor. Yerel işlemler kusursuz. Başka kuantum hattı, önceden paylaşılan dolanıklık, çevreye erişim ya da hata oluştuğunu bildiren bir işaret yok. Her deneme tek kararla biter.
+
+\textbf{Teorem.} Bu koşullarda en iyi başarı aşağıdaki eşitliği sağlar.
+\begin{equation}\label{noisy}
+ P_\eta=P_{\rm C}+\eta\frac{T}{6}=\frac13+\frac{(2+\eta)T}{6}.
+\end{equation}
+\textit{Üst sınır.} Kodlayıcı, çözücü ve karar kuralı sabitlenince başarı, tek kez kullanılan kanalda doğrusaldır. $\eta=0$ için $\Delta_Z$ girdiyi $Z$ bazında ölçüp yalnız sonucu ileterek ve aynı baz durumunu alıcıda hazırlayarak gerçekleştirilebilir \cite{eb}. Bu işlem, girdi yerel bir yardımcı sistemle dolanık olsa bile geçerlidir. Dolayısıyla protokol tek yönlü LOCC'ye indirgenir. $\eta=1$ için bütün işlem bir ortak ölçümdür. Her sabit protokolün başarısı $(1-\eta)P_{\rm C}+\eta P_{\rm J}$ ile sınırlıdır. En iyi protokolü $\eta$'ya göre seçmek de bu sınırı aşamaz.
+
+\textit{Gerçekleştirme.} İkinci kübite depolamadan önce ve sonra Hadamard kapısı uygulayalım. $HZH=X$ olduğundan etkili hata $p=(1-\eta)/2$ olasılıkla $X_2$'dir. Bu hata $S$ işaretini korur ve $C$ işaretini değiştirir. $P_j(b,c)$ gruplandırılmış sonuç olasılığı ise \eqref{groups} şu farkları verir.
+\begin{equation}\label{likelihood}
+ P_{\mathrm K}(b,c)-P_{\mathrm R}(b,c)=\frac{bT}{2}(1+\eta c),\qquad
+ P_{\mathrm Y}(b,c)-P_{\mathrm R}(b,c)=\frac{bT}{2}.
+\end{equation}
+Yukarıdaki karar kuralı her grupta en büyük olasılığı seçer. R'ye göre katkılar $b=-1$ için sıfır, $b=+1$ için sırasıyla $T(1+\eta)/2$ ve $T/2$ olur. Toplamı üçe bölüp $1/3$ ekleyince \eqref{noisy} çıkar. \hfill$\square$
+
+İki Hadamard kapısı kaldırılırsa $Z_2$ hatası $C$'yi koruyup $S$'yi ters çevirir. Bütün ayırt edici matris elemanları ikinci bitte farklı olduğundan $T$ yerini $\eta T$'ye bırakır. Böylece bu doğrudan düzende başarı $1/3+\eta T/2$ olur. $T>0$ için klasik sınırı aşma koşulu $\eta>2/3$'tür. Kodlama varken ise her $\eta>0$ kazanç sağlar. Eşik ölçüm düzenine bağlıdır.
+
+\section{Ne kadar beklemek gerekir?}\label{wait}
+Kaynağın tek adımlık hız belleği çarpanı $\lambda$ ile cihazın bir adımda koruduğu tutarlılık oranı $\mu$ ayrı parametrelerdir. Bekleme sırasında aynı faz sönümü kanalının ardışık etkisi $\eta=\mu^g$ olsun. Her adımda ara müdahale yapılmaz. İki blok arasında erişilebilen tek kanal bu bileşkedir. Klasik okumaya göre ek kazanç
+\begin{equation}\label{gain}
+ G(g)=P_{\mu^g}-P_{\rm C}=\frac{T_0}{6}\mu^g(1-\lambda^g).
+\end{equation}
+$T_0>0$ ve $0<\lambda,\mu<1$ olsun. $g$'yi önce sürekli ele alalım. Türev, pozitif bir çarpan dışında $\ln\mu-\lambda^g\ln(\lambda\mu)$ olur. Bu ifade pozitiften negatife bir kez geçer. Buna göre
+\begin{equation}\label{peak}
+ g_* = \frac{\ln[\ln\mu/\ln(\lambda\mu)]}{\ln\lambda},\qquad
+ g_{\rm opt}\in\{\lfloor g_*\rfloor,\lceil g_*\rceil\}.
+\end{equation}
+İki komşunun kazançlarını karşılaştırmak gerekir. Örneğin $\lambda=1/2$ ve $\mu=2/3$ için $g=1$ ve $g=2$ aynı kazancı verir. $\mu=1$ için kazanç $T/6$'dır. $\mu=0$ ve pozitif beklemede kazanç sıfırdır. Bekleme yoksa $T=0$ olur. $a=0$, $s=1$ veya $q=1$ durumlarında da üç yasa bu kayıtlarda ayırt edilemez.
+
+\subsection{Sayısal örnek}
+Örnekte $s=4/5$, $q=3/4$, $v=9/10$, $a=1/2$ ve $d=2$ alalım. $g=3$ için $T=12446217/4000000000=0{,}00311155425$ olur. Tablo~\ref{numbers}'de bekleme sabit, kanal değişkendir. Kusursuz belleğin kazancı $0{,}051859$ yüzde puandır. Bir milyon bağımsız denemede beklenen fark yaklaşık $519$ ek doğru karardır.
+
+\begin{table}[htbp]\centering\small
+\caption{Sabit $g=3$ için başarı olasılıkları. Son sütun kodlanmış düzen ile klasik okuma arasındaki olasılık farkıdır.}\label{numbers}
+\begin{tabular}{crrrr}\toprule
+$\eta$ & Klasik & Doğrudan & Kodlanmış & Kazanç \\
+\midrule
+$0$ & $0{,}334370518$ & $0{,}333333333$ & $0{,}334370518$ & $0{,}000000000$ \\
+$1/2$ & $0{,}334370518$ & $0{,}334111222$ & $0{,}334629814$ & $0{,}000259296$ \\
+$2/3$ & $0{,}334370518$ & $0{,}334370518$ & $0{,}334716246$ & $0{,}000345728$ \\
+$1$ & $0{,}334370518$ & $0{,}334889110$ & $0{,}334889110$ & $0{,}000518592$ \\
+\bottomrule\end{tabular}
+\end{table}
+
+Şimdi cihaz için ayrıca $\mu=0{,}9$ seçelim. Bu örnekte kaynağın $\lambda=0{,}9$ çarpanı aynı sayıdır. $x=0{,}9^g$ ile
+\begin{equation}\label{special}
+ G(g)=\frac{T_0}{6}x(1-x),\qquad
+ P_{\mu^g}=\frac13+\frac{T_0}{6}(2-x-x^2).
+\end{equation}
+Sürekli tepe $g_*=6{,}5788$ yakınındadır. $g=6$ ve $7$ için kazançlar sırasıyla $0{,}000476515$ ve $0{,}000477505$ olur. Toplam başarı ise $x$ azaldıkça artar ve $1/3+T_0/3$ sınırına yaklaşır. Şekil~\ref{figwait}'deki iki soru farklı deney tasarımlarına götürür. Belleğin etkisini göstermek için yedi adım seçilir. Tek denemedeki toplam doğruluğu artırmak için bu örnekte izin verilen en uzun bekleme yeğlenir. Birim zaman başına doğru karar sayısı ayrıca bir süre maliyeti gerektirir.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.98\linewidth]{figures/wait_TR.pdf}
+\caption{Aynı bekleme taramasının iki görünümü. Solda üç aday arasında doğru seçim yüzdesi, sağda iki düzen arasındaki fark yüzde puanla veriliyor. Noktalar tam sayı takvimlerine aittir. Çizgiler gözle takibi kolaylaştırır.}\label{figwait}
+\end{figure}
+
+\section{Yeniden üretim ve ölçülebilirlik}\label{check}
+\subsection{Yol toplamından karar olasılığına}
+Kod, \eqref{diff}'ü girdi olarak kullanmadan yoğunluk matrislerini kurar. Her yenilenmede yeni düzgün açıya ayrı bir indis, her bağımsız hız çekimine de yeni bir hız indisi verir. Bir yön değişimi hız indisini korur ve sonraki artışın işaretini değiştirir. Her düzgün açının işaret toplamı sıfırsa bağımsız hızların tam sayı katsayıları $n_j$ için beklenti $q^{\sum_j|n_j|}$ olur. Böylece ayrık olay yolları sayılırken sürekli değişkenler tam olarak ortalanır.
+
+Ana örnekte K, R ve Y için sırasıyla $128$, $2187$ ve $2187$ yol vardır. On iki parametre kümesindeki $36$ matriste, farkların her elemanı tam kesirlerle \eqref{diff}'e karşı sınandı. Dört sınır örneğinde $T=0$ elde edildi. Her kümede üç ikili iz uzaklığı ve $16$ ayrı $X/Y$ ayarı denetlendi. Ortak optimum için farkların özbazındaki her bileşenin en büyük değerini alan $U$ operatörünü kurduk. Buradaki farklar $0$, $TB$ ve $T(A+B)/2$'dir. $D=(\rho_{\mathrm R}+U)/3$ için $D-\rho_j/3\ge0$ ve $\operatorname{Tr}D=P_{\rm J}$ koşullarını denetledik.
+
+Ana örnekte altı Bell yerleşiminden $12|34$ ayrımını geçen dördü ortak optimumu verdi. Ekvator düzlemindeki $200\,000$ rastgele yerel ayar ile sayısal eniyilemede klasik sınır aşılmadı. Sınırın kanıtı \eqref{ineq}'tir. Bellek kanalında $102$ ayrı $\eta$ değeri için $16$ sonucun her biri en büyük olabilirlik kararıyla karşılaştırıldı. Sayısal testlerde mutlak tolerans $10^{-12}$'dir. Bekleme tablosu $0$ ile $100$ arasındaki tam sayılarda kapalı formdan hesaplandı. Sekiz $(\lambda,\mu)$ çifti için tam sayılı tepe ayrıca denetlendi. Hesap paketindeki betik sekiz CSV tablosunu ve sonuç özetini geçici bir dizinde yeniden üretip kayıtlı dosyalarla karşılaştırır.
+
+\subsection{Başarı farkını ölçmenin bedeli}
+Laboratuvarda her deneme için bir yasa çekelim ve etiketini karar anına kadar gizleyelim. İki ölçüm kolunda bağımsız geçmişler ve eşit sayıda deneme kullanalım. Etiketi karar sonrasında açıp başarıları sayalım. $g=3$ için $p_0=P_{\rm C}$, $p_1=P_{\rm J}$ ve $\bar p=(p_0+p_1)/2$ alalım. İki yanlı $0{,}05$ anlamlılık ve $0{,}80$ güç için bağımsız iki oranın normal yaklaşımı kol başına şu büyüklüğü verir. $z_w$ standart normal dağılımın $w$ düzeyindeki kantilidir.
+\begin{equation}\label{size}
+ n\simeq\frac{\left[z_{0{,}975}\sqrt{2\bar p(1-\bar p)}
+ +z_{0{,}80}\sqrt{p_0(1-p_0)+p_1(1-p_1)}\right]^2}{(p_1-p_0)^2}.
+\end{equation}
+Yaklaşık $13$ milyon deneme gerekir. $p_1=P_{1/2}$ seçilirse bu sayı yaklaşık $52$ milyona çıkar. Bunlar tasarım tahminleridir. Laboratuvar verisi kullanılmadı. Birbirine bağımlı geçmişler, kapı hataları, kayıp ya da etiket sızıntısı ayrı bir analiz gerektirir. Etiket bilinmeyen tek bir kaynaktan çok sayıda kopyayla yasa çıkarımı yapmak da farklı bir problemdir.
+
+\section{Kısmi bellek ve kozmolojik yorum}
+İkinci kübiti saklamak, kaynağın açısal hızı geleceğe taşıma olasılığını değiştirmiyor. Ölçüm cihazı bu kübiti koruduğunda, sonraki kaydın yardımıyla iki farklı türde bilgiyi birlikte okuyabiliyor. Bunu sınamanın bir yolu, aynı kaynak istatistikleriyle yalnız cihazın depolama koşullarını değiştirmektir. Sabit $g$ için \eqref{noisy} kodlanmış başarıda doğrusal bir değişim öngörür. Eğimin bağımsız ikili ölçümlerden elde edilen $T/6$ ile uyuşmaması, ortak kaynak ve kanal varsayımlarını yeniden incelemeyi gerektirir. Tek başına sapma, hangi varsayımın bozulduğunu söylemez.
+
+Döngüsel kozmolojide benzer bir ayrım, önceki evreden kalan bir kip ile geçiş sırasında yeniden uyarılan aynı kip arasında ortaya çıkar \cite{p75,p79}. Bu benzetmeyi ölçüme çevirmek için geçişin iki yanında tanımlı bir taşıyıcı, onu okuyabilecek gözlenebilirler ve okumanın bilgiyi nasıl değiştirdiğini veren bir aktarım modeli gerekir. Aynı göğün farklı bölgelerini bağımsız denemeler saymak için ortak başlangıç koşulları da hesaba katılmalıdır. Dört kübitli düzen bu fiziksel bağlantıları kurmaz.
+
+Kural Önceliği Hipotezi (TH-000) açısından korunmuş bir değişkeni saptamak ile bu değişkenin neden belirli bir kurala uyduğunu açıklamak ayrı sorulardır \cite{p82,p83}. Buradaki üç olasılık yalnız hızın güncellenmesine aittir. Amaçlı bir seçimin ve rakip açıklamaların ölçüm sonuçlarına hangi farklı olasılıkları vereceğini tanımlamadık \cite{p84}. Hesabımız bir yaratıcıya olasılık atamaz.
+
+\section{Sonuç}
+Bu ailede bir çifti ayırmak için en iyi yerel ayarı bilmek, üç adayı aynı denemede en iyi biçimde ayırmaya yetmiyor. İkinci kaydı tek bir kübit olarak tutmanın kesin getirisi, seçilen faz sönümü modelinde $\eta T/6$'dır. Aynı fiziksel kaynakla elde edilen kararların doğruluğu cihazın sakladığı bilgiye bağlıdır. Kazancı en büyük yapan bekleme ile doğru karar sayısını en büyük yapan bekleme bu nedenle farklı olabilir.
+
+\section*{Katkı beyanı}
+Makalenin hazırlanmasında yapay zeka araçları da kullanılmıştır.
+\clearpage
+\begin{thebibliography}{99}\small
+\bibitem{p87} T. Hakani, \href{https://doi.org/10.5281/zenodo.25426731}{What Does the Fourth Record Tell Us?}, Cyclic Cosmology Series 87 (2026).
+\bibitem{cdh} E. Chitambar, R. Duan and M.-H. Hsieh, \href{https://arxiv.org/abs/1308.1737}{When Do Local Operations and Classical Communication Suffice for Two-Qubit State Discrimination?}, IEEE Trans. Inf. Theory 60, 1549--1561 (2014).
+\bibitem{hk} D. Ha and Y. Kwon, \href{https://doi.org/10.1038/s41534-021-00415-0}{Quantum nonlocality without entanglement: explicit dependence on prior probabilities of nonorthogonal mirror-symmetric states}, npj Quantum Inf. 7, 81 (2021).
+\bibitem{bc} R. Blume-Kohout, S. Croke and M. Zwolak, \href{https://doi.org/10.1038/srep01800}{Quantum data gathering}, Sci. Rep. 3, 1800 (2013).
+\bibitem{blue} J. Blue, Z. E. Chin, V. S. Oros and I. L. Chuang, \href{https://arxiv.org/abs/2610.03659}{Quantum Codeword Sensing}, arXiv:2610.03659 (2026).
+\bibitem{watrous} J. Watrous, \href{https://johnwatrous.com/wp-content/uploads/TQI.pdf}{The Theory of Quantum Information}, Cambridge University Press, Theorem 3.4 (2018).
+\bibitem{ppt} D. Ha and J. S. Kim, \href{https://doi.org/10.1103/PhysRevA.107.052410}{Bipartite quantum state discrimination and decomposable entanglement witness}, Phys. Rev. A 107, 052410 (2023).
+\bibitem{eb} M. Horodecki, P. W. Shor and M. B. Ruskai, \href{https://doi.org/10.1142/S0129055X03001709}{Entanglement Breaking Channels}, Rev. Math. Phys. 15, 629--641 (2003).
+\bibitem{p75} T. Hakani, \href{https://doi.org/10.5281/zenodo.25376613}{Cyclic Cosmology Series 75} (2026).
+\bibitem{p79} T. Hakani, \href{https://doi.org/10.5281/zenodo.25409094}{Cyclic Cosmology Series 79} (2026).
+\bibitem{p82} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417053}{Cyclic Cosmology Series 82} (2026).
+\bibitem{p83} T. Hakani, \href{https://doi.org/10.5281/zenodo.25417909}{Cyclic Cosmology Series 83} (2026).
+\bibitem{p84} T. Hakani, \href{https://doi.org/10.5281/zenodo.25419558}{Cyclic Cosmology Series 84} (2026).
+\end{thebibliography}
