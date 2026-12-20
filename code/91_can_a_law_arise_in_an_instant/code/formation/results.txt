@@ -1,0 +1,23 @@
+Expected completion time, m = 2 3
+Expected completion time, m = 3 11/2
+4 3/32 0.0937500000
+8 5103/8192 0.6229248047
+12 1834503/2097152 0.8747591972
+16 515396703/536870912 0.9600011688
+24 35043169903503/35184372088832 0.9959867925
+32 2304916502340493503/2305843009213693952 0.9995981917
+Expected completion time, m = 4 25/3
+Input sequences, joint deterministic trials per model, discrepancies: 4096 65536 0
+2 passes through 4 contexts: fresh agreement with first pass 1/16
+stay, chance of change and 20 subsequent stays 0 0.0000000000
+stay, chance of change and 20 subsequent stays 1/2 0.0000004768
+stay, chance of change and 20 subsequent stays 9/10 0.0121576655
+stay, chance of change and 20 subsequent stays 1 0.0000000000
+Expected changes in 4 independent resampled entries vs pre-drawn intact map 2
+Instant uniform table / symmetric prior / known goal / known impersonal rule / fresh outputs: target twice
+1/16 1/2 1 1 1/256
+complete passes / log2 G-to-F / log2 G-to-R / log2 G-to-L 1 4 4 0
+complete passes / log2 G-to-F / log2 G-to-R / log2 G-to-L 2 4 8 0
+complete passes / log2 G-to-F / log2 G-to-R / log2 G-to-L 5 4 20 0
+complete passes / log2 G-to-F / log2 G-to-R / log2 G-to-L 10 4 40 0
+Chance of matching an independent uniform target 1/16 (any rule independent of target)
