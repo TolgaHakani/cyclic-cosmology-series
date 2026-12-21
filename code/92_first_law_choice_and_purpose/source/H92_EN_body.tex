@@ -1,0 +1,228 @@
+\title{The First Physical Law, Choice and Purpose\\What Does a Choice Reveal About Its Source?}
+\author{Tolga Hakani}
+\maketitle
+\begin{abstract}
+Does a choice tell us as much about the origin of a goal as it does about the goal being pursued? Starting from the question of what gives the first physical law its force, we separate these two inferences. We drop the exact exchange assumption of Paper 91, determine the largest probability contrast accessible in a single-qubit measurement and derive the least sensitivity required by an observed contrast. An invariant measurement can distinguish preparations if they already differ along the invariant axis. We connect this result to a binary choice model. Under a shared response rule the observed gap factors into a difference in goal frequencies and a difference in responses to the goals. When the two sources implement the same goal differently, we obtain a sharp upper bound in place of that product. Reversed assignments, a null control and an archival example show which information discriminates between explanations. All computational checks use synthetic data. If an agent and an impersonal principle implement the same goals in the same way, these observations cannot identify their origin.
+\end{abstract}
+\noindent\textbf{Keywords} \quad Laws of nature, purpose, distinguishability, partial memory, qubit.
+
+\section{One letter, two reasons}
+Only one letter can be saved from a burning archive. The letter that survives is both the family's last keepsake and the most valuable item in the collection. Can a witness infer whether the archivist cared more about family history or market value? A choice between a family letter of little monetary value and a valuable document unrelated to the family would tell us more. We would still need to establish that the archivist knew their value, could reach either document and had no backup copy.
+
+The example sharpens a question about the first physical law. If a physical order allows records of the past to survive, under what conditions may we infer that this order was chosen to preserve records? A harder question follows. How could we tell whether an order consistent with this goal arose from a source that adopted the goal for itself?
+
+\textbf{What changes after Paper 91.} The earlier study examined what gives a first law its force. It also established the accessible contrast $rD$ for two preparations exchanged exactly by a symmetry \cite[Sec.~19.3]{h91}. We now relax that preparation condition. If the same transformation does not exchange the states exactly, a contrast can survive even at $r=0$. We calculate how much sensitivity the apparatus must contribute and pose the corresponding question for choice. When a change of goal and a change of implementation can account for the same observation, which change is necessary?
+
+\section{The onset of validity and explanatory priority}
+If a law has a first instant of validity, call its application at that instant to conditions not yet realized \emph{full force at onset}. The definition leaves open whether there was a first instant. A record of the first physical event tells us what happened. The scope of the law also specifies what could not have happened under other conditions. Extrapolating an equation beyond the observed past does not establish that we have observed the onset of its validity \cite{smeenk}.
+
+Consider a finite deterministic example with $m$ possible responses to each of $n$ conditions. If a consistent record fixes $k$ distinct conditions, the number of functions compatible with the record is
+\begin{equation}N=m^{n-k}.\end{equation}
+The response at each remaining condition can be chosen independently. With four conditions and two responses, observing two conditions leaves four rules. Repeating those observations indefinitely does not reduce this count. If we independently know that the rule is constant, one observation suffices.
+
+\textbf{Uniqueness criterion.} Let $F$ be the candidate class and $S$ the observed conditions. Every consistent record has at most one extension in $F$ if and only if each pair of distinct candidates differs somewhere on $S$. Indeed, two candidates that never differ on $S$ produce a common record. Conversely, two extensions of a record agree on $S$. Existence also requires compatibility with $F$.
+
+The Rule Priority Hypothesis (TH-000) distinguishes temporal order from explanatory order. An infinite past could cover every condition and thus disclose every value of the rule. Yet deriving each cycle from its predecessor by appeal to the same law $L$ does not explain the validity of $L$ merely by repeating the derivation. A Humean account that infers a system of laws from the totality of events offers a different explanation. We return to it below.
+
+\section{TH-qubit without exact exchange}
+\subsection{A fixed outcome on one copy}
+The apparatus receives one qubit per trial with no other channel carrying the preparation label. We compare the probability of a fixed outcome of a binary measurement. Relabeling the outcomes after the transformation would define a different problem. Our treatment draws on state discrimination, restricted measurements and symmetry-dependent information \cite{wat,matt,marv}.
+
+Let $I$ denote the identity and $\boldsymbol{\sigma}=(X,Y,Z)$ the Pauli matrices. The Bloch vectors $u,v$ have norms at most one. Conjugation by $X$ gives a half turn about the $x$ axis. Resolve the half-difference into components parallel and perpendicular to that axis.
+\begin{align}
+ \rho_+&=(I+u\cdot\boldsymbol{\sigma})/2,\qquad \rho_-=(I+v\cdot\boldsymbol{\sigma})/2,\qquad h=(u-v)/2,\\
+ A&=|h_x|,\qquad B=\sqrt{h_y^2+h_z^2},\qquad D=\sqrt{A^2+B^2}.
+\end{align}
+The eigenvalues of $\rho_+-\rho_-=h\cdot\boldsymbol{\sigma}$ are $\pm D$, so $D$ is the trace distance. For an effect $0\le M\le I$ representing one outcome, define contrast and sensitivity by
+\begin{equation} c(M)=|\mathrm{Tr}[M(\rho_+-\rho_-)]|,\qquad a(M)=\|M-XMX\|_\infty .\end{equation}
+Here the infinity norm is the operator norm. For $0\le r\le1$ let $K(r)$ be the largest $c(M)$ subject to $a(M)\le r$. With equal prior weights the best binary guessing probability is $(1+K(r))/2$. The parameter $r$ is an allowed upper limit.
+
+\subsection{Accessible contrast}
+\textbf{Proposition 1.} If $D=0$ then $K=0$. For $D>0$,
+\begin{equation}\label{eq:k}
+K(r)=\begin{cases}A\sqrt{1-r^2}+Br,&0\le r<B/D,\\D,&B/D\le r\le1.\end{cases}
+\end{equation}
+\textit{Proof.} Write $M=(sI+m\cdot\boldsymbol{\sigma})/2$. Its eigenvalues are $(s\pm\|m\|)/2$, so feasibility is equivalent to $\|m\|\le\min(s,2-s)\le1$. Since $s$ cancels in the contrast, we can set $s=1$ for the same $m$. Conjugation by $X$ reverses the signs of $m_y$ and $m_z$. Hence
+\begin{equation} c(M)=|m\cdot h|,\qquad a(M)=t=\sqrt{m_y^2+m_z^2}.\end{equation}
+At fixed $t$, $|m_x|\le\sqrt{1-t^2}$. Aligning the perpendicular projections and choosing the axial sign so that the two terms add attains the Cauchy--Schwarz bound. A zero component needs no direction.
+\begin{equation} K(r)=\max_{0\le t\le r}\left(A\sqrt{1-t^2}+Bt\right).\end{equation}
+The angle between $(\sqrt{1-t^2},t)$ and $(A,B)$ decreases until $t=B/D$. There the value is $D$. A larger upper limit still permits this measurement, which proves both branches. $\square$
+
+Exact exchange implies $v=(u_x,-u_y,-u_z)$, hence $A=0$ and $K(r)=rD$. The converse fails. For $u=(0,1/2,0)$ and $v=(0,1/10,0)$, we have $A=0$ and $B=1/5$, yet $X$ does not map one preparation to the other.
+
+\textbf{The new case.} $K(0)=A$. Take $u=0.06\,(1,0,0)$ and $v=(0,0,0)$. The positive outcome of an $X$ measurement has invariant effect $M=(I+X)/2$. Its probabilities are $0.53$ and $0.50$. All three percentage points come from preparation. The exchange condition of Paper 91 is absent, so its bound remains intact.
+
+\subsection{The inverse question and preparation error}
+\textbf{Corollary 1.} For $0\le c\le A$ the least required sensitivity is zero. For $A<c\le D$,
+\begin{equation}\label{eq:min}r_{\min}(c)=\frac{Bc-A\sqrt{D^2-c^2}}{D^2}.\end{equation}
+A contrast $c>D$ is incompatible with the model. For $0<c\le A$, attenuate the axial measurement by $c/A$. A fixed output suffices for zero contrast. For $c>A$, set $A=D\cos\phi$, $B=D\sin\phi$ and $t=\sin\psi$, with both angles in the first quadrant. The objective $D\cos(\phi-\psi)$ first reaches the target at $\psi=\phi-\arccos(c/D)$. Its sine gives \eqref{eq:min}.
+
+For $A=0.30$, $B=0.40$ and $D=0.50$, saturation occurs at $r=0.80$. Extending the first branch to $r=1$ yields $0.40$, even though the measurement at $0.80$ remains available and yields $0.50$. A contrast $c=0.45$ requires $r_{\min}=0.45847$ to five decimal places.
+
+\begin{center}
+\begin{tikzpicture}[x=10.4cm,y=4.96cm,font=\small]
+\draw[->] (0,0) -- (1.065,0) node[below] {$r$};
+\draw[->] (0,0) -- (0,0.62) node[left] {$K$};
+\foreach \x/\t in {0/0,0.2/{0.2},0.4/{0.4},0.6/{0.6},0.8/{0.8},1/1}
+{\draw[black!16] (\x,0)--(\x,.55);\node[below] at (\x,0) {$\t$};}
+\draw[black!25] (0,.3)--(1,.3);
+\draw[black!25] (0,.5)--(1,.5);
+\draw[black!45,dashed] (.8,0)--(.8,.5);
+\node[left] at (0,.3) {$0.30$};
+\node[left] at (0,.5) {$0.50$};
+\draw[black!62,thick,dashed] (0,0)--(1,.5);
+\draw[teal!80!black,line width=1.4pt,domain=0:.8,samples=70] plot (\x,{.3*sqrt(1-\x*\x)+.4*\x});
+\draw[teal!80!black,line width=1.4pt] (.8,.5)--(1,.5);
+\fill[teal!80!black] (0,.3) circle[radius=1.8pt] (.8,.5) circle[radius=1.8pt];
+\node[teal!80!black] at (.32,.558) {$A=0.30,\ B=0.40$};
+\node[fill=white,inner sep=1pt] at (.46,.145) {$K=rD$};
+\end{tikzpicture}
+\captionof{figure}{Both examples have $D=0.50$. The dashed line shows exact exchange. The solid curve includes an invariant preparation component and saturates at $r=0.80$.}
+\end{center}
+
+Suppose $\|h-\widehat h\|\le\eta$ and $|c-\widehat c|\le\delta$ hold jointly. For every feasible measurement,
+\begin{equation}\big||m\cdot h|-|m\cdot\widehat h|\big|\le\|m\|\|h-\widehat h\|\le\eta.\end{equation}
+Taking maxima over the same class preserves this bound. For the estimated preparations the conservative target is $\max(0,\widehat c-\delta-\eta)$. With $\eta=\delta=0.01$ in the example, the target drops to $0.43$ and the necessary lower bound to about $0.38182$. This argument no longer rules out a calibration of $r\le0.40$. The error allowances are illustrative.
+
+\section{Inferring goal frequencies from choices}
+\subsection{Goal, source and observation}
+Return to the archive. Write $s=0,1$ for two sources of decisions, such as two programs whose responses we can compare. Criterion $G=0$ gives priority to market value, while $G=1$ gives priority to family memory. The decision variable $Y=1$ means that the document on the left is chosen. It is unrelated to the Pauli matrices above. The context $x$ includes position, access and cost.
+
+Defining a goal as a behavioral criterion carries no commitment to consciousness. Work on inverse planning, goal recognition and intention makes explicit the role of assumptions about knowledge and decision mechanisms in reasoning back from action \cite{baker,keren,ward,bellot}. A goal compatible with an outcome need not have been the reason for bringing it about.
+
+For fixed $x$, put $\theta_s=P(G=1\mid s,x)$ and $p_s=P(Y=1\mid s,x)$. Initially assume the response $k_g=P(Y=1\mid G=g,s,x)$ is independent of $s$. Responses are defined for each goal, if necessary through separate trials that assign it. Total probability and subtraction give
+\begin{align}
+p_s&=k_0+\theta_s(k_1-k_0),\\
+\Delta:=|p_1-p_0|&=\alpha|k_1-k_0|,\qquad \alpha:=|\theta_1-\theta_0|.\label{eq:prod}
+\end{align}
+If $k_0\ne k_1$ and both are independently known, then $\theta_s=(p_s-k_0)/(k_1-k_0)$. This is the binary case of a shift in class proportions with unchanged conditional responses \cite{lipton}. If $k_1=k_0$, the observation cannot discriminate goals. If $\alpha=0$, even perfect goal readout cannot distinguish sources using this choice.
+
+\subsection{Reversal and a null control}
+Place the family document first on the left and then on the right, opposite the valuable document. In a third condition both goals are indifferent between the documents and a fair draw is stipulated. Hold $\theta_0=0.20$ and $\theta_1=0.80$ fixed across contexts.
+\begin{center}
+\begin{tabular}{lrrrrr}\toprule
+Condition & $k_0$ & $k_1$ & $p_0$ & $p_1$ & $p_1-p_0$\\\midrule
+Family document on left & $0.10$&$0.90$&$0.26$&$0.74$&$+0.48$\\
+Family document on right & $0.90$&$0.10$&$0.74$&$0.26$&$-0.48$\\
+Null control & $0.50$&$0.50$&$0.50$&$0.50$&$0.00$\\\bottomrule
+\end{tabular}
+\captionof{table}{Synthetic choice probabilities. Both sources face the same documents in each condition.}
+\end{center}
+In the first row a left choice is nine times as likely under the family goal as under its rival. This likelihood ratio does not supply a posterior probability for the goal on that trial. Pooling the first two rows equally gives $p=0.50$ for both sources. Yet dividing the signed difference by $k_1-k_0$ yields $0.60$ in each setting. Disagreement beyond uncertainty between these ratios, or a nonzero control contrast, challenges the joint model of stable goal frequencies and common responses.
+
+\section{What if implementation also changes?}
+Now write the response as $k_{sg}$. Let $d$ bound the effect of changing goals within a source and $\varepsilon$ the effect of changing sources at a fixed goal. Both limits lie in $[0,1]$ and require calibration independent of the choices being explained.
+\begin{equation}\max_s|k_{s1}-k_{s0}|\le d,\qquad\max_g|k_{1g}-k_{0g}|\le\varepsilon.\end{equation}
+
+\textbf{Proposition 2.} The following bound is sharp over this class of binary response tables.
+\begin{equation}\label{eq:sharp}\boxed{\Delta\le\varepsilon+\alpha\min(d,1-\varepsilon).}\end{equation}
+\textit{Proof.} The common mass of the goal distributions is $1-\alpha$. For instance, when $\theta_1\ge\theta_0$ this mass is $\theta_0$ at $G=1$ and $1-\theta_1$ at $G=0$. On that part the two sources' responses to the same goal differ by at most $\varepsilon$. On the remaining mass $\alpha$, both source and goal change. Changing the source first and the goal second bounds the difference by $\varepsilon+d$ by the triangle inequality. A probability difference also cannot exceed one. Hence
+\begin{equation}\Delta\le(1-\alpha)\varepsilon+\alpha\min(1,\varepsilon+d).\end{equation}
+This is \eqref{eq:sharp}. Put $m_*=\min(d,1-\varepsilon)$. The following table has valid conditional probabilities:
+\begin{equation}
+(k_{sg})=\begin{pmatrix}0&m_*\\\varepsilon&\varepsilon+m_*\end{pmatrix},
+\qquad(\theta_0,\theta_1)=(0,\alpha).
+\end{equation}
+Then $p_0=0$ and $p_1=\varepsilon+\alpha m_*$. This attains equality for every permitted triple. $\square$
+
+If the absolute error of the measured gap is bounded by $\delta_\Delta$ and $m_*>0$, then
+\begin{equation}\label{eq:lower}\alpha\ge\frac{\max(0,\widehat\Delta-\delta_\Delta-\varepsilon)}{m_*}.\end{equation}
+A right-hand side above one contradicts the calibrated model. If $m_*=0$, then $\Delta\le\varepsilon$ and this argument yields no positive lower bound. For $\widehat\Delta=0.60$, $\varepsilon=0.10$ and $d=0.95$, the lower bound is $5/9$ without error and $8/15$ with an allowance of $0.02$. These quantities concern differences in active goal frequencies in synthetic decision sources.
+
+The argument combines contraction in a common channel \cite{poly} with the common-mass bound for perturbed conditionals \cite[Thm.~2]{abate}. Normalizing total variation to $[0,1]$, the two-stage common-mass bound is $1-(1-\alpha)(1-\varepsilon)$. Taking the smaller of that expression and $\varepsilon+\alpha d$ yields \eqref{eq:sharp}. The binary witness rules out a smaller uniform bound under these assumptions. We make no claim of priority for these connections.
+
+\section{Where the two calculations meet}
+Consider an experiment in which commands $G=0,1$ represent the two goals. Encode them in $\rho_-$ and $\rho_+$ respectively. Both sources use the same encoding. The apparatus receives a single qubit and cannot see the source label. This construction requires no assumption that goals have a quantum nature. A command is a classical variable that a laboratory could control.
+\begin{align}
+\sigma_s&=(1-\theta_s)\rho_-+\theta_s\rho_+,\\
+\sigma_1-\sigma_0&=(\theta_1-\theta_0)(\rho_+-\rho_-),\\
+K_{\rm src}(r)&:=\max_{a(M)\le r}|\mathrm{Tr}[M(\sigma_1-\sigma_0)]|=\alpha K(r).\label{eq:src}
+\end{align}
+The last step uses linearity of the trace. A fixed effect gives contrast $\alpha c(M)$, so the factor $\alpha$ passes outside the maximization over feasible effects. Implementation drift is zero here. We do not assert that this qubit apparatus can realize every table in Proposition 2.
+
+\textbf{Two limits in the same model.} With exact exchange and $D=1$, take $\alpha=0.60$ and $r=0.80$. The maximal command contrast is $0.80$ and the maximal source contrast is $0.48$. With equally frequent sources the latter gives $74\%$ correct guesses. If $\alpha=0$, source identification remains at $50\%$ however well the commands can be distinguished.
+
+\textbf{How preparation differences reach the source comparison.} In the $0.53$ versus $0.50$ example of Section 3, $K=0.03$ at $r=0$. With the same goal-frequency difference of $0.60$, the source contrast is $0.018$. Thus even at zero sensitivity a gap of $1.8$ percentage points can survive. The sources use the commands at different rates, and the preparations carry this information along the invariant axis.
+
+\subsection{Randomization and partial memory}
+For the equally weighted $\pm y$ preparations of Paper 91, measurements along $X$ and $Y$ have the same pooled positive rate. Keeping the preparation labels gives conditional probabilities $1/2,1/2$ for $X$ and $1,0$ for $Y$ \cite[Table~11]{h91}. Discarding context from the first two rows of the choice table loses information in the same way.
+
+If the first outcome has probability $p_s$, suppose a reporter records a positive result with probability $a$ after that outcome and $b$ otherwise. With no other source information the same $a,b$ apply to both sources.
+\begin{equation}q_s=b+(a-b)p_s,\qquad |q_1-q_0|=|a-b|\Delta\le\Delta.\end{equation}
+A draw can generate a new outcome but cannot increase source contrast. Partial memory changes the premise if it carries a past record correlated with the source. We propose preserving the contents of memory while shuffling which trial receives each record. All conditions other than the pairing must be held fixed.
+
+\section{Two control examples}
+\subsection{Fixed value and changing risk of loss}
+Let $g$ be the gain from preserving a record and $c$ its energy cost. Here $c$ denotes cost only. Let $z=0$ when a backup exists and $z=1$ for a last copy. Preserve the record exactly when $w_zg>c$ and save energy on ties. We constructed 64 cases using $g\in\{4,8,12,16\}$ and $c\in\{1,3,\ldots,15\}$. We generated the reference decisions with $w_0=1/2$, $w_1=2$.
+
+Take the effective weight to be the product $w_z=v_zq_z$ of value and the risk of loss used by the decision procedure. One model varies value with $q_z=1$. Another holds $v=2$ and varies only risk from $1/4$ to $1$. A third applies $g>2c$ with a backup and $2g>c$ otherwise. They agree for every positive $(g,c)$. We also checked this identity on 8064 additional inputs. Distinguishing value from belief requires further information \cite{tsakas}.
+
+\begin{center}
+\begin{tabular}{lccc}\toprule
+Rule & Valid cue & Reversed cue & Fixed risk\\\midrule
+Follow the cue & 64 & 28 & 28\\
+Single threshold $w=1$ & 46 & 46 & 46\\
+Fixed conditional instruction &64&64&64\\
+Fixed value, variable risk &64&64&46\\\bottomrule
+\end{tabular}
+\captionof{table}{Matches to the reference on the same 64 cases in each column. The cue is $z$ in the first column and $1-z$ elsewhere. The final column additionally intervenes only on the risk input.}
+\end{center}
+
+Of the 32 pairs, 18 change response with backup status. Any rule blind to this information makes at least 18 errors. Reversing the cue makes both responses wrong in these pairs, leaving $64-36=28$ matches. Clamping only the risk model's input at $1/2$ is a simulated intervention. Its independence from the other mechanisms would need separate verification.
+
+Each decision to preserve gives $w_z>c/g$ and each refusal gives $w_z\le c/g$. The tight intervals and resulting ratio are
+\begin{equation}
+7/16<w_0\le9/16,\qquad15/8<w_1\le9/4,\qquad w_1/w_0>10/3 .
+\end{equation}
+An independent bound $q_1/q_0\le R$ on positive risks implies $v_1/v_0>10/(3R)$. At $R=2$ the ratio exceeds $5/3$. At $R=4$ a constant value remains possible. A single additional case can separate some thresholds. For example, $0.50$ and $0.55$ at $z=0$ fit the same cases but predict opposite decisions when $g=40$, $c=21$.
+
+We ordered all $c/g$ thresholds and counted mismatches on the intervening half-open intervals. Even allowing six mismatches, the infimum of the effective ratio is two and is not attained. Hence $R=2$ still requires $v_1>v_0$. At seven mismatches, $v=2$, $q_0=0.275$ and $q_1=0.55$ suffice. The risk used in the decision need not equal the actual frequency of loss.
+
+\subsection{Preserving a record and making it readable}
+Two independent fair classical bits $B,C$ are stored as $BC$ or $CB$. The writer knows in advance which bit will be requested and which single slot the reader can access. Order is independent of bit values and is disclosed to the reader. Both layouts preserve all information. The best success rate is $1$ if the target is visible and $1/2$ by independence otherwise. A fair draw gives $3/4$. Opening both slots removes the gap.
+
+This task differs from encoding two bits into one qubit before learning which bit will be requested. A fixed instruction to put the requested bit in the visible slot succeeds in all four question and slot combinations. Adaptation to the reader does not identify who adopted the instruction.
+
+\section{Computational checks and a proposed experiment}
+We optimized directly over the scalar and three vector components of the effect under positivity constraints. Over twenty cases the largest absolute deviation from Proposition 1 was below $1.45\times10^{-12}$. We checked the forward bound on 5000 state pairs, the inverse relation on 5000 cases and \eqref{eq:src} on 5000 pairs in separate runs. The inverse solution differed from bisection by less than $3.18\times10^{-13}$. The source identity had residuals below $2.78\times10^{-16}$. We repeated the earlier reporting calculation on 218\,163 combinations.
+
+For Proposition 2 we varied four conditional probabilities and two goal frequencies from zero to one in increments of $0.1$. Exact scaled integer arithmetic gave no violation in $11^6=1\,771\,561$ combinations. For each of the $11^3=1331$ triples $(d,\varepsilon,\alpha)$ the largest feasible grid value matched \eqref{eq:sharp}. Section 5 proves the continuous case. The counts do not represent human decisions or particle measurements.
+
+For an empirical test we propose first assigning both goals at random and measuring conditional responses separately. During unforced choices one would then reverse positions, include a condition with no goal contrast and hold costs fixed. Calibration fails if assignment opens another information channel. The qubit arm requires independent bounds on preparation and apparatus errors, randomized trial order and a fixed outcome label. This experiment has not been performed.
+
+\section{Returning to the first physical law}
+\subsection{Argument}
+Describing two geometrically consistent orders does not explain which one holds. Given real alternatives, reason-guided selection could unite the content of an order with an account of why it obtains. The strength of the argument for creative agency lies in treating the subject that evaluates the reason and the source that realizes the order as one \cite{foster,h91}. It need not posit a first temporal step.
+
+To seek a discriminating prediction, narrow the proposed reason. Suppose that enabling limited observers to cross-check different records of the past is valued. Among orders with equal storage and cost but different accessibility, this would predict a ranking. We must specify the observer class, available operations, costs and an observation that would count against that ranking in advance. Records already required for the observer to exist cannot count as a second piece of evidence.
+
+\subsection{Counterargument}
+An impersonal principle could assign the same accessibility value $V_G(W)$ to every candidate order $W$. If the two explanations agree across admissible conditions on ranking, tie breaking and observation distributions, no operation on those outputs alone can discriminate the sources. Applying a common observation rule to identical distributions preserves equality. Why the principle makes this value effective is as open a question as why a will adopts the reason and how it realizes it.
+
+A necessity account may deny that there were genuine alternatives. Writing down several equations does not prove their physical possibility. A Humean may locate lawhood in the best systematization of all facts \cite{arm,tekin}. A separate ground of binding force would then need justification. A brute-fact account ends explanation at the validity of the order itself. That the operation of a probability law cannot explain its own ground does not make this stopping point contradictory.
+
+\section{Conclusion}
+We have clarified the scope of the earlier result in two directions. First, without exact exchange even an invariant apparatus may read a difference already present in preparation. Before attributing a contrast to the apparatus, one must account for $K(0)=A$ and bound uncertainty. Second, we carried the distinction into the choice problem. With separate calibration of goals and implementation, choices can give a lower bound on a shift in goal frequencies. Otherwise implementation alone may account for the apparent shift.
+
+The letter illustrates the remaining limit. A proposed reason becomes testable when we specify which choices it rules out. Identifying who adopted that reason requires evidence beyond a shared outcome. The source question remains open until we find a fact on which creative agency and a matching impersonal principle disagree. We have not assumed that the first physical law came into force in an instant. These calculations assign no probability to the existence or absence of a creator.
+
+\paragraph{Computation and data.} The accompanying package includes scripts, inputs, outputs and reproduction instructions. All numerical examples use model data.
+\paragraph{Contribution statement.} Artificial intelligence tools were also used in preparing this paper.
+\begin{thebibliography}{99}\small
+\bibitem{h91} T. Hakani (2026). İradesizlik anlık fizik yasası oluşturabilir mi? İlk yasanın bağlayıcılığı ve yaratıcı irade. \emph{Cyclic Cosmology Series} 91, Zenodo. \href{https://doi.org/10.5281/zenodo.25461113}{doi:10.5281/zenodo.25461113}.
+\bibitem{smeenk} C. Smeenk and G. F. R. Ellis (2017). \href{https://plato.stanford.edu/entries/cosmology/}{Philosophy of Cosmology}. \emph{Stanford Encyclopedia of Philosophy}.
+\bibitem{wat} J. Watrous (2018). \href{https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf}{\emph{The Theory of Quantum Information}}, ch.~3. Cambridge University Press.
+\bibitem{matt} W. Matthews, S. Wehner and A. Winter (2009). \href{https://doi.org/10.1007/s00220-009-0890-5}{Distinguishability of quantum states under restricted families of measurements with an application to quantum data hiding}. \emph{Commun. Math. Phys.} 291, 813--843.
+\bibitem{marv} I. Marvian and R. W. Spekkens (2014). \href{https://doi.org/10.1103/PhysRevA.90.062110}{Modes of asymmetry: The application of harmonic analysis to symmetric quantum dynamics and quantum reference frames}. \emph{Phys. Rev. A} 90, 062110.
+\bibitem{baker} C. L. Baker, R. Saxe and J. B. Tenenbaum (2009). \href{https://doi.org/10.1016/j.cognition.2009.07.005}{Action understanding as inverse planning}. \emph{Cognition} 113, 329--349.
+\bibitem{keren} S. Keren, A. Gal and E. Karpas (2020). \href{https://doi.org/10.24963/ijcai.2020/675}{Goal recognition design: Survey}. \emph{IJCAI}, 4847--4853.
+\bibitem{ward} F. R. Ward, M. MacDermott, F. Belardinelli, F. Toni and T. Everitt (2024). The reasons that agents act: Intention and instrumental goals. \href{https://arxiv.org/abs/2402.07221}{arXiv:2402.07221}.
+\bibitem{bellot} A. Bellot, J. Richens and T. Everitt (2025). \href{https://proceedings.mlr.press/v267/bellot25a.html}{The limits of predicting agents from behaviour}. \emph{PMLR} 267, 3623--3658.
+\bibitem{lipton} Z. Lipton, Y.-X. Wang and A. Smola (2018). \href{https://proceedings.mlr.press/v80/lipton18a.html}{Detecting and correcting for label shift with black box predictors}. \emph{PMLR} 80, 3122--3130.
+\bibitem{poly} Y. Polyanskiy and Y. Wu (2015). Strong data-processing inequalities for channels and Bayesian networks. \href{https://arxiv.org/abs/1508.06025}{arXiv:1508.06025}.
+\bibitem{abate} A. Abate, F. Redig and I. Tkachev (2014). On the effect of perturbation of conditional probabilities in total variation. \emph{Statistics \& Probability Letters} 88, 1--8. \href{https://arxiv.org/abs/1311.3066}{arXiv:1311.3066}.
+\bibitem{tsakas} E. Tsakas (2026). \href{https://doi.org/10.1093/restud/rdaf025}{Belief identification by proxy}. \emph{Review of Economic Studies} 93, 697--724.
+\bibitem{foster} J. Foster (2004). \href{https://doi.org/10.1093/0199250596.001.0001}{\emph{The Divine Lawmaker}}. Oxford University Press.
+\bibitem{arm} D. M. Armstrong (1983). \href{https://doi.org/10.1017/CBO9781139171700}{\emph{What Is a Law of Nature?}} Cambridge University Press.
+\bibitem{tekin} Ö. F. Tekin (2023). \href{https://doi.org/10.58634/felsefedunyasi.1290557}{Doğa yasaları bağlamında klasik Humeculuğa karşı yapısal Humeculuk}. \emph{Felsefe Dünyası} 77, 89--111.
+\end{thebibliography}

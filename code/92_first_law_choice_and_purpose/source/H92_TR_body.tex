@@ -1,0 +1,228 @@
+\title{İlk fizik yasası, seçim ve amaç\\Bir seçim kaynağı hakkında ne söyler?}
+\author{Tolga Hakani}
+\maketitle
+\begin{abstract}
+Bir seçim, hangi amacın izlendiğini ve o amacı neyin belirlediğini aynı ölçüde gösterir mi? İlk fizik yasasının geçerliliği sorusundan hareketle bu iki çıkarımı ayırıyoruz. Makale 91'deki tam değiş tokuş varsayımını kaldırarak tek kübitte bir ölçümün erişebileceği en büyük olasılık farkını hesaplıyor, gözlenen fark için gerekli en küçük duyarlılığı türetiyoruz. Hazırlamada simetrinin koruduğu bir bileşen varsa değişmez bir ölçüm de ayrım verebilir. Bu bulguyu iki hedefli seçim problemine bağlıyoruz. Ortak bir karar kuralında gözlenen fark, hedef paylarındaki fark ile hedeflerin seçime etkisinin çarpımıdır. Aynı hedefin iki kaynaktaki uygulanışı değiştiğinde bu çarpımın yerine keskin bir üst sınır elde ediyoruz. Ters sıralama, etkisiz kontrol ve arşiv örnekleri, hangi bilginin bir gerekçeyi rakibinden ayırdığını gösteriyor. Türetimleri yapay verilerle denetliyoruz. İrade ile kişisel olmayan bir ilke aynı hedefleri aynı biçimde uyguladığında bu gözlemler kaynağı belirlemez.
+\end{abstract}
+\noindent\textbf{Anahtar kelimeler} \quad Doğa yasaları, amaç, ayırt edilebilirlik, kısmi bellek, kübit.
+
+\section{Bir mektup, iki gerekçe}
+Bir yangında arşivden yalnız bir mektup kurtarılabiliyor. Kurtarılan mektup hem ailenin son hatırası hem de koleksiyonun en değerli parçası. Bu seçimi gören bir tanık, görevlinin aile geçmişine mi yoksa piyasa değerine mi öncelik verdiğini söyleyebilir mi? Maddi değeri düşük bir aile mektubu ile pahalı ama aileyle ilgisiz bir belge arasında yapılacak seçim daha çok şey söyler. Bunun için görevlinin iki belgenin değerini bildiğini, ikisine de erişebildiğini ve başka bir kopyanın bulunmadığını denetlemek gerekir.
+
+Bu ayrım ilk fizik yasasına ilişkin bir soruyu keskinleştirir. Bir düzen geçmiş kayıtlarının korunmasına olanak veriyorsa, o düzenin kayıtları korumak amacıyla seçildiği sonucuna hangi koşulda geçebiliriz? Bir sonraki soru daha zordur. Bu amaçla uyumlu bir düzenin, amacını kendisi benimseyen bir kaynaktan geldiğini nasıl anlayabiliriz?
+
+\textbf{Makale 91'den buraya.} Önceki çalışmada ilk yasanın bağlayıcılığını tartıştık. Ayrıca bir simetriyle tam olarak yer değiştiren iki hazırlama için erişilebilir ayrımın $rD$ olduğunu gösterdik \cite[Bölüm 19.3]{h91}. Burada değişen, hazırlama koşuludur. Aynı dönüşüm altında durumlar tam olarak yer değiştirmediğinde $r=0$ iken bile ayrım kalabilir. Bu ayrımın ne kadarının aygıta yüklenebileceğini hesaplıyor, ardından benzer bir soruyu seçim için soruyoruz. Hedef değişimi ve uygulama değişimi aynı gözlemi açıklayabiliyorsa hangisi zorunludur?
+
+\section{Geçerliliğin başlangıcı ve açıklamanın önceliği}
+Bir yasanın ilk geçerlilik anı varsa, o anda henüz gerçekleşmemiş koşulları da kapsamasına \emph{anlık bağlayıcılık} diyelim. Bu tanım bir ilk an bulunduğunu varsaymaz. İlk fiziksel olayın kaydı, o anda ne olduğunu söyler. Yasanın kapsamı, başka koşullarda neyin olamayacağını da belirtir. Bir denklemi gözlemlerden daha erken zamanlara uzatabilmek, geçerliliğinin başladığı anı gözlemiş olmak anlamına gelmez \cite{smeenk}.
+
+Sonlu ve belirlenimci bir örnekte $n$ koşulun her birine $m$ yanıttan biri atansın. Tutarlı bir kayıt $k$ farklı koşulu sabitliyorsa, tüm fonksiyonlar arasından bu kayda uyanların sayısı
+\begin{equation}N=m^{n-k}.\end{equation}
+Kalan her koşulun yanıtı bağımsız olarak seçilebilir. Dört koşul ve iki yanıt için iki koşulun kaydı dört kural bırakır. Aynı iki gözlemi sonsuz kez tekrarlamak bu sayıyı azaltmaz. Oysa kuralın sabit olduğunu bağımsız olarak biliyorsak tek gözlem yeterlidir.
+
+\textbf{Teklik ölçütü.} Aday sınıfı $F$ ve kaydedilen koşullar $S$ olsun. Her tutarlı kaydın $F$ içinde en çok bir uzantısı olması için gerek ve yeter koşul, farklı her iki adayın $S$ üzerinde en az bir noktada ayrılmasıdır. Gerçekten, ayrılmayan iki aday ortak bir kayıt üretir. İki uzantısı olan bir kayıt da bu iki adayın $S$ üzerinde uyuştuğunu gösterir. Varlık için ayrıca kaydın $F$ ile bağdaşması gerekir.
+
+Kural Önceliği Hipotezi (TH-000) zaman sırasını açıklama sırasından ayırır. Sonsuz geçmiş bütün koşulları tarayabilir. Böylece kuralın değerlerini öğrenmiş olabiliriz. Yine de her döngüyü önceki döngüden aynı $L$ yasasıyla türetmek, yalnızca bu adımı tekrarlayarak $L$'nin niçin geçerli olduğunu açıklamaz. Bütün olaylardan bir yasalar sistemi çıkaran Humecu öneri farklı bir açıklamadır. Ona son bölümde döneceğiz.
+
+\section{TH-kubit için tam değiş tokuş koşulunun kaldırılması}
+\subsection{Tek kopyada sabit bir çıkış}
+Her denemede aygıta tek bir kübit verilsin. Hazırlama etiketine başka bir bilgi kanalı yoktur. İki sonuçlu bir ölçümde hep aynı çıkışın olasılığını karşılaştırıyoruz. Dönüşümden sonra çıkışları yeniden adlandırmak farklı bir problemdir. Kısıtlı ölçümlerde ayrım ve simetriye bağlı bilgi için \cite{wat,matt,marv} çalışmalarına dayanıyoruz.
+
+$I$ birim matris, $\boldsymbol{\sigma}=(X,Y,Z)$ Pauli matrisleri olsun. Bloch vektörleri $u,v$ için normlar en çok birdir. $X$ ile eşleme, $x$ ekseni etrafında yarım dönüş yapar. İki durumun yarı farkını bu eksen boyunca ve eksene dik parçalarına ayıralım.
+\begin{align}
+ \rho_+&=(I+u\cdot\boldsymbol{\sigma})/2,\qquad \rho_-=(I+v\cdot\boldsymbol{\sigma})/2,\qquad h=(u-v)/2,\\
+ A&=|h_x|,\qquad B=\sqrt{h_y^2+h_z^2},\qquad D=\sqrt{A^2+B^2}.
+\end{align}
+$\rho_+-\rho_-=h\cdot\boldsymbol{\sigma}$ matrisinin özdeğerleri $\pm D$ olduğundan $D$ iz uzaklığıdır. Bir çıkışın ölçüm etkisi $0\le M\le I$ için olasılık farkını ve duyarlılığı tanımlayalım.
+\begin{equation} c(M)=|\mathrm{Tr}[M(\rho_+-\rho_-)]|,\qquad a(M)=\|M-XMX\|_\infty .\end{equation}
+Sonsuzluk normu burada operatör normudur. $0\le r\le1$ için $K(r)$, $a(M)\le r$ koşulunda en büyük $c(M)$ olsun. Eşit öncüllü ikili tahminde en iyi başarı $(1+K(r))/2$ olur. $r$ izin verilen üst sınırdır.
+
+\subsection{Erişilebilir fark}
+\textbf{Önerme 1.} $D=0$ için $K=0$. $D>0$ için
+\begin{equation}\label{eq:k}
+K(r)=\begin{cases}A\sqrt{1-r^2}+Br,&0\le r<B/D,\\D,&B/D\le r\le1.\end{cases}
+\end{equation}
+\textit{Kanıt.} $M=(sI+m\cdot\boldsymbol{\sigma})/2$ yazalım. Özdeğerler $(s\pm\|m\|)/2$ olduğundan izinli etkiler tam olarak $\|m\|\le\min(s,2-s)\le1$ koşulunu sağlar. Farkta $s$ yok olur. Aynı $m$ ile $s=1$ almak yeterlidir. $X$ ile eşleme $m_y$ ve $m_z$ bileşenlerinin işaretini değiştirir. Dolayısıyla
+\begin{equation} c(M)=|m\cdot h|,\qquad a(M)=t=\sqrt{m_y^2+m_z^2}.\end{equation}
+Sabit $t$ için $|m_x|\le\sqrt{1-t^2}$. Dik izdüşümleri paralel, eksen bileşenini de iki terim aynı işareti taşıyacak biçimde seçerek Cauchy--Schwarz üst sınırına ulaşırız. Sıfır bileşenin yönü önemsizdir.
+\begin{equation} K(r)=\max_{0\le t\le r}\left(A\sqrt{1-t^2}+Bt\right).\end{equation}
+Birim vektör $(\sqrt{1-t^2},t)$ ile $(A,B)$ arasındaki açı $t=B/D$ noktasına kadar küçülür. Bu noktada değer $D$ olur. Daha yüksek bir üst sınır bu ölçümü dışlamaz. Böylece iki dal da elde edilir. $\square$
+
+Tam değiş tokuşta $v=(u_x,-u_y,-u_z)$ olduğundan $A=0$ ve $K(r)=rD$. Tersi gerekmez. $u=(0,1/2,0)$ ile $v=(0,1/10,0)$ için $A=0$, $B=1/5$, ama $X$ birini ötekine götürmez.
+
+\textbf{Yeni durum.} $K(0)=A$. Örneğin $u=0{,}06\,(1,0,0)$ ve $v=(0,0,0)$ olsun. $X$ ölçümünün artı çıkışı için $M=(I+X)/2$ değişmezdir. Olasılıklar $0{,}53$ ve $0{,}50$ olur. Üç yüzde puanlık farkın tümü hazırlamadan gelir. Makale 91'in koşulu sağlanmadığından bu örnek önceki sınırı ihlal etmez.
+
+\subsection{Ters soru ve hazırlama hatası}
+\textbf{Sonuç 1.} $0\le c\le A$ için gereken en az duyarlılık sıfırdır. $A<c\le D$ için
+\begin{equation}\label{eq:min}r_{\min}(c)=\frac{Bc-A\sqrt{D^2-c^2}}{D^2}.\end{equation}
+$c>D$ modelle bağdaşmaz. $0<c\le A$ iken eksen ölçümünü $c/A$ oranında zayıflatmak yeterlidir. $c=0$ için sabit bir çıkış kullanılabilir. $c>A$ için $A=D\cos\phi$, $B=D\sin\phi$ ve $t=\sin\psi$ yazalım. İki açı da ilk bölgededir. En büyük değer aranırken $D\cos(\phi-\psi)$ hedefe ilk kez $\psi=\phi-\arccos(c/D)$ noktasında ulaşır. Bu açının sinüsü \eqref{eq:min} ifadesidir.
+
+$A=0{,}30$, $B=0{,}40$ ve $D=0{,}50$ için doyum $r=0{,}80$ noktasındadır. İlk dalı $r=1$ noktasına taşımak $0{,}40$ verir. Oysa $r=0{,}80$ ölçümü hâlâ izinlidir ve $0{,}50$ verir. $c=0{,}45$ için $r_{\min}=0{,}45847$ bulunur (yuvarlanmış).
+
+\begin{center}
+\begin{tikzpicture}[x=10.4cm,y=4.96cm,font=\small]
+\draw[->] (0,0) -- (1.065,0) node[below] {$r$};
+\draw[->] (0,0) -- (0,0.62) node[left] {$K$};
+\foreach \x/\t in {0/0,0.2/{0{,}2},0.4/{0{,}4},0.6/{0{,}6},0.8/{0{,}8},1/1}
+{\draw[black!16] (\x,0)--(\x,.55);\node[below] at (\x,0) {$\t$};}
+\draw[black!25] (0,.3)--(1,.3);
+\draw[black!25] (0,.5)--(1,.5);
+\draw[black!45,dashed] (.8,0)--(.8,.5);
+\node[left] at (0,.3) {$0{,}30$};
+\node[left] at (0,.5) {$0{,}50$};
+\draw[black!62,thick,dashed] (0,0)--(1,.5);
+\draw[teal!80!black,line width=1.4pt,domain=0:.8,samples=70] plot (\x,{.3*sqrt(1-\x*\x)+.4*\x});
+\draw[teal!80!black,line width=1.4pt] (.8,.5)--(1,.5);
+\fill[teal!80!black] (0,.3) circle[radius=1.8pt] (.8,.5) circle[radius=1.8pt];
+\node[teal!80!black] at (.32,.558) {$A=0{,}30,\ B=0{,}40$};
+\node[fill=white,inner sep=1pt] at (.46,.145) {$K=rD$};
+\end{tikzpicture}
+\captionof{figure}{İki örnekte de $D=0{,}50$. Kesikli doğru tam değiş tokuşu, sürekli eğri hazırlamanın korunan bileşeni bulunan durumu gösterir. Doyum $r=0{,}80$ noktasındadır.}
+\end{center}
+
+$\|h-\widehat h\|\le\eta$ ve $|c-\widehat c|\le\delta$ birlikte geçerli olsun. Her izinli ölçüm için
+\begin{equation}\big||m\cdot h|-|m\cdot\widehat h|\big|\le\|m\|\|h-\widehat h\|\le\eta.\end{equation}
+Aynı sınıfta en büyük değerleri almak bu sınırı korur. Tahmini hazırlamalar için ihtiyatlı hedef $\max(0,\widehat c-\delta-\eta)$ olur. Yukarıdaki örnekte $\eta=\delta=0{,}01$ alınırsa hedef $0{,}43$, zorunlu alt sınır yaklaşık $0{,}38182$ olur. Dolayısıyla $r\le0{,}40$ kalibrasyonu artık bu yolla dışlanmaz. Hata payları öğretici örneklerdir.
+
+\section{Seçimlerden hedef payı çıkarmak}
+\subsection{Hedef, kaynak ve gözlem}
+Arşiv örneğine dönelim. İki farklı karar kaynağını $s=0,1$ ile gösterelim. Bunlar davranışlarını karşılaştırabileceğimiz iki yazılım olabilir. $G=0$ piyasa değerini, $G=1$ aile belleğini öncelikli kılan ölçüt olsun. $Y=1$ soldaki belgenin seçilmesidir. Buradaki $Y$ bir karar değişkenidir. Bir önceki bölümün Pauli matrisleriyle ilişkisi yoktur. $x$ belgelerin konumu, erişim ve maliyet gibi denetlenen koşulları gösterir.
+
+Hedefi bir davranış ölçütü olarak tanımlamak, karar verene bilinç yüklemez. Ters planlama, hedef tanıma ve niyet üzerine çalışmalar, eylemden geriye giderken failin bilgisi ile karar verme biçimine ilişkin varsayımların rolünü gösterir \cite{baker,keren,ward,bellot}. Bir hedefin eldeki sonuçla bağdaşması, o sonucun fiilî gerekçesi olduğunu göstermeye yetmez.
+
+Sabit $x$ için $\theta_s=P(G=1\mid s,x)$ ve $p_s=P(Y=1\mid s,x)$ olsun. Önce $k_g=P(Y=1\mid G=g,s,x)$ yanıtının $s$'ye bağlı olmadığını kabul ediyoruz. Koşullu değerlerin, gerekirse ilgili hedefin dışarıdan atandığı deneylerde tanımlı olduğunu varsayıyoruz. Toplam olasılık kuralı ve çıkarma ile
+\begin{align}
+p_s&=k_0+\theta_s(k_1-k_0),\\
+\Delta:=|p_1-p_0|&=\alpha|k_1-k_0|,\qquad \alpha:=|\theta_1-\theta_0|.\label{eq:prod}
+\end{align}
+$k_0\ne k_1$ ve her ikisi de bağımsız biçimde biliniyorsa $\theta_s=(p_s-k_0)/(k_1-k_0)$. Bu, sınıf oranlarının değiştiği fakat koşullu yanıtların değişmediği modellerin ikili örneğidir \cite{lipton}. $k_1=k_0$ ise bu gözlem hedefi ayıramaz. $\alpha=0$ ise hedef kusursuz okunsa bile bu seçim kaynakları ayıramaz.
+
+\subsection{Ters sıralama ve etkisiz kontrol}
+Aile belgesini önce sola, sonra sağa yerleştirelim. Pahalı belge karşı tarafta olsun. Üçüncü koşulda iki hedef de iki belge arasında kayıtsızdır ve eşit kura eklenir. $\theta_0=0{,}20$ ve $\theta_1=0{,}80$ üç ortamda da sabittir.
+\begin{center}
+\begin{tabular}{lrrrrr}\toprule
+Koşul & $k_0$ & $k_1$ & $p_0$ & $p_1$ & $p_1-p_0$\\\midrule
+Aile belgesi solda & $0{,}10$&$0{,}90$&$0{,}26$&$0{,}74$&$+0{,}48$\\
+Aile belgesi sağda & $0{,}90$&$0{,}10$&$0{,}74$&$0{,}26$&$-0{,}48$\\
+Etkisiz kontrol & $0{,}50$&$0{,}50$&$0{,}50$&$0{,}50$&$0{,}00$\\\bottomrule
+\end{tabular}
+\captionof{table}{Yapay seçim olasılıkları. İki kaynağa her koşulda aynı belgeler sunulur.}
+\end{center}
+İlk satırda sol belgenin seçilmesi aile hedefi altında öteki hedefe göre dokuz kat daha olasıdır. Bu bir olabilirlik oranıdır. Tek denemedeki hedefin sonsal olasılığını vermez. İlk iki satır eşit ağırlıkla birleştirilirse her iki kaynakta da $p=0{,}50$ olur. Oysa işaretli farkı $k_1-k_0$ değerine böldüğümüzde iki koşulda da $0{,}60$ elde ederiz. Bu oranların hata sınırları dışında ayrılması veya kontrolde fark görülmesi, sabit hedef payları ve ortak yanıt modelinin birlikte sorgulanmasını gerektirir.
+
+\section{Uygulama da değişirse ne öğrenilir?}
+Şimdi yanıtı $k_{sg}$ ile gösterelim. Aynı kaynakta hedef değişiminin etkisini $d$, aynı hedefte kaynak değişiminin etkisini $\varepsilon$ sınırlasın. Her iki üst sınır $[0,1]$ içindedir ve aynı seçimlerden türetilmeden kalibre edilmelidir.
+\begin{equation}\max_s|k_{s1}-k_{s0}|\le d,\qquad\max_g|k_{1g}-k_{0g}|\le\varepsilon.\end{equation}
+
+\textbf{Önerme 2.} Bu sınıftaki ikili yanıt tabloları için aşağıdaki sınır keskindir.
+\begin{equation}\label{eq:sharp}\boxed{\Delta\le\varepsilon+\alpha\min(d,1-\varepsilon).}\end{equation}
+\textit{Kanıt.} İki hedef dağılımının ortak payı $1-\alpha$ kadardır. Örneğin $\theta_1\ge\theta_0$ ise bu ortak pay $G=1$ için $\theta_0$, $G=0$ için $1-\theta_1$ kadardır. Ortak payda iki kaynağın aynı hedefteki yanıtları en çok $\varepsilon$ ayrılır. Kalan $\alpha$ payında hem kaynak hem hedef değişir. Önce kaynağı, sonra hedefi değiştirerek üçgen eşitsizliğinden $\varepsilon+d$ üst sınırını elde ederiz. Olasılık farkı ayrıca biri aşamaz. Bu yüzden
+\begin{equation}\Delta\le(1-\alpha)\varepsilon+\alpha\min(1,\varepsilon+d).\end{equation}
+Bu ifade \eqref{eq:sharp} ile aynıdır. $m_*=\min(d,1-\varepsilon)$ yazalım. Aşağıdaki tabloda bütün koşullu olasılıklar geçerlidir.
+\begin{equation}
+(k_{sg})=\begin{pmatrix}0&m_*\\\varepsilon&\varepsilon+m_*\end{pmatrix},
+\qquad(\theta_0,\theta_1)=(0,\alpha).
+\end{equation}
+Buradan $p_0=0$, $p_1=\varepsilon+\alpha m_*$ çıkar. Her üçlüde eşitliğe ulaşılır. $\square$
+
+Ölçülen farkın mutlak hatası en çok $\delta_\Delta$ ve $m_*>0$ ise
+\begin{equation}\label{eq:lower}\alpha\ge\frac{\max(0,\widehat\Delta-\delta_\Delta-\varepsilon)}{m_*}.\end{equation}
+Sağ taraf biri aşarsa kalibrasyon ile model bağdaşmaz. $m_*=0$ ise $\Delta\le\varepsilon$ ve bu yolla pozitif alt sınır çıkmaz. $\widehat\Delta=0{,}60$, $\varepsilon=0{,}10$, $d=0{,}95$ örneğinde hatasız alt sınır $5/9$, hata $0{,}02$ ise $8/15$ olur. Bunlar yapay karar kaynaklarında etkin hedef paylarının farkına ilişkindir.
+
+Bu hesapta ortak kanalda daralma \cite{poly} ile koşullu dağılımların bozulmasında ortak kütle sınırı \cite[Teorem~2]{abate} birlikte kullanılır. Toplam değişim uzaklığını $[0,1]$ aralığında alırsak, iki aşamalı ortak kütle sınırı $1-(1-\alpha)(1-\varepsilon)$ olur. Diğer üst sınır $\varepsilon+\alpha d$ ile küçüğünü almak \eqref{eq:sharp} sonucunu verir. İkili eşitlik örneği bu özel durumda daha küçük genel sınır olamayacağını gösterir. Bu bağlantıları bir öncelik iddiasıyla sunmuyoruz.
+
+\section{İki hesabın birleştiği yer}
+İki hedefin $G=0,1$ komutlarıyla temsil edildiği bir deney düşünelim. Komutları sırasıyla $\rho_-$ ve $\rho_+$ durumlarına kodlayalım. İki kaynak da aynı kodlamayı kullanıyor. Aygıt kaynak etiketini görmüyor ve tek bir kübit alıyor. Bir hedefin kuantum doğası olduğu varsayılmıyor. Komut, laboratuvarda denetlenebilecek klasik bir değişkendir.
+\begin{align}
+\sigma_s&=(1-\theta_s)\rho_-+\theta_s\rho_+,\\
+\sigma_1-\sigma_0&=(\theta_1-\theta_0)(\rho_+-\rho_-),\\
+K_{\rm src}(r)&:=\max_{a(M)\le r}|\mathrm{Tr}[M(\sigma_1-\sigma_0)]|=\alpha K(r).\label{eq:src}
+\end{align}
+Son adım iz işleminin doğrusallığından gelir. Sabit bir $M$ için fark $\alpha c(M)$ olur. Tüm izinli etkilerde en büyük değeri alınca $\alpha$ dışarı çıkar. Bu adımda uygulama farkı sıfırdır. Önerme 2'nin bütün tablolarının seçilen kübit aygıtıyla gerçekleştirilebileceğini ileri sürmüyoruz.
+
+\textbf{Aynı modelde iki ayrı sınır.} Tam değiş tokuş ve $D=1$ için $\alpha=0{,}60$, $r=0{,}80$ alalım. Komutlar arasındaki en büyük fark $0{,}80$, kaynaklar arasındaki ise $0{,}48$ olur. Kaynakların eşit sıklıkta sunulduğu bir deneyde bu ikinci değer $\%74$ başarıya karşılık gelir. $\alpha=0$ yapılırsa komutlar ne kadar iyi ayırt edilirse edilsin kaynak tahmini $\%50$ düzeyindedir.
+
+\textbf{Hazırlama farkı kaynağa nasıl taşınır?} Bölüm 3'teki $0{,}53$ ve $0{,}50$ örneğinde $r=0$ için $K=0{,}03$. Aynı $0{,}60$ hedef payı farkında kaynak ayrımı $0{,}018$ olur. Böylece sıfır aygıt duyarlılığında bile $1{,}8$ yüzde puanlık fark görülebilir. Bu farkın nedeni kaynakların komutları farklı sıklıkta kullanması ve hazırlamanın bu bilgiyi değişmez eksende taşımasıdır.
+
+\subsection{Kura ve kısmi bellek}
+Makale 91'deki eşit ağırlıklı $\pm y$ hazırlamalarında $X$ ve $Y$ ölçümleri toplamda aynı artı oranını verir. Hazırlama bilgisi saklandığında $X$ ölçümünde koşullu olasılıklar $1/2,1/2$, $Y$ ölçümünde $1,0$ olur \cite[Tablo~11]{h91}. Karar tablosunun ilk iki satırında da koşulu silmek aynı türden bilgi kaybına yol açar.
+
+İlk çıkışın olasılığı $p_s$ iken bir raporlayıcı bu çıkışta $a$, diğerinde $b$ olasılıkla artı yazsın. Başka bir kanaldan kaynak bilgisi almıyorsa aynı $a,b$ geçerlidir.
+\begin{equation}q_s=b+(a-b)p_s,\qquad |q_1-q_0|=|a-b|\Delta\le\Delta.\end{equation}
+Kura yeni bir sonuç verebilir. Kaynak ayrımını artıramaz. Kısmi bellek geçmişten kaynakla ilişkili bir kayıt getiriyorsa varsayım değişir. Bu olasılığı sınamak için kaydın içeriğini koruyup denemelerle eşleşmesini karıştırmayı öneriyoruz. Eşleştirme dışında koşullar aynı tutulmalıdır.
+
+\section{İki bağımsız kontrol örneği}
+\subsection{Sabit değer ve değişen kayıp riski}
+Bir kaydı koruma getirisi $g$, enerji maliyeti $c$ olsun. Buradaki $c$ yalnız bu örneğin maliyetidir. Yedek varken $z=0$, tek kopya kalınca $z=1$. Kayıt ancak $w_zg>c$ ise korunur. Eşitlikte enerji harcanmaz. $g\in\{4,8,12,16\}$ ve $c\in\{1,3,\ldots,15\}$ ile 64 kart hazırladık. Referans yanıtlarını $w_0=1/2$, $w_1=2$ vererek ürettik.
+
+Değer $v_z$ ile karar hesabına giren kayıp riski $q_z$ çarpıldığında $w_z=v_zq_z$ olsun. Bir model $q_z=1$ ile değeri değiştirir. Başka bir model $v=2$ ile yalnız riski $1/4$'ten $1$'e çıkarır. Üçüncü model yedek varsa $g>2c$, yoksa $2g>c$ komutunu uygular. Üçü her pozitif $(g,c)$ için aynı çıktıyı verir. Ek 8064 girdide de bu özdeşliği denetledik. Kararlardan değer ile inancı ayırmak ek bilgi gerektirir \cite{tsakas}.
+
+\begin{center}
+\begin{tabular}{lccc}\toprule
+Kural & Doğru gösterge & Ters gösterge & Sabit risk\\\midrule
+Göstergeyi izle & 64 & 28 & 28\\
+Tek eşik $w=1$ & 46 & 46 & 46\\
+Koşullu sabit komut &64&64&64\\
+Sabit değer, değişen risk &64&64&46\\\bottomrule
+\end{tabular}
+\captionof{table}{Her sütunda aynı 64 kart için referansla eşleşme sayısı. Gösterge ilk sütunda $z$, kalanlarda $1-z$. Son sütunda yalnız risk girdisine müdahale edilir.}
+\end{center}
+
+Toplam 32 çiftin 18'inde yanıt yedek durumuyla değişir. Bu bilgiyi görmeyen her kural en az 18 hata yapar. Ters gösterge iki yanıtta birden yanıldığından $64-36=28$ eşleşme kalır. Risk modelinin girdisini tek başına $1/2$'ye sabitlemek bir benzetim müdahalesidir. Bu işlemin öteki mekanizmaları değiştirmediğini ayrıca göstermek gerekir.
+
+Koruma yönündeki her karar $w_z>c/g$, diğer her yanıt $w_z\le c/g$ koşulunu verir. En dar aralıklar ve oran için
+\begin{equation}
+7/16<w_0\le9/16,\qquad15/8<w_1\le9/4,\qquad w_1/w_0>10/3 .
+\end{equation}
+Pozitif risklere bağımsız bir $q_1/q_0\le R$ sınırı konabilirse $v_1/v_0>10/(3R)$. $R=2$ için oran $5/3$'ü aşar. $R=4$ sabit değere izin verir. Tek bir kart, bazı farklı eşikleri ayırabilir. Örneğin $z=0$ için $0{,}50$ ve $0{,}55$ aynı kartlara uyar, ama $g=40$, $c=21$ olduğunda zıt seçim verir.
+
+Tüm $c/g$ eşiklerini sıralayıp ardışık yarı açık aralıklarda uyuşmazlıkları saydık. Altı uyuşmazlığa izin verildiğinde bile etkin oranın alt limiti 2'dir ve eşitliğe ulaşılamaz. Dolayısıyla $R=2$ için $v_1>v_0$ gerekir. Yedi uyuşmazlıkta $v=2$, $q_0=0{,}275$, $q_1=0{,}55$ yeterlidir. Gerçek kayıp sıklığıyla kararda kullanılan riskin eşitliği varsayılamaz.
+
+\subsection{Bir kaydın korunması ve okunabilmesi}
+Bağımsız ve eşit olasılıklı iki klasik bit $B,C$ iki haneye $BC$ ya da $CB$ olarak yazılıyor. Yazıcı sorulacak biti ve okurun görebildiği tek haneyi önceden biliyor. Sıra bitlerin değerlerinden bağımsızdır ve okura açıklanır. Her iki diziliş bütün bilgiyi korur. Hedef bit görünür hanedeyse en iyi başarı $1$, diğerindeyse bağımsızlıktan $1/2$ olur. Eşit kura $3/4$ verir. İki hane açılınca fark kalmaz.
+
+Bu başarı, biri sonradan sorulan iki bitin tek kübite kodlanması deneyinden farklı bir görevde elde edilir. Dört soru ve hane çiftinde de hedef biti görünür yere koyan sabit komut tam başarı sağlar. Okura göre uyarlanma, bu komutu kimin benimsediğini göstermez.
+
+\section{Sayısal denetim ve deney önerisi}
+Önerme 1 için etkinin skaler katsayısı ve üç vektör bileşeni üzerinde pozitiflik kısıtlarıyla doğrudan eniyileme yaptık. Yirmi örnekte analitik değerden en büyük mutlak sapma $1{,}45\times10^{-12}$ altında kaldı. Ayrı ayrı 5000 durum çiftinde ileri sınırı, 5000 örnekte ters bağıntıyı ve 5000 çiftte \eqref{eq:src} eşitliğini denetledik. Ters çözümle aralık yarılama farkı $3{,}18\times10^{-13}$, kaynak eşitliği artığı $2{,}78\times10^{-16}$ altında kaldı. Önceki raporlama hesabının 218\,163 bileşimini yeniden sınadık.
+
+Önerme 2 için dört koşullu olasılığı ve iki hedef payını $0$ ile $1$ arasında $0{,}1$ adımlarla taradık. Tam sayı ölçeğinde $11^6=1\,771\,561$ bileşimde ihlal yoktu. $11^3=1331$ farklı $(d,\varepsilon,\alpha)$ üçlüsünün her birinde uygun tabloların en büyük değeri \eqref{eq:sharp} ile aynıydı. Sürekli aralığın kanıtı Bölüm 5'tedir. Bu sayılar bağımsız insan kararlarının veya parçacık ölçümlerinin sayısı değildir.
+
+Gerçek bir deneyde önce her iki hedefi rastgele atayıp koşullu yanıtları ayrı ölçmeyi öneriyoruz. Daha sonra doğal seçimlerde konumlar ters çevrilmeli, hedef farkı olmayan bir koşul eklenmeli ve maliyetler sabit tutulmalıdır. Hedef ataması başka bir bilgi kanalı açarsa kalibrasyon geçersizleşir. Kübit kolunda hazırlama ve aygıt hataları bağımsız olarak sınırlanmalı, seri sırası karıştırılmalı ve sabit çıkış korunmalıdır. Bu deney henüz yapılmadı.
+
+\section{İlk fizik yasasına dönüş}
+\subsection{Görüş}
+Geometrik olarak tutarlı iki düzeni tarif etmek, hangisinin geçerli olduğunu açıklamaz. Gerçek alternatifler varsa, gerekçeyle seçim bir düzenin içeriğini ve onun niçin gerçekleştiğini aynı açıklamada birleştirebilir. Yaratıcı irade savının kuvveti, gerekçeyi değerlendiren özne ile o düzeni gerçekleştiren kaynağı bir arada düşünmesindedir \cite{foster,h91}. Bu sav zamansal bir ilk adım gerektirmez.
+
+Sınanabilir bir ayrım aramak için gerekçeyi daraltalım. Sınırlı gözlemcilerin, geçmişe ilişkin farklı kayıtları birbiriyle karşılaştırabilmesine değer verildiğini düşünelim. Eşit depolama ve maliyet altında, erişilebilirliği değiştiren düzenler arasında artık bir öncelik öngörebiliriz. Önce gözlemci sınıfını, erişim işlemlerini, maliyeti ve hangi gözlemin bu önceliğe aykırı düşeceğini belirtmeliyiz. Gözlemcinin zaten var olabilmesi için zorunlu kayıtları ek kanıt sayamayız.
+
+\subsection{Karşı görüş}
+Kişisel olmayan bir ilke de her olası $W$ düzenine aynı erişilebilirlik değeri $V_G(W)$ atayabilir. İki açıklama bütün izinli koşullarda aynı sıralamayı, eşitlik çözümünü ve gözlem dağılımını veriyorsa, yalnızca bu çıktılara uygulanan hiçbir işlem kaynakları ayıramaz. Gerçekten, aynı dağılıma aynı gözlem kuralını uygulamak aynı dağılımı verir. İlkenin neden bu değeri etkin kıldığı sorusu kadar, iradenin bu gerekçeyi neden benimsediği ve nasıl gerçekleştirdiği sorusu da açıktır.
+
+Zorunluluk görüşü gerçek bir alternatif bulunduğunu reddedebilir. Birden çok denklemin yazılabilmesi, hepsinin fiziksel olarak mümkün olduğunu kanıtlamaz. Humecu görüş, düzenin tüm olguların en iyi sistemleştirilmesinde bulunduğunu savunabilir \cite{arm,tekin}. Bu durumda ayrı bir bağlayıcılık kaynağı aramanın gerekçesi gösterilmelidir. Kaba olgu görüşü ise açıklamayı düzenin geçerliliğinde durdurur. Bir olasılık yasasının işlemesinin kendi dayanağını açıklayamaması, böyle bir durmanın mantıksal çelişki olduğunu göstermez.
+
+\section{Sonuç}
+Önceki çalışmanın sınırını iki yönde belirginleştirdik. Önce, tam değiş tokuş kalktığında değişmez bir aygıt bile hazırlamadan gelen farkı okuyabilir. Ölçülen ayrımı aygıta yüklemeden önce $K(0)=A$ payını hesaplamak ve belirsizliği sınırlamak gerekir. Ardından aynı ayrımı seçim problemine taşıdık. Hedefi ve uygulamayı ayrı ayrı kalibre edebiliyorsak seçimler, hedef payındaki değişime bir alt sınır verebilir. Aksi halde amaç değişimi diye okunan farkın tümü uygulamadan gelebilir.
+
+Mektup örneğinin öğrettiği sınır burada önemlidir. Bir gerekçenin hangi seçimleri dışladığını söylemek o gerekçeyi araştırılabilir kılar. Aynı gerekçenin kimin tarafından benimsendiğini göstermek, seçimin sonucuna ek bir iz gerektirir. İrade ile aynı sonucu veren kişisel olmayan ilkenin ayrıldığı bir olgu belirlenmedikçe kaynak sorusu açıktır. İlk fizik yasasının bir anda oluştuğunu varsaymadık. Yaratıcı iradenin varlığına veya yokluğuna bu hesaplardan bir olasılık atamıyoruz.
+
+\paragraph{Hesaplar ve veri.} Betikler, girdiler, sonuçlar ve yeniden üretim yönergeleri ek pakettedir. Bütün sayısal örnekler model verileridir.
+\paragraph{Katkı beyanı.} Makalenin hazırlanmasında yapay zeka araçları da kullanılmıştır.
+\begin{thebibliography}{99}\small
+\bibitem{h91} T. Hakani (2026). İradesizlik anlık fizik yasası oluşturabilir mi? İlk yasanın bağlayıcılığı ve yaratıcı irade. \emph{Cyclic Cosmology Series} 91, Zenodo. \href{https://doi.org/10.5281/zenodo.25461113}{doi:10.5281/zenodo.25461113}.
+\bibitem{smeenk} C. Smeenk and G. F. R. Ellis (2017). \href{https://plato.stanford.edu/entries/cosmology/}{Philosophy of Cosmology}. \emph{Stanford Encyclopedia of Philosophy}.
+\bibitem{wat} J. Watrous (2018). \href{https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf}{\emph{The Theory of Quantum Information}}, ch.~3. Cambridge University Press.
+\bibitem{matt} W. Matthews, S. Wehner and A. Winter (2009). \href{https://doi.org/10.1007/s00220-009-0890-5}{Distinguishability of quantum states under restricted families of measurements with an application to quantum data hiding}. \emph{Commun. Math. Phys.} 291, 813--843.
+\bibitem{marv} I. Marvian and R. W. Spekkens (2014). \href{https://doi.org/10.1103/PhysRevA.90.062110}{Modes of asymmetry: The application of harmonic analysis to symmetric quantum dynamics and quantum reference frames}. \emph{Phys. Rev. A} 90, 062110.
+\bibitem{baker} C. L. Baker, R. Saxe and J. B. Tenenbaum (2009). \href{https://doi.org/10.1016/j.cognition.2009.07.005}{Action understanding as inverse planning}. \emph{Cognition} 113, 329--349.
+\bibitem{keren} S. Keren, A. Gal and E. Karpas (2020). \href{https://doi.org/10.24963/ijcai.2020/675}{Goal recognition design: Survey}. \emph{IJCAI}, 4847--4853.
+\bibitem{ward} F. R. Ward, M. MacDermott, F. Belardinelli, F. Toni and T. Everitt (2024). The reasons that agents act: Intention and instrumental goals. \href{https://arxiv.org/abs/2402.07221}{arXiv:2402.07221}.
+\bibitem{bellot} A. Bellot, J. Richens and T. Everitt (2025). \href{https://proceedings.mlr.press/v267/bellot25a.html}{The limits of predicting agents from behaviour}. \emph{PMLR} 267, 3623--3658.
+\bibitem{lipton} Z. Lipton, Y.-X. Wang and A. Smola (2018). \href{https://proceedings.mlr.press/v80/lipton18a.html}{Detecting and correcting for label shift with black box predictors}. \emph{PMLR} 80, 3122--3130.
+\bibitem{poly} Y. Polyanskiy and Y. Wu (2015). Strong data-processing inequalities for channels and Bayesian networks. \href{https://arxiv.org/abs/1508.06025}{arXiv:1508.06025}.
+\bibitem{abate} A. Abate, F. Redig and I. Tkachev (2014). On the effect of perturbation of conditional probabilities in total variation. \emph{Statistics \& Probability Letters} 88, 1--8. \href{https://arxiv.org/abs/1311.3066}{arXiv:1311.3066}.
+\bibitem{tsakas} E. Tsakas (2026). \href{https://doi.org/10.1093/restud/rdaf025}{Belief identification by proxy}. \emph{Review of Economic Studies} 93, 697--724.
+\bibitem{foster} J. Foster (2004). \href{https://doi.org/10.1093/0199250596.001.0001}{\emph{The Divine Lawmaker}}. Oxford University Press.
+\bibitem{arm} D. M. Armstrong (1983). \href{https://doi.org/10.1017/CBO9781139171700}{\emph{What Is a Law of Nature?}} Cambridge University Press.
+\bibitem{tekin} Ö. F. Tekin (2023). \href{https://doi.org/10.58634/felsefedunyasi.1290557}{Doğa yasaları bağlamında klasik Humeculuğa karşı yapısal Humeculuk}. \emph{Felsefe Dünyası} 77, 89--111.
+\end{thebibliography}
