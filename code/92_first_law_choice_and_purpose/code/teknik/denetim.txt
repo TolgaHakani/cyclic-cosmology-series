@@ -1,0 +1,8 @@
+numpy 2.3.5 scipy 1.17.0
+20 independent SLSQP checks, max |analytic - numeric| = 1.443e-12
+5000 state pairs, seed 91034; max residuals:
+saturation 4.441e-16
+over bound 4.441e-16
+feasibility 8.882e-16
+postprocessing identity 2.526e-16
+218163 reporting checks, largest excess 5.551e-17

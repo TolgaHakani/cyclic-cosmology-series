@@ -1,0 +1,10 @@
+5000 checks, seed 91035. Worst bisection, forward, Lipschitz excess: 3.1766292883910613e-13 2.220446049250313e-16 0.0
+c > D excluded
+X conjugacy counterexample: u=(0,.5,0), v=(0,.1,0), A=0, B=.2
+At A=.3, B=.4, r=1, maximum = 0.5
+Two observations of binary map: hidden constraints and extension counts
+0 16
+1 8
+2 4
+3 2
+4 1
