@@ -1,0 +1,834 @@
+
+\maketitle
+\begin{center}\textbf{TH-6th dimension oscillation}\quad / \quad Oscillation in the 6th dimension\end{center}
+\begin{abstract}
+A finite inner surface allows a three-dimensional brane moving on it to expand and contract. How is the closing of such an orbit related to the return of the geometry that carries it to its own equilibrium? We study this question with a six-dimensional Einstein--sigma model whose two inner directions form a surface that closes smoothly. We first obtain the return condition of the probe brane, and then test the motion of the inner geometry and its interaction with matter in separate approximations.
+
+Bending gives the slowest mode of the surface a positive restoring coefficient. For the small oscillations studied, the period lengthens as the amplitude grows. In a four-dimensional reduction with a closed outer space and an elastic source, we found growth in twenty of the 4999 angular degrees in the range $2\leq\ell\leq5000$ for the reference solution. In an example where we retuned the curvature and the sources together, we detected no growth in the same range. Narrow resonances reappeared at nearby parameters. We also constructed the axisymmetric six-dimensional background separately up to fifth order.
+\end{abstract}
+\begin{center}\includegraphics[width=.79\linewidth]{sekil_EN.pdf}\end{center}
+\sek{Figure 1. Circles closing at two poles make the inner surface finite. In the lower example, between the latitudes crossed by the brane, the inner circle first grows and then shrinks while the outer scale increases.}
+\kutu{\textbf{Conclusion.} The finiteness of the surface does not limit the number of cycles. Restoration against small deviations does not by itself ensure stability over infinitely many cycles either.}
+\section*{Setting up the problem and the scope of the model}\phantomsection\pdfbookmark[1]{Setting up the problem and the scope of the model}{Settinguptheproblema}
+Consider two mirrors facing each other. With ideal reflection we can pick out one image within another. Yet we can walk to the two ends of the arrangement and measure the distance between them at once. The length of the sequence of images and the length of the interval that carries it are two separate quantities. Moreover, whether a ray of light entering between the mirrors can travel back and forth again and again, and whether it returns with the same amplitude at the end of each journey, depend on different conditions.
+
+We turn this thought experiment into a geometric question. We want motion on a finite inner surface to appear to a four-dimensional observer as successive periods of expansion and contraction. The model contains a family of circles between two poles. An observer moving along the sixth coordinate sees, together with the changing circle radius, an outer scale that depends on position. We then allow the inner surface itself to move.
+\alt{The thesis and its testable counterpart}
+The proposition we call \textbf{TH-6th dimension oscillation} is that a finite inner geometry can support cycles in two ways. Angular motion can keep the probe between two latitudes. Bending of the inner surface can also give a mode that changes area and shape together a force directed towards equilibrium. That these two mechanisms preserve the same physical cycle forever is a stronger proposition. The calculations below show where the strong proposition is tested and where it remains open.
+\begin{center}\veri
+\begin{tabular}{@{}p{2.1cm}p{5.9cm}p{7cm}@{}}\toprule
+Sections & Motion that is set free & Decision criterion\\\midrule
+§§1--4 & Probe on a static surface & Two turning points and a rational turn fraction\\
+§§5--9 & Field on the brane and back-reaction & Period matrix, energy and initial constraints\\
+§§10--16 & Linear motion of the inner surface & Eigenvalues, pole regularity, phase return\\
+§§17--20 & Self-interaction of the inner amplitude & Restoring coefficient and period shift\\
+§§21--23 & Curvature, sigma field and added matter & Residuals in the six-dimensional equations\\
+§§24--28 & Matter and metric varying in space & Cycle multipliers in the reduced system\\\bottomrule
+\end{tabular}\end{center}
+\alt{Which time do we measure?}
+The outer coordinate time $t$, the proper time $\tau$ of the brane and the conformal time $\eta$ are different. When comparing periods we use the same clock. For positive and bounded $a$, $\int \dd \tau/a$ and the proper time have the same behaviour at infinity. We therefore address the question in the title without assuming that an infinite past can be fitted into a finite conformal duration.
+\kutu{The calculations are tests within the model. We derive no observational value for the number of dimensions, the inner length scale or the initial conditions. Choosing the Planck unit does not change a dimensionless growth multiplier.}
+\section{From the circle radius to the inner geometry}
+To obtain two turning points without a reflecting wall, we let the radius of the inner circle depend on position. The fifth coordinate $\phi$ runs along the circle and the sixth coordinate $\chi$ along the meridian. The numbers are names of coordinates. The geometric object is the two-dimensional inner surface.
+\begin{equation}
+ \dd s_6^2=W^2(\chi)(-\dd t^2+\dd\mathbf x^2)+b^2[\dd\chi^2+R^2(\chi)\dd\phi^2],
+ \qquad 0\leq\chi\leq\pi,\quad\phi\sim\phi+2\pi .
+\end{equation}
+$R$ is dimensionless. The circumference of the circle is $2\pi bR$. On a cylinder of constant radius $R$ is constant. Here $R(0)=R(\pi)=0$, $R_{,\chi}(0)=1$ and $R_{,\chi}(\pi)=-1$. The chosen analytic profile expands in odd powers of the local distance at both ends. There is no conical defect.
+\alt{What do we preserve while changing the shape?}
+\begin{equation}
+ R_\delta=\sin\chi(1+\delta\sin^2\chi),\qquad
+ W_{,\chi}=\kappa R_\delta,\qquad \kappa=\frac{\ee}{1+2\delta/3}.
+\end{equation}
+$\delta$ is the fractional change of the equatorial circumference relative to the initial sphere. We take $\ee=0.2$. With $z=\cos\chi$,
+\begin{equation}
+ W=1-\kappa\left[(1+\delta)z-\frac{\delta z^3}{3}\right],
+ \qquad b^2 K=-\frac{R_{,\chi\chi}}{R}=\frac{1-6\delta+9\delta\sin^2\chi}{1+\delta\sin^2\chi}.
+\end{equation}
+The pole scales remain $1\mp\ee$ and the distance between the poles remains $\pi b$. The area becomes $4\pi b^2(1+2\delta/3)$. $\delta=0$ is the exact sphere. In the examples $-0.025\leq\delta\leq0.08$ of the initial family the Gaussian curvature $K$ is positive.
+\alt{Its counterpart in the Einstein equations}
+Six-dimensional spherical sigma models offer a starting point [1]. In the unit $b=1$ denote the inner metric by $\gamma$. Take $\gamma$ also as the target metric of the two scalars and use the identity map. Apart from the common gravitational factor, let the action density be $\mathcal R_6/2-F|\partial\Phi|_\gamma^2/2-V$. Vanishing of the traceless part of the inner stress gives $W_{,\chi\chi}=R_{,\chi}W_{,\chi}/R$. This explains the second relation in (2).
+\begin{equation}
+ F=K-2\frac{W_{,\chi\chi}}W+3\frac{W_{,\chi}^2}{W^2},\qquad
+ V=-4\frac{W_{,\chi\chi}}W-6\frac{W_{,\chi}^2}{W^2}.
+\end{equation}
+The outer and inner Einstein equations and the identity $V_{,\chi}=4FW_{,\chi}/W$ were checked symbolically. For $0\leq\delta\leq0.08$, $F\geq 1-6\delta-0.5/(1+2\delta/3)>0$. In the examples in the range $-0.025\leq\delta<0$, $K\geq0.948$ and $2W_{,\chi\chi}/W\leq0.51$. Hence this source satisfies the null energy condition.
+\kutu{The supporting field model is rebuilt for each shape. $\delta$ was not derived as a time-dependent degree of freedom of the same matter. At this stage the background does not include the gravitational effect of the brane.}
+\section{Scale and curvature equation for the proposition}
+In this section we neglect the gravitational effect of the brane. We take the scale measured on the moving brane to be $a=W(\chi)$ [2, 3]. In time and length calculations we use $b=c=1$. The dimensional proper time $\tau$ is related by $s=c\tau/b$ and $\dd\eta=\dd s/a$. A dot denotes the derivative with respect to the dimensionless outer time and a prime the derivative with respect to conformal time.
+\begin{equation}
+ A=a^4+r,\quad n=\sqrt{1-(\dot\chi^2+R^2\dot\phi^2)/a^2},\quad
+ L=-An,\quad e=A/n,\quad j=eR^2\dot\phi/a^2 .
+\end{equation}
+Here $r\geq0$ is the constant parameter of adiabatic radiation, and $e$ and $j$ are the energy and angular momentum made dimensionless by the tension. $\dd s=an\dd t$. Eliminating the azimuthal velocity gives
+\begin{equation}
+ \left(\frac{\dd\chi}{\dd s}\right)^2=\frac{e^2-U}{A^2},
+ \quad U=A^2+j^2\frac{a^2}{R^2},\qquad
+ \frac{\dd\phi}{\dd s}=\frac{ja}{A R^2}.
+\end{equation}
+\alt{How does the shape of the inner surface appear in four dimensions?}
+Since $W$ increases along the open meridian, $S(a)=R^2(\chi(a))$ is single valued. With $H=(\dd a/\dd\tau)/a$, (2) and (6) give the following equality.
+\begin{equation}
+ \boxed{\left(\frac{bH}{c}\right)^2=
+ \frac{\kappa^2}{(a^4+r)^2}\left[\frac{S(a)}{a^2}\{e^2-(a^4+r)^2\}-j^2\right].}
+\end{equation}
+Taking two more derivatives we find $S_{,a}=2R_{,\chi}/\kappa$ and $S_{,aa}=2R_{,\chi\chi}/(\kappa^2R)$. We can thus also compute the inner curvature.
+\begin{equation}
+ \boxed{S(a)=\frac{a^2[j^2+(a^4+r)^2(bH/c)^2/\kappa^2]}{e^2-(a^4+r)^2},
+ \qquad b^2K=-\frac{\kappa^2}2\,S_{,aa}.}
+\end{equation}
+This inversion requires $e,j,r,\kappa,b$ and the normalization of the scale to be known. For $j\ne0$ the denominator is positive over the range traversed. Only the part of the inner surface crossed by the brane is sampled. In a noisy measurement the second derivative is sensitive. This relation does not mean that knowing the scale alone determines the inner surface.
+\alt{Turning points}
+Positive curvature gives $S_{,aa}<0$. For $g=a^2/S$
+\[
+ g_{,aa}=\frac{2(S-aS_{,a})^2}{S^3}-\frac{a^2S_{,aa}}{S^2}>0 .
+\]
+$U$ is strictly convex and diverges at both poles for $j\ne0$. If $e^2>\min U$ there are two simple turning points. The barrier created by the angular momentum turns the brane back before it reaches the ends.
+\kutu{On the sphere $S=1-(1-a)^2/\ee^2$, so the earlier equation is recovered exactly. In the lossless model the magnitudes of the expansion and contraction rates at the same value of $a$ are equal. The scale ratio is below $(1+\ee)/(1-\ee)=1.5$.}
+\section{When is closure over three cycles preserved?}
+Two successive minima bound one cycle. The ends $a_-=0.8050652943$ and $a_+=1.0911571787$ were taken from the solution $(e,j,r)=(1.5,0.4,0)$ on the initial sphere. Define $X=a_+^4$, $Y=a_-^4$, $m=(X+Y)/2$ and $g_\pm=g(a_\pm)$.
+\begin{equation}
+ J=\frac{2(X-Y)}{g_--g_+},\quad j^2=J(r+m),\qquad e^2=(X+r)^2+j^2g_+ .
+\end{equation}
+These equalities solve the condition $e^2=U$ at both ends together. $g_->g_+$ is required. Choose $j>0$. Writing $x=a^4$, $D=2(X-x)+J(g_+-g)$ and $Q=(X-x)(x-Y)$,
+\[
+ e^2-U=(r+m)D+Q .
+\]
+$D$ vanishes at the ends and in between it is strictly concave in $a$ and positive. $Q$ is also positive inside. The dimensionless proper-time period and the turn fraction per cycle are
+\begin{equation}
+ \mathcal T=2\int_{\chi_-}^{\chi_+}\frac{x+r}{\sqrt{(r+m)D+Q}}\,\dd\chi,\quad
+ \rho=\frac{\sqrt{J}}{\pi}\int_{\chi_-}^{\chi_+}\frac{a\,\dd\chi}{R^2\sqrt{D+Q/(r+m)}} .
+\end{equation}
+\textbf{Closure criterion.} With the ends fixed, $\rho$ is continuous and strictly increasing. $\rho_\infty$ is found by removing $Q/(r+m)$ from the second integral. $\rho(0)\leq p/q<\rho_\infty$ is necessary and sufficient for a single finite $r\geq0$ to exist for a reduced fraction $p/q$. The first inner phase return lasts $q$ cycles. Distinguishing the longitude at a point requires a reference.
+\begin{center}\includegraphics[width=.97\linewidth]{bicim_EN.pdf}\end{center}
+\sek{Figure 2. Left: four profiles sharing the same two poles. Right: orbits retuned under the same scale ends. The horizontal spacings of the right panel are proportional to $\log(1+r)$. The dots are the intersections with $\rho=2/3$.}
+$\mathcal T$ also increases. The sign of the $r$ derivative of the integrand in the first integral is set by $(r+X+Y-x)D+2Q$ and is positive. For fixed geometry $\mathcal T\sim 2\sqrt r\int\dd\chi/\sqrt D$. Lengthening the period this way requires a larger energy.
+\kutu{Two turns in three cycles is not an automatic consequence of the finite surface. The geometry limits which turn ratios can be achieved.}
+\section{Recomputed orbits}
+\alt{First test. If energy, momentum and radiation stay the same}
+In the initial closed solution $(e,j,r)\simeq(1.840916,0.466733,0.332156)$. We kept these three values and changed the geometry. For $\delta=0.025$ the lower and upper scales became $0.804971$ and $1.091820$, the period $4.322437$ and the turn fraction $0.653812$. The angle missing after three cycles is $360^\circ(2-3\rho)=13.883^\circ$. Under this change of shape the scale cycle therefore survives, while exact closure over three cycles is lost.
+\alt{Second test. If the scale ends are kept and the initial data are tuned}
+Each row below uses (9). The starred value is the radiation parameter that places two turns in three cycles. The last column is the absolute multiplier of the growing field solution at that row's own $k_0=\pi/T_\eta$.
+\begin{center}\veri
+\begin{tabular}{rrrrrr}\toprule
+$\delta$ & $\rho(0)$ & $\rho_\infty$ & $r_*$ & $cT_\tau/b$ & $\la(k_0)$\\\midrule
+$-0.010$ & 0.663902 & 0.698422 & 0.097896 & 3.821341 & 1.550877\\
+0 & 0.658929 & 0.692904 & 0.332156 & 4.332036 & 1.574364\\
+0.010 & 0.654053 & 0.687498 & 0.683251 & 5.003527 & 1.591898\\
+\textbf{0.025} & 0.646911 & 0.679588 & \textbf{1.729870} & \textbf{6.618165} & \textbf{1.609232}\\
+0.050 & 0.635446 & 0.666907 & 147.707265 & 51.677731 & 1.620898\\
+0.080 & 0.622356 & 0.652457 & --- & --- & ---\\\bottomrule
+\end{tabular}\end{center}
+\sek{Table 1. Dashes mark the example in which the ratio $2/3$ cannot be reached with the given two scale ends. The inputs are model parameters. No measurement data were used.}
+\alt{When the middle circle grows by 2.5 per cent}
+In the new example $e\simeq3.252798$, $j\simeq0.684270$. The turning angles are $13.026^\circ$ and $116.926^\circ$. With the retuning the proper-time period lengthened by about 52.8 per cent. This difference includes the initial data that were changed together with the shape. Near $\delta=0.05$ the $r$ required for closure grows rapidly. For large $r$ the validity of the probe approximation must be tested separately.
+\alt{Numerical reliability}
+The numerical roots near the equations $\rho(0)=2/3$ and $\rho_\infty=2/3$ were found to be $-0.015476$ and $0.050485$ respectively. These are not universal thresholds for all possible shapes. On the sphere an outward-rounded interval calculation gives $\rho(0)<2/3<\rho(1)$. For the other profiles double-precision integrals were used. For five closed examples an independent outer-time integration gave $|\Delta\phi-4\pi|<3\times10^{-12}$ radians after three cycles.
+\kutu{\textbf{Sensitivity.} On the sphere with fixed $r,e$, the passage from one minimum to the next has the form $(\phi,j)\mapsto(\phi+\Delta\phi(j),j)$. Numerically $\partial_j\Delta\phi\simeq1.68914$. Although both eigenvalues are 1, a small momentum difference produces a cumulative longitude shift.}
+\section{The analytic cause of field growth}
+Let the conformal duration of one scale cycle be $T=T_\eta=\int\dd s/a$. For the Fourier amplitude $v$, multiplied by $a$, of a free scalar field on the brane,
+\begin{equation}
+ v''+\left[k^2+\mu^2a^2+(6\xi-1)\frac{a''}{a}\right]v=0 .
+\end{equation}
+Here $\mu$ is the dimensionless mass and $\xi$ the curvature coupling. For the one-period transfer matrix $M$ the Wronskian is conserved, $\det M=1$. By the Floquet criterion for Hill's equation, if $|\iz M|>2$ there are two solutions, one growing and one decaying [4]. This section studies only the scalar test field. The criterion does not mean that every initial vector grows.
+\kutu{\textbf{Proposition.} Let $a>0$ be twice continuously differentiable and $T$-periodic. Let $a(T-\eta)=a(\eta)$ and let $a$ be strictly increasing in the first half-period. For $\mu=\xi=0$, $\iz M<-2$ at the point $k_0=\pi/T$. If the wavenumbers are continuous, there is an open growth interval around this point.}
+\alt{Proof}
+Let $L=T/2$ and let $C,S_0$ be the two fundamental solutions starting with $(1,0)$ and $(0,1)$ respectively. With the first-half matrix $N$ and $P=\mathrm{diag}(1,-1)$, reflection makes the second-half matrix $PN^{-1}P$. Using $\det N=1$,
+\begin{equation}
+ \iz M=\iz(PN^{-1}PN)=4C(L)S_0'(L)-2 .
+\end{equation}
+With $y=v/a$ and $f=a'/a$, $(a^2 y')'+k^2 a^2 y=0$. Define $ky=B\sin\theta$, $y'=B\cos\theta$, $B>0$. By direct differentiation
+\begin{equation}
+ \theta'=k+f\sin(2\theta).
+\end{equation}
+In the first half $f\geq0$, and because of the increase there is an open interval where it is positive. Since $a'(0)=a'(L)=0$, at the ends $v,v'$ have the same signs as $y,y'$. For $k=k_0$, $kL=\pi/2$.
+\par\textbf{First column.} The angle of $C$ starts at $\pi/2$. At the boundary its derivative is $k>0$, so it cannot move back. Inside $(\pi/2,\pi)$ its speed is at most $k$ and strictly smaller on an interval. Thus at time $L$ the angle has not reached $\pi$, and $C(L)>0$.
+\par\textbf{Second column.} The angle of $S_0$ starts at zero. In the first quarter its speed is at least $k$, so it passes $\pi/2$ before $L$. In the next quarter its speed is at most $k$, so the remaining time is not enough to reach $\pi$. The result is $S_0'(L)<0$. (12) and the continuous dependence of $M$ on $k$ complete the proof.
+\alt{Limiting cases}
+For the massless conformal field with $\xi=1/6$, $M(k_0)=-I$ and there is no growth. For the minimal field at $k=0$ the second solution $a\int\dd\eta/a^2$ shows linear accumulation. These two limits show that an absolute value of the trace equal to 2 is not sufficient on its own.
+\section{Resonance bands and the size of the outer space}
+We computed the absolute multiplier as $\la=\exp[\operatorname{arcosh}(\max(1,|\iz M|/2))]$. On the sphere $T_\eta=4.438719$ and $k_0=0.707770$. For $k=k_0$ the trace is $-2.209541$, the growing eigenvalue $-1.574364$ and the three-cycle absolute multiplier $3.902250$. The minus sign means that the amplitude changes direction every cycle. The multiplier is not an energy ratio.
+\begin{center}\includegraphics[width=.97\linewidth]{bant_EN.pdf}\end{center}
+\sek{Figure 3. The first four numerical bands in the spherical closed example. Dots show the local maxima. Growth peaks at about $1.00365 k_0$.}
+\begin{center}\veri\begin{tabular}{lrrr}\toprule
+Example & Lower end $k/k_0$ & Upper end $k/k_0$ & $\la(k_0)$\\\midrule
+Sphere, minimal & 0.859863 & 1.147409 & 1.574364\\
+$\delta=0.025$, minimal & 0.854204 & 1.156124 & 1.609232\\
+Sphere, $\xi=1/12$ & 0.932733 & 1.081548 & 1.264169\\
+Sphere, $\xi=0.165$ & 0.998702 & 1.001809 & 1.004826\\\bottomrule
+\end{tabular}\end{center}
+\sek{Table 2. Ends of the first band for the massless field. Inside the open interval there is exponential growth. The ends were solved from the half-period matrix and checked with the full-period trace.}
+\alt{On which space does the presence of a mode depend?}
+The finite inner sphere does not by itself make the three outer space directions finite. If the outer space is $\mathrm{R}^3$ the first band is accessible. In a separate comparison we identified the three outer directions on a torus of equal sides [5]. For the dimensionless side $L_x$,
+\[
+ \frac{k_{\mathbf{n}}}{k_0}=\beta_T |\mathbf{n}|,\quad \beta_T=2T_\eta/L_x,\quad \mathbf{n}\in\mathrm{Z}^3 .
+\]
+On the sphere we scanned the range $0< k/k_0\leq4.2$. For $\beta_T=1.25$, $|\iz M|<2$ for all 170 signed vectors. For $\beta_T=1.20$, eight of the 178 vectors, with $|\mathbf{n}|^2=3$, enter the second band. The multiplier is $1.054106$. Since opposite directions are counted separately, these numbers should not be read as numbers of independent real modes.
+\kutu{A discrete spectrum can skip some bands. This result, obtained with a finite cutoff, gives no guarantee for high wavenumbers. Preservation for the massless conformal field does not carry over automatically to other fields either.}
+\section{How does the orbit respond when the field grows?}
+We built an energy-conserving classical test that keeps a single wavenumber. For each outer axis $x_i$ two real scalar profiles $y\cos(kx_i)/\sqrt3$ and $y\sin(kx_i)/\sqrt3$ are taken. The total stress of the six profiles is homogeneous and isotropic. Since a single common amplitude $y$ remains, this model does not represent a field theory in which all Fourier modes interact.
+\begin{equation}
+ L=-n(a^4+r)+\frac{a^2\dot y^2}{2n}-\frac{na^2 k^2 y^2}{2},
+ \qquad w=\frac{a^2\dot y}{n},\quad E=\frac12\left(\frac{w^2}{a^2}+k^2a^2 y^2\right).
+\end{equation}
+$E$ is the dimensionless conformal energy of the field. In the Legendre transform $a^4+r+E$ enters the momenta conjugate to the angular velocities. Let $p$ be the momentum conjugate to the polar angle.
+\begin{equation}
+ \mathcal H=\sqrt{(a^4+r+E)^2+a^2\left(p^2+\frac{j^2}{R^2}\right)},\qquad
+ E'=\frac{a'}a\left(k^2a^2 y^2-\frac{w^2}{a^2}\right).
+\end{equation}
+$\mathcal H$ is conserved. $E'$ can take either sign and $0\leq E\leq\mathcal H-a^4-r$. The effect of the field on the orbit begins at second order in the amplitude. The linear field equation of the solution $y=w=0$ is the minimal massless form of (11). The growing direction therefore also exists in the linearization of this reduced system.
+\begin{center}\includegraphics[width=.89\linewidth]{degisim_EN.pdf}\end{center}
+\sek{Figure 4. On the sphere $k=k_0$, $w(0)=0$, $E(0)=10^{-8}$. The start is the zeroth minimum. The top shows the energy at each minimum, the bottom the largest scale following that minimum. The maximum following the last minimum is outside the calculation.}
+\kutu{On the sphere the largest sampled energy is $0.388048$ at return 21. It is $0.0000918$ at return 32 and $0.001125$ at return 35. The amplitude range first narrows and then opens again. This result implies neither a complete phase return nor permanent damping.}
+\section{Mutual interaction and six dimensions in the new shape}
+\alt{35 cycles when the shape changes}
+In both examples $\chi(0)=\chi_-$, $p(0)=w(0)=0$ and $y(0)=\sqrt{2 E(0)}/(a_- k_0)$ were chosen. $r$ and $j$ are taken from the corresponding closed background. Because the initial energy is added, the total $\mathcal H$ is now slightly larger than $e$ in the example without the field. Each row was tested with its own resonant wavenumber.
+\begin{center}\veri\begin{tabular}{lrrrr}\toprule
+Shape & Peak return & $E_{\rm peak}$ & $E_{35}$ & Smallest cycle upper scale\\\midrule
+Sphere & 21 & 0.388048 & 0.0011250 & 1.007789\\
+$\delta=0.025$ & 20 & 0.535173 & 0.0001517 & 0.969629\\\bottomrule
+\end{tabular}\end{center}
+\sek{Table 3. The peak is the largest value of $E$ recorded at the minimum sections. In both calculations the initial energy is $10^{-8}$. In the primary conformal-time solutions the total energy deviation is below $2\times10^{-12}$.}
+On the sphere, when the initial energy was made a hundred times larger the peak moved to return 16, and when it was made a hundred times smaller to return 26. The shift expected in the linear stage is $\ln(100)/(2\ln\la)\simeq5.07$ cycles. In the $k=0.7 k_0$ control the largest sampled energy stayed below $4.01\times10^{-8}$. These experiments do not give a damping time for a complex spectrum.
+In the new profile the largest scale following return 20 was $0.969629$, while after return 32 it was $1.091152$. Nevertheless, at return 35 the azimuthal winding stayed at $23.13053$. The difference from the $70/3$ turns expected in the closed solution without the field persists.
+\alt{An additional choice for the quantum interpretation}
+On the sphere, for a single real component of the $k_0$ mode only, take $Q=\sqrt{k_0}v$, $P=(v'-a'v/a)/\sqrt{k_0}$. If on the fixed background the initial covariance is chosen as $I/2$ and the same oscillator basis is used at every minimum, after $N$ cycles
+\begin{equation}
+ n_N=\frac{\iz[(M^N)^{\rm T}M^N]-2}{4}\geq\sinh^2(N\ln\la).
+\end{equation}
+Here $M$ is in this normalized basis. The lower bound follows because the product of the two singular values is 1 and the larger is at least $\la^N$. $n_1\simeq0.2300$, $n_3\simeq3.4662$. This is an oscillator calculation that depends on the chosen initial state and basis [6]. The renormalized stress tensor or entropy over all modes was not computed.
+\alt{Setting the geometry free as well}
+A metric that is homogeneous and isotropic in the three outer directions and can carry a local source inside has the following form. $Y^m=(\chi,\phi)$, and the coefficients depend on $t$ and $Y$.
+\begin{equation}
+ \dd s_6^2=-N^2\dd t^2+\mathcal A^2\dd\mathbf x^2+
+ h_{mn}(\dd Y^m+\beta^m\dd t)(\dd Y^n+\beta^n\dd t).
+\end{equation}
+We cannot represent the angular structure of a local source by $b(t)$ alone. The scale on the brane becomes $\mathcal A(t,Y(t))$. In this case (7) holds only in the limit of the earlier fixed background.
+\section{Test of six-dimensional initial data}
+In this section we add no new time evolution to the 35-cycle system. We separately tested, at a single instant, the consistency of a smooth, local distribution of energy and momentum with the six-dimensional Einstein constraints. The regularization of thin sources in two extra dimensions is a separate problem [7]. The source here is a trial distribution.
+\alt{Reducing the constraints to a surface equation}
+$b=M_6=1$. On a spatial slice let $\mathcal A=W\sqrt{X}$, $h_{mn}=\gamma_{mn}$ and $X>0$. The $X$ on this page is a local metric correction. Choose the extrinsic curvature in the three outer directions as $K^i{}_j=-H_s\delta^i{}_j/\mathcal A$ and its other components zero. For constant $H_s$ the geometric side of the momentum constraint is zero. Choosing the normal velocity of the sigma fields as $\Pi^m=\gamma^{mn}J_n/F$ balances the source current $J_m$ with $-F\gamma_{mn}\Pi^n$.
+\par Let the inner derivatives be taken with $\gamma$. Write $\mathcal S=\rho_b+F|\Pi|^2/2$. Half the scalar curvature of the five spatial dimensions is $K_{\rm in}-3\Delta\ln\mathcal A-6|\nabla\ln\mathcal A|^2$. Subtracting the static solution and multiplying the Hamiltonian constraint by $X$,
+\begin{equation}
+ -\frac{3}{2W^4}\nabla\!\cdot(W^4\nabla X)+\frac{3H_s^2}{W^2}=X\mathcal S,
+ \qquad 3H_s^2\int W^2\dd A_\gamma=\int W^4 X\mathcal S\,\dd A_\gamma .
+\end{equation}
+The second equality follows because the surface has no boundary. For this particular initial data, with positive added energy and $X>0$, $H_s=0$ cannot be chosen. The sign is free. $H_s$ is not identical to the $H$ on the brane. This result is restricted to the chosen family of initial data.
+Here we first determine the constant $H_s$ from the second equality, which belongs to the whole surface, and then update the angular components of the first equality. At every solution step we keep the mean scale fixed.
+\alt{Numerical example}
+\begingroup\raggedright $\rho_b=0.1\exp[10(\mathbf u\cdot\mathbf u_0-1)]$ was chosen. $\mathbf u$ is the coordinate direction on the unit sphere and $\mathbf u_0$ the direction of the lower turning point. $J=v_0\rho_b\,\dd(\sin\chi\sin\phi)$ and $v_0=ja_-/(eR_-)$ were taken. The normalization is $\int W^2(X-1)\dd A_\gamma=0$. With cosine and associated Legendre expansions we measured the residuals on a separate grid in the $\delta=0.025$ example.\par\endgroup
+\begin{center}\veri\begin{tabular}{rrrr}\toprule
+Largest degree & $H_s^2$ & Largest absolute constraint residual & Current residual\\\midrule
+12 & 0.0007812860 & $3.54\times10^{-4}$ & $<10^{-16}$\\
+24 & 0.0007812860 & $1.86\times10^{-7}$ & $<10^{-16}$\\
+36 & 0.0007812860 & $5.42\times10^{-11}$ & $<10^{-16}$\\
+48 & 0.0007812860 & $1.17\times10^{-13}$ & $<10^{-16}$\\\bottomrule
+\end{tabular}\end{center}
+\kutu{On the last grid approximately $0.99854\leq X\leq1.00802$. This single slice is not a full solution of the moving thin brane. For the time evolution the source stresses, their conservation, the field equations and the back-reaction must be solved together.}
+\section{The oscillation equation of the inner surface itself}
+In the previous sections the distance between the poles was fixed while the brane moved. We now remove the brane as a source and look for modes that can give the surface a small velocity. Once $\delta$ is chosen, $F$, $V$ in (4) and the target metric $\gamma$ remain the same. This step matters. Writing $\delta(t)$ directly could also have changed the theory that supports the geometry together with it.
+
+\alt{What did we set free?}
+We consider the scalar sector that is homogeneous in the outer space, rotationally symmetric on the inner surface and even under $\phi\to-\phi$. $b=c=M_6=1$. From this section on, an overdot is the derivative with respect to the outer time $t$ and a prime the derivative with respect to $\chi$. $Q$ is the mode amplitude, and $p,u,v,\xi$ are $\chi$ profiles. We choose the outer four-dimensional block in conformal form and set the $t\chi$ mixing to zero. At first order
+\begin{equation}
+\begin{aligned}
+ \dd s_6^2&=W^2 e^{2pQ}(-\dd t^2+\dd\mathbf x^2)+e^{2uQ}\dd\chi^2+R^2e^{2vQ}\dd\phi^2,\\
+ \Phi&=(\chi+\xi Q,\phi),\qquad \ddot Q+\lambda Q=0 .
+\end{aligned}
+\end{equation}
+In the exponential notation we keep only the terms up to $Q$. Write $A=W'/W$ and $D=R'/R$. The field equation rewritten by taking the trace is $R_{MN}=F(\Phi^1)\gamma_{ab}(\Phi)\partial_M\Phi^a\partial_N\Phi^b+g_{MN}V(\Phi^1)/2$. Comparing the outer time and space components gives $2p+u+v=0$ for $\lambda\ne0$. $s$ is now half the difference between the inner directions. Together with the $t\chi$ momentum constraint
+\begin{equation}
+ u=-p+s,\quad v=-p-s,\qquad F\xi=-2p'+s'-4Ap+2(A+D)s .
+\end{equation}
+\alt{Two independent profiles}
+Using (20) in the outer space and azimuthal components leaves the following eigenvalue problem.
+\begin{equation}
+\begin{aligned}
+ \frac{\lambda p}{W^2}&=-p''-(8A+D)p'-A(v'-u')-Vu-2AF\xi,\\
+ \frac{\lambda v}{W^2}&=-v''-(2D+4A)v'-D(4p'-u')\\
+ &\quad-2u(F+V/2)-[F'+2(D+A)F]\xi+2Fv .
+\end{aligned}
+\end{equation}
+At the poles $p$ is a smooth function of $z=\cos\chi$. $s=(1-z^2)\widetilde s(z)$ and $\widetilde s$ is smooth. Thus $u=v$ holds at the ends and $\xi$ goes to zero. Allowing the two directions to change separately also takes into account the matter motion required by the constraint.
+
+\kutu{Similar methods for six-dimensional scalar modes and for volume modes of warped inner spaces are found in [8--10]. The eigenvalues here belong to the matter model in (4). We did not transfer them from a different theory.}
+
+\section{Does the field or the shape oscillate?}
+A change of a coordinate in time does not by itself change the surface. We therefore use two measures, built from the inner area $\mathcal S_2$, the meridian length $L$ between the poles and the largest azimuthal circumference $C_{\max}$. Under a uniform enlargement $C_{\max}/L$ is preserved. Since $R'=0$ on the widest circle initially, a displacement of this circle does not affect the circumference at first order.
+\begin{equation}
+ \frac{\Delta\ln\mathcal S_2}{Q}=\frac{\int_0^\pi R(u+v)\,\dd\chi}{\int_0^\pi R\,\dd\chi},
+ \qquad
+ \frac{\Delta\ln(C_{\max}/L)}{Q}=v(\pi/2)-\frac1\pi\int_0^\pi u\,\dd\chi .
+\end{equation}
+These are first-order coefficients on the simultaneous slice. Since the background is static, a small time shift does not change these coefficients either. On the sampling grid we chose $\max(|p|,|u|,|v|)=1$ and $\int u\,\dd\chi\geq0$. $T_n=2\pi/\sqrt{\lambda_n}$ is the outer-time period.
+\begin{center}\veri
+\begin{tabular}{rrrrr}\toprule
+Mode $n$ & $\lambda_n$ & $T_n$ & Area coefficient & Shape coefficient\\\midrule
+0 & 0.1042281904 & 19.461991 & $+1.295284$ & $-0.077397$\\
+1 & 2.0043700299 & 4.438037 & $-0.017125$ & $-0.549836$\\
+2 & 5.9043332483 & 2.585797 & $-0.012650$ & $-1.208960$\\
+3 & 6.8271006801 & 2.404704 & $-0.012227$ & $-1.425337$\\
+4 & 11.6770653526 & 1.838709 & $+0.001089$ & $+0.380854$\\
+5 & 12.6828847060 & 1.764294 & $-0.001792$ & $-0.528717$\\\bottomrule
+\end{tabular}\end{center}
+\sek{Table 4. $\delta=0.025$, $\ee=0.2$. Reversing the sign of the mode profile reverses the sign of both coefficients. The relative signs within the same mode are preserved.}
+\begin{center}\includegraphics[width=.985\linewidth]{kipgrafik_EN.pdf}\end{center}
+\sek{Figure 5. Left: the lowest numerical eigenvalue on seven separate backgrounds. Right: three separate solutions for $Q=\alpha\cos(2\pi t/T_n)$ on a single background. The horizontal axis on the right is divided by each curve's own period.}
+\alt{Geometric reading}
+For example, when $Q=0.001$ the area increases by about $0.1295$ per cent in the slowest mode. At the same time the distance between the poles increases by $0.0675$ per cent and the widest circumference by $0.0597$ per cent. Since the two lengths grow at different rates, the shape also changes. In the mode of the second row, by contrast, the change of area stays small while the circumference and the length change in opposite directions.
+\kutu{These two measures separate the motion that enlarging the whole surface with a single $b(t)$ would miss. The first mode mainly changes the area. In faster modes the shape effect is pronounced.}
+\section{Independent equations and a parameter scan}
+We solved (21) by two separate methods. In the first we used Legendre polynomials for $p$ and Jacobi polynomials for $\widetilde s$, and set the equation residuals to zero by weighted projection. In the second we used Chebyshev polynomials and satisfied the equations at selected nodes. At cutoff $N$ there are $N+1$ coefficients for $p$ and $N-1$ for $\widetilde s$.
+\alt{The component not used in the solution}
+The residual of the meridian equation has the form below. After obtaining the solution we evaluated it on a separate grid.
+\begin{equation}
+\begin{aligned}
+ \mathcal E_{\chi\chi}={}&-4(p''+2Ap'-Au')-v''-2Dv'+Du'\\
+ &-Vu-\lambda u/W^2-(F'+2AF)\xi-2F\xi' .
+\end{aligned}
+\end{equation}
+We also tested the $\Phi^1$ matter equation directly. With $g=F'/(2F)$ its residual is
+\begin{equation}
+\begin{aligned}
+ \mathcal E_\Phi={}&\xi''+(4A+D+2g)\xi'+4p'+v'-u'-2u(4A+D+g)\\
+ &+2v(D+g)+[\lambda/W^2+K-D^2-2Dg-4A(D-A)]\xi .
+\end{aligned}
+\end{equation}
+For $\xi'$ we took the Fourier derivative of the smooth even extension. We excluded the two interior nodes nearest each pole from this check. The residuals are absolute values for the solver's vectors of unit coefficient norm.
+\begin{center}\veri
+\begin{tabular}{rrrr}\toprule
+$N$ & Largest $|\Delta\lambda|$ & $\max|\mathcal E_{\chi\chi}|$ & $\max|\mathcal E_\Phi|$\\\midrule
+10 & $4.17\,10^{-5}$ & $1.37\,10^{-2}$ & $5.59\,10^{-1}$\\
+16 & $5.07\,10^{-8}$ & $1.01\,10^{-4}$ & $6.21\,10^{-3}$\\
+24 & $7.92\,10^{-12}$ & $2.78\,10^{-7}$ & $2.45\,10^{-5}$\\
+32 & $1.51\,10^{-13}$ & $7.35\,10^{-10}$ & $1.03\,10^{-7}$\\
+40 & $1.97\,10^{-13}$ & $5.89\,10^{-12}$ & $4.17\,10^{-10}$\\\bottomrule
+\end{tabular}\end{center}
+\sek{Table 5. Largest differences over the first six modes in Table 4. Even when the eigenvalues have converged, higher resolution may be needed in the differentiated equations.}
+\par The polar weight of the reduced kinetic term is $W^2R(4p^2+2s^2+F\xi^2)$. For the six modes normalized with this product, the largest component difference of the inner-product matrix from the identity matrix is below $1.27\times10^{-13}$ at $N=40$.
+\alt{Test on forty-one backgrounds}
+We paired six shapes with seven outer scale parameters. In the scan grid we used the following values.\[\delta\in\{-0.01\,;\,0\,;\,0.01\,;\,0.025\,;\,0.05\,;\,0.08\},\qquad\ee\in\{0\,;\,0.02\,;\,0.05\,;\,0.1\,;\,0.15\,;\,0.2\,;\,0.225\}.\]We excluded the only pair whose smallest sampled $F$ value is below $0.01$, $\delta=0.08$ and $\ee=0.225$. On the remaining 41 backgrounds the largest difference between the two methods for the first six eigenvalues was $3.41\times10^{-10}$. We detected no negative eigenvalue.
+\par For $\ee=0$ there is a zero solution of the form constant $p$, $s=\xi=0$. On the sphere the first six values are $0$, $2$, $6$, $6$, $12$ and $12$. A zero eigenvalue does not count as an oscillation. The general constraints of this branch must be examined separately from (20). The scan does not cover the other symmetry sectors or all higher modes.
+\section{Do the brane and the inner surface return together?}
+Three cycles counted by one clock may correspond to one cycle counted by a second clock. For this both durations must first be computed with the same time variable. Since $\dd\eta=n\,\dd t$ in (5), on the static background
+\begin{equation}
+ T_t=\int_0^{T_\eta}\frac{e}{a^4+r}\,\dd\eta,\qquad
+ q\rho=m,\qquad q\,\frac{T_t}{T_0}=\nu,\qquad q,m,\nu=1,2,\ldots .
+\end{equation}
+Here $q$ is the scale cycle of the brane, $m$ the azimuthal turn and $\nu$ the number of cycles of the slowest inner mode. The $4.438037$ in Table 4 and the $4.438719$ in §6 belong to different clocks and different geometries. Their apparent closeness provides no resonance criterion.
+
+\par For $\delta=0.025$, $T_t=8.633091$, hence $3T_t/T_0=1.330762$. When the brane is back in place after three cycles, the inner mode has overshot one turn by about one third of a turn. Now keep the two scale ends of §3 and the condition $\rho=2/3$, and solve (25) in $\delta$.
+\begin{center}\veri
+\begin{tabular}{lrrrrr}\toprule
+$(q,m,\nu)$ & $\delta$ & $r$ & $j$ & $T_t$ & $T_0$\\\midrule
+$(3,2,1)$ & $-0.01077351$ & 0.082992 & 0.416317 & 6.532239 & 19.596718\\
+$(9,6,4)$ & $+0.02512946$ & 1.744311 & 0.686160 & 8.649561 & 19.461512\\\bottomrule
+\end{tabular}\end{center}
+\sek{Table 6. Period matchings in the small-amplitude limit on two separate backgrounds. The unrounded values and the comparison with two methods at four resolutions are in the computation package.}
+
+\alt{Probe test on the moving surface}
+This time we give the surface $Q=\alpha\cos(\sqrt{\lambda_0}\,t)$ and follow the response of the brane. Take $Z=W\exp(pQ)$. If we also allow a factor $B(t)$ in the three outer spatial directions, the scale of the brane is $BZ$. The rest-energy term of the brane is given by $Z[(BZ)^3+r/(BZ)]$. For the meridian momentum $P_\chi$ the Hamiltonian is
+\begin{equation}
+ \mathcal H^2=\left[\frac{(BZ)^4+r}{B}\right]^2+
+ Z^2\left[e^{-2uQ}P_\chi^2+e^{-2vQ}\frac{j^2}{R^2}\right] .
+\end{equation}
+We first chose $B=1$. The time dependence removes energy conservation, while angular momentum is conserved. With $\alpha=10^{-3}$ and the old initial data, at the end of $qT_t$ we overshot the target longitude by $0.007473$ and $0.020988$ radians respectively. The $P_\chi$ error was $0.015082$ and $0.090470$.
+\par Keeping $P_\chi(0)=0$, we removed the linear parts of the final momentum and longitude errors through $\chi(0),j$. $\dd\chi(0)/\dd\alpha$ came out as $-0.066683$ and $-0.157279$ respectively. When $\alpha$ was halved, the largest absolute component error fell from $1.02\times10^{-5}$ to $2.56\times10^{-6}$ in the first example and from $1.29\times10^{-4}$ to $3.23\times10^{-5}$ in the second.
+\kutu{The error falls to about one quarter. This is consistent with a first-order correction in a one-way probe calculation. Since the metric was not solved at second order, neither exact closure nor spontaneous synchronization can be concluded.}
+\section{The condition that inner motion imposes on the outer space}
+Is it possible to keep the outer space fixed once the moving surface is taken into account? Remove the trial source of §9 and choose $\rho_b=J=0$. Consider the instant $Q=0$, $\dot Q=w=\alpha\sqrt{\lambda_0}$ at which the slowest mode passes through its equilibrium position. Let the three outer space directions be flat, the inner metric $\gamma$ and the outer scale $\mathcal A=W\sqrt X$. The sigma map is the identity at this instant.
+\alt{Momentum and energy constraints}
+We choose the mixed extrinsic-curvature components in the five spatial directions and the sigma velocity as follows.
+\begin{equation}
+\begin{aligned}
+ K^i{}_j&=-\mathcal A^{-1}\operatorname{diag}
+ (H_s+pw,H_s+pw,H_s+pw,uw,vw),\\
+ \Pi^\chi&=w\widehat\xi/\mathcal A,\qquad \Pi^\phi=0,\qquad
+ \widehat\xi=\xi+\frac{(3u+v)X'}{2XF}.
+\end{aligned}
+\end{equation}
+The $X'$ term is the correction that the momentum constraint adds to (20). Because of $2p+u+v=0$, the $H_sw$ mixing in the energy constraint cancels. With the spatial-curvature calculation in (18),
+\begin{equation}
+ -\frac{3}{2W^4}\nabla\!\cdot(W^4\nabla X)+\frac{3H_s^2}{W^2}
+ =\frac{w^2}{2W^2}\left(4p^2+2s^2+F\widehat\xi^2\right).
+\end{equation}
+Integrating with $W^4\,\dd A_\gamma$ on the surface without boundary,
+\begin{equation}
+ \boxed{6H_s^2\int W^2\dd A_\gamma =
+ w^2\int W^2(4p^2+2s^2+F\widehat\xi^2)\,\dd A_\gamma .}
+\end{equation}
+For $F>0$ and a nonzero mode velocity the right-hand side is positive. In this family of initial data the common velocity in the three outer directions cannot be zero. The energy of the inner motion is of order $\alpha^2$. The absolute value of the outer velocity, however, is of the same order as $\alpha$. Looking only at the linear mode equations can therefore hide the effect of the second-order constraint.
+\alt{Numerical check on an independent slice}
+We solved (28) iteratively with the condition $\int W^2(X-1)\dd A_\gamma=0$. For $\delta=0.025$, $\ee=0.2$, $\alpha=0.001$ and degree 36 we found $|H_s|=0.000166188$. $X$ lies approximately between $0.9999999843$ and $1.0000000389$. The constraint residual computed directly with the curvature at separate nodes is below $4\times10^{-17}$. This number measures the internal consistency of the discrete solution.
+\kutu{This slice allows both the expanding and the contracting sign of the outer space. The result depends on the particular choice of slice. When the tension of the moving brane, the curvature of the outer space or other matter sources are added, the constraint must be rebuilt.}
+\section{The observable difference between the two signs}
+In §13, with the choice $B=1$, we measured what happens when the inner mode moves on its own. Now, to fit the velocity slice of §14, we change the initial phase of the wave and repeat the measurement. We do not subtract deviations obtained with two different phases from each other. In the new comparison we use the same sine phase for all three branches.
+\begin{equation}
+ Q=\alpha\sin(\sqrt{\lambda_0}\,t),\qquad
+ B(t)=1+H_s t+O(\alpha^2),\qquad
+ D_a=\frac{a(qT_t)}{a(0)}-1 .
+\end{equation}
+For $H_s$ we took $\widehat\xi=\xi$ at the lowest order of (29). In the numerical probe calculation we use $B=\exp(H_s t)$. This choice is meaningful only up to the linear term over a fixed finite duration. $X-1$ begins at second order. In all rows the brane is started with the same lower turning-point data as in the static model. The return time and momentum are not retuned.
+\begin{center}\veri
+\begin{tabular}{lrrr}\toprule
+$(q,m,\nu)$ & $H_s<0$ & $H_s=0$ control & $H_s>0$\\\midrule
+$(3,2,1)$ & $-3.997\times10^{-5}$ & $|D_a|<10^{-12}$ & $+3.998\times10^{-5}$\\
+$(9,6,4)$ & $-1.586\times10^{-4}$ & $|D_a|<10^{-12}$ & $+1.623\times10^{-4}$\\\bottomrule
+\end{tabular}\end{center}
+\sek{Table 7. Relative scale difference at the end of the common outer time for $\alpha=1.25\times10^{-5}$. The middle column is a comparison calculation that does not satisfy (29). The last digits may be affected by the chosen exponential continuation.}
+\alt{The conclusion that can be drawn at small amplitude}
+After an integer number of inner periods $Q$ is zero again. But for the scale to return to its initial value both the outer factor and the position of the brane matter. Expanding the orbit around $\chi(0)$,
+\begin{equation}
+ D_a=H_s qT_t+\frac{W'(\chi(0))}{W(\chi(0))}
+       [\chi(qT_t)-\chi(0)]+O(\alpha^2).
+\end{equation}
+The first term measures the common expansion or contraction, the second the deviation of the brane from its old position. Since these two contributions can be of opposite sign, the return of the scale cannot be determined by counting periods alone. In both data sets we tested, the sign of the final scale difference changes when the sign of the outer velocity changes. In the middle column, a very small $D_a$ does not imply that the momentum has also returned exactly.
+
+\kutu{\textbf{A stronger closure criterion.} If both the meridian position and the inner wave return to the same phase, only $H_s qT_t$ remains in (31) at first order. In this example family, once the common velocity is taken into account, an additional balancing mechanism is needed for position and scale to return together. This is a limitation of the chosen short-time approximation.}
+\section{Where does the deviation come from and how can it be removed?}
+\alt{1. Carrying the old orbit onto the moving surface}
+Return to the cosine excitation of §13 and the $B=1$ probe model. For $\alpha=0.001$ we raised the inner profile cutoff from 32 to 40 and the interpolation grid from 2001 to 4001 points. We lowered the DOP853 relative tolerance from $3\times10^{-12}$ to $10^{-13}$. With the old initial data the difference in the most-changed component of the result stayed below $10^{-10}$. The longitude shifts of $0.0075$ and $0.0210$ radians are much larger than these numerical changes.
+
+\par The time-reflection symmetry of the externally imposed cosine wave allows a more precise tuning. Let $t_f=qT_t$. Keeping $P_\chi(0)=\phi(0)=0$, we found the two initial variables from the following two conditions.
+\begin{equation}
+ P_\chi(t_f/2)=0,\qquad \phi(t_f/2)=m\pi,\qquad
+ \text{unknowns}\quad \chi(0),\ j.
+\end{equation}
+Since $Q(t_f-t)=Q(t)$ and $\mathcal H$ is even in the meridian momentum, the meridian path in the second half retraces the first half in reverse. The longitude velocity keeps the same sign. Thus over the full duration the meridian position and momentum return, and the longitude becomes $2m\pi$. We checked the data solved at half duration over the full duration with two separate integrators.
+\begin{center}\veri
+\begin{tabular}{lrrrr}\toprule
+$(q,m,\nu)$ & New $\chi(0)$ & New $j$ & DOP853 residual & Radau residual\\\midrule
+$(3,2,1)$ & 0.2246885768 & 0.4163172709 & $1.04\,10^{-11}$ & $4.56\,10^{-11}$\\
+$(9,6,4)$ & 0.2271985205 & 0.6861595121 & $2.67\,10^{-11}$ & $1.26\,10^{-10}$\\\bottomrule
+\end{tabular}\end{center}
+\sek{Table 8. The largest of $|\Delta\chi|, |P_\chi(t_f)|, |\phi(t_f)-2m\pi|$ with full-precision inputs. This measure is a dimensionless coordinate check. It does not include the physical error of the metric approximation.}
+\alt{2. Setting the curvature of the outer space free}
+Separately, on the velocity slice of §14, give the reference metric of the three outer spaces a constant sectional curvature $K_3$. $3K_3/\mathcal A^2$ is added to half the five-dimensional spatial scalar curvature. In (28) $H_s^2$ is replaced by $H_s^2+K_3$. Thus for the same $X$
+\begin{equation}
+ H_s^2+K_3=K_\ast,\qquad K_\ast=\left.H_s^2\right|_{K_3=0}.
+\end{equation}
+In our example $K_\ast=2.761842\times10^{-8}$. If $K_3=0.99 K_\ast$ is chosen, $|H_s|$ drops to one tenth. $K_3=K_\ast$ sets the instantaneous common velocity to zero. For larger curvature there is no real $H_s$ with these fixed data. This number is dimensionless and is not the observed cosmological curvature parameter.
+\alt{3. Which term feeds the growth of the field?}
+For a massless, minimally coupled field on the brane, the $-a''/a$ term in (11) changes the effective frequency in every cycle. In the control model where we choose the curvature coupling of the field as $\xi=1/6$, this term vanishes and exponential growth disappears for every $k>0$. This choice changes the physical coupling of the field. Merely correcting the orbit or changing the unit of the clock does not produce the same effect.
+\kutu{The first two tests answer separate questions. The first corrects the orbit in the imposed wave. The second balances the energy constraint on a single slice. A solution that satisfies both continuously in the same spacetime has not yet been obtained.}
+\section{What returns the inner surface to equilibrium?}
+That the inner surface closes from one pole to the other does not show that it returns to its old size when enlarged. To isolate the source of the restoring force, return to the Einstein and sigma fields of §10. Here there are no brane tension and no added matter sources. We take all meridian integrals between $0$ and $\pi$.
+
+\alt{The limit of uniform enlargement}
+Multiply the inner lengths by $e^\ell$ and choose the outer metric $e^{-2\ell}W^2g_4$. The coefficient of the four-dimensional curvature term does not change. Keeping the sigma map fixed, the inner curvature and field gradients scale differently from the matter potential. The four-dimensional potential is
+\[
+ U_{\rm vol}(\ell)=c_1 e^{-4\ell}+c_2 e^{-2\ell}.
+\]
+Flatness of the outer spacetime requires $U_{\rm vol}(0)=0$, and a static solution requires $U_{\rm vol}'(0)=0$. Hence $c_1=c_2=0$. However, giving a velocity in this direction by putting $p=-1$, $u=v=1$ and $s=0$ into the momentum constraint yields $F\xi=4W'/W$. For $W'\ne0$, a uniform motion that also keeps the sigma map fixed violates this constraint.
+
+\alt{The slowest mode at small bending}
+Write $W=1+\kappa g$, $g'=R$ and $g(\pi/2)=0$. Assume that the volume mode of the unbent limit continues along a smooth and simple eigenvalue branch. Since the reflection $\chi\mapsto\pi-\chi$ changes the sign of $\kappa$, the eigenvalue is an even function. The two mode equations of §10 and the momentum constraint are satisfied at first order by the following profiles.
+\begin{equation}
+ p=-1+2\kappa g+O(\kappa^2),\qquad u,v=1-2\kappa g+O(\kappa^2),\qquad s,\xi=O(\kappa^2).
+\end{equation}
+Multiply the outer equation by $R$ and integrate. The derivative term $-(Rp')'$ gives no contribution at the poles. With $I_n=\int R^n\dd\chi$, at second order
+\[
+ -\lambda_0 I_1=\kappa^2\int R(-10R^2-12R'g)\dd\chi+O(\kappa^4).
+\]
+Since $\int RR'g\,\dd\chi=-I_3/2$, the leading term of the restoring coefficient is positive.
+\begin{equation}
+ \boxed{\lambda_0=4\kappa^2\frac{I_3}{I_1}+O(\kappa^4).}
+\end{equation}
+For $\delta=0.025$ the leading term is $2.693204\,\ee^2$. At $\ee=0.01$ this expression gives $0.0002693204$ and the numerical mode solution $0.0002692999$. For $\ee=0.2$ we find $0.1077281$ and $0.1042282$ respectively.
+\kutu{The effect that produces the return to equilibrium arises from the variation of the outer scale along the meridian. This calculation gives the frequency of small deviations. How the period changes for larger deviations must be tested separately.}
+\section{Does the period lengthen as the amplitude grows?}
+Restrict the motion of the inner surface to a single variable $h(t)$. Let $g_4$ be a homogeneous and isotropic outer metric and $t$ its cosmic time. Let the sigma map remain the identity.
+\begin{equation}
+ \dd s_6^2=S^2 g_4+(W/S)^2\gamma,\qquad S^2=W^2+h(t)>0 .
+\end{equation}
+With this choice $\partial_\chi\partial_t S^2=0$, so the momentum constraint is satisfied. The identity $4F(\ln S)'=(W/S)^2 V'$ also satisfies the sigma equation. These two results require no amplitude expansion.
+
+\alt{The energy of the trial family}
+Write $N_W=\int RW^2\dd\chi$. Divide by the four-dimensional gravitational coefficient and rearrange the inner derivatives by partial integration. For $a_s=\ln S$, $b_s=\ln(W/S)$,
+\[
+ N_W U=\int RS^4\big[F-K-4a_s'b_s'-6(a_s')^2+e^{2b_s}V\big]\dd\chi .
+\]
+Using $W'=\kappa R$, the integrals of the constant and linear terms vanish. Together with the kinetic term, the reduced energy per unit outer physical volume becomes
+\begin{equation}
+ \begin{aligned}
+ E_h&=\tfrac12 G(h)\dot h^2+\tfrac12 C_h h^2,\\
+ G(h)&=\frac{1}{N_W}\int\frac{RW^2\dd\chi}{(W^2+h)^2},\qquad
+ C_h=\frac{4\kappa^2}{N_W}\int\frac{R^3}{W^2}\dd\chi .
+ \end{aligned}
+\end{equation}
+In the comparison where we keep the outer scale fixed, $E_h$ is conserved. If $0<h_m=\sqrt{2E_h/C_h}<(1-\ee)^2$, the two turning points are $\pm h_m$. With the substitution $h=h_m\cos\theta$,
+\begin{equation}
+ T(h_m)=\frac{2}{\sqrt{C_h}}\int_0^\pi\sqrt{G(h_m\cos\theta)}\,\dd\theta .
+\end{equation}
+$\sqrt G$ is the square-integral norm, with weight $RW^2/N_W$, of the positive and strictly convex functions $1/(W^2+h)$. By the triangle inequality and monotonicity on positive functions this norm is strictly convex in $h$. Adding the contributions of $\theta$ and $\pi-\theta$ shows that the period increases with the amplitude.
+
+\alt{The difference left by the full equation}
+For $\delta=0.025$, $\ee=0.2$, $C_h/G(0)=0.1059551$, which is $1.66$ per cent above the value in §11. For $h_m=0.01$ and $0.1$, $T(h_m)/T(0)$ is $1.00006518$ and $1.00660018$ respectively. In the difference of the inner Einstein equations, however, the matter contribution cancels and
+\[
+ \mathcal R_{\chi\chi}-\mathcal R_{\phi\phi}/R^2
+ =\frac{4h(W')^2}{(W^2+h)^2}
+\]
+remains. This term shows the shape response that scaling the two inner directions with the same coefficient misses.
+\kutu{The increase of the period is exact within this restricted family. In the six-dimensional evolution the change of shape and the energy exchange with the outer scale must also be taken into account.}
+\section{The restoring force of the slowest mode}
+This time let the shape of the inner surface and the sigma map change together. Keep the profiles of the slowest linear mode of §10 fixed and use the exponential expressions in the metric for finite $Q$. We thus choose a trial curve to which the linear mode is tangent. We keep the outer scale fixed. We use $\delta=0.025$, $\ee=0.2$ and the profile normalization of §11.
+
+\alt{Projection of the action onto this curve}
+Let $\langle Y\rangle=N_W^{-1}\int RW^2Y\,\dd\chi$ and $f=\chi+\xi Q$. Since $2p+u+v=0$, the coefficient of the outer curvature is constant. Dividing by this coefficient, the Lagrangian per unit outer volume is
+\begin{equation}
+ L_Q=\tfrac12 G(Q)\dot Q^2-U(Q),\qquad
+ G(Q)=\big\langle 4p^2+\tfrac12(u-v)^2+F(f)\xi^2\big\rangle .
+\end{equation}
+Write $a=W'/W+p'Q$, $b_1=u'Q$ and $c=R'/R+v'Q$. A prime is the $\chi$ derivative at fixed $Q$. Denoting by $\mathcal K$ half of the six-dimensional curvature scalar apart from its time derivatives,
+\begin{equation}
+\begin{aligned}
+ \mathcal K&=-e^{-2uQ}\big[c'+c^2-b_1c+4\{a'+(c-b_1)a\}+10a^2\big],\\
+ U(Q)&=\left\langle W^2e^{2pQ}\left[
+ V(f)-\mathcal K+\frac{F(f)}2
+ \left(e^{-2uQ}f'^2+e^{-2vQ}\frac{R(f)^2}{R(\chi)^2}\right)\right]\right\rangle .
+\end{aligned}
+\end{equation}
+With $G_0=G(0)$, the definition $q(Q)=\int_0^Q\sqrt{G(y)}\,\dd y$ makes the kinetic term $\dot q^2/2$. Around equilibrium, for $U(Q(q))$,
+\begin{equation}
+ U=\tfrac12m^2q^2+\tfrac13g_3q^3+\tfrac14g_4q^4+O(q^5),\qquad m^2=\lambda_0
+\end{equation}
+we find. With $N=34$ and 128 Gauss points we obtained $G_0=1.58988192$, $m^2=0.10422819$, $g_3=-0.17487752$ and $g_4=0.10803143$. At the four resolutions tested between $N=18$ and $40$ the digits shown did not change.
+
+\alt{Is the quartic term enough?}
+Choose $Q(0)=0$, $\dot Q(0)=m\alpha$ and $A_0=\sqrt{G_0}\,\alpha$. The $-g_3q^2$ term in the force first shifts the mean and excites the second harmonic. Including their feedback on the fundamental frequency as well,
+\begin{equation}
+ \frac{\omega-m}{m}=
+ \left(\frac{3g_4}{8m^2}-\frac{5g_3^2}{12m^4}\right)A_0^2+O(A_0^4)
+\end{equation}
+follows. For $\alpha=0.001$, $g_4 A_0^2/m^2=1.648\times10^{-6}$, while the total relative frequency shift at leading order is $-1.247\times10^{-6}$.
+\kutu{For a small deviation the force points towards equilibrium. As the amplitude grows, the effect of the cubic potential outweighs that of the quartic term and the period lengthens.}
+
+\section{Turning points and the effect of heavy modes}
+Let us check the small-amplitude expansion with the energy integral. For $E=m^2 A_0^2/2$, between the nearest roots $U(Q_\pm)=E$ enclosing the equilibrium,
+\begin{equation}
+ T=\sqrt{2}\int_{Q_-}^{Q_+}\sqrt{\frac{G(Q)}{E-U(Q)}}\,\dd Q,\qquad T_0=\frac{2\pi}{m}
+\end{equation}
+holds. We separated the factor $(Q-Q_-)(Q_+-Q)$ from $E-U$ and computed the remaining integral by a cosine substitution. When we raised the Taylor degree for $U$ and $G$ from 11 to 15 and the number of points in the angle integral from 40 to 64, the periods in the table changed by less than $3\times10^{-12}$.
+\begin{center}\veri
+\begin{tabular}{rrrrr}\toprule
+$\alpha$ & $Q_-$ & $Q_+$ & $T$ & $T_0/T-1$\\\midrule
+0.0005 & $-0.000499824$ & 0.000500176 & 19.46199716 & $-3.1173\times10^{-7}$\\
+0.0010 & $-0.000999296$ & 0.001000706 & 19.46201536 & $-1.2469\times10^{-6}$\\
+0.0020 & $-0.001997186$ & 0.002002827 & 19.46208817 & $-4.9877\times10^{-6}$\\
+0.0100 & $-0.009930301$ & 0.010071362 & 19.46441844 & $-1.2471\times10^{-4}$\\\bottomrule
+\end{tabular}\end{center}
+\sek{Table 9. $\alpha$, defined by the initial velocity, is not exactly equal to either end. The asymmetry of the turning points is consistent with the sign of the cubic term.}
+
+\alt{The other modes of the inner surface}
+Insert the sum of the linear modes into the exponents of the exponential expressions and into the sigma map. In mode coordinates orthonormal with respect to the kinetic matrix at equilibrium, let $C_i=\partial_0^2\partial_i U|_0$ and $L_i=\partial_i G_{00}|_0=\langle F'\xi_0^2\xi_i\rangle$. Here $\partial_0$ is the derivative with respect to the light mode. Setting the free oscillation of the heavy mode with $M_i^2=\lambda_i$ to zero, we put its response to the constant and $2m$-frequency forcing back into the fundamental equation. The leading contribution to the relative frequency shift is
+\begin{equation}
+ \Delta_i=-A_0^2\left[
+ \frac{(C_i-m^2L_i)^2}{8m^2 M_i^2}
+ +\frac{(C_i-3m^2L_i)^2}{16m^2(M_i^2-4m^2)}\right] .
+\end{equation}
+In the 25 modes tested $M_i^2>4m^2$. For $\alpha=0.001$ the first 15 and the first 25 modes give $\sum_i\Delta_i=-3.21070\times10^{-7}$ at the same precision. Together with the light mode the shift is $-1.56799\times10^{-6}$.
+
+\alt{Scan of shape and bending}
+We tried 143 pairs in the range $-0.08\leq\delta\leq0.14$ and $0.02\leq\ee\leq0.4$. In the 85 models that pass the condition $F\geq0.02$ at 1501 sample points, the leading shift of the single mode for $\alpha=0.001$ lies between $-2.54\times10^{-6}$ and $-0.640\times10^{-6}$. Each pair determines its own matter profile.
+\kutu{The energy integral shows local boundedness on the chosen curve. In this calculation we did not take into account the evolution of the outer scale, the elastic source or the constraint corrections beyond linear order.}
+
+\section{Which source can balance the inner oscillation?}
+While the kinetic energy of the inner field is positive, (33) allowed an instantaneous balance. To look for a sustained balance we add a new source. We look for a regular and periodic background without prescribing the outer scale in advance. In this section the local tension of the probe brane is left out. In the equations given in Appendix A the sectional curvature of the three outer spaces is taken as $K_3>0$ and the vacuum contribution as $\Lambda_6<0$.
+\alt{Matter wrapping the inner surface}
+Let the outer physical scale be $e^P$ and the inner metric coefficients $e^B,e^C$. We model the matter as a medium that wraps the two inner directions and whose mean pressure in the outer directions is isotropic. For the homogeneous stress tensor we choose
+\begin{equation}
+ \rho_w=c_w e^{-P},\qquad p_{\text{out}}=-\tfrac23\rho_w,\qquad
+ p_\chi=p_\phi=-\rho_w .
+\end{equation}
+Energy conservation reduces to $\dot\rho_w+3(\rho_w+p_{\text{out}})\dot P=0$. Conservation in the inner direction is ensured by $\partial_\chi p_\chi+3(p_\chi-p_{\text{out}})P'=0$. For $c_w>0$, $\rho_w+p_{\text{out}}>0$, while in the inner directions $\rho_w+p_\chi=0$. The vacuum satisfies this last equality in all directions.
+\alt{The elastic response is a separate assumption}
+If we continue the pressure law as a perfect fluid, $\dd p/\dd\rho=-2/3$ causes problems at short wavelengths. In an isotropic medium that carries shear stress [11] we parametrize the rigidity modulus by $G_s=8\beta\rho_w$. The local short-wave speeds in the outer space are
+\begin{equation}
+ c_T^2=\frac{G_s}{\rho_w+p_{\text{out}}}=24\beta,\qquad
+ c_L^2=-\frac23+\frac43c_T^2=-\frac23+32\beta .
+\end{equation}
+Requiring both squared speeds to be positive and at most one gives the range $1/48<\beta\leq1/24$. If $\beta=1/32$ is chosen, $c_T^2=3/4$ and $c_L^2=1/3$. The $\beta$ here is independent of the torus size in §6.
+\alt{Which quantities enter the balance?}
+We define $\mu=m^2G_0\alpha^2/6$, $\zeta=K_3/\mu$. The $\mu$ here is an energy scale. It has nothing to do with the test-field mass of §5. For $\alpha=0.001$, $\mu=2.761842\,10^{-8}$. On the velocity slice of §14 without added sources, $\mu$ and $K_\ast$ coincide at leading order. Since vacuum and matter contributions are now present, values $K_3>\mu$ can also be tested.
+\kutu{The local sound speeds test short waves in the three outer directions. They do not determine the inner shear moduli, all propagation speeds of a six-dimensional solid, or the stability of the longest wavelengths.}
+\section{A periodic background in six dimensions}
+We solve for the mean geometry together with the period. Let the five fields of the solution that is homogeneous in the outer space and axisymmetric on the inner surface be $X=(n,p,u,v,y)$. In Appendix A we defined them as logarithmic changes of the six-dimensional metric and the displacement of the sigma map. Write the solution that is even under time reflection with $\theta=\Omega t$.
+\begin{equation}
+ X=\sum_{r=1}^5\alpha^r\!
+ \sum_{\substack{0\leq j\leq r\\ r-j\ \text{even}}}X_{rj}(\chi)\cos(j\theta),\qquad
+ \Omega^2=m^2+d_2\alpha^2+d_4\alpha^4 .
+\end{equation}
+The first term is the slowest mode of §11 with $(p_0,p_0,u_0,v_0,\xi_0)$. We apply to these equations the perturbation method for periodic solutions that also treats the frequency as unknown [12]. To remove the secularly growing term in the fundamental harmonic, $d_2$ is solved at third order and $d_4$ at fifth.
+\alt{The mean equation and the time measure}
+Initially $K_3=\zeta\mu$ is chosen. The matter and vacuum coefficients are expanded in even powers. In the unit $M_4=1$, let the leading mean wall and vacuum contributions be $C_w=c_w\langle W\rangle$ and $L=\Lambda_6\langle W^2\rangle$. The mean squared kinetic velocity of the light mode is $3\mu$. The leading values that satisfy the mean acceleration and the constraint simultaneously are
+\begin{equation}
+\begin{aligned}
+ K_3&=\tfrac12(3\mu+C_w/3),&3K_3&=3\mu+C_w+L,\\
+ C_w&=6K_3-9\mu,& L&=6\mu-3K_3 .
+\end{aligned}
+\end{equation}
+At fourth order we redetermine the two source coefficients. When comparing different values of $\zeta$ or $\alpha$, we also change the background.
+
+In the nonzero time harmonics we choose $n=p$, and at zero frequency $u=v$. For each constant term we take $\langle n+u\rangle=\langle p-n\rangle=\langle y\sin\chi\rangle=0$. In the higher-order fundamental harmonics the condition $\langle p_{r1}\rangle=0$ fixes the definition of $\alpha$.
+\alt{Numerical method}
+We use cosines up to degree $N$, and sines for $y$. For $v-u$ we factor out $\sin^2\chi$. At $2N+7$ nodes between the poles we solve the six equations together by least squares. We compute the Taylor coefficients with 16 points on a complex circle and the fifth-order time projection at 14 phase points.
+\kutu{Periodicity was built into the structure of the expansion. The check measures how accurately a solution of this form satisfies the field equations. It does not follow from this condition that nearby solutions return to the same orbit.}
+\section{Checking the frequency and the residuals}
+In the definition $\Omega/m=1+\nu_2\alpha^2+\nu_4\alpha^4+O(\alpha^6)$, $\nu_2=d_2/(2m^2)$ and $\nu_4=d_4/(2m^2)-\nu_2^2/2$. For $\zeta=10$ we changed the cutoff degree from 26 to 36 and also changed the radius used to extract the coefficients. The first coefficient stayed at $-3.48110888$ and the second at $-1.85250$.
+\begin{center}\veri\begin{tabular}{rrrrr}\toprule
+$\zeta$ & $\nu_2$ & North & South & $T_t$ ($\alpha=0.001$)\\\midrule
+10 & $-3.48111$ & $-2.07703$ & $-2.93639$ & 19.46205884\\
+800 & $-168.41167$ & $-159.45240$ & $-160.53768$ & 19.46527014\\\bottomrule
+\end{tabular}\end{center}
+\sek{Table 10. The north and south columns are the second-order coefficients of the local proper frequency relative to its own linear value. The last column was found using $\Omega^2$ in the fifth-order solution.}
+The proper time elapsed at a pole over a full period is $\int_0^{T_t} W e^n\dd t$. The coefficient of the local frequency shift is therefore $\nu_2-n_{20}-p_0^2/4$. The sign is negative at both poles. The slowing of the oscillation comes out in the same direction in the chosen outer time measure and in these two local clocks.
+\alt{Substitution at points not used in the solution}
+We inserted the expansion found with $N=32$ into the equations of Appendix A, without expansion, on a denser spatial grid and at 33 shifted phases. The residual is the largest absolute value over the six equations and all points. In the momentum equation the common factor $\Omega$ was removed.
+\begin{center}\veri\begin{tabular}{rrrr}\toprule
+$\zeta$ & $\alpha$ & Largest residual & Reduction when amplitude is halved\\\midrule
+10 & 0.040 & $8.74\,10^{-7}$ & 64.6\\
+10 & 0.020 & $1.35\,10^{-8}$ & 64.4\\
+10 & 0.010 & $2.10\,10^{-10}$ & 34.7\\
+10 & 0.005 & $6.06\,10^{-12}$ & ---\\
+800 & 0.004 & $6.72\,10^{-10}$ & 66.8\\
+800 & 0.002 & $1.00\,10^{-11}$ & ---\\\bottomrule
+\end{tabular}\end{center}
+\sek{Table 11. If the first omitted term is of sixth order, the expected ratio is $2^6=64$. This ratio is not expected to be preserved as the numerical error floor is approached.}
+For $\zeta=800$, $\nu_4$ is about $-44\,734$. In this branch one must work with smaller amplitudes. For $\alpha=0.001$ the fourth-order contribution is about $-4.47\,10^{-8}$. This numerical closeness does not prove that the expansion converges at every amplitude.
+\kutu{Consistency of the axisymmetric background up to fifth order is not equivalent to the stability of all six-dimensional perturbations. We test spatially varying modes below with a separate reduction.}
+\section{How does the inner mode couple to the outer matter?}
+\begingroup\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+Consider two regions far apart in the outer space. If the inner surface expands more in one region, the local energy of the matter can also change. The energy difference acts back on the inner motion through gravity. To test this mutual interaction we keep the slowest inner mode and allow position-dependent changes in the outer space. In this section we neglect the independent motion of the heavy inner modes.
+
+\alt{Effective energy and coupling coefficients}
+In the four-dimensional Einstein frame take $8\pi G_4=1$. $a(t)$ is the outer scale, $H=\dot a/a$ and $q$ the canonical inner mode. A dot denotes the derivative with respect to the cosmic time of this frame. Let $p$ be the linear outer metric profile and $G_0$ the initial kinetic coefficient of the inner mode. With $P_q=p/\sqrt{G_0}$ and $\langle X\rangle_n=\int_0^\pi RW^nX\,\dd\chi/\int_0^\pi RW^n\,\dd\chi$,
+\begin{equation}
+ g=\langle P_q\rangle_3\simeq-0.473073,\qquad
+ g_\Lambda=2\langle P_q\rangle_4\simeq-0.922525 .
+\end{equation}
+The volume element carries the weight $W^4$. The inverse proportionality of the elastic source to the outer scale removes one $W$ from this weight. The relation $2p+u+v=0$ also determines the logarithmic derivatives of the two terms. Keeping these derivatives fixed, we choose the following exponential continuation.
+\begin{equation}
+\begin{aligned}
+ \rho(a,q)&=C\,a^{-1}e^{gq},\qquad p_w=-2\rho/3,\\
+ V_E(q)&=\tfrac12m^2q^2+\tfrac13g_3q^3+\tfrac14(g_4+\Delta g_4)q^4+\Lambda e^{g_\Lambda q}.
+\end{aligned}
+\end{equation}
+$m^2=\lambda_0$ is taken. In the natural projection $\Delta g_4=0$. To compare additional stiffening we define $R_{\rm add}=\Delta g_4 A_0^2/m^2$. $\Lambda$ is the four-dimensional coefficient of the negative vacuum term.
+
+\alt{Two return conditions in the same solution}
+With $v=\dot q$ and $D=V_{E,q}+g\rho$ the equations of the closed outer space are
+\begin{equation}
+\begin{aligned}
+ 3(H^2+K_3/a^2)&=\tfrac12 v^2+V_E+\rho,\qquad
+ \dot H=K_3/a^2-\tfrac12(v^2+\rho/3),\\
+ \dot v&=-3Hv-D,\qquad \dot\rho=(-H+gv)\rho .
+\end{aligned}
+\end{equation}
+$gv\rho$ takes the energy gained by one component from the other. When the two energy equations are added this term cancels.
+
+We choose $\alpha=0.001$, $A_0=\sqrt{G_0}\alpha$, $\mu=m^2 A_0^2/6$ and $\zeta=K_3/\mu$. Initially we take $(a,H,q,v)=(1,0,A_0,0)$ and satisfy the energy constraint with $C e^{g A_0}=3K_3-V_E(A_0)$. Here the motion starts at a turning point. In the shooting method we tune the variables $\Lambda$ and $T$ so that $H(T/2)=v(T/2)=0$. Time reflection ensures the return in the second half. We check separately the return to the start over the full period and the Friedmann constraint.
+\kutu{The source coefficients are retuned for each branch. This procedure builds a periodic background. To determine whether neighbouring solutions stay close to that background, matter and metric must be perturbed together.}
+\endgroup
+\section{Joint stability test of matter and geometry}
+\begingroup\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+In the Newtonian gauge denote the scalar metric perturbations by $\Phi$ and $\Psi$. Let the reference metric of the closed three-space be $\gamma_{ij}$, its covariant derivative $\nabla_i$ and its harmonics $Y_\ell$.
+\begin{equation}
+ \dd s_4^2=-(1+2\Phi)\dd t^2+a^2(1-2\Psi)\gamma_{ij}\dd x^i\dd x^j,\qquad
+ -\nabla^2Y_\ell=k^2 Y_\ell,\quad k^2=\ell(\ell+2)K_3 .
+\end{equation}
+We take $\ell\geq2$. The homogeneous change and the special dipole sector are outside this scan. Below each variable is the coefficient of a single harmonic. If we choose the labels of the matter elements as $x^i+\nabla^i\sigma$, the displacement is $-\nabla^i\sigma$. Writing $Q=\delta q$, $S=k^2\sigma$,
+\[
+ \delta\rho=\rho\big[gQ+(3\Psi-S)/3\big],\qquad
+ c_T^2=24\beta,\qquad c_L^2=-2/3+32\beta .
+\]
+For $\beta=1/32$ the squares of the transverse and longitudinal speeds are $3/4$ and $1/3$. Positive squared speeds test the local behaviour of short waves. We compute the effect accumulated over the period below.
+
+\alt{Gravitational constraints}
+Define $f=k^2/a^2$, $d=(k^2-3K_3)/a^2$ and $s_T=2c_T^2\rho/(3f)$. The traceless space equation, the momentum constraint and the energy constraint give the following relations.
+\begin{equation}
+\begin{aligned}
+ \Phi&=\Psi-s_T S,\qquad
+ Z=\dot\Psi+H\Phi=\tfrac12\left(vQ+\frac{\rho\dot S}{3f}\right),\\
+ (2d+\rho-v^2)\Psi&=-v\dot Q-DQ+(\rho/3-v^2s_T)S-6HZ .
+\end{aligned}
+\end{equation}
+Thus $\dot\Psi=Z-H\Phi$ and $\dot\Phi=\dot\Psi-s_T[\dot S+(H+gv)S]$. The difference between $\Phi$ and $\Psi$ carries the shear stress of the elastic source.
+
+\alt{What happens to a deviation after one period?}
+We take the derivative $D_{,q}=V_{E,qq}+g^2\rho$ at fixed $a$. The field and the longitudinal matter motion together satisfy the following equations.
+\begin{equation}
+\begin{aligned}
+ \ddot Q+3H\dot Q+(f+D_{,q})Q
+ &=v(\dot\Phi+3\dot\Psi)-2\Phi D-\tfrac13 g\rho(3\Psi-S),\\
+ \ddot S+(4H+gv)\dot S
+ &=f\big[\Phi-\tfrac23(3\Psi-S)+gQ\big]-\tfrac43 c_T^2dS .
+\end{aligned}
+\end{equation}
+For four independent initial data we advance the vector $(Q,\dot Q,S,\dot S)$ by one period and build the return matrix $M_\ell$. One calculation finds $\Psi$ from the energy constraint at every step. The other satisfies the same constraint initially, advances $\Psi$ with the momentum equation and tests the energy constraint again at the end.
+\kutu{The Floquet multipliers are the eigenvalues of $M_\ell$. If the largest absolute value exceeds one, there is exponential growth in the corresponding direction. Multipliers that stay on the unit circle do not by themselves show nonlinear stability.}
+\endgroup
+
+\section{Two different growth mechanisms}
+In the natural projection we take $\zeta=10$, $\alpha=0.001$, $\beta=1/32$. Denote the multiplier by $\mathcal G_\ell=\max_i|\lambda_i(M_\ell)|$. In the scan $2\leq\ell\leq80$, $\ell=2,\ldots,20$ grow. When we raised the cutoff to 5000, $\ell=531$ was added to these. These are angular degrees. The $(\ell+1)^2$ independent harmonics at each degree satisfy the same equation and are counted once.
+\begin{center}\includegraphics[width=.965\linewidth]{buyume_EN.pdf}\end{center}
+\sek{Figure 6. The vertical axis is $10^3(\mathcal G_\ell-1)$. The panels have different scales. On the left is the long-wavelength region where many neighbouring degrees grow, on the right a sound resonance that captures only one degree.}
+\alt{Long wavelengths}
+For the fastest direction $\mathcal G_2=1.00488362$. If the same linear period matrix is iterated, the growth in this direction after $N$ periods is $\mathcal G_2^N$. The doubling time is $\ln 2/\ln\mathcal G_2\simeq142.28$ periods. For $N=809$ the multiplier is $51.48$. This number is a linear estimate for an initial deviation. It is not a solution that directly follows the full system whose amplitude grows over the periods.
+
+At long wavelengths the mean pressure of a scalar oscillating rapidly in a quadratic potential stays small [13]. If the pressure is insufficient to suppress density differences, gravity can support growth. The broad low-degree region we observe is consistent with this Jeans-type interpretation. Independently of this interpretation, the criterion that determines growth is the matrix of §25.
+\alt{Predicting the location of the sound resonance}
+At high degree, keeping the main terms and taking $a\simeq1$, $\ddot S+g\dot q\dot S+c_L^2k^2 S\simeq0$. With $Y=e^{gq/2}S$ and $q\simeq A_0\cos(mt)$,
+\begin{equation}
+ \ddot Y+\left[c_L^2 k^2+\tfrac12 g A_0m^2\cos(mt)\right]Y\simeq0,\qquad
+ \ell_{\rm res}\simeq\sqrt{1+\frac{m^2}{4c_L^2 K_3}}-1 .
+\end{equation}
+The condition $2c_L k\simeq m$ gives $\ell_{\rm res}\simeq531.016$. In the direct calculation $\mathcal G_{531}=1.00093298$. No growth was detected at the neighbouring degrees 530 and 532. The approximate formula serves to locate the band. We solve for its boundaries in the fully coupled system.
+\section{Does increasing the stiffness stop the growth?}
+On the same $\zeta=10$ background change only the value of $\beta$. This step preserves the homogeneous stress. As the longitudinal sound speed increases, the growth at the longest wavelength weakens. The 19 growing degrees among the first 79 angular degrees persist for all three choices.
+\begin{center}\veri\begin{tabular}{rrrrr}\toprule
+$\beta$ & $c_T^2$ & $c_L^2$ & $\mathcal G_2$ & $\mathcal G_2^{809}$\\\midrule
+$1/32$ & $3/4$ & $1/3$ & 1.00488362 & 51.48\\
+$1/28$ & $6/7$ & $10/21$ & 1.00481324 & 48.65\\
+$1/24$ & $1$ & $2/3$ & 1.00475875 & 46.56\\\bottomrule
+\end{tabular}\end{center}
+\sek{Table 12. Shear-stiffness scan, $2\leq\ell\leq80$. 809 periods were chosen only to compare the accumulation of growth. This number does not specify a common return time of the probe and the inner surface.}
+\alt{The effect of the amplitude}
+Keeping $\beta=1/32$, at fixed $\zeta$ we changed the amplitude and, with it, the curvature and the sources. For $\alpha=0.00025$, $0.0005$, $0.001$ and $0.002$ the doubling times of the lowest scanned degree are $568.6$, $284.4$, $142.3$ and $71.2$ periods respectively. In this family reducing the initial amplitude slows the growth.
+
+\alt{If we strengthen the quartic term from outside}
+We add $\Delta g_4 q^4/4$ to the four-dimensional potential and vary $R_{\rm add}$. This trial preserves the linear mass in the background. For $\alpha=0.001$ and $\zeta=10$ we re-solved the two conditions of §24 at every point. We searched for crossings through the eigenvalue $+1$ with $\det(M_\ell-I)=0$. We also computed the multipliers on both sides of the root.
+
+For $\ell=3$ the first crossing examined is at $R_{\rm add}\simeq0.038502$, and for $\ell=2$ at $0.095920$. Just below the second crossing, at $0.0958$, $\mathcal G_2\simeq1.00016$. At $0.0961$ no growth was seen. At the point $0.105$ none of the 4999 scanned degrees crossed the threshold.
+\par Nevertheless, for $\ell=1091$ we found another growth band around $0.105476<R_{\rm add}<0.106762$. At the point $0.106$, $\mathcal G_{1091}=1.00139411$. A change that removes growth at low degree can open a new resonance at high degree.
+\kutu{The additional coefficient required for $R_{\rm add}=0.105$ is about 64 thousand times the natural quartic coefficient computed from the geometry in §19. We did not derive this additional force from the six-dimensional action.}
+\section{A candidate without additional force}
+Now take $\Delta g_4=0$ and keep the inner geometry, the amplitude $\alpha=0.001$ and the value $\beta=1/32$. As $\zeta$ increases, the physical wavenumber of the same angular degree grows. The longest allowed wave therefore also changes. Since the matter and vacuum coefficients are retuned at every point, we cannot interpret the result as an effect caused by curvature alone.
+\begin{center}\veri\begin{tabular}{rrrrr}\toprule
+$\zeta$ & $R_{\rm add}$ & $T$ & Growing degrees & Largest $\mathcal G_\ell$\\\midrule
+10 & 0 & 19.46205862 & 20 & 1.00488362\\
+10 & 0.105 & 18.74170630 & 0 & 1.00000000\\
+800 & 0 & 19.46500916 & 0 & 1.00000000\\\bottomrule
+\end{tabular}\end{center}
+\sek{Table 13. Each row contains 4999 separate degrees. The classification was made with $\mathcal G_\ell>1+10^{-7}$. The ones in the last two rows are rounded to display precision.}
+\alt{In which range does curvature help?}
+For $\ell=2$, $\det(M_2-I)$ changes sign between $700$ and $750$. The crossing is found at $\zeta\simeq731.602$. It does not follow that all degrees are stable above this value. Using the sound-resonance estimate we approached degrees 58 and 59 and solved for the $-1$ crossings with $\det(M_\ell+I)=0$.
+\begin{center}\includegraphics[width=.96\linewidth]{esikler_EN.pdf}\end{center}
+\sek{Figure 7. The orange segments show the growth intervals on the slice examined. For the other degrees not every intermediate $\zeta$ was tested. The vertical line marks the $\zeta=800$ candidate.}
+For $\ell=59$ we found growth between $785.234$ and $786.160$, and for $\ell=58$ between $812.060$ and $813.017$. At the points $785.7$ and $812.6$ the multipliers are $1.00092641$ and $1.00091832$ respectively. The two integrators agreed at these values.
+\kutu{\textbf{Preferred research candidate.} The $\zeta=800$ branch requires no additional quartic force. The cost of this branch is a larger outer curvature and different source densities. No open stability interval around it has been shown.}
+\section{Reliability and limits of the results}
+\alt{To what extent do the two calculations check each other?}
+In building the period matrices we evolved the four independent initial directions together. The fast calculation uses the momentum equation and evaluates the energy constraint at the end. In 43 selected comparisons $\Psi$ was computed from the energy constraint at every step. These include all the growing degrees and the upper end of the scan. Since both methods use the same physical equations, the comparison checks the numerical solution of the equations.
+\begin{center}\veri\begin{tabular}{rrrrr}\toprule
+$\zeta$ & $R_{\rm add}$ & Number of degrees & $\max|\det M_\ell-1|$ & $\max|\Delta\mathcal G_\ell|$\\\midrule
+10 & 0 & 25 & $1.42\,10^{-11}$ & $8.37\,10^{-11}$\\
+10 & 0.105 & 9 & $1.39\,10^{-11}$ & $2.34\,10^{-14}$\\
+800 & 0 & 9 & $5.27\,10^{-11}$ & $7.64\,10^{-14}$\\\bottomrule
+\end{tabular}\end{center}
+\sek{Table 14. The third column is the number of degrees compared by the two methods. The determinant column includes all 4999 degrees of each row. The differences indicate the numerical accuracy.}
+\alt{In which modes can the heavy inner fields become important?}
+Let the first heavy mass of §11 be $m_1=\sqrt{2.00437}\simeq1.416$. Initially, where the outer scale is one, the equality $k=m_1$ occurs at
+\[
+ \ell_{\text{cross}}=\sqrt{1+m_1^2/K_3}-1 .
+\]
+For $\zeta=10$ this number is $2692.95$, and for $\zeta=800$ it is $300.19$. This is an order-of-magnitude comparison. It does not give an exact threshold for the separation of the heavy modes. In the second branch in particular, most of the scan up to 5000 tests the mathematical behaviour of the effective equations. Excluding the physical effect of the heavy modes requires an explicit error bound.
+\alt{Are we using the same background?}
+The six-dimensional fifth-order solution of §23 and the exponential coupling of §24 start from the same linear inner profile. At higher order the amplitude definitions and the matter coefficients diverge. For $\zeta=800$, for example, the two coordinate periods are $19.46527014$ and $19.46500916$. The closeness of the periods does not show that the two systems are identical. Many repetitions of the cycles can also accumulate small phase differences.
+\kutu{This work contains no solution that evolves the local probe tension, all modes of the inner surface, the elastic matter and the back-reaction of the quantum field simultaneously. Positive results from separate tests cannot substitute for such a solution.}
+\section{Conclusion}
+\alt{How can a finite geometry carry infinite repetition?}
+In the two-mirror analogy the source of the repetition is that light crosses the same interval again. Its counterpart here is the two turning points created by angular momentum on a surface that closes smoothly at two poles. A single meridian oscillation returns the scale of the brane to its old value. For the exact position to return, one more condition is needed. The ratio of the path travelled in longitude to a full turn must be rational. In the example where we changed the shape with fixed parameters, the shortfall of $13.883^\circ$ after three cycles showed this difference quantitatively.
+
+If the scale satisfies $0<a_-\leq a\leq a_+<\infty$, the dimensionless proper-time interval and the conformal duration satisfy
+\[
+ \frac{\Delta s}{a_+}\leq\Delta\eta\leq\frac{\Delta s}{a_-}.
+\]
+If proper time extends without bound, so does the conformal duration. \textbf{In this model the cycle is not a compression of time.} What is finite is the region occupied by the positions that can be taken in the inner space. This result makes no general statement about other conformal transition models.
+
+\alt{Can the geometry limit its own motion?}
+When bending is weak, the restoring coefficient of the lowest mode starts with $\kappa^2$. This result appears when we change the shape of the inner surface and the sigma field that supports it together. As the amplitude grows, the turning points cease to be exact mirror images of each other. Despite the positive quartic term, the cubic term and the response of the heavy modes reduce the frequency. In the reduced example where the energy stays constant, the motion is bounded. We cannot interpret this mechanism as a damping law.
+
+\alt{Which part of the thesis survived?}
+Even if the probe orbit closes, the field on the brane can grow. In the spherical example the growing solution of a massless, minimally coupled field mode increased by a factor of $1.574364$ per cycle. At the same wavenumber the amplitude of the massless conformal field was preserved. The physical consequence of geometric closure also depends on how the field couples to curvature.
+
+In the four-dimensional reduction where matter and geometry change together, for $\zeta=10$ a narrow sound resonance accompanied the long-wavelength growth. When we tuned the outer curvature and the sources to the $\zeta=800$ branch without using an additional quartic force, the multiplier exceeded the threshold $1+10^{-7}$ in none of the 4999 degrees. Two nearby resonances prevent extending this result to all neighbouring parameters.
+
+\kutu{\textbf{TH-6th dimension oscillation.} On a finite inner surface the orbit can close and the surface itself can oscillate towards equilibrium. How long a cycle is preserved, however, is determined by how the matter and fields in the same geometry respond to a disturbance.}
+
+The next decisive test is to solve the spatially dependent perturbations, together with the heavy inner modes, on the six-dimensional background of the $\zeta=800$ candidate. The axial symmetry must be lifted, the homogeneous and dipole sectors treated separately, and then the evolution of finite deviations followed. This work does not show that the universe is six-dimensional or that the cycles remain stable forever.
+\section*{Appendix A\quad Six-dimensional evolution and constraints}\phantomsection\pdfbookmark[1]{Appendix A  Six-dimensional evolution and constraints}{AppendixASixdimensio}
+\begingroup\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+In §§21--23 the outer space is homogeneous and isotropic. Rotational symmetry is preserved on the inner surface. In zero-shift coordinates $N,P,B,C,f$ depend only on $t$ and $\chi$. $\dd\Sigma_{K_3}^2$ is the three-dimensional metric of constant sectional curvature $K_3$.
+\[
+\begin{aligned}
+ \dd s_6^2&=-e^{2N}\dd t^2+e^{2P}\dd\Sigma_{K_3}^2+e^{2B}\dd\chi^2+e^{2C}\dd\phi^2,\\
+ N&=\ln W+n,\quad P=\ln W+p,\quad B=u,\quad C=\ln R+v,\quad f=\chi+y .
+\end{aligned}
+\]
+A dot is the $t$ derivative and a prime the $\chi$ derivative. Since the sigma map is $(f,\phi)$, $F,V$ and the target-space functions below are evaluated at $f$. $R$ and $W$ in the metric are taken at $\chi$.
+\[
+ \rho_w=c_w e^{-P},\qquad Z=\frac{V(f)+\Lambda_6}{2}+\frac{\rho_w}{4},\qquad
+ J=e^{-2C}R(f)^2 .
+\]
+Since the outer pressure is $-2\rho_w/3$ and the inner pressure $-\rho_w$, in the trace reversal the outer spatial components receive $\rho_w/3$ in addition to $Z$. To abbreviate the derivatives,
+\[
+\begin{aligned}
+ {\cal T}X&=e^{-2N}[\ddot X+(\dot B+3\dot P+\dot C-\dot N)\dot X],&
+ {\cal U}X&=e^{-2N}[\ddot X+(\dot X-\dot N)\dot X],\\
+ {\cal S}X&=e^{-2B}[X''+(N'+3P'+C'-B')X'],&
+ {\cal D}X&=e^{-2B}[X''+(X'-B')X'] .
+\end{aligned}
+\]
+\alt{Einstein equations}
+Call one of the outer spatial directions $i$. There is no sum over this index. Each of the four diagonal residuals below is zero.
+\[
+\begin{aligned}
+ E_t&={\cal U}B+3{\cal U}P+{\cal U}C-{\cal S}N+F e^{-2N}\dot f^{\,2}-Z,\\
+ E_i&={\cal T}P-{\cal S}P+2K_3e^{-2P}-Z-\rho_w/3,\\
+ E_\chi&={\cal T}B-{\cal D}N-3{\cal D}P-{\cal D}C-F e^{-2B}(f')^2-Z,\\
+ E_\phi&={\cal T}C-{\cal S}C-FJ-Z .
+\end{aligned}
+\]
+The Hamiltonian constraint reads $E_t-3E_i-E_\chi-E_\phi=0$. The momentum constraint in the meridian direction is
+\[
+ 3[\dot P'+\dot P(P'-N')-\dot B P']+
+ [\dot C'+\dot C(C'-N')-\dot B C']+F\dot f f'=0 .
+\]
+\alt{Sigma equation}
+Write $g=F_{,f}/(2F)$, $D_f=R_{,f}/R(f)$ and $A_f=W_{,f}/W(f)$. From (4), $V_{,f}/F=4A_f$.
+\[
+ {\cal T}f-{\cal S}f+g\left[e^{-2N}\dot f^{\,2}-e^{-2B}(f')^2\right]+(D_f+g)J+4A_f=0 .
+\]
+At the poles $y=0$ and $v-u=O(\sin^2\chi)$ are taken. \texttt{harmonik.py} evaluates these six equations with the phase variable $\theta=\Omega t$. In the momentum constraint it separates the common factor $\Omega$. The equations are complete within this symmetry class. The periodic solution has been computed up to finite order.
+\endgroup
+\section*{Appendix B\quad Reproduction and references}\phantomsection\pdfbookmark[1]{Appendix B  Reproduction and references}{AppendixBReproductio}
+\alt{In which order should the results be checked?}
+In the \texttt{hesap} directory of the archive, the command \texttt{python -B yeniden.py} runs the calculations in a temporary directory and compares them with the reference tables. Absolute and relative tolerances are defined for floating-point differences. The numerical comparison is separate from the integrity checksums.
+\begin{center}\veri
+\begin{tabular}{@{}p{2.3cm}p{6.05cm}p{6.65cm}@{}}\toprule
+Sections & Related calculation & Main check\\\midrule
+§§1--9 & \texttt{profil}, \texttt{kararlilik}, \texttt{geri}, \texttt{kesit6} & Geometry, field, back-reaction and constraints\\
+§§10--16 & \texttt{dinamik}, \texttt{kip}, \texttt{hiz}, \texttt{sonda}, \texttt{denge} & Inner spectrum, clocks and shooting\\
+§§17--20 & \texttt{analitik}, \texttt{ozkuvvet} & Trial family, period and heavy response\\
+§§21--23 & \texttt{harmonik}, \texttt{yuksek} & Six equations and residuals on a different grid\\
+§§24--29 & \raggedright\texttt{birlesik}, \texttt{dinamik\_tarama}, \texttt{hizlitarama} & Coupled modes, multipliers and thresholds\\\bottomrule
+\end{tabular}\end{center}
+\alt{Relation to the literature}
+The spherical sigma model [1] and moving-brane cosmology [2, 3] provide the geometric starting points. The dependence of resonances on a discrete spectrum in closed universes [5], the change of the inner volume together with fields [8--10] and perturbations of elastic stress [11] illuminate different parts of the same problem. The two-pole profile, the tuned sources and the numerical thresholds in this work belong to the model specified here. We make no claim of priority in the literature.
+\alt{References}
+\begingroup\setlength{\parskip}{2.3pt}\fontsize{9.9}{11.8}\selectfont\raggedright
+[1] H. M. Lee and A. Papazoglou, \href{https://arxiv.org/abs/hep-th/0407208}{Brane solutions of a spherical sigma model in six dimensions} (2004).\par
+[2] A. Kehagias and E. Kiritsis, \href{https://arxiv.org/abs/hep-th/9910174}{Mirage Cosmology} (1999).\par
+[3] D. Easson, R. Gregory, G. Tasinato and I. Zavala, \href{https://arxiv.org/abs/hep-th/0701252}{Cycling in the Throat} (2007).\par
+[4] NIST, \href{https://dlmf.nist.gov/28.29}{Digital Library of Mathematical Functions, §28.29, Hill’s Equation}.\par
+[5] P. W. Graham, B. Horn, S. Rajendran and G. Torroba, \href{https://arxiv.org/abs/1405.0282}{Exploring eternal stability with the simple harmonic universe} (2014).\par
+[6] L. Parker, \href{https://arxiv.org/abs/1205.5616}{Particle creation and particle number in an expanding universe} (2012).\par
+[7] E. Papantonopoulos, A. Papazoglou and V. Zamarias, \href{https://arxiv.org/abs/hep-th/0611311}{Regularization of conical singularities in warped six-dimensional compactifications} (2006).\par
+[8] C. P. Burgess, C. de Rham, D. Hoover, D. Mason and A. J. Tolley, \href{https://arxiv.org/abs/hep-th/0610078}{Kicking the Rugby Ball: Perturbations of 6D Gauged Chiral Supergravity} (2006).\par
+[9] B. Underwood, \href{https://arxiv.org/abs/1009.4200}{A Breathing Mode for Warped Compactifications} (2010).\par
+[10] H. M. Lee and A. Papazoglou, \href{https://arxiv.org/abs/hep-th/0602208}{Scalar mode analysis of the warped Salam-Sezgin model} (2006).\par
+[11] R. A. Battye and A. Moss, \href{https://arxiv.org/abs/astro-ph/0703744}{Cosmological Perturbations in Elastic Dark Energy Models} (2007).\par
+[12] M. Maliborski and A. Rostworowski, \href{https://arxiv.org/abs/1303.3186}{Time-periodic solutions in Einstein AdS -- massless scalar field system} (2013).\par
+[13] J. A. R. Cembranos, A. L. Maroto and S. J. Núñez Jareño, \href{https://doi.org/10.1007/JHEP03(2016)013}{Cosmological perturbations in coherent oscillating scalar field models} (2016).\par
+\endgroup
+\smallskip\sek{Artificial intelligence tools were also used in preparing this paper.}
