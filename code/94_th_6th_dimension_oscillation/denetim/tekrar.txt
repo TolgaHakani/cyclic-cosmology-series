@@ -1,0 +1,58 @@
+sinir OK
+kararlilik OK
+ayrik OK
+geri OK
+profil OK
+geri025 OK
+kesit6 OK
+kesit6025 OK
+kip OK
+saat OK
+hiz OK
+sonda OK
+denge OK
+analitik OK
+ozkuvvet OK
+dinamik_tarama OK
+yuksek OK
+hizlitarama OK
+atis.csv 2 OK
+ayarlama.csv 8 OK
+ayrik.csv 21 OK
+bantlar.csv 4 OK
+bicim.csv 6 OK
+birlesik_noktalar.csv 61 OK
+dal1.csv 12 OK
+dal4.csv 12 OK
+egrilik.csv 54 OK
+elastik.csv 237 OK
+esik.csv 5 OK
+geri.csv 36 OK
+geri025.csv 36 OK
+geri_hata.csv 2 OK
+harmonik_hata.csv 33 OK
+harmonik_sonuc.csv 7 OK
+hiz.csv 36 OK
+hizlitara.csv 14997 OK
+hizlitara_kontrol.csv 43 OK
+hizlitara_ozet.csv 3 OK
+kesit.csv 6 OK
+kesit6.csv 16 OK
+kesit6025.csv 16 OK
+kip.csv 8 OK
+kipler.csv 6 OK
+kontrol.csv 9 OK
+ozagir.csv 40 OK
+ozdonus.csv 12 OK
+oztarama.csv 85 OK
+ozuclar.csv 4 OK
+ozyakinsama.csv 4 OK
+saat.csv 30 OK
+serbest.csv 6 OK
+spektrum_hata.csv 30 OK
+tarama.csv 1661 OK
+tarama_ic.csv 41 OK
+tohum.csv 6 OK
+uyum.csv 8 OK
+yakinbant.csv 2 OK
+zorlama.csv 10 OK
