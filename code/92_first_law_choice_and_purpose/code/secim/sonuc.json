@@ -1,0 +1,46 @@
+{
+  "uyum_sayilari": {
+    "uyum": {
+      "isaret": 64,
+      "tek_esik": 46,
+      "sabit_kural": 64,
+      "sabit_deger_risk": 64
+    },
+    "ters": {
+      "isaret": 28,
+      "tek_esik": 46,
+      "sabit_kural": 64,
+      "sabit_deger_risk": 64
+    },
+    "ara": {
+      "isaret": 28,
+      "tek_esik": 46,
+      "sabit_kural": 64,
+      "sabit_deger_risk": 46
+    }
+  },
+  "denetimler": {
+    "her_koldaki_kart": 64,
+    "degisen_cift": 18,
+    "cift_sayisi": 32,
+    "tek_sabit_agirlik_en_iyi": 46,
+    "agirlik_araliklari": [
+      [
+        "7/16",
+        "9/16"
+      ],
+      [
+        "15/8",
+        "9/4"
+      ]
+    ],
+    "ek_girdi": 8064,
+    "ek_girdide_uyusmazlik": 0,
+    "sabit_deger_ornek_sayisi": 21,
+    "ornek_ayirici_kart": [
+      40,
+      21,
+      0
+    ]
+  }
+}

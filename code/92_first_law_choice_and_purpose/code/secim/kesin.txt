@@ -1,0 +1,18 @@
+0 10/3 5/3
+1 28/9 14/9
+2 26/9 13/9
+3 22/9 11/9
+4 20/9 10/9
+5 15/7 15/14
+6 2 1
+7 20/11 10/11
+8 5/3 5/6
+12 5/4 5/8
+18 7/9 7/18
+R = 1 minimum disagreements, constant value 18
+R = 3/2 minimum disagreements, constant value 11
+R = 2 minimum disagreements, constant value 7
+R = 3 minimum disagreements, constant value 2
+R = 10/3 minimum disagreements, constant value 1
+R = 4 minimum disagreements, constant value 0
+witness intervals (Fraction(52, 27), 7, Fraction(7, 16), Fraction(9, 16), Fraction(13, 12), Fraction(9, 8))

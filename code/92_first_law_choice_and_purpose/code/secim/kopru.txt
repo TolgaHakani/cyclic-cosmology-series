@@ -1,0 +1,6 @@
+seed 56091, max mixture residual over 5000 pairs 2.7755575615628914e-16
+r, goal contrast, source contrast for alpha=0.6: 0 0.0 0.0
+r, goal contrast, source contrast for alpha=0.6: 0.25 0.25 0.15
+r, goal contrast, source contrast for alpha=0.6: 0.5 0.5 0.3
+r, goal contrast, source contrast for alpha=0.6: 0.8 0.8 0.48
+r, goal contrast, source contrast for alpha=0.6: 1 1.0 0.6

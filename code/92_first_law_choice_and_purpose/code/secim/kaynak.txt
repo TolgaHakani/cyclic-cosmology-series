@@ -1,0 +1,3 @@
+binary channels and mixtures: 1771561 all exact, sharp bound attained: 1331
+signed contrasts: 12/25 -12/25 0 pooled: 0
+bound reverse checks including edge cases OK

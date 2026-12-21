@@ -1,0 +1,2 @@
+All 4 reader cases checked. Reader-aware 1, fixed fair draw 3/4.
+Independent check: R=2, v fixed, minimum disagreements 7 of 64.
