@@ -18,8 +18,8 @@ All calculations are tests within the model. No observational value is derived f
 * `makale/` — LaTeX kaynakları / LaTeX sources: `Makale94_TR.tex` + `H94_TR.tex`, `Paper94_EN.tex` + `H94_EN.tex`, seri şablonu / series template `hakani-dizi.tex`, şekiller / figures `*_TR.pdf`, `*_EN.pdf`. XeLaTeX ile iki geçiş / compile with XeLaTeX twice.
 * `hesap/` — 27 Python hesap dosyası, 40 referans CSV tablosu, `requirements.txt`; İngilizce şekil betikleri / English figure scripts `*_EN.py`.
 * `denetim/tekrar.txt` — hesapların yeniden yürütme karşılaştırma çıktısı / output of the reproduction comparison.
-* `video/` — `Makale_94_Ozet_TR.mp4`, `Paper_94_Summary_EN.mp4` (40 s, 1920×1080, H.264 + AAC).
-* `SHA256SUMS` — video dışındaki tüm dosyalar / all files except the videos.
+* Özet videolar / summary videos: `Makale_94_Ozet_TR.mp4`, `Paper_94_Summary_EN.mp4` (40 s, 1920×1080, H.264 + AAC). Dosyalar Zenodo kaydındadır / the files are in the Zenodo record: https://zenodo.org/records/25492084
+* `SHA256SUMS` — bu klasördeki tüm dosyalar / all files in this folder.
 
 ## Yeniden üretim / Reproduction
 
