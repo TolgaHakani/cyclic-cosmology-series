@@ -1,0 +1,122 @@
+\input{hakani-dizi.tex}
+\counterwithout{equation}{section}
+\setlength{\parskip}{4pt}\setlength{\parindent}{0pt}
+\raggedbottom
+\serilang{en}\seridoi{10.5281/zenodo.25496342}\seriversion{1}\seridate{22 December 2026}
+\hypersetup{pdftitle={Infinite-Cycle Stability in the Sixth Dimension: A Conditional Conservation Theorem},pdfauthor={Tolga Hakani},pdfsubject={Cyclic Cosmology Series, Paper 95 · TH-6th dimension oscillation}}
+\title{Infinite-Cycle Stability in the Sixth Dimension\\A Conditional Conservation Theorem}
+\author{Tolga Hakani}
+\begin{document}
+\maketitle
+\begin{center}TH-6th dimension oscillation\end{center}
+\begin{abstract}
+We study nonlinear mode transfer in the $\zeta=800$ four-dimensional reduced example of the six-dimensional oscillation proposal of Paper 94. For thirteen actions, we screen the nearest 16 resonance candidates and then 289562 nonzero net indices through order six. For phase band $10^{-5}$ and total action $S\le10^{-9}$, a common positive linear invariant exists for the union of nine candidates. Integer weights yield $S(t)\le8.75S(0)$. If $S(0)<(4/35)10^{-9}$, the condition preserves itself in every cycle for as long as the solution exists, in the reduced model truncated at sixth order with out-of-band transfer set to zero. At $S\le10^{-8}$, the union of 73 candidates spans the full row space and no invariant of this form exists. When seventh-order candidates are added, no common positive weight remains at $S\le10^{-9}$ either. The theorem therefore depends on the sixth-order truncation. The absence of a weight is not evidence of growth. This is not a proof of physical energy conservation or infinite-dimensional nonlinear stability in the full six-dimensional system.
+\end{abstract}
+\section{Geometry and question}
+Paper 94 \cite{h94} introduced the reference metric for two internal coordinates $\chi,\varphi$:
+\begin{equation}
+d\ell^2=b^2[d\chi^2+R_\delta^2(\chi)d\varphi^2],\qquad R_\delta=\sin\chi(1+\delta\sin^2\chi).
+\end{equation}
+Here $0\le\chi\le\pi$, $\varphi\sim\varphi+2\pi$; the radius vanishes at both poles with derivatives $+1,-1$, ensuring smooth closure. $\delta=0$ is a sphere; other tested values are deformed spherical surfaces, not tori. We assume neither a conformal transition nor observational reality of the model. A closed probe orbit alone does not guarantee stability of the supporting fields across cycles. We use the elastic-source four-dimensional reduction in \cite{h94}; at $\zeta=800$ its period is $T\simeq19.46500916056$.
+\section{Floquet modes and transfer}
+The actions are ordered $(0,2a,2b,4a,4b,6a,6b,8a,8b,10a,10b,12a,12b)$; $I_i\ge0$, $S=\sum_i I_i$. A monomial has net index $r=a-b\in\mathbb Z^{13}$ and degree at least $p=\|r\|_1$. We retain one of each conjugate pair. Terms with $r=0$ do not transfer action; factors $|z_j|^2$ do not change the net index. With Floquet phase $\theta_i$, symplectic sign $\sigma_i$, and calculated frequency-shift matrix $\alpha$,
+\begin{align}
+d_r&=r\cdot\theta, & B_r&=T r^\mathsf{T}\alpha,\\
+A_{ri}&=\sigma_i r_i, & \Delta_r(I)&=d_r+B_r I .
+\end{align}
+Here $r$ is a column vector and phases are considered modulo $2\pi$. The phase shift includes only the computed first order in the actions. We compare spectral resolutions 12 and 14; this does not establish that the coefficients are the complete physical normal form.
+\section{Expanded resonance screen}
+On $D_s=\{I\ge0:\sum I_i\le s\}$ the affine phase has exact endpoints
+\begin{equation}
+L_r=d_r+s\min(0,\min_j B_{rj}),\quad U_r=d_r+s\max(0,\max_j B_{rj}).
+\end{equation}
+A candidate can enter the band precisely if $[L_r,U_r]\cap[2\pi k-\eta,2\pi k+\eta]\ne\varnothing$ for some integer $k$. This geometric test does not imply actual physical transfer. $\eta$ is a diagnostic band, not a physical resonance width. The initial nearest-16 selection proved insufficient. We enumerate all net indices with $1\le p\le6$, with no bare-phase pre-cutoff or angular selection rule:
+\begin{equation}
+N=\tfrac12\sum_{p=1}^{6}\sum_{j=1}^{\min(13,p)}2^j \binom{13}{j}\binom{p-1}{j-1}=289562.
+\end{equation}
+This conservative screen also includes channels that might be physically forbidden. The union is taken over the action region, not necessarily simultaneous at a single point.
+\begin{center}
+\begin{tabular}{rrrr}\toprule
+$s$ & Candidates ($\eta=10^{-6}$)& Candidates ($\eta=10^{-5}$)& $w_{\max}/w_{\min}$ ($10^{-5}$)\\\midrule
+$10^{-10}$&2&2&$7/3$\\
+$10^{-9}$&8&9&$35/4$\\
+$10^{-8}$&71&73& none\\\bottomrule
+\end{tabular}
+\end{center}
+The original partial screen had eight channels and ratio $13/4$ at $s=10^{-8}$. Expanding with the angular filter gives 69/71 candidates; without it, 71/73. The original bound applies only to the model restricted to the first 16. For $s=10^{-9},\eta=10^{-5}$ there are two fifth-order and seven sixth-order candidates. Both spectral resolutions give the same nine-candidate set.
+\section{Conditional conservation theorem}
+\textbf{Proposition (model truncated at sixth order).} Let $I(t)$ be an absolutely continuous nonnegative trajectory on its interval of existence. Assume all transfer is given by
+\begin{equation}
+\dot I=\sum_{r\in C_s} f_r(t,I)A_r^\mathsf{T},
+\end{equation}
+where $C_s$ is the union of candidates with $1\le p\le6$ capable of entering the band in the region. All other transfers, orders seven and above, and remainder terms are set to zero in the region. If $w>0$ and $A_rw=0$ for every $r\in C_s$, then $J=w\cdot I$ is constant, independently of signs, time-dependent coefficients or switching order. Indeed $\dot J=\sum f_r A_rw=0$ and
+\begin{equation}
+w_{\min}S\le J\le w_{\max}S,\qquad S(t)\le\frac{w_{\max}}{w_{\min}}S(0).
+\end{equation}
+If $S(0)<s w_{\min}/w_{\max}$, a first exit at $S=s$ contradicts the inequality. Thus there is no exit throughout the interval of existence; if the model truncated at sixth order admits global solutions, the result holds for all cycles of that model. It is not a result about the cycles of the full system.
+
+
+For the wider band and $s=10^{-9}$, the integer witness is
+\begin{equation}
+w=(19,37,67,29,12,12,12,28,95,12,68,24,105).
+\end{equation}
+Its dot product with all nine rows is exactly zero. Minimum 12, maximum 105:
+\begin{equation}
+\boxed{S(t)\le\tfrac{35}{4}S(0),\quad S(0)<\tfrac{4}{35}10^{-9}.}
+\end{equation}
+The initial-action threshold is approximately $1.142857\times10^{-10}$. Linear programming minimizes $u$ subject to $w_i\ge1$, $w_i\le u$; the rational witness is checked by integer arithmetic.
+
+
+For $s=10^{-8}$ and the wider band, the 73 rows have rank 13. The supplementary script gives an explicit integer row combination equal to $(1,0,\ldots,0)$, forcing $w_0=0$ for any common invariant and contradicting positivity. This is not proof of growth or physical instability: only the absence of this common linear measure.
+\section{Seventh-order counter-check}
+To see how far the theorem depends on the sixth-order truncation, we applied the same band criterion to the $880685$ net indices with $p=7$. The candidate counts below are written as those through order six plus those of order seven.
+\begin{center}
+\begin{tabular}{rrrl}\toprule
+$s$ & $\eta$ & Candidates & $w_{\max}/w_{\min}$\\\midrule
+$10^{-11}$&$10^{-6}$&$1+1$&$2$\\
+$10^{-11}$&$10^{-5}$&$2+8$&$681/23$\\
+$10^{-10}$&$10^{-6}$&$2+4$&$6$\\
+$10^{-10}$&$10^{-5}$&$2+12$&none\\
+$10^{-9}$&$10^{-6}$&$8+30$&none\\
+$10^{-9}$&$10^{-5}$&$9+32$&none\\\bottomrule
+\end{tabular}
+\end{center}
+Absence is shown in integer arithmetic. Let $A$ be the matrix with rows $A_r$. If an integer vector $c$ satisfies $c^\mathsf{T}A\ge0$ and $c^\mathsf{T}A\ne0$, then $Aw=0$ together with $w>0$ gives the contradiction $0=c^\mathsf{T}Aw>0$. For $s=10^{-9}$ the vector $c$ found gives, in both bands,
+\begin{equation}
+c^\mathsf{T}A=(7,6,0,4,0,11,0,2,0,0,0,1,0).
+\end{equation}
+The $35/4$ bound therefore does not carry over to the model that includes seventh order.
+
+In the model that includes seventh order, one weight remains for $s=10^{-10}$ and $\eta=10^{-6}$:
+\begin{equation}
+w=(7,9,20,7,7,7,15,7,42,7,39,7,7),\qquad S(t)\le6S(0),\quad S(0)<\tfrac16\,10^{-10}.
+\end{equation}
+This holds for the narrower band, and orders eight and above were not scanned. The counter-check is not evidence of growth or instability. At small amplitude, seventh-order terms decrease faster than sixth-order terms. The theorem does not use channel strength, so it cannot benefit from that decrease.
+\section{Finite-time sensitivity test}
+The earlier test of the first 16 channels used
+\begin{equation}
+H=\sum_i\sigma_i\theta_i I_i+\tfrac12 I^\mathsf{T}\mathrm{diag}(\sigma)\alpha T I+2\sum_r\kappa_r\operatorname{Re}(z^a\bar z^b).
+\end{equation}
+The positive $\kappa_r$ are sensitivity parameters obtained from projection magnitudes, not true resonance coefficients. Across four initial states, two tolerances, 20000 cycles and 401 outputs, the largest sampled $S/S(0)-1$ was
+\begin{center}
+\begin{tabular}{rr}\toprule
+$S(0)$ & largest relative increase\\\midrule
+$10^{-10}$ & $2.92253\times10^{-11}$\\
+$10^{-8}$ & $4.0162\times10^{-8}$\\
+$10^{-7}$ & $5.52843\times10^{-6}$\\
+$10^{-6}$ & $1.38045\times10^{-5}$\\\bottomrule
+\end{tabular}
+\end{center}
+The last row is a $0.00138045\%$ increase. These numbers apply only to the original 16-channel sensitivity model. Dynamics of the expanded screen were not calculated. By the arithmetic-geometric mean inequality, while $S\le2S_0$,
+\begin{equation}
+|\dot S|\le C=\sum_r 2|\sum_i A_{ri}|\kappa_r(2S_0)^{p/2}\prod_{i:r_i\ne0}(|r_i|/p)^{|r_i|/2}.
+\end{equation}
+The time to first exit at $2S_0$ is at least $S_0/C$; for $S_0=10^{-8}$ this is approximately $2.87646\times10^8$ cycles, only for this Hamiltonian model.
+\section{Conclusion and unresolved conditions}
+For the stability component of TH-6th dimension oscillation, the analytical step taken here is a conditional theorem based not on suppression of individual resonances, but on their common positive invariant. The expanded screen corrects the scope of the original 16 candidates and identifies a smaller validity region. That region is for the model truncated at sixth order; the same bound does not survive when seventh order is added. Leaving that region does not imply necessary growth. $J$ is not identified with physical energy. With remainder $R=\dot I-\sum_r f_rA_r^\mathsf{T}$, $\dot J=w\cdot R$; $|w\cdot R|\le M$ gives only finite-time control such as $J(t)\le J(0)+Mt$. A bound based on the strength of seventh and higher orders, non-axisymmetric modes, the full six-dimensional constraints, nonlinear matter--geometry feedback, and all-time control of this remainder remain open. Infinite-cycle stability of the full six-dimensional physical system is therefore not established.
+
+Artificial intelligence tools were also used in preparing this paper.
+\begin{thebibliography}{9}
+\bibitem{h94} T. Hakani, The Finite Geometry of Infinity in the Passage Between Dimensions, Cyclic Cosmology Series, Paper 94 (2026). doi:\href{https://doi.org/10.5281/zenodo.25492084}{10.5281/zenodo.25492084}.
+\end{thebibliography}
+\end{document}

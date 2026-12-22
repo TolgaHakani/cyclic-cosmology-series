@@ -1,0 +1,122 @@
+\input{hakani-dizi.tex}
+\counterwithout{equation}{section}
+\setlength{\parskip}{4pt}\setlength{\parindent}{0pt}
+\raggedbottom
+\serilang{tr}\seridoi{10.5281/zenodo.25496342}\seriversion{1}\seridate{22 Aralık 2026}
+\hypersetup{pdftitle={Altıncı Boyutta Sonsuz Çevrim Kararlılığı: Koşullu Korunum Teoremi},pdfauthor={Tolga Hakani},pdfsubject={Döngüsel Kozmoloji Serisi, Makale 95 · TH-6th dimension oscillation}}
+\title{Altıncı Boyutta Sonsuz Çevrim Kararlılığı\\Koşullu Korunum Teoremi}
+\author{Tolga Hakani}
+\begin{document}
+\maketitle
+\begin{center}TH-6th dimension oscillation\end{center}
+\begin{abstract}
+Makale 94'ün altı boyutlu salınım önerisinin $\zeta=800$ dört boyutlu indirgenmiş örneğinde doğrusal olmayan kip aktarımını inceliyoruz. On üç eylem için önce en yakın 16 rezonans adayını, sonra altıncı dereceye kadar 289562 sıfırdan farklı net indisi tarıyoruz. Faz bandı $10^{-5}$ ve toplam eylem $S\le10^{-9}$ altında dokuz adayın birleşiminde ortak pozitif doğrusal korunum vardır. Tam sayı ağırlıklarıyla $S(t)\le8{,}75S(0)$ eşitsizliğini elde ediyoruz. $S(0)<(4/35)10^{-9}$ ise bu koşul, altıncı mertebede kesilmiş ve bant dışı aktarımı sıfır alınmış indirgenmiş modelde, çözüm var olduğu sürece her çevrimde kendini korur. $S\le10^{-8}$ için 73 adayın birleşimi tam satır uzayı taşır, dolayısıyla bu biçimde korunum yoktur. Yedinci mertebe adaylar eklendiğinde $S\le10^{-9}$ bölgesinde de ortak pozitif ağırlık kalmaz. Teorem bu nedenle altıncı mertebe kesimine bağlıdır. Ağırlığın yokluğu büyüme kanıtı değildir. Sonuç tam altı boyutlu fiziksel enerji veya sınırsız kipli doğrusal olmayan kararlılık ispatı değildir.
+\end{abstract}
+\section{Geometri ve soru}
+Makale 94'te \cite{h94} iki iç koordinat $\chi,\varphi$ için referans metrik
+\begin{equation}
+d\ell^2=b^2[d\chi^2+R_\delta^2(\chi)d\varphi^2],\qquad R_\delta=\sin\chi(1+\delta\sin^2\chi)
+\end{equation}
+olarak kurulmuştur. $0\le\chi\le\pi$, $\varphi\sim\varphi+2\pi$; iki kutupta yarıçap sıfır ve türevler $+1,-1$ olduğundan düzgün kapanır. $\delta=0$ küre, diğer sınanan değerler deforme küresel yüzeydir; torus değildir. Konformal geçiş veya gözlemsel gerçeklik bu hesapta kabul edilmez. Kapalı sonda yörüngesi, taşıyıcı alanların çevrimden çevrime kararlı olduğunu tek başına göstermez. Bu çalışma \cite{h94}'deki elastik kaynaklı dört boyutlu indirgemeyi kullanır; $\zeta=800$ örneğinde dönem $T\simeq19{,}46500916056$.
+\section{Floquet kipleri ve aktarım}
+Eylem sırası $(0,2a,2b,4a,4b,6a,6b,8a,8b,10a,10b,12a,12b)$; $I_i\ge0$, $S=\sum_i I_i$. Bir monomun net indisi $r=a-b\in\mathbb Z^{13}$, derecesi en az $p=\|r\|_1$. Eşlenik çiftlerden birini seçiyoruz. $r=0$ terimler eylem aktarmaz, $|z_j|^2$ çarpanları ise net indisi değiştirmez. Floquet fazı $\theta_i$, simplektik işaret $\sigma_i$ ve hesaplanan frekans kayması matrisi $\alpha$ ile
+\begin{align}
+d_r&=r\cdot\theta, & B_r&=T r^\mathsf{T}\alpha,\\
+A_{ri}&=\sigma_i r_i, & \Delta_r(I)&=d_r+B_r I .
+\end{align}
+Burada $r$ sütun vektörüdür ve fazlar $2\pi$ modunda değerlendirilir. Faz kayması yalnız hesaplanan ilk eylem mertebesidir. 12 ve 14 çözünürlüklü spektral girdiler karşılaştırılır; bu, katsayıların tam fiziksel normal form olduğunu kanıtlamaz.
+\section{Genişletilmiş rezonans taraması}
+$D_s=\{I\ge0:\sum I_i\le s\}$ üzerinde $\Delta_r$ doğrusal olduğu için tam uçları
+\begin{equation}
+L_r=d_r+s\min(0,\min_j B_{rj}),\quad U_r=d_r+s\max(0,\max_j B_{rj}).
+\end{equation}
+Bir aday ancak $[L_r,U_r]\cap[2\pi k-\eta,2\pi k+\eta]\ne\varnothing$ olacak bir $k\in\mathbb Z$ varsa banda girebilir. Bu koşul banda girebilmek için hem gerekli hem yeterlidir; fiziksel aktarımın gerçekten gerçekleşeceğini göstermez. $\eta$ tanısal banttır, fiziksel rezonans genişliği değildir. İlk 16 en yakın adayın seçiminin yeterli olmadığı ortaya çıkmıştır. Faz ön kesimi veya açısal seçim kuralı uygulamadan bütün $1\le p\le6$ net indisleri tarıyoruz:
+\begin{equation}
+N=\tfrac12\sum_{p=1}^{6}\sum_{j=1}^{\min(13,p)}2^j \binom{13}{j}\binom{p-1}{j-1}=289562.
+\end{equation}
+Bu muhafazakâr tarama, fiziksel olarak yasaklanabilecek kanalları da kapsar. Hesaplanan birleşim tüm eylem bölgesinden gelir, aynı noktada eşzamanlı açılma anlamına gelmez.
+\begin{center}
+\begin{tabular}{rrrr}\toprule
+$s$ & Aday ($\eta=10^{-6}$)& Aday ($\eta=10^{-5}$)& $w_{\max}/w_{\min}$ ($10^{-5}$)\\\midrule
+$10^{-10}$&2&2&$7/3$\\
+$10^{-9}$&8&9&$35/4$\\
+$10^{-8}$&71&73& yok\\\bottomrule
+\end{tabular}
+\end{center}
+İlk kısmi taramada $s=10^{-8}$ için sekiz kanal ve $13/4$ oranı bulunmuştu. Açısal filtre korunarak genişletildiğinde 69/71, filtresiz taramada 71/73 aday vardır. Eski sınır yalnız ilk 16 ile sınırlanan model için geçerlidir. $s=10^{-9},\eta=10^{-5}$ için iki beşinci, yedi altıncı derece aday vardır. İki spektral çözünürlükte bu dokuz adayın kümesi aynıdır.
+\section{Koşullu korunum teoremi}
+\textbf{Önerme (altıncı mertebede kesilmiş model).} $I(t)$ negatif olmayan, mutlak sürekli, modelin tanımlı olduğu bir yörünge olsun. Bütün aktarım
+\begin{equation}
+\dot I=\sum_{r\in C_s} f_r(t,I)A_r^\mathsf{T}
+\end{equation}
+ile verilsin; $C_s$, $1\le p\le6$ olan ve bölge içinde banda girebilen adayların birleşimidir. Bölge içindeki tüm diğer aktarımı, yedinci ve daha yüksek mertebeleri ve kalan terimleri sıfır alıyoruz. $w>0$ ve $A_rw=0$ her $r\in C_s$ için sağlanıyorsa $J=w\cdot I$ sabittir. Katsayıların işaretine, zaman bağımlılığına veya açılma sırasına gerek yoktur. Gerçekten $\dot J=\sum f_r A_rw=0$, ayrıca
+\begin{equation}
+w_{\min}S\le J\le w_{\max}S,\qquad S(t)\le\frac{w_{\max}}{w_{\min}}S(0).
+\end{equation}
+Eğer $S(0)<s w_{\min}/w_{\max}$ ise ilk $S=s$ çıkışı bu eşitsizlikle çelişir. Bu nedenle modelin var olduğu tüm zamanlarda bölgeden çıkış olmaz; altıncı mertebede kesilmiş model global çözümleri kabul ediyorsa sonuç bu modelin tüm çevrimleri için geçerlidir. Tam sistemin çevrimleri için bir sonuç değildir.
+
+
+Geniş bantta ve $s=10^{-9}$ için tam sayı tanığı
+\begin{equation}
+w=(19,37,67,29,12,12,12,28,95,12,68,24,105)
+\end{equation}
+olup dokuz satırın hepsiyle çarpımı tam sıfırdır. En küçük 12, en büyük 105:
+\begin{equation}
+\boxed{S(t)\le\tfrac{35}{4}S(0),\quad S(0)<\tfrac{4}{35}10^{-9}.}
+\end{equation}
+$S(0)$ eşiği yaklaşık $1{,}142857\times10^{-10}$'dur. Doğrusal programda $w_i\ge1$, $w_i\le u$ ile $u$ en aza indirilir; rasyonel tanık tam sayı aritmetiğinde doğrulanır.
+
+
+$ s=10^{-8}$ ve geniş bantta 73 satırın rankı 13'tür. Ek betikte açık bir tam sayı satır birleşimi $(1,0,\ldots,0)$ verir; böylelikle herhangi ortak pozitif $w$ için $w_0=0$ çelişkisi ortaya çıkar. Bu, büyüme veya fiziksel kararsızlık ispatı değildir: yalnız bu ortak doğrusal ölçünün yokluğudur.
+\section{Yedinci mertebe karşı sınaması}
+Teoremin altıncı mertebe kesimine ne kadar bağlı olduğunu görmek için aynı bant ölçütünü $p=7$ olan $880685$ net indise uyguladık. Aşağıdaki tabloda aday sayısı, altıncı mertebeye kadar olanlar ile yedinci mertebe olanların toplamı biçiminde verilmiştir.
+\begin{center}
+\begin{tabular}{rrrl}\toprule
+$s$ & $\eta$ & Aday & $w_{\max}/w_{\min}$\\\midrule
+$10^{-11}$&$10^{-6}$&$1+1$&$2$\\
+$10^{-11}$&$10^{-5}$&$2+8$&$681/23$\\
+$10^{-10}$&$10^{-6}$&$2+4$&$6$\\
+$10^{-10}$&$10^{-5}$&$2+12$&yok\\
+$10^{-9}$&$10^{-6}$&$8+30$&yok\\
+$10^{-9}$&$10^{-5}$&$9+32$&yok\\\bottomrule
+\end{tabular}
+\end{center}
+Yokluk tam sayı aritmetiğiyle gösterilir. Satırları $A_r$ olan matris $A$ için $c^\mathsf{T}A\ge0$ ve $c^\mathsf{T}A\ne0$ sağlayan bir tam sayı vektörü $c$ varsa, $Aw=0$ ile $w>0$ birlikte $0=c^\mathsf{T}Aw>0$ çelişkisini verir. $s=10^{-9}$ için bulunan $c$ her iki bantta da
+\begin{equation}
+c^\mathsf{T}A=(7,6,0,4,0,11,0,2,0,0,0,1,0)
+\end{equation}
+sonucunu verir. Demek ki $35/4$ sınırı yedinci mertebeyi içeren modele taşınmaz.
+
+Yedinci mertebeyi içeren modelde $s=10^{-10}$ ve $\eta=10^{-6}$ için bir ağırlık kalır:
+\begin{equation}
+w=(7,9,20,7,7,7,15,7,42,7,39,7,7),\qquad S(t)\le6S(0),\quad S(0)<\tfrac16\,10^{-10}.
+\end{equation}
+Bu sonuç daha dar bant içindir ve sekizinci ve üstü mertebeler taranmamıştır. Karşı sınama bir büyüme veya kararsızlık kanıtı değildir. Yedinci mertebe terimler küçük genlikte altıncı mertebe terimlerden daha hızlı küçülür. Teorem kanal şiddetini kullanmadığı için bu küçülmeden yararlanamaz.
+\section{Sonlu zaman duyarlılık sınaması}
+İlk 16 kanal için önceki hesapta
+\begin{equation}
+H=\sum_i\sigma_i\theta_i I_i+\tfrac12 I^\mathsf{T}\mathrm{diag}(\sigma)\alpha T I+2\sum_r\kappa_r\operatorname{Re}(z^a\bar z^b)
+\end{equation}
+kullanılmıştır. Pozitif $\kappa_r$ izdüşüm büyüklüklerinden türetilen duyarlılık parametreleridir; gerçek rezonans katsayıları değildir. Dört başlangıç, iki tolerans, 20000 çevrim ve 401 çıktı için örneklenen en büyük $S/S(0)-1$:
+\begin{center}
+\begin{tabular}{rr}\toprule
+$S(0)$ & en büyük bağıl artış\\\midrule
+$10^{-10}$ & $2{,}92253\times10^{-11}$\\
+$10^{-8}$ & $4{,}0162\times10^{-8}$\\
+$10^{-7}$ & $5{,}52843\times10^{-6}$\\
+$10^{-6}$ & $1{,}38045\times10^{-5}$\\\bottomrule
+\end{tabular}
+\end{center}
+Son satır yüzde $0{,}00138045$ artıştır. Bu sayılar yalnız eski 16 kanallı duyarlılık modeline aittir. Genişletilmiş taramanın dinamiği hesaplanmadı. Aritmetik-geometrik ortalama eşitsizliğiyle $S\le2S_0$ iken
+\begin{equation}
+|\dot S|\le C=\sum_r 2|\sum_i A_{ri}|\kappa_r(2S_0)^{p/2}\prod_{i:r_i\ne0}(|r_i|/p)^{|r_i|/2}.
+\end{equation}
+İlk $2S_0$ çıkışına kadar süre en az $S_0/C$; $S_0=10^{-8}$ için yaklaşık $2{,}87646\times10^8$ çevrimdir, yalnız bu Hamilton modeli için.
+\section{Sonuç ve açık koşullar}
+TH-6th dimension oscillation önermesinin kararlılık ayağı için attığımız analitik adım, tek tek rezonansların bastırılmasına değil, hepsinin ortak bir pozitif ölçüye uymasına dayanan koşullu teoremdir. Geniş taramanın sonucunda ilk 16 adayın kapsamı düzeltilmiş ve daha küçük geçerlilik bölgesi belirlenmiştir. Bu bölge altıncı mertebede kesilmiş model içindir; yedinci mertebe eklendiğinde aynı sınır korunmaz. Bu kısıtın dışına çıkmak zorunlu büyüme demek değildir. $J$ fiziksel enerjiyle özdeşleştirilmedi. Kalan $R=\dot I-\sum_r f_rA_r^\mathsf{T}$ varsa $\dot J=w\cdot R$ olur; $|w\cdot R|\le M$ yalnız $J(t)\le J(0)+Mt$ gibi sonlu zaman denetimi verir. Yedinci ve daha yüksek mertebelerin şiddetine bağlı bir üst sınır, asimetrik kipler, bütün altı boyutlu kısıtlar, madde-geometri doğrusal olmayan geri etkileşimi ve bu kalanın tüm zamanlarda kontrolü açıktır. Bu nedenle tam altı boyutlu fiziksel sistemin sonsuz çevrim kararlılığı kanıtlanmış değildir.
+
+Makalenin hazırlanmasında yapay zeka araçları da kullanılmıştır.
+\begin{thebibliography}{9}
+\bibitem{h94} T. Hakani, Boyutlara Geçişte Sonsuzluğun Sonlu Geometrisi, Döngüsel Kozmoloji Serisi, Makale 94 (2026). doi:\href{https://doi.org/10.5281/zenodo.25492084}{10.5281/zenodo.25492084}.
+\end{thebibliography}
+\end{document}
