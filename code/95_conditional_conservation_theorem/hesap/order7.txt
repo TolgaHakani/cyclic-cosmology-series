@@ -1,0 +1,16 @@
+net indices: orders 1-6 289562  order 7 880685
+s=1e-11 eta=1e-06: active 1 + 1, rank 2
+   positive weight [3, 3, 5, 3, 3, 3, 3, 3, 3, 6, 6, 3, 3] ratio 2
+s=1e-11 eta=1e-05: active 2 + 8, rank 9
+   positive weight [46, 46, 571, 220, 695, 46, 677, 284, 1206, 219, 1227, 46, 1362] ratio 681/23
+s=1e-10 eta=1e-06: active 2 + 4, rank 5
+   positive weight [7, 9, 20, 7, 7, 7, 15, 7, 42, 7, 39, 7, 7] ratio 6
+s=1e-10 eta=1e-05: active 2 + 12, rank 11
+   no positive weight; integer c = [11, -11, -22, 0, 33, 0, 0, 27, -13, 43, 49, 11, 33, -33]
+   c^T A = [30, 287, 0, 0, 0, 67, 0, 0, 0, 0, 0, 0, 0]
+s=1e-09 eta=1e-06: active 8 + 30, rank 13
+   no positive weight; integer c = [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, -3, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   c^T A = [7, 6, 0, 4, 0, 11, 0, 2, 0, 0, 0, 1, 0]
+s=1e-09 eta=1e-05: active 9 + 32, rank 13
+   no positive weight; integer c = [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, -3, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   c^T A = [7, 6, 0, 4, 0, 11, 0, 2, 0, 0, 0, 1, 0]
