@@ -1,0 +1,2 @@
+run,tau_start,tau_end,rtol,atol,max_step_tau,nfev,samples,samples_at_least_99pct_of_full_coarse_peak,peak_R_original,peak_R_grid256,tau_grid256,radial_events,boundary_events,peak_R_stationary,tau_stationary,Ipp_stationary,delta_R_stationary_vs_original,margin_to_025,max_abs_delta_R_common,max_abs_delta_S_common
+z1_04230,960,984,2e-11,8.46e-17,0.0078125,52097,6145,10,0.24730825710297097,0.24730825710295773,964.8125,15,0,0.24730855008289376,964.8108295466857,-0.05193427812106863,2.92979922794645e-07,0.0026914499171062367,7.80486786311485e-14,2.8324009804236994e-12

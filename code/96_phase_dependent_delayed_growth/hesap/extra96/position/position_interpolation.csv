@@ -1,0 +1,11 @@
+step_tau,method,roots,solver_crossings,max_abs_tau_difference
+0.0625,linear_I,14,14,0.006400659736414127
+0.0625,cubic_Hermite_I,14,14,1.1433105555624934e-06
+0.125,linear_I,14,14,0.030715865589968416
+0.125,cubic_Hermite_I,14,14,2.264031172671821e-05
+0.25,linear_I,14,14,0.08102176559657437
+0.25,cubic_Hermite_I,14,14,0.0003528112090407376
+0.5,linear_I,12,14,
+0.5,cubic_Hermite_I,14,14,0.00643691885534281
+1.0,linear_I,8,14,
+1.0,cubic_Hermite_I,12,14,

@@ -1,0 +1,25 @@
+H96_Ilk_Hesap.zip ✓ 12 SHA-256 kaydı doğrulandı.
+H96_Ikinci_Hesap.zip ✓ 26 SHA-256 kaydı doğrulandı.
+H96_Ucuncu_Hesap.zip ✓ 23 SHA-256 kaydı doğrulandı.
+H96_Dorduncu_Hesap.zip ✓ 92 SHA-256 kaydı doğrulandı.
+H96_Besinci_Hesap.zip ✓ 123 SHA-256 kaydı doğrulandı.
+H96_Altinci_Hesap.zip ✓ 122 SHA-256 kaydı doğrulandı.
+H96_Yedinci_Hesap.zip ✓ 135 SHA-256 kaydı doğrulandı.
+H96_Sekizinci_Hesap.zip ✓ 75 SHA-256 kaydı doğrulandı.
+H96_Dokuzuncu_Hesap.zip ✓ 250 SHA-256 kaydı doğrulandı.
+I–III   Faz bandında aynı 143 aday. Kübik ve dördüncü derece sayıları 1912 ve 16670.
+IV–VI   Alan payı %99,92928. Birincil bantta 0/12. Eyer düzeyi 0,0003022178.
+VII–VIII   Frekans farkı 0,000795620. Göreli faz dönemi 347,48 T+.
+IX   32 kip ve 1056 T+ içinde örneklenmiş değerler
+Kayıt       S tepe    R tepe    İlk S>2    S>2 örneği    Öngörü − ilk (T+)
+z0_03900  1,369196  0,048487          —          0                 —
+z0_03910  1,394229  0,049954          —          0                 —
+z0_03920  8,566581  0,259565   833,1875       3396          0,273813
+z1_04220  1,331099  0,050120          —          0                 —
+z1_04230  7,756145  0,247308   852,0000       3024         30,629548
+z1_04240  8,052031  0,257808   743,7500       3277          8,954718
+S>2 görülen 3/6 koşuda toplam 9697 örnek. R>0,25 için 2 çıkış.
+Üç zaman öngörüsünün ortalama mutlak hatası 13,286026 T+.
+1056 T+   S tepe 24→32   8,586849 → 8,587380. Karşıt fazda eşlenmiş 32 kip 1,232973.
+1200 T+   S tepe 24→32   8,940318 → 8,940067. Karşıt fazda eşlenmiş 32 kip 1,232973.
+Kayıt denetimi geçti. Hareket denklemleri bu betikte yeniden çözülmedi.
