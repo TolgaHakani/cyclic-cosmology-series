@@ -1,0 +1,252 @@
+\section{İç geometrinin kendi hareketi}\label{model:geometry}
+
+Bir yüzeyin salınımını önceden vermek, üzerindeki alanın hangi frekanslarda büyüdüğünü görmemizi sağlar. Yüzeyi hangi kuvvetin geri getirdiğini anlamak için biçimi de dinamik bir değişken olarak ele aldık. Bu adımda eşitlikleri iki düzeyde sınadık. Önce altı boyutlu eylemi seçilmiş profiller üzerinde değerlendirdik. Ardından bu profillerin altı boyutlu başlangıç kısıtlarını nokta nokta ne ölçüde sağladığını araştırdık.
+
+\subsection{Sabit hedef geometri ve sonlu genlikli profil}
+
+Ekvator yarıçapını birim seçiyoruz. Kutuplar arası meridyen boyunca $0\leq\chi\leq\pi$ için $R=\sin\chi$, $J(\chi)=\sqrt{1+63\sin^2\chi}$ ve $d\ell=J\,d\chi$ olsun. Bu, dönel elipsoidin $8{:}1$ denge biçimidir. $X^\prime=dX/d\ell$ gösterimini kullanıyoruz. Çarpan $W$ için $W'=\kappa_W R$, $W(0)=0{,}8$ ve $W(\pi)=1{,}2$ koşulları $\kappa_W=0{,}4/\int R\,d\ell$ verir. İç Gauss eğriliğini $\mathcal K=-R''/R=64/J^4$ ile, dış uzayın eğrilik parametresini $K$ ile gösteriyoruz.
+
+Makale 94'teki \cite{H94} Einstein–sigma eylemini ve hedef metriğini
+\begin{equation}\label{model:six}
+\begin{aligned}
+\frac{S_6}{M_6^4}
+ &=\int d^6x\,\sqrt{-g_6}\left[
+ \frac{\mathcal R_6}{2}
+ -\frac{F(\Phi^1)}{2}\gamma_{ab}(\Phi)\,\partial\Phi^a\!\cdot\!\partial\Phi^b
+ -V(\Phi^1)\right],\\
+d\gamma^2&=J(f)^2df^2+\sin^2 f\,d\varphi^2
+\end{aligned}
+\end{equation}
+biçiminde alıyoruz. $A_W=W'/W$ ve $D_R=R'/R$ tanımlarıyla denge çözümü için
+\begin{equation}\label{model:fv}
+ F=\mathcal K-2A_WD_R+3A_W^2,\qquad
+ V=-4A_WD_R-6A_W^2
+\end{equation}
+seçtik. Böylece $\chi$ üzerinden tanımladığımız iki fonksiyonu evrim boyunca sabit tutuyor, alan denklemlerinde bunları haritanın o andaki $f$ değerinde hesaplıyoruz. Her yeni yüzey için kuramı baştan kurmak, geri çağırıcı kuvveti ölçme olanağını ortadan kaldırırdı.
+
+Sigma kinetik katsayısının işareti için $z=|\cos\chi|$ ve $c=8$ alalım. $A_W D_R=\kappa_W\cos\chi/(WJ)$, $W\geq0{,}8$ ve $J\leq c$ olduğundan
+\[
+ F\geq\frac{1}{c^2}\left(1-\frac{2\kappa_W M}{0{,}8\,c^2}\right)
+ \simeq0{,}01239186,\qquad
+ M=\max_{0\leq z\leq1}zJ^3=\frac{3\sqrt3\,c^4}{16\sqrt{c^2-1}}.
+\]
+Örneklenen en küçük $F$ değeri $0{,}018234$ idi. Statik karşılaştırmada her eksen oranı için ayrı $F,V$ kurduk. Küreden $c=2,4,8$ yüzeylerine geçince en düşük eksensimetrik skaler özdeğer $0{,}103232$'den sırasıyla $0{,}038001$, $0{,}011032$ ve $0{,}002892$'ye indi. Küredeki ilk sekiz özdeğer eski sonuçlarla $1{,}5\times10^{-13}$ içinde uyuştu. Dinamik hesap yalnız $c=8$ için kurulan sabit kuramı kullanır.
+
+Dış uzayda homojen, iç yüzeyde eksensimetrik $k$ kip tutalım. $p,\sigma,\Xi$ profillerinin her biri $p=\sum_{i=0}^{k-1}p_i(\chi)Q_i(t)$ gibi açılır. $\Xi$ meridyen boyunca alan kaymasıdır. Seçtiğimiz devam
+\begin{equation}\label{model:family}
+\begin{aligned}
+ ds_6^2&=W^2 e^{2p} ds_4^2+e^{2u}d\ell^2+R^2e^{2\nu}d\varphi^2,\\
+ u&=-p+\sigma,\qquad \nu=-p-\sigma,\qquad
+ \Phi=(f,\varphi),\qquad f=\chi+\Xi/J(\chi),\\
+ F\Xi_i&=-2p_i'+\sigma_i'-4A_Wp_i+2(A_W+D_R)\sigma_i
+\end{aligned}
+\end{equation}
+ile verilir. Son satır doğrusal momentum kısıtından gelir. Sonlu genlikte de aynı profil ailesini kullanmak ek bir seçimdir. İki iç koordinat ortak bir yüzey tanımlar. Salınım sırasında bu yüzeyin tam bir elipsoit olarak kalmasını şart koşmadık.
+
+\subsection{Kinetik metrik, potansiyel ve ölçülen biçim}
+
+$M_4^2=2\pi M_6^4\int W^2R\,d\ell=1$ ve
+$\langle X\rangle=\int W^2R X\,d\ell/\int W^2R\,d\ell$ olsun. $2p+u+\nu=0$ özdeşliği, dört boyutlu Einstein teriminin katsayısını sabit tutar. Dış türevlerde toplam türevleri ayırınca geometriden $-2\langle(\partial p)^2\rangle-\langle(\partial\sigma)^2\rangle$ gelir. Sigma terimine $\partial f/\partial Q_i=\Xi_i/J(\chi)$ koyarak
+\begin{equation}\label{model:action}
+\begin{aligned}
+ \mathcal L_4&=\mathcal R_4/2-G_{ij}(Q)\,\partial Q_i\!\cdot\!\partial Q_j/2-U(Q),\\
+ G_{ij}(Q)&=\left\langle 4p_i p_j+2\sigma_i\sigma_j+
+ F(f)\frac{J(f)^2}{J(\chi)^2}\Xi_i\Xi_j\right\rangle
+\end{aligned}
+\end{equation}
+buluruz. $\alpha=A_W+p'$, $\beta=u'$, $d=D_R+\nu'$ ve
+$P=\mathcal K-2D_R\nu'-(\nu')^2-\nu''+\beta d$ yazalım. Alanın uzaysal katkısı $\rho_\sigma$ ve tam profil potansiyeli
+\begin{equation}\label{model:pot}
+\begin{aligned}
+ \rho_\sigma&=\frac{F(f)}{2}\left[e^{-2u}J(f)^2(f')^2+
+ e^{-2\nu}\frac{\sin^2 f}{R^2}\right]+V(f),\\
+ \frac{\mathcal R_{\rm stat}}{2}
+ &=e^{-2u}\left[P-4\big(\alpha'+(d-\beta)\alpha\big)-10\alpha^2\right],\\
+ U(Q)&=\left\langle W^2 e^{2p}\left(\rho_\sigma-\mathcal R_{\rm stat}/2\right)\right\rangle
+\end{aligned}
+\end{equation}
+olur. Zaman tümlemesinde potansiyelin bu ifadesini kullandık. Denge noktasındaki sayısal artıkları $U(Q)-U(0)-\nabla U(0)\cdot Q$ alarak giderdik. Kinetik metriği de $\mathbf 1+G(Q)-G(0)$ ile hesapladık. Sonlu sayıda profille çalışmaktan doğan hata ise sürer.
+
+İç alan oranını $\mathcal A=\int R e^{-2p}d\ell/\int R\,d\ell$ ile ölçtük. Burada $W^2$ çarpanı yoktur. Etkin eksen oranı $c_{\rm eff}$, kutuplar arası meridyen uzunluğunun ekvator yarıçapına oranını aynı tutan dönel elipsoidin eksen oranıdır. $d_j=\partial_{Q_j}\ln c_{\rm eff}|_0$ ile biçim değişimini ölçüyoruz. $G(0)=\mathbf 1$ olacak şekilde ölçeklenmiş kiplerde $\nabla^2U(0)=\operatorname{diag}(\lambda_i)$ ve $\omega_i=\sqrt{\lambda_i}$ olur. Taban derecesi 160 iken bu iki özdeşliğin en büyük bileşen hataları sırasıyla $6{,}93\times10^{-13}$ ve $2{,}34\times10^{-12}$ idi.
+
+\begin{table}[!htb]
+\centering
+\caption{Denge çevresinde ilk üç iç kipin iki ayrı geometrik ölçüye katkısı. İşaretler, sıfırıncı kipte alan artışı, diğerlerinde gömülü yükseklik oranının artışı yönünde seçildi.}\label{model:modes}
+\begin{tabular}{crrr}
+\toprule
+$i$ & $\lambda_i$ & $d_i$ & $\partial_{Q_i}\ln\mathcal A|_0$\\
+\midrule
+0 & $0{,}00289229$ & $0{,}067583$ & $1{,}027081$\\
+1 & $0{,}05600497$ & $0{,}354371$ & $-0{,}008723$\\
+2 & $0{,}07819203$ & $1{,}143333$ & $-0{,}022200$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Tablo~\ref{model:modes}, alan ile biçimin neden ayrı izlenmesi gerektiğini gösterir. Örneğin ikinci kipin biçim türevi sıfırıncı kipinkinin yaklaşık 17 katıdır. Alan türevinin mutlak değeri ise sıfırıncı kipte yaklaşık 46 kat büyüktür. Bu ayrım, bir biçim kipine verilen enerjinin başka bir kip üzerinden geniş bir alan değişimi yaratmasına olanak tanır.
+
+\subsection{Düz uzayda işaretin belirlediği iki ayrı hareket}
+
+$v=\dot Q$, $H=\dot a/a$, $J_v=v^{\mathsf T}Gv$ ve
+$\Gamma_i[v,v]=(\partial_jG_{im}+\partial_mG_{ij}-\partial_iG_{jm})v_jv_m/2$ olsun. Ek kaynak bulunmayan düz dış kesitte
+\begin{equation}\label{model:flat}
+\begin{aligned}
+ G(\dot v+3Hv)+\Gamma[v,v]+\nabla U&=0,\qquad
+ E=U+J_v/2=3H^2,\\
+ \dot H&=-J_v/2,\qquad \dot E=-3HJ_v
+\end{aligned}
+\end{equation}
+elde edilir. Son eşitlik ilk denklemin $v$ ile çarpımından çıkar. $E$ iç kiplerin dört boyutlu enerji yoğunluğudur. Eşhareketli birim hacimdeki enerji ise $a^3E$'dir.
+
+\textbf{Yerel sonuç.}
+Sabit sonlu $k$ için $G$ düzgün ve pozitif tanımlı, $U(0)=0$, $\nabla U(0)=0$ ve $\nabla^2 U(0)>0$ olsun. Merkezin tek kritik nokta olduğu küçük bir top içinde, sınırdaki en düşük potansiyelin altında kalan kapalı enerji alt düzeyinin merkezi içeren bileşenini seçelim. $G$'nin alt sınırı hızları da sınırladığından bu küme $(Q,v,H)$ değişkenlerinde kompakttır. Genişleyen dalda $\dot E\leq0$ çıkışı engeller. Birikim kümesinde $E$ sabittir. Bu kümede $H=0$ ancak merkezde mümkündür. $H>0$ iken $\dot E=0$ için önce $v=0$, orada kalmak için de $\nabla U=0$ gerekir. Dolayısıyla çözüm merkeze yaklaşır. Daralan dalda ise $H\leq H_0<0$ ve $E\geq E_0>0$ olduğundan aynı argüman küçük kompakt kümede sonsuza dek kalmayı dışlar.
+
+Dahası, düzgün bir tam periyodik çözüm için
+\begin{equation}\label{model:nocycle}
+ 0=H(T)-H(0)=-\frac12\int_0^T J_v\,dt
+\end{equation}
+gerekir. $G>0$ ise $v$ her an sıfırdır ve $H$ sabittir. $a(T)=a(0)$ da istenirse $H=0$ olur. Böylece düz dalın bu varsayımları hareketli bir tam çevrime izin vermez. Tek bir iç gözlenebilirin aynı değeri tekrar alması bu sonuçla uyumludur.
+
+\textbf{Enerji geçidi ve zaman ölçekleri.}
+Yalnız alan kipini değiştirerek bulduğumuz potansiyel tepesi $5{,}43955\times10^{-4}$ idi. $\nabla U=0$ denklemini 24 kipte çözdüğümüzde Hessianı tek negatif özdeğer taşıyan bir eyer elde ettik. Bu noktada $U_{\rm ey}=3{,}02218\times10^{-4}$ ve $\mathcal A_{\rm ey}=2{,}71970$ oldu. Enerji farkı \%44,44'tür. Eyerin olası tüm geçitler arasında en düşük olduğunu göstermedik.
+
+$Q(0)=0$, $v_j(0)=\varepsilon\omega_j/d_j$ ve diğer hızlar sıfır seçilsin. $T_j=2\pi/\omega_j$ doğrusal zaman birimidir. $j=1$ ve $\varepsilon=0{,}05$ için $E_0=5{,}57468\times10^{-4}>U_{\rm ey}$ bulduk. Genişleyen 24 kipli çözüm $0{,}588\,T_1$ sonra eyer enerjisinin altına indi. $80\,T_1$ boyunca örneklenen en büyük $\mathcal A$ değeri $1{,}171345$, son değer $0{,}99670$, son $E/E_0$ oranı $5{,}09\times10^{-4}$ ve $a/a_0=12{,}9517$ idi. Bu sayısal başlangıcın yerel ispatın küçük kümesinde yer aldığını varsaymıyoruz.
+
+Dış metriği sabitleyip Friedmann koşulunu kaldırdığımız kontrolde enerji aynı kaldı. Eyerin negatif yönü $Y$ için $[G(Q_{\rm ey})Y]^{\mathsf T}(Q-Q_{\rm ey})=0$ düzlemi $3{,}717\,T_1$ anında kesildi. Haritanın en küçük $\partial_\chi f$ değeri $0{,}1$'e indiğinde, $4{,}983\,T_1$ anında, $\mathcal A=5{,}0095$ ile hesabı durdurduk. Aynı enerjiyi yalnız konumla verdiğimiz kontrolde karşılık gelen zamanlar $3{,}956$ ve $5{,}485\,T_1$ oldu. Durdurma koşulu, haritanın düzenliliğini gözetmek için seçilmiştir. Bu hesapta fiziksel bir tekillik saptamadık.
+
+Çözünürlük denetimlerini içeren taramada 36 genişleyen koşunun tamamı ve 36 sabit metrikli koşunun 31'i planlanan süreyi tamamladı. Beş erken duruşun tümü $j=1$, $\varepsilon=0{,}05$ örneğinde, $k=6,8,12,16,24$ için görüldü. Aynı örneğin üç kipli kesimi $80\,T_1$ sürdü. Dolayısıyla az kipli hesap durdurma koşuluna erişimi kaçırabilir. En büyük $|3H^2-E|/E_0$ veya sabit metrikte $|E-E_0|/E_0$ değeri $1{,}80\times10^{-8}$ altında kaldı.
+
+Daralan dalı ayrı başlangıç verisiyle çözdük. Toplam 33 koşunun hepsinde $E\geq U_{\rm ey}$ görülürken ilgili düzlemi yalnız 23'ü kesti. Örneğin 24 kip, $j=1$ ve $Q_1(0)=0{,}01/d_1$ ile durgun iç başlangıçta enerjiye ilişkin koşul $6{,}866\,T_1$, düzlem geçişi $8{,}537\,T_1$ sonra gerçekleşti. Yaklaşık harmonik ve yavaş daralan sınırda dönem ortalaması $\langle J_v\rangle_t\simeq E$ verdiğinden $E\simeq E_0(a/a_0)^{-3}$ olur. Buradan $t_{\rm ey}\simeq 2(1-\sqrt{E_0/U_{\rm ey}})/(3|H_0|)$ tahmini çıkar. Altı kipte $\varepsilon=0{,}001$ için $j=1,2$ sırasıyla $89{,}62$ ve $294{,}33$ dönem öngördük. Doğrudan değerler $89{,}66$ ve $294{,}57$ dönemdir.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{sekil1.pdf}
+\caption{Aynı iç başlangıç verisiyle ilk beş dönem. Genişleme, alan oranı $\mathcal A$ büyük değerlere ulaşmadan iç enerjiyi eyerin altına indirir. Sabit dış ölçekte hesap düzenlilik kesiminde sona erer.}\label{fig:genis}
+\end{figure}
+
+\subsection{Rezonans arayışında üç karşılaştırma}
+
+\textbf{İç kipin tek başına sürüşü.}
+$B_{ijm}=\partial_m G_{ij}(0)$ bu profillerde tam simetriktir. $Q_i=q_i-B_{ijm}q_jq_m/4+O(\|q\|^3)$ dönüşümüyle kinetik metriğin doğrusal kısmını kaldırınca kübik potansiyel tensörü
+\[
+ C_{ijm}=\partial_i\partial_j\partial_m U(0)
+ -(\lambda_i+\lambda_j+\lambda_m) B_{ijm}/2
+\]
+olur. Örneğin $C_{000}/2=-0{,}00488424$ bulduk. Yalnız bir köşegen sürüşü bırakarak $\ddot y_i+[\lambda_i+C_{iij}(\varepsilon/d_j)\cos(\Omega t)]y_i=0$ denklemini 12 durumda sınadık. Doğal sürücü frekanslarının hiçbiri ilk Mathieu bandına girmedi. $j=1$, $i=0$, $\varepsilon=0{,}05$ için bant $0{,}09318$ ile $0{,}12112$ arasındayken $\omega_1=0{,}23665$ idi. Sürüş yapay olarak $2\omega_0=0{,}10756$ değerine ayarlandığında bir dönemlik genlik çarpanı $1{,}503$ oldu.
+
+Ayrı bir kontrolde $U$'ya $\gamma(\ln\mathcal A)^4/4$ ekledik. İlk üç türevi koruyan bu terimle, $\gamma=0{,}0006$ ve $0{,}0024$ için 6, 8 ve 12 kipli genişleyen ve sabit metrikli örneklerin tümü $80\,T_1$ süresini tamamladı. Sabit metrikte 12 kipli iki alan tepesi sırasıyla $2{,}116$ ve $2{,}143$ idi. Toplam alana bağlı bu terim için yerel altı boyutlu bir kaynak türetmedik. Sonraki hesaplarda bu terimi kullanmıyoruz.
+
+\textbf{Dışarıdan sürülen sınama alanı.}
+$8[1+\varepsilon\cos(\Omega t)]$ eksen oranını önceden verdiğimiz, kayması sıfır yüzeydeki kütlesiz skaler alanın ekvatora göre tek pariteli ilk iki kipinin frekansı $\varpi_1=0{,}233887$, $\varpi_2=0{,}626560$ idi. Bunlar Tablo~\ref{model:modes} ile tanımlanan Einstein–sigma frekanslarından ayrıdır. Yirmi uzaysal kip ve $\varepsilon=0{,}05$ ile zamanın Fourier açılımını ve bir dönemlik doğrudan tümlemeyi karşılaştırdık. $2\varpi_1$, $\varpi_1+\varpi_2$ ve $(\varpi_1+\varpi_2)/2$ yakınındaki tam bant genişlikleri sırasıyla $3{,}032\times10^{-4}$, $4{,}336\times10^{-4}$ ve $2{,}580\times10^{-6}$ oldu. Son bantta $0{,}43073675<\Omega<0{,}43073934$ aralığını bulduk. Eşleşen iki zaman harmoniği iki indisle ayrıldığı için ilk bağlaşım ikinci derecede ortaya çıktı. Küçük sürüşte genişlik $0{,}0010259\,\varepsilon^2$ ile ölçeklendi. Salt nominal frekansta ölçüm yapmak üç bandı da kaçırırdı.
+
+\textbf{Önceki dış kiplerle eşleştirme.}
+En düşük iç kipten tek alanlı bir periyodik arka plan kurarak eski 13 dış kipin faz taramasını da yineledik. Bu ayrı hesapta meridyen kayması yay uzunluğunda açıldı ve kaynaklar yeniden belirlendi. Dönem $19{,}465$'ten $116{,}850$'ye çıkarken bir çevrimdeki açılar \%0,74 ile \%5,14 arasında arttı. Dolayısıyla ana daldaki zaman başına frekanslar azaldı. $\mathcal I\leq10^{-10}$, sıfır faz toleransı ve en çok sekizinci derece için eski on adayın hiçbiri kalmadı. Yeni 69 adayın 133 ikili ve dokuz üçlü ortak kesişimi vardı. 125 maksimal grubun 120'si pozitif doğrusal ağırlığa izin verdi. Kalan beş grupta ortak olan $\theta_{\rm H}-5\theta_{2-}-\theta_{10-}$ satırının işaretli eylem yönü $-e_{\rm H}-5e_{2-}-e_{10-}$ olduğundan pozitif bir ağırlık bu yönü sıfırlayamaz. Burada $\mathrm H$ dış homojen kipin etiketidir. Söz konusu yedinci derece terimin katsayısını bilmeden bu sınırı fiziksel büyüme olarak yorumlayamayız.
+
+\subsection{Altı boyutlu kısıtların yerel denetimi}
+
+Düz dış kesitte, zaman katsayısı $N=We^p$ ve kayma sıfır iken beş uzay boyutundaki skaler eğrilik ile Hamilton ve meridyen momentum kısıtları
+\begin{equation}\label{model:local}
+\begin{aligned}
+ \mathcal R_5/2&=e^{-2u}[P-3(\alpha'+(d-\beta)\alpha)-6\alpha^2],\\
+ C_H&=\mathcal R_5/2-\rho_\sigma+
+ \frac{3H^2-2\dot p^2-\dot\sigma^2-F(f)J(f)^2\dot f^2/2}{N^2},\\
+ N C_M&=-3\dot p'-\dot\nu'+(3\dot u+\dot\nu)\alpha+
+ (\dot u-\dot\nu)d-F(f)J(f)^2 f'\dot f
+\end{aligned}
+\end{equation}
+biçimindedir. Amaç her noktada $C_H=C_M=0$ sağlamaktır. Oysa \eqref{model:flat} yalnız $\langle N^2C_H\rangle=0$ gerektirir. Örneğin denge biçiminde yalnız $v_j$ sıfırdan farklıysa $2N^2 C_H=(1-4p_j^2-2\sigma_j^2-F\Xi_j^2)v_j^2$ olur. Parantezin ortalamasını sıfırlayan şey kipin normalizasyonudur. Yerel değerleri genellikle sıfır kalmaz.
+
+İç geometrinin başlangıç biçimini ve hızlarını koruyalım. $C_H$ ve $NC_M$'nin ikinci derece katkıları $C_2,M_2$ olsun. $V'=4A_W F$ kullanıldığında $f$'deki değişimin Hamilton denklemine katkısı $-(W^4RFJ\,\delta f)'/(W^4R)$ olur. Dolayısıyla
+\begin{equation}\label{model:repair}
+ \delta f(\ell)=\frac{\int_0^\ell W^4 R C_2\,ds}{W^4RFJ},\qquad
+ \delta\dot f=\frac{M_2}{FJ}
+\end{equation}
+iki kalanı bu derecede giderir. İkinci kutupta payın sıfırlanmasını ortalama kısıt sağlar. Ardından $\dot f$'yi momentum denkleminden, $H^2$'yi ortalamadan, $f$'yi kalan Legendre bileşenlerinden yinelemeyle düzelttik.
+
+İki kip, üç faz ve beş genlikten oluşan 30 başlangıcı ayrı bir 917 noktalı ağda sınadık. En büyük $|C_H|$ ve $|NC_M|$ sırasıyla $4{,}58\times10^{-12}$ ve $1{,}39\times10^{-17}$, en küçük $\partial_\chi f$ yaklaşık $0{,}80546$ oldu. Ayrıca doğrusal harmonik boyunca $\delta f$'nin zaman türevini $\delta\dot f$ ile karşılaştırdık. $\pi/4$ fazı, $\varepsilon=0{,}0025$ ve 240 taban derecesinde ekstrapolasyon sonrası bağıl fark $j=1,2$ için sırasıyla $3{,}16\times10^{-10}$ ve $3{,}21\times10^{-9}$ idi. Düzeltilmiş veri \eqref{model:family} ailesinden çıkar. Bu kesit hesabı altı boyutlu evrimi veya aşağıdaki eğri dış uzayın yerel kısıtlarını çözmez.
+
+\section{Dış eğrilik ve kaynaklarla periyodik bir yörünge}\label{model:closed}
+
+\subsection{Dönüşü mümkün kılan terimler}
+
+\eqref{model:nocycle} özdeşliğinde tek işaretli integrali hangi terim dengeleyebilir? Dört boyutlu etkin modelde pozitif dış uzay eğriliği $K$ kullandık. Basıncı $-2r/3$ olan bir duvar akışkanı ile negatif bir potansiyel de ekledik. Bu kaynaklar ve aşağıdaki bağlaşım seçimi ek model varsayımlarıdır. $\boldsymbol\ell$ iç uzunluk koordinatından ayrı bir katsayı vektörüdür.
+\begin{equation}\label{model:sources}
+\begin{aligned}
+ r&=D\,e^{g\cdot Q}/a,\qquad L=\Lambda e^{\boldsymbol\ell\cdot Q},
+ \qquad D>0,\quad \Lambda<0,\\
+ g_i&=\frac{\langle W p_i\rangle}{\langle W\rangle},\qquad
+ \ell_i=2\frac{\langle W^2 p_i\rangle}{\langle W^2\rangle}.
+\end{aligned}
+\end{equation}
+Homojen hareket denklemlerini ve Friedmann kısıtını
+\begin{equation}\label{model:system}
+\begin{aligned}
+ \dot a&=Ha,\qquad \dot Q=v,\qquad
+ \dot H=K/a^2-J_v/2-r/6,\\
+ G(\dot v+3Hv)&+\Gamma[v,v]+\nabla U+rg+L\boldsymbol\ell=0,\\
+ 3(H^2+K/a^2)&=E+r+L
+\end{aligned}
+\end{equation}
+şeklinde birlikte kullanıyoruz. $\dot r=r(g\cdot v-H)$ ve $\dot L=L\boldsymbol\ell\cdot v$ olduğundan
+\begin{equation}\label{model:balance}
+ \dot E=-3HJ_v-(rg+L\boldsymbol\ell)\cdot v,\qquad
+ \frac{d(E+r+L)}{dt}=-3HJ_v-Hr.
+\end{equation}
+Son bağıntı Friedmann eşitliğinin sol tarafının türeviyle aynıdır. Dönüm noktalarında $H$'ye bölmeye veya işaretini dışarıdan çevirmeye gerek kalmaz. Bir tam dönem için $\langle K/a^2\rangle_t=\langle J_v/2+r/6\rangle_t$ gerekir. Bu ortalama koşul tüm iç kiplerin birlikte dönmesini garanti etmez.
+
+\subsection{İki durma noktası ve dört örnek}
+
+$Q_j(0)=A=\varepsilon/d_j$, $\mu=\omega_j^2A^2/6$, $K=\zeta\mu$, $a(0)=1$, $H(0)=0$ ve $v(0)=0$ seçtik. $\varepsilon$ tek bir bileşenin doğrusal biçim etiketidir. Başlangıç kısıtı
+\begin{equation}\label{model:shot}
+ D=[3K-U(Q(0))-\Lambda e^{\boldsymbol\ell\cdot Q(0)}]e^{-g\cdot Q(0)}
+\end{equation}
+verir. Kalan $k-1$ konumu, $\Lambda$ ve $T$'yi $v(T/2)=0$ ve $H(T/2)=0$ koşullarıyla belirledik. Zaman tersinmesinde $v$ ve $H$ birlikte işaret değiştirir. Çözümün tekliği ikinci yarıyı ilkinin zaman tersi yapar. Kapanmayı tam dönemi ileri yönde tümleyerek ayrıca sınadık.
+
+\begin{table}[!htb]
+\centering\small
+\caption{On iki iç kipli periyodik çözümler. $T$ model zamanında dönem, $\rho$ kesite dönüş matrisinin spektral yarıçapıdır. D örneğinde $g=\boldsymbol\ell=0$ alındı.}\label{model:four}
+\begin{tabular}{@{}ccr r l r r@{}}
+\toprule
+Örnek & $j$ & $\varepsilon$ & $\zeta$ & Bağlaşım & $T$ & $\rho$\\
+\midrule
+A & 1 & $0{,}001$ & 800 & Var & $26{,}59688$ & $\simeq1$\\
+B & 1 & $0{,}010$ & 80 & Var & $27{,}29691$ & $1{,}059056$\\
+C & 2 & $0{,}010$ & 800 & Var & $23{,}03565$ & $1{,}286564$\\
+D & 1 & $0{,}010$ & 800 & Yok & $26{,}78108$ & $\simeq1$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+B örneğini $\zeta=800$ ile arayan ilk atış sıfıra yakın bir dönem verdiği için elendi. B ve D arasında eğrilik de değiştiğinden farkı yalnız bağlaşıma yükleyemeyiz. Tablo~\ref{model:four} için seçilen dört örnek bir kararsızlık olasılığı ölçmez.
+
+C için $A\simeq0{,}00874636$, $\mu\simeq9{,}96933\times10^{-7}$ ve sayısal değerler
+\begin{equation}\label{model:C}
+ 10^3(K_C,D_C,\Lambda_C)\simeq
+ (0{,}797546325819,\ 4{,}825038441873,\ -2{,}434681238040)
+\end{equation}
+oldu. Bir dönemde iki genişleme ve iki daralma evresi boyunca $a$ yalnız $0{,}99999799$ ile $1{,}00000848$ arasında değişti. \eqref{model:balance} içindeki $-3HJ_v$ teriminin integrali $E_0$ biriminde genişlerken $-4{,}391\times10^{-5}$, daralırken $+4{,}391\times10^{-5}$ idi. Doğrudan kaynak işi aynı birimde $-2{,}10\times10^{-13}$, son bağıl enerji değişimi $-1{,}57\times10^{-12}$ oldu. Bu denge, aradığımız zaman simetrisiyle uyumludur.
+
+\subsection{Kesite dönüş ve çarpanların ayrılması}
+
+$x=Q/A$, $z=v/(A\omega_j)$, $b=\ln a$, $h=\omega_jH/\mu$ ve $\tau=\omega_jt$ tanımlarını kullandık. $K,D,\Lambda$ sabitken $z_j=0$ kesitinin aynı yönlü geçişlerini aldık. Kısıttan $x_j$ çözülebildiğinde $2k$ serbest değişken kalır. $\mathcal F$ ölçekli akış ve $Y$ sabit zamandaki bir sapma ise kesit zamanındaki değişimi ayıran izdüşüm
+\begin{equation}\label{model:section}
+ Y_\Sigma=Y-\mathcal F\frac{Y_{z_j}}{\mathcal F_{z_j}},
+ \qquad \mathcal F_{z_j}\ne0
+\end{equation}
+olur. İndirgenmiş dönüş matrisini $\mathcal R$ ile gösterelim. Merkezî fark ve değişim denklemleri aynı kuvvet yordamını kullandı. İkinci yöntemde değişim denklemlerinin katsayılarını 43 ve 85 zaman düğümünden Fourier ara değerlemesiyle kurduk. B ve C'de doğrudan fark ile 85 düğümlü çözüm arasındaki en büyük $\rho$ farkı $5{,}17\times10^{-7}$ oldu.
+
+$j=2$ ve $\zeta=800$ ailesinde açıları $0{,}825$ radyana yaklaşan iki çarpanın $m_1,m_2$ değerlerinden
+\[
+ \Delta=\big[(m_1+m_1^{-1})-(m_2+m_2^{-1})\big]^2
+\]
+hesapladık. Gerçel kısmın işaret değiştirdiği $\varepsilon$, $k=4,6,12$ için sırasıyla $0{,}008678586$, $0{,}008677585$, $0{,}008677590$ çıktı. Son değerin $10^{-6}$ altında birim çemberdeki iki özvektörün indirgenmiş simplektik biçim $J_\Sigma$ ile ölçülen $\operatorname{Im}(w^\dagger J_\Sigma w)$ işaretleri zıttı. Geçişin $10^{-6}$ üstünde modüller $1{,}006880$ ve $0{,}993167$ oldu. Bulgular zıt Krein işaretli kiplerin çarpışmasıyla uyumludur. Her $\varepsilon$ için $K,D,\Lambda$ yeniden belirlendi. Bu geçişi sabit kaynaklarda bir güvenli genlik sınırı sayamayız.
+
+\subsection{Büyümeyi geometride okumak}
+
+C'de büyüyen bir çarpan $m\simeq0{,}847548+0{,}967941\,\mathrm i$ oldu. Sapmanın ilgili sol özvektöre izdüşümü $c_n$ için doğrusal öngörü $|c_n/c_0|=|m|^n$'dir. Birim sağ özvektörün gerçel kısmı boyunca $\pm2\times10^{-5}$ sapma ekledik ve $x_j$'yi kısıttan yeniden çözdük. Yirmi dönüşte B için öngörü $3{,}15049$, ölçümler $3{,}15047$ ve $3{,}15048$ idi. C için karşılıkları $154{,}39393$, $154{,}39468$ ve $154{,}39200$ oldu. C'deki bağıl enerji değişimleri ise yaklaşık $\pm6{,}147\times10^{-6}$ düzeyindeydi.
+
+İç alan, meridyen uzunluğu ve Gauss eğriliğinin karesinin alan integrali için aynı büyümeyi sınadık. Toplam eğrilik bu topolojide $4\pi$ olduğundan biçim değişimine duyarsızdır. Her bir $X$ ölçüsü için iki başlangıç fazı ve iki sapma işaretiyle
+\begin{equation}\label{model:geom}
+ b_n^X(\phi)=\frac12\ln\frac{X_n(+\delta,\phi)}{X_n(-\delta,\phi)},\qquad
+ B_n^X=\sqrt{b_n^X(0)^2+b_n^X(\pi/2)^2}
+\end{equation}
+tanımladık. Karşıt işaretler çift kuvvetleri eler. İki faz dönen doğrusal yanıtın genliğini verir. Üç gözlenebilirde de $B_{20}^X/B_0^X\simeq154{,}3943$ bulundu. Örneğin iç alanın bağıl yanıtı $4{,}655\times10^{-9}$'dan $7{,}187\times10^{-7}$'ye çıktı. Bu oran aynı büyüyen kip çiftinin üç ölçüdeki izini gösterir. Yüzeyin kendisi yirmi dönüşte hâlâ referansa çok yakındır.

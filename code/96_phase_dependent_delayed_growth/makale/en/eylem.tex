@@ -1,0 +1,16 @@
+\textbf{Two phase pairs with identical amplitudes and initial actions.}
+We tested the remaining ambiguity in the preceding comparison directly. We froze $\xi$ and $z$ from $(\varphi,\varphi_3)=(0,0)$. We reversed the fast-mode displacement by taking $\varphi_3=\pi$ and now solved $C_F=0$ for the slow phase. At both amplitudes the constraint residual was negative at $\varphi/\pi=0.15$ and positive at $0.17$. The chosen roots gave $|C_F|<3\times10^{-18}$. The initial actions are
+\[
+ I_i(0)=\frac{\omega_i^2 p_i(0)^2+\dot p_i(0)^2}{2\omega_i}
+        =\frac{\omega_i a_i^2}{2}.
+\]
+Thus all $I_i(0)$ and $N_0$ agree between the two initial states. Transforming back to the modal basis gave a largest absolute action difference below $1.4\times10^{-20}$.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+$\xi$ & New $\varphi/\pi$ & $M_{1056}(0,0)$ & $M_{1056}(\varphi,\pi)$ & New $\tau_2$\\\midrule
+0.00392&0.15983528&8.56658&1.36276&—\\
+0.00400&0.15980884&8.58738&8.28648&557.3125\\\bottomrule
+\end{tabular}
+\end{center}
+Here the arguments of $M$ denote the two initial phases. We used the $150/384$ grid and DOP853 tolerances $2\times10^{-9}$ and $2\times10^{-12}\xi$. \input{eylemduy}
+In the first row the same action vector has two distinct crossing classifications. For these numerical solutions and $2\le q\le6$, a deterministic classifier based on the initial actions alone is therefore insufficient. This inference requires no monotonicity. In the second row both phase pairs exhibit growth. Changing both phases prevents attributing the result solely to the slow phase. Matching linear actions need not match the individual nonlinear energy contributions.

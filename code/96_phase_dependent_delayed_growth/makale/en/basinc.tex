@@ -1,0 +1,43 @@
+\subsubsection{What changes if we allow the internal pressure to vary?}\label{loc:work}
+We relaxed one assumption to isolate the effect of fixed pressure ratios. The external equations of state, vanishing flux and equality of the two internal pressures remain in force. Each internal pressure can now vary with position. Let $c_i=1-3w_i$ equal 3 and 4 for $i=r,L$, respectively. Write $P_i=\mathcal N^2 p_{{\rm int},i}$ and $Y_i=\mathcal N^2\rho_i$. Keeping the pressure inside the derivative in the preceding proof gives separate conservation in the form
+\begin{equation}\label{loc:pressure}
+ \begin{aligned}
+  (\mathcal N^2P_i)'&=-c_i\mathcal N^2 Y_i(\ln\mathcal N)',\\
+  \dot Y_i&=-3(1+w_i)HY_i+(c_iY_i+2P_i)\dot p .
+ \end{aligned}
+\end{equation}
+Define $\mathcal JY=-\mathcal N^{-2}\int_{\ell_0}^{\ell}
+\mathcal N^2Y(\ln\mathcal N)'\,d\ell$. Then $P_i=c_i\mathcal JY_i+C_i/\mathcal N^2$, with one constant $C_i$ on the slice. The time equation specifies the required instantaneous density derivative.
+
+\textbf{Work along the motion.}
+Let $\mathbf p=(p_j)_{j=0}^{31}$ denote the profiles of the external logarithmic warp factor. In this subsection we write
+\[
+ \mathsf A Y=\langle\mathbf p(Y+2\mathcal JY)\rangle,\quad
+ \mathbf b=2\langle\mathbf p/\mathcal N^2\rangle,\quad
+ \mathbf f_r=r g,\qquad \mathbf f_L=L\boldsymbol\ell .
+\]
+Here $v$ is the corrected internal velocity. Since $\dot p=\mathbf p\cdot v$, the derivative of \eqref{model:sources} agrees with the average of \eqref{loc:pressure} if
+\[
+ C_i\,\mathbf b\cdot v=(\mathbf f_i-c_i\mathsf A Y_i)\cdot v .
+\]
+If the coefficient on the left vanishes, the right side must also vanish, leaving $C_i$ undetermined. On both grids we obtained $|\mathbf b\cdot v|/2>4.29\times10^{-5}$ away from the initial slice. In the original smooth split the power mismatch for each source stayed below $2.6\times10^{-20}$. Since we solve for the constants from this condition, this checks the numerical construction.
+
+\textbf{Force in every direction.}
+For additional matter coupled through the metric, varying the metric at fixed fields gives $\delta u+\delta\nu=-2\delta p$ in $\tfrac12\sqrt{-g_6}\,T^{AB}\delta g_{AB}$. Factoring out the common external volume leaves $-\langle(c_iY_i+2P_i)\delta p\rangle$ per component. Reproducing each reduced source term \emph{separately} for all virtual variations requires
+$\mathbf f_i=c_i\mathsf A Y_i+C_i\mathbf b$. Dividing the equations by their respective $c_i$ and adding eliminates the unknown split. With $\Pi$ the orthogonal projection onto the complement of $\mathbf b$, a necessary condition is
+\begin{equation}\label{loc:separate}
+ \Pi\left(\mathsf A Y-\mathbf f_r/3-\mathbf f_L/4\right)=0 .
+\end{equation}
+On both grids we divided the Euclidean norm on the left by $\|\mathbf f_r/3+\mathbf f_L/4\|_2$. The ratio was $3.271$ at $\tau=648$ and $0.271$ at $\tau=1176$. The mismatch concerns the demand for two individual forces at the given geometry and total density. This ratio is not a growth factor.
+
+\textbf{Requiring only the total force.}
+The reduced dynamics involves the sum. Matching this sum requires
+\[
+ \mathsf A(4Y-Y_r)+(C_r+C_L)\mathbf b
+   =\mathbf f_r+\mathbf f_L .
+\]
+With the original smooth split fixed, even a least-squares fit of $C_r+C_L$ left a discrepancy of $87.78\%$ relative to the total force norm at $\tau=648$. We therefore sought $Y_r$ as a Legendre expansion of degree at most 96 in $\cos\chi$, with mean $r$. We set $Y_L=Y-Y_r$. After projection by $\Pi$, we retained the 21 singular directions with singular values larger than $10^{-8}$ times the largest. We first minimized the coefficient norm. If the sign margin $\min(Y_r,-Y_L)$ fell below $5\times10^{-5}$ at a node, we used linear programming to increase the smallest margin subject to the same linear equalities. Three of the 51 slices on each grid needed this step.
+
+To compute $\mathcal J$, we integrated the interpolating polynomial on the Gauss--Legendre nodes in $z=\cos\chi$ from $-1$. The initial velocities vanish, so we matched the free sum of constants to the force there. Elsewhere we used the two powers to determine the two constants. We then evaluated errors in all 32 components without dropping any directions. On both grids the smallest nodal sign margin exceeded $1.26\times10^{-4}$. The relative total force error stayed below $2.73\times10^{-8}$. Reusing the first grid's polynomial and pressure constants on the second grid without refitting gave a maximum relative error of $7.75\times10^{-7}$ and an absolute error of at most $6.56\times10^{-11}$ in the mean of $Y_r$.
+
+This calculation approximately recovers both powers and the total force together on individual slices. It does not require equality of the individual forces. The coefficients were chosen separately on each slice. We have not established that a common source evolves through these profiles, that a physical action generates the pressures, or that the signs hold everywhere in space.

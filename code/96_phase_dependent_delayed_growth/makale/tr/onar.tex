@@ -1,0 +1,31 @@
+\subsubsection{Yalnız alan hızını düzeltmek yeterli mi?}\label{mom:repair}
+
+Ek meridyen akısını sıfır alalım. Tek bir zaman kesitinde geometriyi, geometrinin hızlarını, $f$ profilini ve ek kaynakları sabit tutalım. $B_f=F(f)J(f)^2$, $A_f=B_f f'$ ve $\|\psi\|_{B_f}^2=\langle B_f\psi^2\rangle$ tanımlarıyla, $A_f>0$ olan her noktada \eqref{mom:flux}'u sağlayan tek alan hızı
+\[
+ \dot f_{\rm d}=\dot f+\delta\dot f,\qquad
+ \delta\dot f=\mathcal D_\ell/A_f
+\]
+olur. İki ağın 51'er kesitindeki tüm düğümlerde $A_f>0{,}14242$ bulduk. Düzeltmeden sonra \eqref{mom:codazzi} ile yeniden hesapladığımız en büyük $|C_M|$, $1{,}1\times10^{-16}$ altında kaldı. $\tau=1176$ anında her iki ağda da $\|\delta\dot f\|_w\simeq3{,}291\times10^{-4}$ ve $\|\delta\dot f\|_{B_f}/\|\dot f\|_{B_f}\simeq0{,}45506$ oldu.
+
+Bu işlem alan hızını \eqref{model:family}'nin belirlediği hızdan ayırır. Ortalama Friedmann hesabında yalnız sigma alanının zaman türevi katkısını değiştirip referans düzeltmesini sabit bırakalım. \eqref{model:action}'daki ağırlıkla
+\begin{equation}\label{mom:deltaE}
+ \Delta E=\left\langle B_f\big(\dot f\,\delta\dot f+(\delta\dot f)^2/2\big)\right\rangle,
+ \qquad C_{F,\rm d}=C_F-\Delta E
+\end{equation}
+elde ederiz. Aynı anda iki ağda da $\Delta E\simeq+1{,}14883\times10^{-7}$ ve $|C_{F,\rm d}|/(3\kappa)\simeq9{,}523\times10^{-5}$ bulduk.
+
+Tersine, düzeltilmiş ortalama kısıtı sıfırlayan her alan hızı $\psi$ için $\|\psi\|_{B_f}=r_f=\sqrt{\|\dot f\|_{B_f}^2+2C_F}$ gerekir. Ters üçgen eşitsizliği, aynı düğümlerde
+\[
+ \|\mathcal N C_M[\psi]\|_w
+ =\|A_f(\dot f_{\rm d}-\psi)\|_w
+ \ge \min_{\text{düğüm}}\frac{A_f}{\sqrt{B_f}}\,
+ \big|\|\dot f_{\rm d}\|_{B_f}-r_f\big|
+\]
+verir. Sağ taraf $\tau=1176$'da her iki ağda yaklaşık $1{,}784\times10^{-5}$'tir. Dolayısıyla bu kesitteki iki koşulu yalnız alan hızını değiştirerek birlikte sağlayamıyoruz. Ayrıca $f(t,\ell)$ tüm zamanlarda korunursa türevi de sabittir. Farklı hızla başlayan bir evrim yeni bir alan geçmişi gerektirir.
+
+\textbf{Dış genişleme hızını da serbest bırakırsak.}
+$H$'nin \eqref{mom:codazzi}'den düşmesi ikinci bir düzeltmeye izin verir. $a$ ve kaynak yoğunlukları sabitken
+\[
+ H_{\rm yeni}^2=H^2+(\Delta E-C_F)/3
+\]
+seçtik. Burada $C_F$ ilk kalandır. $\tau=1176$'da başlangıca en yakın kökle iki ağda da $H\simeq-1{,}13081\times10^{-4}$ değerinden $H_{\rm yeni}\simeq-2{,}2601\times10^{-4}$ değerine geçtik. Yeniden hesaplandığında $|C_{F,\rm yeni}|<3\times10^{-19}$ ve en büyük $|C_M|<8\times10^{-17}$ oldu. Bu işlem kesitin dışsal eğriliğini değiştirir ve daralma hızını yaklaşık iki katına çıkarır. Yalnız bu kesitteki momentum ve ortalama Friedmann koşullarını düzeltir. Yerel Hamilton kısıtını veya altı boyutlu evrimi çözmez.

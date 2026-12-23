@@ -1,0 +1,47 @@
+\subsubsection{Yerel Hamilton kısıtını hangi kaynak profili sağlar?}\label{yerelyogunluk}
+Bir kesitte hem momentum hem de ortalama enerji denklemini sağladıktan sonra geriye ne kaldığını hesaplayabiliriz. \eqref{mom:scale} ile düzeltilmiş hızları tilde ile gösterelim. $\mathcal R_{5,0}$, \eqref{model:local}'deki düz dış uzay ifadesidir. Dış kesitin eğriliği $\mathcal R_5/2$'ye $3K_*/(a^2\mathcal N^2)$ ekler. Bu nedenle ek kaynakların sağlaması gereken yerel yoğunluk, $M_6^4$ biriminde,
+\begin{equation}\label{loc:req}
+ \begin{aligned}
+ Y(\ell)&=\mathcal N^2\rho_{\rm ek}(\ell)\\
+ &=\mathcal N^2(\mathcal R_{5,0}/2-\rho_\sigma)+3(H^2+K_*/a^2)
+ -2\widetilde{\dot p}^{\,2}-\widetilde{\dot\sigma}^{\,2}
+ -B_f\widetilde{\dot f}^{\,2}/2
+ \end{aligned}
+\end{equation}
+ile belirlenir. Burada $Y$ yalnız bu alt bölümde kullanılan, $\mathcal N^2$ ile ağırlıklandırılmış yoğunluktur. Düzenli kutuplarda aşağıdaki toplam türevin sınır terimi kaybolur.
+\[
+ W^2R\mathcal N^2(\mathcal R_{5,0}-\mathcal R_{\rm stat})/2
+ =\big[W^4R e^{4p-2\sigma}\alpha\big]' .
+\]
+Böylece $\langle Y\rangle=r+L$ bekleriz. İki uzay ağında başlangıç dahil 51'er kesitte, doğrudan yerel geometriden hesaplanan bu ortalama ile $r+L$ arasındaki en büyük fark $3{,}43\times10^{-16}$ altında kaldı. Ham yerel ifade, \eqref{model:pot} sonrasındaki sayısal taban düzeltmelerini içermez.
+
+\textbf{Sabit profillerle sınama.}
+$r+L$ sabiti ile $rW/\langle W\rangle+LW^2/\langle W^2\rangle$ aynı ortalamayı verir. Bunlar \eqref{model:sources}'un zorunlu kılmadığı iki deneme profilidir. Daha geniş bir sınıf olarak, her kesitte katsayıları serbest bırakarak
+\[
+ \varepsilon_{\text{şekil}}=
+ \min_{c_0,c_1,c_2}\frac{\|Y-c_0-c_1W-c_2W^2\|_w}{\|Y\|_w}
+\]
+hesapladık. Ağırlıklı en küçük kareler yönteminde farkın üç taban işlevine de dik olduğunu denetledik. $\tau=1176$'da ilk iki profilin mutlak hata normları $8{,}98\times10^{-5}$ ve $1{,}35\times10^{-4}$ oldu. En iyi uyum bile $\%3{,}807$ bağıl hata bıraktı. Kayıtlar içinde en büyük bağıl hata $\tau=648$'de iki ağda da yaklaşık $\%26{,}43$ idi. Bu sonuç yalnız seçilen üç işlevin gerdiği uzay içindir.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=.99\linewidth]{sekil6.pdf}
+\caption{İki zaman kesitinde yerel kısıtın gerektirdiği yoğunluk ve üç işlevle elde edilen en iyi yaklaşım. Yatay eksen kutuptan kutba iç açıdır. Kesik çizgi ortalama yoğunluğu gösterir. Hata hesabında referans hacim ağırlığı kullanıldı.}
+\label{fig:density}
+\end{figure}
+
+\input{profil}
+
+\begin{on}[Bir kesitte işaretleri belirli iki kaynak]\label{loc:split}
+$\langle 1\rangle=1$, $r\ge0$, $L\le0$ ve $\langle Y\rangle=r+L$ olsun. Toplamı $Y$ olan, ortalamaları sırasıyla $r$ ve $L$ olan $Y_r\ge0$ ve $Y_L\le0$ integrallenebilir profillerin varlığı için gerek ve yeter koşul
+\[
+ \langle Y_-\rangle\le -L,\qquad Y_\pm=\max(\pm Y,0)
+\]
+olmasıdır.
+\end{on}
+\begin{proof}
+$Y=Y_r+Y_L$ ise $Y_-\le -Y_L$ olur. Tersine $c=-L-\langle Y_-\rangle\ge0$ için $Y_r=Y_++c$ ve $Y_L=-Y_--c$ istenen toplamı, işaretleri ve ortalamaları verir.
+\end{proof}
+
+Eşitsizlik sıkıysa ve $Y$ düzgünse, işaret ayrımının yarattığı köşeyi düzgünleştirebiliriz. $A_f$ için düğümlerdeki pozitiflik denetimi tek başına kutupları ve düğümlerin arasını kapsamaz. $Y_\pm$ yerine $(\sqrt{Y^2+\delta^2}\pm Y)/2$ koyup $c$'yi yeniden hesapladık. Her parçadaki artış $\delta/2$'yi aşmaz. İki ağda da $\delta=10^{-4}$ için $c>0{,}001015$ kaldı. Düğümlerde toplam hatası $9\times10^{-19}$, ortalama hataları $3{,}5\times10^{-16}$ altında kaldı. Bu işlem her kesitte ayrı bir kaynak dağılımı seçer. Sıfır ortalamalı küçük değişimleri iki parçaya ters işaretle ekleyebildiğimiz için çözüm de tek değildir.
+
+Bulduğumuz ayrışım, basınçları, iç gerilmeleri veya bunların taşınımını belirlemez. Aynı altı boyutlu madde eyleminin bu profilleri üretmesi, etkin bağlaşım kuvvetlerini geri vermesi ve toplam gerilme tensörünün kovaryant korunumunu sağlaması ayrıca gerekir. Bir yörüngenin her anında konumlar korunurken türevler serbestçe değiştirilemez. Bu nedenle kesitlerdeki inşa, düzeltilmiş başlangıçlardan hareketi yeniden çözmenin yerini tutmaz.

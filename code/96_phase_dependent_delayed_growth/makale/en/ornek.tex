@@ -1,0 +1,25 @@
+\subsubsection{Do a small residual and a conserved energy suffice?}\label{ornek:signed}
+Consider a linear system separate from the physical model. Let $M\ddot u+W u=0$ with
+\[
+ M=\operatorname{diag}(-1,1,1),\qquad
+ W=\begin{pmatrix}
+ -1&-1/10&0\\
+ -1/10&6/5+h e^2&e\\
+ 0&e&4
+ \end{pmatrix},\qquad 0<h<10/29 .
+\]
+The coupling $e$ is small. Both the two-component truncation and the three-component system conserve their respective energies
+$\mathcal H=(\dot u^\top M\dot u+u^\top W u)/2$
+exactly. The derivative equals the inner product of $\dot u$ with the equation of motion. The negative kinetic signature of the first component prevents this energy from defining a norm.
+
+Write $\lambda=\omega^2$ and take the monic characteristic polynomial of $M^{-1}W$. For the leading two rows and columns the discriminant is
+\[
+ D_2=h e^2(2/5+h e^2)>0.
+\]
+The trace and determinant are positive, so for $e\ne0$ the two roots are distinct and positive. All solutions are bounded for each fixed nonzero $e$. Extending this motion by a zero third component leaves $e u_2$ in the omitted equation. Thus $\|\mathcal D\|_2/\|u\|_2\le |e|$ for $u\ne0$, with indices starting at one in this example. The discriminant of the three-component polynomial is
+\begin{equation}
+ D_3=\frac{24389}{25000}(29h-10)e^2+O(e^4).
+\end{equation}
+For fixed $h$ this is negative for every sufficiently small nonzero $e$. The conjugate pair of nonreal roots for $\omega^2$ yields an exponentially growing solution.
+
+For example, at $e=0.0294$ and $he^2=0.0002$ the two truncated frequencies are $1.04672$ and $1.05099$. With three components the conjugate pair is $1.04878\pm0.001493i$. The discriminant signs can be checked using rational arithmetic. The frequency gap shrinks with the coupling. We make no such claim at a fixed spectral gap. This example identifies information that can be missing from a stability argument based on a small residual. It provides no evidence that the cosmological model has this particular instability.

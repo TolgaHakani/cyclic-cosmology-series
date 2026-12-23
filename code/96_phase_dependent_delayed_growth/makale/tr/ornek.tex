@@ -1,0 +1,25 @@
+\subsubsection{Küçük bir denklem kalanı ve korunan enerji yeterli mi?}\label{ornek:signed}
+Bu iki koşulun neden birlikte bile yetersiz kalabileceğini, fiziksel modelden ayrı bir doğrusal sistemde gösterebiliriz. $M\ddot u+W u=0$ olsun ve
+\[
+ M=\operatorname{diag}(-1,1,1),\qquad
+ W=\begin{pmatrix}
+ -1&-1/10&0\\
+ -1/10&6/5+h e^2&e\\
+ 0&e&4
+ \end{pmatrix},\qquad 0<h<10/29
+\]
+alalım. Burada $e$ küçük bir bağlaşım katsayısıdır. İlk iki satıra kesilen sistemde de üç satırlı sistemde de
+$\mathcal H=(\dot u^\top M\dot u+u^\top W u)/2$
+kendi matrisleriyle tam korunur. Çünkü türevi hareket denkleminin $\dot u$ ile iç çarpımıdır. İlk bileşenin kinetik işareti negatif olduğundan $\mathcal H$ bir norm vermez.
+
+$\lambda=\omega^2$ için $M^{-1}W$ matrisinin monik karakteristik polinomunu ele alalım. İlk iki satır ve sütuna kesildiğinde ayırıcı
+\[
+ D_2=h e^2(2/5+h e^2)>0
+\]
+olur. İz ve determinant pozitif olduğundan $e\ne0$ için iki ayrı pozitif kök bulunur. Bütün çözümler her sabit $e\ne0$ için sınırlıdır. Üçüncü bileşeni sıfır alarak bu hareketi genişlettiğimizde atılan denklemde $e u_2$ kalır. Dolayısıyla $\|\mathcal D\|_2/\|u\|_2\le |e|$ olur ($u\ne0$, indisler bu örnekte 1'den başlar). Üç satırlı polinomun ayırıcısı ise
+\begin{equation}
+ D_3=\frac{24389}{25000}(29h-10)e^2+O(e^4)
+\end{equation}
+biçimindedir. Sabit $h$ için yeterince küçük her $e\ne0$ değerinde $D_3<0$ olur. Eşlenik karmaşık iki $\omega^2$ kökü üstel büyüyen bir çözüm verir.
+
+Örneğin $e=0{,}0294$ ve $he^2=0{,}0002$ için kesilmiş iki frekans $1{,}04672$ ve $1{,}05099$'dur. Üç bileşenle eşlenik çift $1{,}04878\pm0{,}001493i$ olur. Ayırıcıların işaretleri bu örnekte rasyonel aritmetikle denetlenebilir. Bağlaşımı küçültürken iki frekans arasındaki aralığı da küçülttük. Sabit bir spektral aralık altında aynı sonucun geçerli olduğunu savunmuyoruz. Bu örnek, küçük kalandan kararlılığa geçişte hangi bilginin eksik olabileceğini gösterir. Evren modelinde aynı kararsızlığın varlığına kanıt oluşturmaz.

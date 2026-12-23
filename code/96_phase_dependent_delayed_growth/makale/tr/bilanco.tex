@@ -1,0 +1,26 @@
+\subsection{İç enerjideki artışı hangi terimler açıklıyor?}\label{extra:balance}
+
+Tablo~\ref{esik:tab}'daki $k=32$ ve $\xi=0{,}004$ olan sıfır fazlı yörüngede iç enerji yoğunluğunu $E=U+J_v/2$, toplam etkin madde yoğunluğunu $\rho_{\rm m}=E+r+L$ ile doğrudan durumlardan hesapladık. Örneklenmiş tepe $S=8{,}94007$ iken, $\tau=1173{,}8125$ anında $E/E(0)$ ve $\rho_{\rm m}/\rho_{\rm m}(0)$ sırasıyla $102{,}063$ ve $1{,}12711$ oldu. Kip normu ve iki yoğunluk farklı büyüklükleri ölçer.
+
+Değişimleri Friedmann kısıtından bağımsız olarak sınamak için güç terimlerini fiziksel zamanda tümledik. \eqref{model:system} ve \eqref{model:balance} denklemlerinden
+\begin{equation}\label{extra:work}
+\begin{aligned}
+ (W_H,W_r,W_L,W_a,W_K)
+ &=\int_0^t\!\big(-3HJ_v,-r g\cdot v,-L\boldsymbol\ell\cdot v,-Hr,6HK_*/a^2\big)\,dt',\\
+ \Delta E&=W_H+W_r+W_L,\qquad \Delta\rho_{\rm m}=W_H+W_a,\\
+ \Delta(3H^2)&=W_H+W_a+W_K,\qquad \Delta(3K_*/a^2)=-W_K
+\end{aligned}
+\end{equation}
+elde edilir. $1200\,T_+$ sonunda $10^{-6}$ biriminde $\Delta E=36{,}97915$ için üç katkı sırasıyla $-7{,}23194$, $+224{,}77524$ ve $-180{,}56414$ oldu. Duvar akışkanının verdiği enerji diğer iki terimin götürdüğünü aştı. Kaynaklarla alışveriş terimleri $\Delta\rho_{\rm m}=286{,}25004$ hesabında birbirini götürür. $3H^2$ denkleminde ise eğrilik katkısı $W_K=-286{,}23920$ bu değişimi hemen hemen dengeler.
+
+\begin{table}[htbp]\centering\small
+\caption{Doğrudan hesaplanan değişim ile bileşik Simpson integrali arasındaki en büyük mutlak fark. Karşılaştırma $1200$'e kadar ortak tam sayı $\tau$ değerlerinde yapıldı. Örnekleme aralığı $T_+/m$'dir.}\label{extra:worktab}
+\begin{tabular}{@{}rrrr@{}}\toprule
+$m$ & $E$ & $\rho_{\rm m}$ & $3H^2$\\\midrule
+4  & $3{,}81\times10^{-7}$  & $1{,}39\times10^{-6}$ & $3{,}10\times10^{-7}$\\
+8  & $9{,}21\times10^{-10}$ & $5{,}72\times10^{-10}$ & $6{,}68\times10^{-10}$\\
+16 & $4{,}64\times10^{-11}$ & $3{,}97\times10^{-11}$ & $2{,}84\times10^{-11}$\\\bottomrule
+\end{tabular}
+\end{table}
+
+Tüm $19\,201$ durumda $\max |C_F|/(3\kappa)=1{,}80\times10^{-13}$ bulduk. Tablo~\ref{esik:tab}'da denetlenen alt kümede bu değer $1{,}67\times10^{-13}$ idi. Bu cebirsel sınama sayısal integralin hatasını ölçmez. En yüksek doğrusal frekans $11{,}03\,\omega_+$, $m=16$ için Nyquist sınırı olan $8\,\omega_+$'ı aşar. Hızlı bileşenler bu yüzden daha düşük frekanslarda görünebilir. DOP853 ile $\tau=1173$'te kısıta geri yansıtmadan yeniden başlayıp $1175$'e kadar çözdük. Bağıl ve mutlak toleranslar $2\times10^{-12}$ ve $8\times10^{-16}$ idi. Bu aralıkta tam dönemlerde $E$ için en büyük fark $m=16$'da $8{,}06\times10^{-12}$ iken $m=128$'de $1{,}82\times10^{-15}$'e indi. Bu yerel denetim, kaydın tamamında frekans katlanmasını dışlamaz.

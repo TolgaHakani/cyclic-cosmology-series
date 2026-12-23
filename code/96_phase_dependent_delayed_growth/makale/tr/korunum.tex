@@ -1,0 +1,38 @@
+\subsubsection{Aynı kaynak komşu zamanlarda da korunabilir mi?}\label{loc:localtest}
+Bir kesitte gereken yoğunluğu biliyorsak, onu bir anda iki parçaya ayırmak kolay olabilir. Daha güçlü bir sınama, kaynağın aynı basınç yasalarıyla bir zaman komşuluğunda korunup korunamayacağıdır. Bağımsız düzeltilmiş ardışık kesitleri bir çözüm gibi birbirine bağlamak bu soruyu yanıtlamaz. Bunun yerine tek bir kesitten geçen \emph{olası her düzgün uzantının} sağlaması gereken yerel koşulu çıkarıyoruz.
+
+\begin{on}[Akısız ve ayrı korunan kaynaklarda uyumluluk]\label{loc:beta}
+\eqref{model:family}'nin geometrisinde, bağlı iç bölgede $\mathcal N=We^p>0$ olsun. Bir zaman komşuluğunda kayma ve madde akısı sıfır, her ek bileşenin gerilme tensörü köşegen ve ayrı ayrı kovaryant korunumlu olsun. Hiçbir noktada sıfır olmayan düzgün yoğunluk için dış basınç $w_x\rho$, iki iç basınç da $\beta\rho$ olsun. $w_x,\beta$ sabit, $w_x=-2/3$ veya $-1$ olsun. Karışık türevlerin yer değiştirdiğini, $\mathcal N$'nin ve $\dot p$'nin kesitte uzaysal olarak değiştiğini varsayalım. O zaman
+\begin{equation}\label{loc:branch}
+ (\beta+1)(2\beta+1-3w_x)=0 .
+\end{equation}
+İlk bileşenin $\mathcal N^2\rho$ profili sabit veya $\mathcal N$ ile, ikincininki sabit veya $\mathcal N^2$ ile orantılıdır.
+\end{on}
+\begin{proof}
+Dış uzayın yerel ölçeği $a\mathcal N$'dir. İki iç logaritmik ölçeğin zamana göre türevleri toplamı $-2\dot p$ olur. $\nabla_A T^A{}_B=0$'ın zaman ve meridyen bileşenleri böylece
+\[
+ \begin{aligned}
+ \partial_t\ln|\rho|&=-3(1+w_x)H-(1+3w_x-2\beta)\dot p,\\
+ \beta\partial_\ell\ln|\rho|
+ &=-(1+4\beta-3w_x)\partial_\ell\ln\mathcal N
+ \end{aligned}
+\]
+verir. İç basınçlar eşit olduğu için azimut katsayısının türevi ikinci denklemden düşer. $\beta=0$ ikinci denklemle bağdaşmaz. Birinci denklemin meridyen türevini $\beta$ ile çarpıp ikinci denklemin zaman türeviyle karşılaştırınca \eqref{loc:branch}'in sol tarafı ile $\partial_\ell\dot p$'nin çarpımı sıfırdır. İkinci çarpan her yerde sıfır olamaz. Son olarak $\mathcal N^2\rho\propto\mathcal N^{2-(1+4\beta-3w_x)/\beta}$ olduğundan izin verilen üsler sırasıyla $\{0,1\}$ ve $\{0,2\}$ olur.
+\end{proof}
+
+\textbf{Dört dalın doğrudan sınanması.}
+Her iki ağda da \eqref{mom:scale} ile düzeltilmiş 50 kesitte $\dot p$'nin düğümler arasındaki en büyük ve en küçük değerleri arasındaki fark $4{,}08\times10^{-5}$'ten büyüktü. Dış basınçları sırasıyla $-2\rho/3$ ve $-\rho$ olan iki kaynak için ortalamaları uyguladığımızda
+\[
+ Y_{jm}=r\frac{\mathcal N^j}{\langle\mathcal N^j\rangle}
+       +L\frac{\mathcal N^m}{\langle\mathcal N^m\rangle},
+ \qquad j\in\{0,1\},\quad m\in\{0,2\}
+\]
+kalır. Aşağıda $100\|Y-Y_{jm}\|_w/\|Y\|_w$ değerlerini veriyoruz. Son sütunda $1,\mathcal N,\mathcal N^2$ uzayında katsayıları serbest bıraktık. Bu sütunun tabanında önceki $W$ yerine hareketli $\mathcal N$ vardır.
+\begin{center}\small
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+$\tau$ & $(0,0)$ & $(0,2)$ & $(1,0)$ & $(1,2)$ & Serbest uyum\\\midrule
+648 &42,36&31,96&60,17&39,27&26,85\\
+1176&5,97&13,98&25,90&9,55&3,78\\\bottomrule
+\end{tabular}
+\end{center}
+İki ağda yuvarlanmış değerler aynıdır. Her iki kesitte dört dalın tümü gereken yoğunluktan ayrılıyor. Bu, söz konusu düzeltilmiş verilerden geçen bu özel iki bileşenli uzantıya karşı sayısal bir bulgudur. Daha önceki kesitlerin düzeltilmiş hızlarla evrildiğini varsaymadık. Bileşenler arasında alışveriş, yönlere göre değişen iç basınçlar, akı veya değişken basınç oranları bu önermenin dışındadır. Bunlardan birini eklemek için de yeni kaynağın hareket denklemlerini belirtmek gerekir.

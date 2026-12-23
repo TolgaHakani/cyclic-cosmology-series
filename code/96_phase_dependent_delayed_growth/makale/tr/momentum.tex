@@ -1,0 +1,24 @@
+\subsubsection{Eğri dış kesitte yerel momentum kısıtı}\label{mom:curved}
+
+Friedmann kısıtını sağlayan bir kayıt, altı boyutta hangi ek momentum akısını gerektirir? \eqref{model:family}'de kaymayı sıfır, zaman katsayısını $\mathcal N=We^p$ ve gelecek yönlü birim normali $n=\mathcal N^{-1}\partial_t$ alalım. $h$ uzaysal metrik, $D$ bu metriğin bağlantısı olsun. $k=\tfrac12\mathcal L_n h$ işaret seçimiyle $k^A{}_B$'nin dış uzay, meridyen ve azimut bileşenleri
+\[
+ (k_x,k_\ell,k_\varphi)=\mathcal N^{-1}(H+\dot p,\dot u,\dot\nu)
+\]
+olur. $G^{(6)}$ Einstein tensörüdür. Codazzi bağıntısı, $\alpha=\partial_\ell\ln(a\mathcal N)$ ve $d=\partial_\ell\ln(Re^\nu)$ ile
+\begin{equation}\label{mom:codazzi}
+ G^{(6)}(n,\partial_\ell)=D_A k^A{}_\ell-\partial_\ell\operatorname{tr} k
+ =-3k_x'-k_\varphi'+3\alpha(k_\ell-k_x)+d(k_\ell-k_\varphi)
+\end{equation}
+verir. Dış uzayın sabit eğrilik metriği $\ell$'den bağımsızdır. Ayrıca $\mathcal N'/\mathcal N=\alpha$ olduğundan $H$ içeren terimler birbirini götürür. Böylece \eqref{model:local}'deki momentum satırı $K>0$ için de aynı kalır.
+
+$B_\sigma=F(f)J(f)^2 f'\dot f$ olsun. Sigma alanı dışındaki kaynakların gerilme tensörünü $M_6^4$ biriminde $T_{\rm ek}$ ile gösterelim. Yeniden kurulan profilin yerel kısıtı sağlaması için
+\begin{equation}\label{mom:flux}
+ \mathcal D_\ell=\mathcal N G^{(6)}(n,\partial_\ell)-B_\sigma
+ =\mathcal N T_{\rm ek}(n,\partial_\ell),\qquad
+ -T_{\rm ek}(n,e^{-u}\partial_\ell)=-e^{-u}\mathcal D_\ell/\mathcal N
+\end{equation}
+gerekir. Son ifade artan $\ell$ yönündeki fiziksel enerji akısıdır.
+
+Sıfır faz ve $\xi=0{,}004$ için 32 iç kipli iki koşuda $24\,T_+$ aralıklı 51'er durumu inceledik. $\|X\|_w^2=\langle X^2\rangle$ sabit referans ağırlığını kullanır. Bu örneklerde en büyük $\|\mathcal D_\ell\|_w$, iki ağda da $\tau=1176$ anındaydı. $150/384$ ve $196/512$ ağlarında sırasıyla $5{,}93124\times10^{-5}$ ve $5{,}93125\times10^{-5}$ bulduk. O anda her iki ağda da bu değer $\|B_\sigma\|_w$'nin yaklaşık $\%13{,}83$'üydü. Gerekli fiziksel akının normu $6{,}519\times10^{-5}$ iken $|C_F|/(3\kappa)<1{,}8\times10^{-13}$ idi. Denetim için her durumu önce $v=0$, ayrı olarak da $Q=0$ ile değerlendirdik. İkinci durumda doğrusal momentum özdeşliği geçerlidir. Her iki denetimde de en büyük $|\mathcal D_\ell|$ değeri $6\times10^{-16}$ altında kaldı.
+
+Bu nedenle ek meridyen akısının sıfır olduğu varsayılırsa kaydedilen profiller bu kesitlerde doğrudan altı boyutlu veri olarak kullanılamaz. \eqref{model:sources} yerel akıyı belirlemez. Gereken akıyı hesaplamak, onu üreten tutarlı bir kaynak veya tam bir evrim kurmaya yetmez.

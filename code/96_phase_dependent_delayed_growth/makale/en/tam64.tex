@@ -1,0 +1,21 @@
+\subsubsection{How much of the residual precedes growth?}
+We restricted both sums in \eqref{scope:res} to the same time window. For the $8355$ samples with $\tau<522.1875$ we found $d_{32:63}=0.00978$. The ratio rose to $0.02961$ for the remaining $10\,846$ samples starting at this time. The latter window accounts for $94.32\%$ of the sum of squares of the omitted force. Restricting the window to samples with $S>6$ gave a ratio of $0.04861$. A larger residual after growth starts does not establish that it initiated the growth. Moreover, the instantaneous power of this force in the omitted components vanishes when the velocities are padded with zeros. The acceleration can still be nonzero.
+
+A trajectory error bound needs an additional factor. For $\dot y=F(y)$, an approximation $\tilde y$ in the same domain, and a Lipschitz constant $L_F$ for $F$ there, integration of the error equation gives
+\[
+ \|y(t)-\tilde y(t)\|\le e^{L_F t}\|y(0)-\tilde y(0)\|
+ +\int_0^t e^{L_F(t-u)}
+ \|\dot{\tilde y}(u)-F(\tilde y(u))\|\,du .
+\]
+Equation~\eqref{scope:res} is a force ratio. Forming the first-order defect in the bound also requires the inverse kinetic matrix and all the equations. Theorem 4.3 of \cite{lee} illustrates the analogous roles of Lipschitz and step-size conditions for a discrete-time reduction. Here we have no quantified error factor uniform in time.
+
+\subsubsection{What happens when the added modes retain their motion?}
+We started four comparisons at $\tau=0$. Only the initial state was padded with zero internal positions and velocities. We kept the same initial $a,H,K_*,D,\Lambda$ and did not solve again for equilibrium. DOP853 advanced the state in intervals of $24\,T_+$. Each interval passed all 130 final components to the next without resetting any modes or projecting onto a constraint. We used the $150/384$ grid, relative tolerance $2\times10^{-9}$ and absolute tolerance $2\times10^{-12}\xi$. We projected the 64-mode state onto the common components only for comparison.
+
+\input{tamsonuc}
+\begin{figure}[!htb]\centering
+\includegraphics[width=.99\linewidth]{sekil5.pdf}
+\caption{Running peak deviation for the pair with matched initial norms. The vertical scales differ between panels. The two curves in the common observable overlap at this resolution through $1200\,T_+$. Only the 32-mode continuation is shown to the right of the vertical dashed line.}
+\label{fig:uzatma}
+\end{figure}
+\FloatBarrier

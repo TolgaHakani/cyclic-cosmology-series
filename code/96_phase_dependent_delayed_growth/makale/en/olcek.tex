@@ -1,0 +1,11 @@
+\textbf{Rescaling internal velocities at fixed $H$.}
+After correcting the scalar velocity, adjusting $H$ alone can fail. On both grids the required $H_{\rm new}^2$ was $-2.880\times10^{-10}$ at $\tau=456$ and $-6.039\times10^{-9}$ at $\tau=1200$. It was positive on the other 48 noninitial slices.
+
+We can instead keep $H$, positions and sources fixed and multiply the internal metric rates and the independently corrected scalar velocity by the same factor. The momentum equation is linear and homogeneous in these rates. Scaling the reference metric correction as well gives the kinetic term $\alpha_v^2(J_v+2\Delta E)$. Both conditions then hold for
+\begin{equation}\label{mom:scale}
+ (v,\dot f)\longmapsto (\alpha_v v,\alpha_v\dot f_{\rm c}),\qquad
+ \alpha_v=\sqrt{\frac{J_v+2C_F}{J_v+2\Delta E}} .
+\end{equation}
+The numerator and denominator were positive at $\tau=24,48,\ldots,1200$ on both grids. The initial velocities already vanish. The minimum and maximum factors were approximately $0.996918$ and $1.004572$. Recalculation from the extrinsic curvature and direct kinetic integral gave $|C_M|$ and $|C_F|/(3\kappa)$ below $10^{-15}$ at all these samples.
+
+A factor near one can accompany a substantial correction. For $V=(\dot p,\dot\sigma,\dot f)$ and $\|V\|_{\rm kin}^2=\langle4\dot p^2+2\dot\sigma^2+B_f\dot f^2\rangle$, we found $\alpha_v\simeq0.997646$ and $\|\Delta V\|_{\rm kin}/\|V\|_{\rm kin}\simeq0.05241$ at $\tau=1176$. This ratio reached $0.08462$ at $\tau=1056$. For the scalar alone, $\|\alpha_v\dot f_{\rm c}-\dot f\|_{B_f}/\|\dot f\|_{B_f}$ reached $1.899$ at $\tau=864$. The adjusted slices have different extrinsic curvature. We have not shown that they belong to a single evolution or satisfy the local Hamiltonian constraint.

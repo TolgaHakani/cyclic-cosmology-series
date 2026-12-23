@@ -1,0 +1,63 @@
+\section{The fourth re-entry and the effect of initial phase}\label{hareket}
+\subsection{Three distinct events}
+In the ninth calculation we first followed up the unresolved final crossing. With $s=0.500$, $\xi=0.004$ and twelve internal modes, we extended the record to $1200\,T_+$. Here $\tau=t/T_+$ is a time coordinate. The linear period $T_+$ of the fast mode need not be a period of the full motion. The last re-entry across $R=0.25$ occurred at $\tau=1056.07488$. Extending the original record by just $0.075\,T_+$ would have resolved the question.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Four exits and re-entries with twelve internal modes. Times are in units of $T_+$. The relative modal norm on re-entry is $S_{\rm in}$. The final column gives a conditional bound on the duration computed from sampled accelerations.}
+\label{tab:don}
+\begin{tabular}{@{}crrrrrrr@{}}
+\toprule
+No. & Exit & Turn & Re-entry & $R_{\max}$ & $S_{\rm in}$ & Duration & $2P_0/m$\\
+\midrule
+1&647.3691&647.6537&647.9373&0.25887&6.041&0.5682&0.6559\\
+2&873.6786&874.0110&874.3423&0.26226&6.188&0.6637&0.8052\\
+3&1052.0148&1052.3814&1052.7470&0.26497&6.267&0.7321&0.9279\\
+4&1055.9076&1055.9913&1056.0749&0.25042&7.941&0.1673&0.1691\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A re-entry is a threshold crossing in $R$. At a turning point of $R$ the radial velocity changes sign. A turning point in the slow envelope of $S$ is distinct from both. For example, at the last re-entry $S=7.941$. The peak of $S$ remained $8.65348$, and at $\tau=1200$ we measured $S=5.83779$. These values show directly that returning inside the position threshold did not restore the initial state.
+
+\subsection{Radial acceleration and the restoring term}
+Let $\ddot x=-M_x x+F_x$, $M_x=X^{-1}V$ and $B_x=(M_x+M_x^\top)/2$. Dots denote derivatives with respect to physical time. Here primes denote derivatives with respect to $\tau$. For $I_R=R^2/2$ we have
+\begin{equation}
+ I_R''=\|x'\|^2-T_+^2 x^\top B_xx+T_+^2 x^\top F_x .
+ \label{hareket:ir}
+\end{equation}
+In this basis about the equilibrium, the smallest eigenvalue of $B_x$ was approximately $0.00028917$. The middle term therefore acts inwards, whereas the squared velocity acts outwards. The sign of the last term depends on the trajectory. It was negative during the first three excursions. During the fourth it rose to values between $0.0271$ and $0.0294$, delaying the return. A linear calculation starting from the same exit position and velocity gave a duration of only $0.0859\,T_+$ for the final excursion.
+
+Let $P_0=I_R'(0)>0$ at exit, and let $u$ measure the time elapsed since exit. If $I_R''\le -m<0$ holds until the first re-entry or time $2P_0/m$, whichever comes first, then
+\[
+ I_R(u)-I_R(0)\le P_0u-mu^2/2 .
+\]
+The first re-entry thus occurs no later than $2P_0/m$. For Table~\ref{tab:don} we reintegrated each excursion and estimated $m$ from the largest value of $I_R''$ at 257 points. We have no error bound that certifies the inequality throughout the continuous interval. The table checks the trajectory already observed.
+
+\subsection{Holding the initial norm and the amplitude fixed in separate tests}
+Write the general initial conditions as $p_i(0)=a_i\cos\varphi_i$, $\dot p_i(0)=-\omega_i a_i\sin\varphi_i$. Take $a_3=\xi$ for the fast mode and $\varphi_0=\varphi$ for the slow mode. We use $\lambda$ to control the optional excitation of the first positive mode and set
+\begin{equation}
+ a_1=\lambda\,\xi\omega_3/\omega_1,\qquad
+ a_0=z\,\xi(\omega_3/\omega_0)\sqrt{1+\lambda^2}.
+ \label{hareket:init}
+\end{equation}
+All other amplitudes vanish initially. We solve $C_F=0$ for $z$ in each case. Changing the phase at fixed $\xi$ can therefore change $N_0$ slightly. In a second test we fixed $N_0$ by adjusting $\xi$. This matched the total initial deviation as we varied the slow phase, without requiring identical distributions among the modes.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Eight slow phases at the same $N_0=0.001583940096$, with twelve internal modes, $s=0.500$, $\varphi_3=0$, $\lambda=0$ and $0\le\tau\le1056$. Exits are counted at the surface $R=0.25$.}
+\label{tab:faz}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+$\varphi/\pi$&0&0.25&0.50&0.75&1&1.25&1.50&1.75\\
+\midrule
+$10^3\xi$&4.000&4.025&4.055&4.087&4.113&4.087&4.055&4.025\\
+$\max S$&8.653&8.181&1.243&1.217&1.233&1.217&1.242&8.402\\
+Exits&4&1&0&0&0&0&0&1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At fixed $\xi=0.004$, changing only the fast phase to $\pi/2,\pi,3\pi/2$ gave peak $S$ values of $8.229$, $8.300$ and $8.220$, respectively. Varying only the slow phase in the same order gave $1.218$, $1.193$ and $1.219$. With both main phases zero, we excited the first positive mode at $\lambda=0.2$. For phases $0,\pi/2,\pi,3\pi/2$ of this additional mode the peaks were $1.137$, $8.359$, $8.205$ and $8.128$, respectively. Over this interval the peak depended on the phase of the additional excitation.
+
+The response to changes in source strength was also nonmonotonic. With $\xi=0.004$ and zero initial phases, the values $s=0.490$, $0.495$, $0.500$, $0.505$, $0.5094331254$, $0.515$ and $0.520$ gave peak $S$ values of $1.089$, $1.122$, $8.653$, $6.971$, $5.572$, $1.559$ and $1.109$, respectively. One of the largest peaks in this scan occurred away from the point closest to linear frequency matching. To understand why, we first examine what can be proved for small deviations and then how the phase shift changes the calculation.

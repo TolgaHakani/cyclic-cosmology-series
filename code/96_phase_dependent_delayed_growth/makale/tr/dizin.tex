@@ -1,0 +1,84 @@
+\section{Dokuz hesabın veri dizini}\label{dizin}
+
+Her satır, makaledeki bir sonucu özgün hesap paketinde sınamaya yarayan dosyaları gösterir. Roma rakamları paketlerin sırasını, bölüm numaraları bu makaledeki yerlerini belirtir. Dosya adları ilgili arşivin içinde aranabilir. Aynı ad birden fazla dizinde geçiyorsa alt dizini de verdik.
+
+\medskip
+\begingroup
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.05}
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{21mm}>{\raggedright\arraybackslash}p{59mm}>{\raggedright\arraybackslash}p{74mm}@{}}
+\toprule
+\textbf{Hesap} & \textbf{İncelenen sonuç} & \textbf{Özgün kayıtlar}\\
+\midrule
+\textbf{I}\newline Bölüm~\ref{ilk:faz} &
+Yedinci ve sekizinci derecede faz bandına giren indisler ve toleransa duyarlılık. &
+\texttt{candidates14.csv}\newline
+\texttt{threshold.txt}\newline
+\texttt{sensitivity.txt}\\
+\addlinespace
+\textbf{II}\newline Bölüm~\ref{ilk:faz} ve \ref{ilk:sonda} &
+Kübik bağlaşım, dördüncü derece normal biçim ve uzamış yüzeyin ilk hesabı. &
+\texttt{vertices.csv}\newline
+\texttt{normal4.txt}\newline
+\texttt{ellipsoid.txt}\\
+\addlinespace
+\textbf{III}\newline Bölüm~\ref{ilk:faz} &
+Türev tensörlerinden faz kaymaları, yeniden taranan adaylar ve homojen dönüş. &
+\texttt{tensor13.txt}\newline
+\texttt{new\_candidates.csv}\newline
+\texttt{return0.txt}, \texttt{cert.txt}\\
+\addlinespace
+\textbf{IV}\newline Bölüm~\ref{ilk:faz} ve \ref{ilk:sonda} &
+Eşzamanlı eşleşmeler, birikimli hata, momentum koşulu ve alanın geri etkisi. &
+\texttt{joint.txt}, \texttt{leakage.txt}\newline
+\texttt{momentum.txt}\newline
+\texttt{comoving\_energy.csv}\\
+\addlinespace
+\textbf{V}\newline Bölüm~\ref{model:geometry} &
+Potansiyel eyeri, genişleyen çözüm ve dış ölçeğin sabit tutulduğu karşılaştırma. &
+\texttt{barrier.csv}\newline
+\texttt{long\_24.csv}\newline
+\texttt{control\_24.csv}\\
+\addlinespace
+\textbf{VI}\newline Bölüm~\ref{model:geometry} ve \ref{model:closed} &
+Yerel kısıtlar, daralma, periyodik aile, çarpanların çakışması ve geometrik yanıt. &
+\texttt{constraints\_340.csv}, \texttt{contract\_24.csv}\newline
+\texttt{family\_12\_120.csv}, \texttt{collision\_12.csv}\newline
+\texttt{geometry\_12.csv}\\
+\addlinespace
+\textbf{VII}\newline Bölüm~\ref{dallar:C} &
+Sabit kaynaklarla C yörüngesi, uzun süreli sapma, iş bilançosu ve nötr başlangıçlar. &
+\texttt{fixed.csv}\newline
+\texttt{h96c\_long/summary.csv}\newline
+\texttt{budget\_80.csv}, \texttt{quadratic.csv}\\
+\addlinespace
+\textbf{VIII}\newline Bölüm~\ref{dallar:denge} &
+Durağan dalın doğrusal sınırı, periyodik dönüşler ve kısıtı sağlayan başlangıç. &
+\texttt{branch.csv}, \texttt{threshold.csv}\newline
+\texttt{returns.csv}, \texttt{initial.csv}\newline
+\texttt{follow\_trace.csv}\\
+\addlinespace
+\textbf{IX}\newline Bölüm~\ref{hareket}–\ref{fazduzelt} &
+Dördüncü geri giriş, faz taraması, düzeltilmiş ölçü ve rezonans zarfı. &
+\texttt{excursions.csv}, \texttt{overview.csv}\newline
+\texttt{bounds.csv}, \texttt{turns.csv}\newline
+\texttt{cubic\_scores.csv}\\
+\addlinespace
+\textbf{IX}\newline Bölüm~\ref{esik} &
+Genlik taraması, sürenin iki katına çıkarılması, 32 iç kipte gecikme, sabit eğrilik ve çözücü denetimi. &
+\texttt{transition.csv}, \texttt{double.csv}\newline
+\texttt{test32.csv}, \texttt{delay\_results.csv}\newline
+\texttt{fixedK.csv}, \texttt{solvercheck.csv}\\
+\bottomrule
+\end{tabular}\par
+\endgroup
+\medskip
+
+\textbf{Yeniden denetim.}
+\texttt{verifyarc.py} her paketteki dosyaları kayıtlı SHA-256 özetleriyle karşılaştırır. \texttt{denetle.py} seçili sayımları, örneklenmiş tepe değerlerini, ilk aşımları ve gecikme hatalarını arşivlerden yeniden hesaplar. \texttt{sekiller.py} ilk dört şekli üretir. Hareket denklemlerini yeniden çözmek için ilgili paketin çalışma yönergeleri ve özgün betikleri kullanılmalıdır.
+
+\medskip
+\textbf{Ek sınamalar.} Bölüm~\ref{testler} için \texttt{Ek\_Kontrol} ikinci çözücüyü ve kısıt denetimini, \texttt{extra96} dizini ise yeni hesapları içerir. \texttt{position} ve \texttt{enclosure} konumu, \texttt{balance} ve \texttt{aug} işi, \texttt{tests}, \texttt{paired} ve \texttt{time} eşik ve faz karşılaştırmalarını kapsar. \texttt{scope} yerel kesim denetimlerini, \texttt{long64} kesintisiz evrimleri, \texttt{momentum} ile \texttt{density} yerel kısıtları ve \texttt{figures.py} 5. ve 6. şekilleri verir. Sıralı komutlar ve veri bağımlılıkları paket kılavuzundadır.
+
+\textbf{Uzaysal evrim ve yeni denetimler.} \texttt{pos} konum aralıklarını, \texttt{local} iki uzaysal evrimi içerir. Paketin kökündeki \texttt{tests} dizininde \texttt{exchange.py} ile \texttt{free\_split.py} başlangıçtaki aktarımı ve paylaşımı sınar. \texttt{fig\_exchange.py} Şekil~\ref{new:fig}'yi üretir. \texttt{check\_new96.sh} yeni tabloları geçici bir kopyada denetler.

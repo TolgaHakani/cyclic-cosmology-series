@@ -1,0 +1,168 @@
+\section{Mode count, amplitude scan and delay test}\label{esik}
+\subsection{What changed from 24 to 32 internal modes?}
+In the first comparison we fixed $D=D_C$ and $s=0.500$ and solved again for the equilibrium and $K_*$ at each cutoff. Let $k$ denote the number of internal modes. Including the external scale factor gives $k+1$ positions and as many velocities. We retained the full right-hand side of the finite-dimensional equations of motion without a cubic truncation. We used a spatial basis and quadrature resolution of $150/384$, DOP853 with relative tolerance $2\times10^{-9}$ and a sampling interval of $T_+/16$. We solved the initial constraint and applied no projection back onto the constraint surface during evolution. The peaks refer to recorded samples. We located the surface crossings separately.
+
+\begin{table}[htbp]\centering\small
+\caption{Comparison of cutoffs over $1200\,T_+$ with zero initial phases and $\xi=0.004$. Each pair consists of an exit and a re-entry at $R=0.25$. We checked area, slope and metric at whole periods and sampled $R,S$ peaks. The constraint check also included recorded crossings.}
+\label{esik:tab}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$k$ & $\max S$ & Pairs & Area ratio $\mathcal A$ & $\min\partial_\chi f$ & $\min\lambda(G)$ & $\max |C_F|/(3\kappa)$\\
+\midrule
+12&8.653326&4&0.8073–1.2834&0.97916&0.98832&$1.58\times10^{-13}$\\
+16&8.678794&8&0.8084–1.2936&0.97890&0.98723&$8.14\times10^{-14}$\\
+24&8.940318&7&0.8039–1.2924&0.97875&0.98546&$1.29\times10^{-13}$\\
+32&8.940067&7&0.8039–1.2924&0.97877&0.98369&$1.67\times10^{-13}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The twelve-mode peak in Table~\ref{esik:tab} differs slightly from $8.65348$ in Section~\ref{hareket} because the two calculations used different spatial and temporal resolutions. Increasing the cutoff from 24 to 32 lowered the peak by about $0.0028\%$. Corresponding exit and re-entry times differed by at most $0.00435\,T_+$. Yet the maximum absolute difference in $S$ at coincident times approached $0.00949$. The peaks for twelve and sixteen internal modes are also close, but the difference at coincident times exceeds $5.12$. Comparing peaks is a weaker test than comparing entire time series.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{sekil3.pdf}
+\caption{Left, the maximum $S$ in successive intervals of $6\,T_+$ for 32 internal modes and the same initial norm $N_0$. Right, the number of exits obtained by applying different position thresholds to the same zero-phase trajectory.}
+\label{esik:fig}
+\end{figure}
+
+With 32 internal modes, changing the slow phase to $\pi$ at fixed $\xi$ gave $\max S=1.19341$. Adjusting $\xi$ to approximately $0.00411313$ to match $N_0$ gave $1.23297$. The zero-phase result was $8.94007$. The initial norm alone cannot explain this difference. By contrast, setting the $R$ threshold to $0.24$, $0.25$ and $0.26$ on a single zero-phase trajectory gives 12, 7 and 3 exits, respectively. The number of crossings therefore depends on the threshold chosen.
+
+Over the first $384\,T_+$ we measured the linear actions $I_i=B_i/(2\omega_i)$. The ratio of their changes between the two endpoints was $\Delta I_0/\Delta I_1\simeq1.986$. Although the instantaneous action of mode 3 varied by about $29.1\%$, successive $24\,T_+$ averages differed from the first average by at most $0.083\%$. This provides early numerical support for treating the fast amplitude as approximately constant in \eqref{an:three}. It establishes no exact conservation law.
+
+\subsection{Fixed external curvature and common initial data}
+To test whether recomputing the equilibrium at each cutoff affected the results, we performed a second calculation. Starting from $(\ln a,Q,H,v)$ for 32 internal modes, we discarded only the higher internal modes. We checked the shared initial shape functions. We held $K=0.001593462037594$, $D$ and $\Lambda$ fixed. To restore the Friedmann constraint, we adjusted only $\ln a$ by at most $1.53\times10^{-9}$. After this correction the initial states differ slightly. We measured all times using $T_+$ for 32 internal modes.
+
+For the common observable $\widetilde S$, we subtracted the equilibrium for 32 internal modes. We evaluated the external scale factor and the first twelve internal components using the same twelve-mode quadratic measure and the same denominator at every cutoff. Thus $\widetilde S$ may differ slightly from $S$ at each cutoff. For uniformly spaced time samples we used
+\[
+ e_k(L)=
+ \left(\frac{\sum_{\tau\le L}|\widetilde S_k-\widetilde S_{32}|^2}
+ {\sum_{\tau\le L}|\widetilde S_{32}|^2}\right)^{1/2} .
+\]
+\begin{table}[htbp]\centering\small
+\caption{Time series of the common observable at fixed curvature. The last three columns give relative errors in percent.}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$k$&$10^9\Delta\ln a$&$\max\widetilde S$&First $\widetilde S>2$&$384\,T_+$&$710\,T_+$&$1200\,T_+$\\\midrule
+12&0.251&8.6820&522.1875&0.0031&0.1464&21.0157\\
+16&$-1.530$&8.6753&522.1875&0.0011&0.0392&2.3482\\
+24&$-0.706$&8.9403&522.1875&0.0003&0.0038&0.0327\\
+32&0.000&8.9400&522.1875&0&0&0\\\bottomrule
+\end{tabular}
+\end{table}
+
+With 32 internal modes we tested a spatial resolution of $196/512$ and, in a separate run, a fourfold reduction in the relative tolerance. In both checks the absolute change in the main peak was less than $1.35\times10^{-7}$. With twelve internal modes at $\xi=0.00392$ and zero phase, the absolute peak difference between LSODA and DOP853 over $1056\,T_+$ was $4.44\times10^{-8}$. With 32 internal modes we used RK45 only between $\tau=624$ and $648$, integrating forward and then backward. Dividing the $N$ norm of the state error on return by the original $N_0$ gave $1.57\times10^{-8}$. The solvers share the same force implementation \cite{scipy}. This last check tests only the specified interval.
+
+\textbf{A second solver over the full interval for two phases.}
+We also solved the initial constraint afresh and integrated the matched-$N_0$ pair with LSODA at $s=0.500$ on the $150/384$ grid. With 32 internal modes, the $(\varphi,\xi)$ pairs were $(0,0.004)$ and $(\pi,0.0041131325844)$. In each run we collected $19\,201$ samples at intervals of $T_+/16$ over $1200\,T_+$. The relative tolerance was $2\times10^{-10}$ and the absolute tolerance was $2\times10^{-13}\xi$. The absolute differences in $M_{1200}$ between LSODA and DOP853 were $1.20\times10^{-8}$ and $9.64\times10^{-12}$ in phase order. The largest $|\Delta S|$ at matching sample times was $1.02\times10^{-7}$ and $2.00\times10^{-10}$, respectively. At zero phase both solvers first sampled $S>2$ at $522.1875\,T_+$. Neither recorded a crossing at matched phase $\pi$. At phase zero, the two consecutive values of $S$ were about $1.99676$ and $2.00676$ with both solvers. Continuity implies at least one crossing of $S=2$ in $522.125<\tau<522.1875$. The later endpoint is the first sample above two. These records cannot exclude a brief earlier excursion between samples. Changing the solver tests time integration alone. Both solvers share the equations, force code, determination of $K_*$, modes and grid. It does not repeat the six amplitude runs below with a second solver.
+
+\subsection{An operational definition of the threshold}
+For a time horizon $L$, a sampling interval $\Delta\tau$ and a factor $q>1$, we defined
+\begin{equation}
+ M_L(\xi,\varphi)=\max_{0\le j\Delta\tau\le L} S(j\Delta\tau),\qquad
+ \tau_q=\min\{j\Delta\tau\le L:S(j\Delta\tau)>q\} .
+ \label{esik:def}
+\end{equation}
+If the set is empty we report no value for $\tau_q$. In the scan below $\varphi_3=0$, $\lambda=0$, $s=0.500$ and $\Delta\tau=1/16$. The initial norm $N_0$ varies with the amplitude. For a family of solutions that remain smooth over the finite interval, following the same constraint root with $N_0>0$ makes the sampled maximum continuous, since it is the maximum of finitely many continuous functions. A rapid change between adjacent amplitudes does not establish a mathematical discontinuity.
+
+\begin{table}[htbp]\centering\small
+\caption{Fourteen distinct initial conditions with twelve internal modes. The two column groups correspond to separate phase scans. A dash indicates that the norm never exceeded twice its initial value at the sampled times.}
+\label{esik:12}
+\begin{tabular}{@{}rrr@{\qquad\qquad}rrr@{}}
+\toprule
+\multicolumn{3}{c}{$\varphi=0$}&\multicolumn{3}{c}{$\varphi=\pi$}\\
+\cmidrule(r){1-3}\cmidrule(l){4-6}
+$\xi$&$M_{1056}$&$\tau_2$&$\xi$&$M_{1056}$&$\tau_2$\\\midrule
+0.003900&1.369&—&0.004170&1.266&—\\
+0.003920&8.510&833.56&0.004200&1.295&—\\
+0.003935&8.612&689.44&0.004220&1.331&—\\
+0.003950&8.151&618.75&0.004240&8.018&743.81\\
+0.003960&8.462&593.81&0.004250&7.748&683.94\\
+0.003970&8.419&570.25&0.004300&8.029&564.19\\
+0.003990&8.363&534.50&0.004350&8.009&504.50\\\bottomrule
+\end{tabular}
+\end{table}
+
+We built this scan on a $120/256$ grid by adding eight initial conditions to the original six. We extended seven solutions near the transition to $2112\,T_+$ without projecting their final states back onto the constraint surface. The three that stayed small in the first half had full-duration peaks of $1.369$, $1.295$ and $1.331$. For the four that grew in the first half, the second-half peaks were $8.598$, $8.511$, $8.027$ and $8.532$. The extension cannot establish that the small solutions will stay small at later times.
+
+\begin{table}[htbp]\centering\small
+\caption{Six direct tests with 32 internal modes. The $M_L$ columns show the effect of changing the observation time. The quantity $R_{\max}$ measures position alone.}
+\label{esik:32}
+\begin{tabular}{@{}crrrrrrrr@{}}
+\toprule
+$\varphi$&$\xi$&$M_{528}$&$M_{840}$&$M_{1056}$&$\tau_2$&$\tau_4$&$\tau_6$&$R_{\max}$\\\midrule
+0&0.00390&1.369&1.369&1.369&—&—&—&0.0485\\
+0&0.00391&1.394&1.394&1.394&—&—&—&0.0500\\
+0&0.00392&1.437&2.099&8.567&833.19&917.63&942.13&0.2596\\
+$\pi$&0.00422&1.331&1.331&1.331&—&—&—&0.0501\\
+$\pi$&0.00423&1.364&1.908&7.756&852.00&935.50&949.06&0.2473\\
+$\pi$&0.00424&1.402&5.286&8.052&743.75&816.50&840.81&0.2578\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{sekil4.pdf}
+\caption{Running maximum $M_L$ at three amplitudes per phase. Some low-amplitude curves overlap. The dotted horizontal line marks $q=2$. A flat segment does not imply a constant instantaneous value of $S$.}
+\label{esik:peak}
+\end{figure}
+
+For all six initial conditions, we measured $S<2$ through $\tau=528$. In the run with phase $\pi$ and $\xi=0.00423$, the maximum through $\tau=840$ was only $1.908$. The first crossing of the doubling threshold occurred twelve reference periods later. The peak eventually reached $7.756$, yet $R$ never reached $0.25$ in the samples. Using the position threshold alone would have missed the growth.
+
+At $L=1056$ the choices $q=2,4,6$ separate the same two groups of three runs. With 32 internal modes, adjacent amplitudes giving different classifications are
+\begin{equation}
+ \begin{aligned}
+  \varphi=0 &: \quad 0.00391\ \text{and}\ 0.00392,\\
+  \varphi=\pi &: \quad 0.00422\ \text{and}\ 0.00423 .
+ \end{aligned}
+ \label{esik:araliklar}
+\end{equation}
+Under the continuity conditions, each pair brackets at least one point where $M_L=q$. We have established neither uniqueness of the transition nor the absence of other windows at lower amplitudes. The brackets have no statistical confidence interpretation.
+
+\subsection{Where does the logarithmic delay term come from?}
+We sought a double root $(n_f,\xi_f)$ satisfying $P=P_n=0$ in the three-mode envelope polynomial. For both phases the number of nonnegative real roots dropped from four to two across the two points $\xi_f\pm10^{-6}$. The pair responsible for the early turn disappears. With $u=n-n_f$, $\eta=\xi-\xi_f$, $a_f=P_{nn}/2>0$ and $d_f=P_\xi>0$, we obtain
+\begin{equation}
+ P=a_f u^2+d_f\eta+O(|u|^3+|u|\eta+\eta^2),\qquad \eta>0 .
+\end{equation}
+For fixed small $h>0$, the quadratic approximation to the transit time from $-h$ to $h$ is
+\begin{equation}
+ \frac{\Delta t_{\rm quad}}{T_+}=
+ \frac{2}{T_+\sqrt{a_f}}\operatorname{arsinh}
+ \left(h\sqrt{\frac{a_f}{d_f\eta}}\right)
+ =-B_\varphi\ln(\eta/\eta_0)+O(1),\qquad
+ B_\varphi=\frac{1}{T_+\sqrt{a_f}} .
+ \label{esik:log}
+\end{equation}
+Here $\eta_0>0$ is a fixed amplitude scale. For sufficiently small $h,\eta$, both $P$ and its quadratic approximation are bounded below by $c(u^2+\eta)$. The difference of their inverse square roots is bounded in magnitude by a constant times
+$(|u|^3+|u|\eta+\eta^2)/(u^2+\eta)^{3/2}$. The integral of this function over $[-h,h]$ stays bounded as $\eta\downarrow0$. Thus the smooth remainder leaves the logarithmic coefficient of the reduced polynomial unchanged.
+
+\textbf{Location of the double root and the observed transition.}
+With twelve internal modes we obtained $\xi_f=0.00398295$ at zero phase and $\xi_f=0.00430747$ at phase $\pi$. Both values exceed the first amplitudes showing growth in Table~\ref{esik:32}. For example, at zero phase and $\xi=0.00392$ the direct solution grows while the envelope polynomial from the cubic normal form still allows an early turn. The mode count alone cannot explain this discrepancy, which also occurs in Table~\ref{esik:12}.
+
+\subsection{Predicting crossing times for 32 internal modes from twelve}
+The passage of the envelope near a double root need not coincide with the first sample at which $S>2$. We therefore took only the slope from \eqref{esik:log} and tested
+\begin{equation}
+ \widehat{\tau}_2=C_\varphi-
+ B_\varphi\ln\!\left(\frac{\xi-\widehat{\xi}_\varphi}{10^{-5}}\right),
+ \qquad \xi>\widehat{\xi}_\varphi .
+ \label{esik:fit}
+\end{equation}
+The fitted location parameter $\widehat{\xi}_\varphi$ is distinct from the double-root parameter $\xi_f$ of $P$. For each phase we used the two largest amplitudes in Table~\ref{esik:12}. If $\xi_1<\xi_2$ and the measured dimensionless first crossing times at those amplitudes are $t_1>t_2$, then
+\[
+ \widehat{\xi}_\varphi=\xi_1-
+ \frac{\xi_2-\xi_1}{\exp[(t_1-t_2)/B_\varphi]-1},\qquad
+ C_\varphi=t_1+B_\varphi\ln\!\left(\frac{\xi_1-\widehat{\xi}_\varphi}{10^{-5}}\right).
+\]
+We obtained $B_\varphi$ from the twelve-mode double root on the $150/384$ grid. At zero phase we found $B_0=116.837$, $C_0=771.266$ and $\widehat\xi_0=0.00391413$. At the other phase we found $B_\pi=116.714$, $C_\pi=799.186$ and $\widehat\xi_\pi=0.00422511$. We selected the method after seeing the twelve-mode results. We recorded the predictions before the result files for the six new runs with 32 internal modes were generated. There was no external preregistration. Two of the three $(\varphi,\xi)$ pairs with predicted crossing times had already been tested with twelve internal modes. Only $(\pi,0.00423)$ was absent from that scan. The comparison primarily tests how well the prediction transfers across mode counts.
+
+\begin{table}[htbp]\centering\small
+\caption{The three 32-mode runs with a predicted crossing time. The difference is the prediction minus the time of the first sample above the threshold, computed before rounding. Times are in units of $T_+$.}
+\label{esik:hata}
+\begin{tabular}{@{}crrrr@{}}
+\toprule
+Phase & Amplitude & Prediction & Observation & Difference\\\midrule
+$0$&0.00392&833.461&833.188&$+0.274$\\
+$\pi$&0.00423&882.630&852.000&$+30.630$\\
+$\pi$&0.00424&752.705&743.750&$+8.955$\\\bottomrule
+\end{tabular}
+\end{table}
+
+The mean absolute error was $13.29\,T_+$, compared with $161.92\,T_+$ for linear extrapolation from the same two points. All three predictions were late. The largest discrepancy, $+30.630\,T_+$, occurred at the only amplitude absent from the earlier scan. The common sign of the errors and the small number of crossing times preclude generalization. For the other three initial conditions the formula gave no time and the sampled norm never exceeded twice its initial value during observation. We excluded these cases from the mean without assigning them zero error. The leading logarithmic term was derived for the reduced envelope. It provides only an estimate of the first crossing time in the multimode solution.

@@ -1,0 +1,43 @@
+\subsubsection{İç basınç serbest bırakıldığında ne değişir?}\label{loc:work}
+Sabit basınç oranının hangi sonucu etkilediğini görmek için bir varsayımı kaldırdık. Dış basınç oranları, akısızlık ve içte iki basıncın eşitliği korunuyor. Her bileşenin iç basıncı artık konuma göre değişebiliyor. $i=r,L$ için $c_i=1-3w_i$ sırasıyla 3 ve 4 olsun. $P_i=\mathcal N^2 p_{{\rm iç},i}$ ve $Y_i=\mathcal N^2\rho_i$ yazalım. Önceki kanıtta basıncı türevin içinde bırakırsak ayrı ayrı korunum
+\begin{equation}\label{loc:pressure}
+ \begin{aligned}
+  (\mathcal N^2P_i)'&=-c_i\mathcal N^2 Y_i(\ln\mathcal N)',\\
+  \dot Y_i&=-3(1+w_i)HY_i+(c_iY_i+2P_i)\dot p
+ \end{aligned}
+\end{equation}
+verir. $\mathcal JY=-\mathcal N^{-2}\int_{\ell_0}^{\ell}
+\mathcal N^2Y(\ln\mathcal N)'\,d\ell$ tanımıyla $P_i=c_i\mathcal JY_i+C_i/\mathcal N^2$ olur. $C_i$ kesitte bir sabittir. Zaman denklemi o anda gereken yoğunluk türevini belirler.
+
+\textbf{Hareket yönünde iş.}
+$\mathbf p=(p_j)_{j=0}^{31}$ dış logaritmik çarpanın profil vektörünü göstersin. Bu alt bölümde
+\[
+ \mathsf A Y=\langle\mathbf p(Y+2\mathcal JY)\rangle,\quad
+ \mathbf b=2\langle\mathbf p/\mathcal N^2\rangle,\quad
+ \mathbf f_r=r g,\qquad \mathbf f_L=L\boldsymbol\ell
+\]
+yazıyoruz. $v$ düzeltilmiş iç hızdır. $\dot p=\mathbf p\cdot v$ olduğundan \eqref{model:sources}'un türevi ile \eqref{loc:pressure}'in ortalaması
+\[
+ C_i\,\mathbf b\cdot v=(\mathbf f_i-c_i\mathsf A Y_i)\cdot v
+\]
+koşuluyla uyuşur. Sol katsayı sıfırsa sağ taraf da sıfır olmalıdır. Böyle bir noktada bu eşitlik $C_i$'yi belirlemez. İki ağda başlangıç dışında $|\mathbf b\cdot v|/2>4{,}29\times10^{-5}$ bulduk. İlk düzgün ayrışımda her kaynağın güç farkı $2{,}6\times10^{-20}$ altında kaldı. Sabitler bu koşuldan çözüldüğü için bu, yapının sayısal denetimidir.
+
+\textbf{Bütün hareket yönlerinde kuvvet.}
+Ek madde metrik üzerinden bağlanıyorsa, alanları sabit tutarak alınan $\tfrac12\sqrt{-g_6}\,T^{AB}\delta g_{AB}$ teriminde $\delta u+\delta\nu=-2\delta p$ geçerlidir. Ortak dış hacmi ayırınca bir bileşenin katkısı $-\langle(c_iY_i+2P_i)\delta p\rangle$ olur. Bütün sanal değişimler için indirgenmiş kaynak terimini \emph{ayrı ayrı} elde etme koşulu
+$\mathbf f_i=c_i\mathsf A Y_i+C_i\mathbf b$'dir. İki denklemi kendi $c_i$ değerlerine bölüp toplamak, bilinmeyen ayrışımı yok eder. $\Pi$ vektör $\mathbf b$'ye dik izdüşüm olmak üzere
+\begin{equation}\label{loc:separate}
+ \Pi\left(\mathsf A Y-\mathbf f_r/3-\mathbf f_L/4\right)=0
+\end{equation}
+gereklidir. İki ağda, sol tarafın Öklid normunu $\|\mathbf f_r/3+\mathbf f_L/4\|_2$'ye böldük. Oran $\tau=648$'de $3{,}271$, $\tau=1176$'da $0{,}271$ çıktı. Bu uyumsuzluk, seçili geometri ve toplam yoğunlukta iki kuvveti ayrı ayrı istemekten doğar. Sıfırdan farklı oran bir büyüme çarpanı değildir.
+
+\textbf{Yalnız toplam kuvveti istemek.}
+İndirgenmiş harekette kuvvetler toplam halinde yer alır. Toplamı tutturmak için
+\[
+ \mathsf A(4Y-Y_r)+(C_r+C_L)\mathbf b
+   =\mathbf f_r+\mathbf f_L
+\]
+yeterlidir. İlk düzgün ayrışımı sabit tutup $C_r+C_L$'yi en küçük karelerle seçmek bile $\tau=648$'de toplam kuvvet normuna göre $\%87{,}78$ fark bıraktı. Bu kez $Y_r$'yi ortalaması $r$ olan, $\cos\chi$'de en çok 96. dereceden bir Legendre açılımı olarak aradık. $Y_L=Y-Y_r$ aldık. $\Pi$ ile yansıtılmış denklemde en büyük tekil değerin $10^{-8}$'inden büyük 21 tekil yönü tuttuk. Önce katsayı normunu küçülttük. İşaret payı $\min(Y_r,-Y_L)$ bir düğümde $5\times10^{-5}$'ten küçükse, aynı doğrusal eşitlikler altında en küçük payı doğrusal programlamayla büyüttük. Her ağda 51 kesitten üçünde bu adım gerekti.
+
+$\mathcal J$ için $z=\cos\chi$ değişkeninde Gauss–Legendre düğümlerindeki ara değerleme polinomunu $-1$'den başlayarak tümledik. Başlangıçta hızlar sıfır olduğu için serbest toplam sabiti kuvvetten, diğer kesitlerde iki sabiti ayrı güçlerden bulduk. Hataları, tekil yönleri elemeden bütün 32 bileşende yeniden hesapladık. İki ağda da düğümlerdeki en küçük işaret payı $1{,}26\times10^{-4}$'ü aştı. Toplam kuvvetin bağıl hatası $2{,}73\times10^{-8}$ altında kaldı. İlk ağın polinom ve basınç sabitlerini yeniden uydurmadan ikinci ağda kullanınca bu hata en çok $7{,}75\times10^{-7}$, $Y_r$'nin ortalama hatası ise en çok $6{,}56\times10^{-11}$ oldu.
+
+Bu sonuç, her kesitte iki gücü ve toplam kuvveti aynı anda yaklaşık olarak elde etme olanağı gösterir. Ayrı kuvvetlerin uyuşmasını gerektirmez. Katsayılar kesit başına seçilmiştir. Aradaki zamanlarda aynı kaynağın bu dağılımları ürettiği, basınçların fiziksel bir eylemden geldiği veya tüm uzayda işaretlerin korunduğu gösterilmemiştir.

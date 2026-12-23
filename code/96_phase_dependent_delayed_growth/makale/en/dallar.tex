@@ -1,0 +1,215 @@
+\section{Departure from orbit C with fixed sources}
+\label{dallar:C}
+
+The unstable multiplier of orbit C determines how a nearby solution initially moves away from it. As the deviation grows, can excitation of other modes halt the departure? We first identified which degrees of freedom suffice to generate the instability. We then tracked the growing component and the internal energy. Throughout this section we use the constants $K_C,D_C,\Lambda_C$ of \eqref{model:C}. We recompute the reference period $T$ at each cutoff. Once the solution has left the vicinity of the orbit, $t/T$ measures only elapsed time.
+
+\subsection{From two to twenty-four internal modes}
+
+Dropping the higher components of C can violate the constraint even at the initial time. For example, retaining the first three internal modes gave a Friedmann residual of $-0.002163$ in units of the initial internal energy density $E_0$ of the reference solution. Adjusting $Q_2$ alone restored the constraint, but the relative position error after one period was still $4.92\times10^{-4}$. We therefore restricted the action to the retained profiles and sought a new periodic solution at each cutoff. All velocities and $H$ vanish initially. We determined the $k$ unknown initial internal coordinates, $\ln a(0)$ and $T$ from the initial constraint and the conditions $v(T/2)=0$ and $H(T/2)=0$. Time reversal completes a full period from these two points of rest. Even at fixed $K_C$, the initial value $K_C/a(0)^2$ can differ between solutions because $a(0)$ can vary.
+
+Retain only $Q_0$, which mainly changes the internal surface area, the second shape mode $Q_2$, and the external scale factor. Removing the constraint and the flow direction leaves a real $4\times4$ return matrix $\mathcal R$ on the section. If it preserves a nondegenerate symplectic form, its characteristic polynomial is reciprocal. With $t_r=\operatorname{tr}\mathcal R$ and $c_2=[t_r^2-\operatorname{tr}(\mathcal R^2)]/2$, we obtain
+\begin{equation}
+  X_\lambda=\lambda+\lambda^{-1},\qquad
+  X_\lambda^2-t_r X_\lambda+c_2-2=0,\qquad
+  \Delta=t_r^2-4(c_2-2).
+  \label{dallar:quartet}
+\end{equation}
+For $\lambda$ on the unit circle, $X_\lambda$ is real. Thus, if $\Delta<0$, one conjugate pair among the reciprocal roots lies outside the unit circle. The variational equations and direct central differences at two spatial resolutions gave values of $\Delta$ between $-0.572566$ and $-0.572559$. This is a numerical check of the sign. For sections of dimension greater than four we computed the multipliers directly from the corresponding matrices without extending this criterion.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Orbits recomputed at fixed $K_C,D_C,\Lambda_C$. Here $\rho$ is the largest multiplier modulus. The last two columns give $t/T$ when the ratio of internal surface area to reference area reaches 4 and 9. A dash denotes an unmeasured event.}
+\label{dallar:kesimler}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Internal mode indices & $\rho$ & Area ratio 4 & Area ratio 9 \\
+\midrule
+$\{0,2\}$ (two modes) & $1.281940$ & — & — \\
+$0$–$2$  & $1.286602$ & $73.94206$ & — \\
+$0$–$5$  & $1.286561$ & $73.87787$ & — \\
+$0$–$7$  & $1.286562$ & $73.87406$ & — \\
+$0$–$11$ & $1.286564$ & $73.87139$ & $74.84648$ \\
+$0$–$15$ & $1.286565$ & $73.87081$ & $74.84428$ \\
+$0$–$23$ & $1.286566$ & $73.87048$ & $74.84320$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+To compare the unstable eigenvectors of the solutions with two and twelve internal modes, we divided each internal velocity by its reference frequency and $\delta H$ by the frequency of the second shape mode. After padding the missing coefficients with zeros, we found an absolute normalized inner product of $0.999973$ and a difference of $0.00230$ radians between the multiplier phases. This agreement supports the conclusion that the low modes can generate the instability. It leaves open whether the discarded modes remain zero in the full equations.
+
+\subsection{Initial perturbation, phase and observation time}
+
+For crossings of the $\dot Q_2=0$ section in the same direction, we chose the pair of largest modulus and selected the member with positive imaginary part. In scaled coordinates on the section we normalized the right eigenvector to unit norm and made its largest component real and positive. We multiplied its real part by $\delta_C$, lifted the tangent perturbation to the full state and solved the exact constraint again for $Q_2$. The parameter $\delta_C$ measures the perturbation added to the orbit. The label $\varepsilon=0.01$ of C is unchanged.
+
+With twelve modes, the absolute value of the projection onto the corresponding left eigenvector initially grows as $\rho^n$. A tenfold reduction in $\delta_C$ should therefore delay arrival at a fixed level by about $\ln(10)/\ln\rho=9.138$ returns. For $\delta_C=2\times10^{-3},2\times10^{-4},2\times10^{-5},2\times10^{-6}$, logarithmic interpolation placed the crossings of projection magnitude 1 at return indices $27.415$, $36.551$, $45.690$ and $54.831$, respectively. This delay reflects the initial coefficient of the exponentially growing direction.
+
+Away from the section we minimized over the reference phase to obtain the distance $d_C(t)=\min_{0\le u<T}\|Y(t)-C(u)\|_W$. For $Y=(Q,v,\ln a,H)$, $A_{\rm ref}=0.00874636$ and $\omega_{\rm ref}$ the reference frequency of the second internal shape mode, we used
+\begin{equation}
+ \|\Delta Y\|_W^2 =
+ \frac{\|\Delta Q\|^2+6(\Delta\ln a)^2}{A_{\rm ref}^2}
+ +\frac{\|\Delta v\|^2+6(\Delta H)^2}{A_{\rm ref}^2\omega_{\rm ref}^2}.
+ \label{dallar:metrik}
+\end{equation}
+In the main run we set $\delta_C=2\times10^{-5}$. At the twentieth return the distance was $227.99$ times its initial value. Equal weights in the solver's scaled coordinates gave a ratio of $37.84$. Growth persists under both definitions after removing the phase difference. The multipliers on a different section, a quarter period along the reference orbit, agreed with those on the original section to within $3\times10^{-11}$. The first sample with $d_C\ge0.1$ occurred at $48.84375\,T$. In a numerical control with no initial perturbation added, this occurred at $92.21875\,T$. The control shows that roundoff and integration errors can also grow at late times.
+
+For the main test in Table~\ref{dallar:kesimler}, we stopped when the area ratio reached 4, the minimum slope of the map fell to $0.1$, the smallest eigenvalue of $G$ fell to $0.1$, or $|\ln a|=1$. With two modes the slope limit came first. With twelve modes, reversing the sign of the initial perturbation gave an area ratio of 4 at $75.211\,T$. For an initial phase of $\pi/2$ the slope limit came first at $76.396\,T$. For $k=12,16,24$ we resumed at $73\,T$ with the area ratio capped at 16. The times to reach an area ratio of 9 agreed to within $0.0033\,T$, whereas the ratios at the slope limit were $10.68$, $11.75$ and $14.30$, respectively. The endpoint is sensitive to the mode count. Leaving the range over which we can track the profile does not establish a physical singularity.
+
+\subsection{Work balance and a temporary slowdown in growth}
+
+For the twelve-mode solution we integrated \eqref{model:balance} from $0$ to $73\,T$ and subtracted the contribution computed along C over the same interval. In units of $E_0$, the external scale factor contributed $+3.956$, the wall fluid $+469.514$ and the negative potential $-334.217$. The net increase in internal energy density was $139.253$. We evaluated the internal energy separately for $Q_0,Q_2$ and their velocities and for the remaining modes. Subtracting both contributions from the full energy defines the cross term. After accounting separately for the external work on each group, the two internal transfers and the change in cross energy were $+9.488$, $+66.231$ and $-75.718$, respectively. Before rounding, their sum was consistent with zero. In this coordinate-dependent decomposition, transfer to the other modes alone is insufficient evidence of damping.
+
+To track the projection at fixed times, let $F_Y$ be the vector field, $J_Y$ its Jacobian on the reference orbit and $\eta$ the state difference. For a left eigenvector $l$ of the monodromy matrix with multiplier $\lambda$, choose $\dot\psi=-\psi J_Y$ and $\psi(T)=l$. The component $c_n=l\eta(nT)$ then satisfies
+\begin{equation}
+ c_{n+1}=\lambda c_n+\int_0^T \psi(u)
+ \big[F_Y(C(u)+\eta_n(u))-F_Y(C(u))-J_Y(u)\eta_n(u)\big]\,du,
+ \label{dallar:adjoint}
+\end{equation}
+where $\eta_n(u)=\eta(nT+u)$. The identity follows by differentiating $\psi\eta_n$. From $50\,T$ to $73\,T$ the numerical closure residual at each step was less than $2\times10^{-11}$ times $|\lambda c_n|$.
+
+Over $69$–$70\,T$ we found $|c_{n+1}/c_n|=1.187$, or $0.923$ times the linear gain. Over $72$–$73\,T$ the corresponding values were $1.728$ and $1.343$. We restarted each interval from its own initial state and removed the nonlinear self-interaction of the $Q_0,Q_2$ pair from the internal force. The ratios to the linear gain then became $1.038$ and $0.846$. Removing only the nonlinear contribution of the remaining modes to the internal force gave $0.921$ and $1.317$. Such interventions can violate the constraint, so they serve only to isolate the effects of individual terms. Even during the slowdown in the first interval the projection continued to grow.
+
+\subsection{Linearly neutral initial perturbations}
+
+Let $w$ be a neutral eigenvector on the section with multiplier $e^{i\theta}$, and let $u$ be the unstable eigenvector. For perturbations $\pm\delta_C\operatorname{Re}(w e^{i\phi})$, averaging the unstable component on the section over the two signs cancels odd powers. In two neutral directions the measured scaling exponent of the term remaining at the first return ranged from $1.999968$ to $2.000022$. The quadratic coefficient has the form $B(\phi)=\sum_{m=0,\pm2}B_m e^{im\phi}$. Let $q_n$ be the component measured by the corresponding left eigenvector. For $q_0=O(\delta_C^2)$ and a fixed number of returns the quadratic recurrence and its solution are
+\begin{align}
+ q_{n+1}&=\lambda q_n+\delta_C^2 B(\phi+n\theta)+O(\delta_C^3),\nonumber\\
+ b(\phi)&=\sum_{m=0,\pm2}\frac{B_m e^{im\phi}}{e^{im\theta}-\lambda},
+ \nonumber\\
+ q_n&=\delta_C^2 b(\phi+n\theta)+\lambda^n[q_0-\delta_C^2b(\phi)]+O(\delta_C^3).
+ \label{dallar:neutral}
+\end{align}
+Since $|\lambda|>1$, the denominators are bounded away from zero. We added $2\delta_C^2\operatorname{Re}[b(\phi)u]$ to both initial states and solved the constraint again, cancelling the exponential term through second order. We tested $\phi=0.31$ and $\delta_C=0.006$, which we had excluded from the coefficient calculation. At the twelfth return, the modulus of the average over signs fell by factors of $13.47$ and $13.30$ for directions dominated by the internal coordinate $Q_1$ and velocity $v_3$, respectively. When we matched the initial distances $d_C$, the uncorrected perturbations reached the $0.1$ level at $53.625\,T$ and $51.8125\,T$. The corrected perturbations did not reach this level during $88\,T$. Crossings of the lower level $0.01$ occurred at times when numerical drift also mattered. Delaying departure by tuning the initial state does not prove the existence of a stable invariant surface.
+
+\section{The equilibrium family and two distinct stability tests}
+\label{dallar:denge}
+
+Reducing the initial perturbation of C delayed departure. We now reduce the amplitude of the orbit itself. If the growth rate tends to zero, periodic forcing is a candidate source of the instability. If the rate approaches a positive value, the coupling of internal and external motion at equilibrium may suffice.
+
+\subsection{Constructing the equilibrium branch}
+
+Set $D=D_C$ and $\Lambda=s\Lambda_C$. At equilibrium $v=0$, $H=0$ and both time derivatives vanish. Equation~\eqref{model:system} then gives
+\begin{equation}
+ \kappa=\frac{K_*}{a_*^2}=\frac{r_*}{6},\qquad
+ r_*=-2(U_*+L_*)>0,\qquad
+ \nabla U_*+r_*g+L_*\boldsymbol\ell=0.
+ \label{dallar:statik}
+\end{equation}
+We solve first for $Q_*$ and $r_*$ and then for $a_*=D\exp(g\cdot Q_*)/r_*$ and $K_*$. Equivalently, with $\beta=D^2/K_*$ we have
+\begin{equation}
+ F(Q)=U(Q)+\Lambda e^{\boldsymbol\ell\cdot Q}+\frac{\beta}{12}e^{2g\cdot Q},
+ \qquad F(Q_*)=0,\qquad \nabla F(Q_*)=0 .
+ \label{dallar:F}
+\end{equation}
+If $M=\nabla^2U_*+r_*gg^\top+L_*\boldsymbol\ell\boldsymbol\ell^\top$ is positive definite, then $\nabla^2F_*=M+r_*gg^\top$ is invertible. As $\partial_\beta F>0$, the implicit function theorem yields a local equilibrium curve. Along this curve $\nabla F_*=0$ gives $d\beta/d\Lambda=-12\exp[(\boldsymbol\ell-2g)\cdot Q_*]$.
+
+This condition determines which coefficient must vary when comparing an equilibrium with C. With all three constants fixed at their values for C, the nearby stationary candidate had $\|\nabla F\|_\infty<2\times10^{-17}$ but still gave $F\simeq-2.8164\times10^{-6}$. It fails the constraint. Varying only $K$ at $s=1$ gave $K_*=0.00079660718$, about $0.118\%$ below $K_C$. Keeping $K_C,D_C$ fixed and varying $\Lambda$ instead yielded an equilibrium at $s=0.99882282$.
+
+\subsection{Collision of two low-frequency modes with opposite energy signs}
+
+Define the displacement $x=(\ln(a/a_*),Q-Q_*)$. The first derivative of the constraint $C_F=3(H^2+K_*/a^2)-E-r-L$ vanishes at equilibrium. The linearized dynamics and the first nonvanishing term of the constraint are
+\begin{align}
+ X&=\operatorname{diag}(-6,G_*),\qquad
+ V=\begin{pmatrix}-r_*&-r_*g^\top\\-r_*g&M\end{pmatrix},
+ \qquad X\ddot x+Vx=0, \label{dallar:XV}\\
+ C_F&=-\tfrac12\big(\dot x^\top X\dot x+x^\top Vx\big)+O(\|(x,\dot x)\|^3).
+ \label{dallar:kisit}
+\end{align}
+For a linear solution that decays in all components towards the past, the expression in parentheses is conserved and tends to zero in the past. The quadratic constraint therefore allows such a growing solution.
+
+Let $G_*=B^\top B$, $A=B^{-\top}MB^{-1}$ and $c=r_*B^{-\top}g/\sqrt6$. With $u=B(Q-Q_*)$ and $y=\sqrt6\ln(a/a_*)$, we obtain
+\[
+ \ddot u=-Au+cy,\qquad \ddot y=-c^\top u-\kappa y .
+\]
+Denote the components of $c$ in the eigenbasis of $A$ by $z_i$. For a repeated eigenvalue retain only the coupled direction, counting all decoupled modes separately with their own positive squared frequencies. Let $d_0<d_1<\cdots$ be the remaining eigenvalues. Eliminating $u$ gives the secular equation for the squared frequencies of the coupled modes,
+\begin{equation}
+ P(\lambda)=\kappa-\lambda+\sum_i\frac{z_i^2}{d_i-\lambda}=0,
+ \qquad m=\min_{\lambda<d_0}P(\lambda).
+ \label{dallar:sekuler}
+\end{equation}
+Here $\lambda$ is a squared frequency. In this section $\nu$ denotes a return multiplier of a periodic orbit.
+
+\paragraph{Conditional criterion.}
+Suppose that $A>0$, $\kappa>0$, $z_0\ne0$ and $d_0-\kappa>\|z_{i\ge1}\|_2$. For $m<0$ all linear solutions are bounded. For $m=0$ the double root has a single eigenvector and some solutions grow linearly in time. For $m>0$ there is oscillatory exponential growth.
+
+\paragraph{Proof.}
+To the left of the first pole, $P$ is strictly convex, tends to positive infinity at both ends and is positive for $\lambda\le0$. Hence $m<0$ gives two simple positive roots. At the double root, $y$ determines the components of $u$, so the geometric multiplicity is one. Between consecutive poles $P$ goes from negative to positive infinity. At any root in such an interval the first fraction is negative, so
+\[
+ \lambda-\kappa
+ \le \|z_{i\ge1}\|_2
+ \left(\sum_i\frac{z_i^2}{(d_i-\lambda)^2}\right)^{1/2}
+ =\|z_{i\ge1}\|_2\sqrt{1+P'(\lambda)} .
+\]
+By assumption $P'(\lambda)>0$. Thus each interval between consecutive poles contains exactly one root. To the right of the last pole $P<0$. If $m>0$, counting degrees leaves two complex conjugate roots. Their time exponents $\pm\sqrt{-\lambda}$ give one growing and one decaying conjugate pair. This argument applies to a finite set of modes.
+
+This calculation also explains why we consider the two low frequencies together. Normalize the eigenvector of a real coupled root by setting $y=1$. Since the internal components are $u_i=z_i/(d_i-\lambda)$, the value of the $X$ form on this vector is $\|u\|^2-1=P'(\lambda)$. The derivatives at the two roots below the first pole have opposite signs. At $s=0.750$ the modes with numerical frequencies $0.03496097$ and $0.03714955$ exhibit this sign difference. At $s=1$ we multiplied just the linear couplings $c$ and $-c^\top$ by a common factor. A complex quartet appeared once the factor exceeded approximately $0.493885$. This test isolates the effect of the two blocks. We do not assume the modified matrix represents a new physical equilibrium.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{sekil2.pdf}
+\caption{Equilibrium family with twelve internal modes. On the left, the dashed curve crosses the upper solid curve where $2\omega_0=\omega_1$. On the right, exponential growth begins above the collision at $s\simeq0.752351$. At the collision the growth is linear in time.}\label{fig:s}
+\end{figure}
+
+\subsection{Effects of source strength and periodic oscillation}
+
+With twelve internal modes we scanned $0.200\le s\le1.250$ in steps of $0.005$. The margin in the last inequality of the criterion exceeded $1.71\times10^{-4}$ at every sample. Of the 211 equilibria, 111 had bounded linear motion and 100 showed oscillatory exponential growth. The numerical root for $m=0$ was $0.75235128$ with 12 modes and $0.75235079$ with 24 modes. At two equilibria, spectra obtained from force derivatives and from an independent complex-step calculation on the potential differed by less than $6.3\times10^{-12}$. This check does not cover all possible transitions between samples.
+
+To isolate the source of growth we continued a periodic solution from each equilibrium along the second shape mode. In $Q_2(0)-Q_{2*}=f_a\,0.0087316034$, $f_a$ denotes the relative initial amplitude. We solve for $K$ at each amplitude, then keep it fixed along that orbit and its perturbations. The initial state at $s=1$ and $f_a=1$ gives C. Table~\ref{dallar:aile} lists the growth rate on the left and the value of $s$ at which the two low-frequency multipliers collide on the right.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Periodic continuation with twelve internal modes. The three numerical columns following $f_a$ are for $s=1$. The last column is obtained by varying $s$. At $f_a=0$ the section is undefined, so we use the small-oscillation period and the growth exponent computed directly at equilibrium.}
+\label{dallar:aile}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+$f_a$ & $10^3K$ & $T$ & Growth rate $\ln\rho/T$ & Collision $s$ \\
+\midrule
+$1$   & $0.7975463$ & $23.035654$ & $0.010938494$ & $0.74819405$\\
+$1/2$ & $0.7968433$ & $23.004262$ & $0.010868022$ & $0.75130700$\\
+$1/4$ & $0.7966664$ & $22.996375$ & $0.010850237$ & $0.75208964$\\
+$1/64$& $0.7966074$ & $22.993749$ & $0.010844308$ & — \\
+$0$   & $0.7966072$ & $22.993738$ & $0.010844285$ & $0.75235128$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At $f_a=1/64$ the growth rate differed from its equilibrium value by $2.33\times10^{-8}$ and the normalized overlap of the growing directions was $0.99999972$. At the other equilibrium, obtained with $K_C,D_C$ fixed, the growth rate was $0.01082010$. We can thus trace growth on C to a nonzero equilibrium exponent. The oscillation shifts the collision boundary. We located this boundary by tracking the sign of the real part of $[(\nu_1+\nu_1^{-1})-(\nu_2+\nu_2^{-1})]^2$ for the two multipliers. For example, at $s=0.750$ the equilibrium remained linearly bounded, but $f_a=1$ gave $\rho=1.022216$.
+
+\subsection{512 returns with multipliers near the unit circle}
+
+At $s=0.500$ we found no exponential growth at the eight amplitudes tested. For $f_a=1$ we have $K=0.00159726689$ and $T=22.76875810$. For $k=6,12,16,24$ the largest deviation of the multiplier moduli from unity was below $3.6\times10^{-11}$. Yet in coordinates orthonormal under the norm \eqref{dallar:metrik} restricted to the tangent space of the section, the largest singular value among the first 512 powers of the twelve-mode return matrix reached $16.51906$ at return $346$. We solved the constraint again in the direction of largest amplification and followed the nonlinear motion. For perturbations $\pm2\times10^{-5}$ the peak ratios were $16.51925$ and $16.51887$, falling to $8.79929$ and $8.79946$ at return $512$. An initial perturbation of $+0.002$ gave a peak of $16.53887$.
+
+If the return matrix in these coordinates is exactly diagonalizable as $\mathcal R=V_r\operatorname{diag}(\nu_i)V_r^{-1}$ and $|\nu_i|=1$ holds exactly, then
+\begin{equation}
+ P_r=\operatorname{Re}\big[(V_r^{-1})^\dagger V_r^{-1}\big]>0,\quad
+ \mathcal R^\top P_r\mathcal R=P_r,\quad
+ \|\mathcal R^n\|_2\le\sqrt{\operatorname{cond}_2(P_r)} .
+ \label{dallar:pozitif}
+\end{equation}
+The last inequality follows by bounding the conserved quadratic form using its smallest and largest eigenvalues. Numerically, the right-hand side was $17.75735$ and the relative residual of the identity was $3.47\times10^{-12}$. A small residual cannot establish an exact identity for infinitely many powers. Whether this positive measure coincides with mechanical energy also remains open.
+
+\subsection{Satisfying the equilibrium constraint with two modes of opposite sign}
+
+Return now to the equilibrium \eqref{dallar:statik} at the same $s=0.500$. Its $a_*=1.99062027$ and $K_*=0.00159346204$ distinguish it from the periodic background of the preceding 512 returns. For \eqref{dallar:XV} choose $Vu_i=\omega_i^2 Xu_i$ and $u_i^\top X u_j=\sigma_i\delta_{ij}$. In order of increasing frequency, $\sigma_0=-1$ and the remaining signs are $+1$. The negative sign comes from the contribution of the external scale factor to the constraint. From here on, $\omega_i$, $\sigma_i$ and $p_i(t)$ denote the mixed-mode frequency, sign and time coefficient, respectively. The internal profiles $p_i(\chi),\sigma_i(\chi)$ follow a separate indexing convention. The positive mode dominated by $Q_2$ has index 3.
+
+With zero initial velocity and only $x=\xi u_3$, we have $C_F/\xi^2\to-\omega_3^2/2$. Since $\nabla C_F$ vanishes at equilibrium, a position correction of order $O(\xi^2)$ cannot cancel this leading term. We therefore set
+\begin{equation}
+ x(0)=\xi\left(u_3+z\,\frac{\omega_3}{\omega_0}u_0\right),\qquad
+ \frac{\omega_3}{\omega_0}=12.06586547,\qquad
+ T_+=\frac{2\pi}{\omega_3}=22.72740327.
+ \label{dallar:initial}
+\end{equation}
+Choosing $z=1$ cancels the quadratic term. A scalar root search in $z$ then removes the residual at the initial time. For example, at $\xi=0.001$ the absolute constraint residual was $3.82\times10^{-8}$ with one mode, $4.67\times10^{-10}$ with the pair and $4.34\times10^{-19}$ after the final correction. We allowed all modes to evolve freely.
+
+For the expansion $x=\sum_i p_i u_i$ we define a positive norm and the distance in position space by
+\begin{equation}
+ B_i=\dot p_i^2+\omega_i^2p_i^2,\qquad
+ N=\sqrt{\sum_i B_i},\qquad S=\frac{N}{N_0},\qquad N_0=N(0),\qquad R=\|x\|_2.
+ \label{dallar:norm}
+\end{equation}
+The ratios $B_i/N^2$ are the modal shares in this measure. We do not assume that $S$ is a physical energy ratio. In the first $128\,T_+$, the sampled peaks of $S$ for $\xi=0.001$, $0.002$ and $0.004$ were $1.01739$, $1.04713$ and $1.16690$, respectively. Apart from the initial pair, the most strongly excited mode was the first positive mode, with frequency $\omega_1=0.04662052$. With $\omega_0=0.02291245$ the detuning and relative phase period are
+\[
+ \delta=\omega_1-2\omega_0\simeq0.00079562,\qquad
+ \frac{2\pi}{|\delta|}\simeq347.48\,T_+ .
+\]
+Thus $128\,T_+$ does not cover even one linear cycle of this relative phase. Extending the window to $384\,T_+$ gave peak $S$ values of $1.01850$ and $1.49223$ for the smallest and largest initial amplitudes, with peak shares of $0.618\%$ and $28.19\%$ for the first positive mode. At the end of the window $S$ was $1.00266$ and $1.38138$, respectively. In these extensions we measured $|C_F|/(3\kappa)\le1.51\times10^{-13}$. For the largest initial amplitude, we doubled the sampling rate from 16 to 32 samples per $T_+$ and tightened the relative tolerance from $2\times10^{-9}$ to $3\times10^{-10}$. The difference in $S$ at common sample times stayed below $9.4\times10^{-11}$. The denser sampling did, however, raise the peak share of the first positive mode by $0.024$ percentage points.
+
+For the largest initial amplitude we recorded four exits and three re-entries across $R=0.25$ by $1056\,T_+$. The record ended after the fourth exit with $R>0.25$, leaving it unclear whether the departure was permanent or the return merely delayed.

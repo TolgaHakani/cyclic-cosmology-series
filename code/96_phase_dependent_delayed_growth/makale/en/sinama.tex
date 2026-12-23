@@ -1,0 +1,39 @@
+\section{Tests of position, energy, thresholds and long-term stability}\label{testler}
+A position crossing, a change in energy, the ordering of initial conditions and long-time control of a solution are distinct questions. We first check numerical consistency and then use the same equations of motion to examine cases in which the diagnostics give different answers.
+
+\textbf{How closely did the solutions follow the constraint?}
+We applied no projection onto the constraint surface after initialization. We chose $b_C=10^{-3}|\omega_1-2\omega_0| I_0(0)$ as a diagnostic scale. Its value alone bounds neither integration error nor trajectory error.
+\begin{center}\small
+\begin{tabular}{@{}lcrrr@{}}\toprule
+Method & $\varphi$ & States & $\max|C_F|$ & $b_C$\\\midrule
+DOP853 & 0 & 1217 & $2.014\times10^{-16}$ & $2.233\times10^{-11}$\\
+DOP853 & $\pi$ & 1203 & $1.802\times10^{-16}$ & $2.111\times10^{-11}$\\
+LSODA & 0 & 1202 & $9.194\times10^{-17}$ & $2.233\times10^{-11}$\\
+LSODA & $\pi$ & 1202 & $8.890\times10^{-17}$ & $2.111\times10^{-11}$\\\bottomrule
+\end{tabular}
+\end{center}
+Both matched runs used all integer periods and the sampled peak of $S$. The DOP853 checks also included the peak of $R$ and the $R=0.25$ crossings. Over all $19\,201$ saved states of the zero-phase DOP853 run, the largest absolute residual was $2.171\times10^{-16}$. We separately checked the 51 full states saved for each of the other three runs. None of these maxima is a continuous-time bound.
+\input{konum}
+\input{ara}
+\input{bilanco}
+\input{is}
+\FloatBarrier
+\subsection{Can a single phase-independent amplitude threshold suffice?}\label{test:sira}
+Consider a testable threshold hypothesis. Let $u=\xi$ or $u=N_0$ measure the initial size. If, at fixed horizon $L$ and deviation factor $q$, a phase-independent $u_c$ satisfies
+\[
+ {\bf 1}\{M_L>q\}={\bf 1}\{u>u_c\},
+\]
+then the left side cannot fall from one to zero as $u$ increases. Compare two runs from Table~\ref{esik:32} at $L=1056$.
+\begin{center}\small
+\begin{tabular}{@{}crrrr@{}}\toprule
+$\varphi$&$\xi$&$10^3 N_0$&$M_{1056}$&First sample with $S>2$\\\midrule
+0&0.00392&1.551849&8.56658&833.1875\\
+$\pi$&0.00422&1.624485&1.33110&—\\\bottomrule
+\end{tabular}
+\end{center}
+The second run has larger initial values by both measures, yet its peak is smaller. For every $2\le q\le6$, the first run exceeds the threshold and the second does not. Absolute changes of less than $0.6689$ in each peak preserve this result as long as the initial ordering is unchanged. This is a classification margin, not an estimate of numerical error. The six outcomes ordered by amplitude are $0,0,1,0,1,1$, so any single increasing step misclassifies at least one case.
+
+For these records the counterexample excludes a single increasing threshold based on either specified measure alone. A local transition at fixed phase, a boundary that also depends on phase, or a corrected resonant invariant would be a different claim. Matching $N_0$ need not match physical amplitudes or individual actions. Indeed, the two matched runs have $10^5 I_0(0)$ equal to $2.8063$ and $2.6532$.
+\input{uzatma}
+\FloatBarrier
+\input{kapsam}

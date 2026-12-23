@@ -1,0 +1,54 @@
+\subsection{Atılan kipler sıfır kalabilir mi?}\label{scope:k64}
+
+Tablo~\ref{esik:tab}'daki son iki tepenin yakınlığı, atılan kiplerin denklemlerini sınamaz. Bu denklemleri sınamak için aynı ağda 64 iç profili yeniden kurduk. İlk 32 profil, türevleri ve kaynak katsayıları iki kesimde $10^{-12}$ içinde uyuştu. $\iota z=(z,0)$ ile fiziksel $Q=Q_*+\Delta Q$ ve $v$ vektörlerini sıfırlarla tamamladık. Her koşunun $a,H,K,D,\Lambda$ değerlerini koruduk. $\dot v$'yi 32 kipli \eqref{model:system}'den model zamanında hesapladık. Genişletilmiş durumdaki iç denklem kalanı ve $I$ indis kümesi için bağıl ölçümüz
+\begin{equation}\label{scope:res}
+\begin{aligned}
+ \mathcal D &= G_{64}\iota(\dot v+3Hv)+\Gamma_{64}[\iota v,\iota v]
+       +\nabla U_{64}+r g_{64}+L\boldsymbol\ell_{64},\\
+ d_I^2 &= \frac{\sum_j\|\mathcal D_I(t_j)\|_2^2}
+ {\sum_j\|G_{32}(t_j)(\dot v+3Hv)(t_j)\|_2^2}
+\end{aligned}
+\end{equation}
+oldu. İndisler, dış ölçekle karıştırmadan önceki iç profillere aittir.
+
+Sıfır faz, $\xi=0{,}004$ ve $150/384$ ağında $19\,201$ örnek boyunca ilk 32 satırın kalan normu $2\times10^{-18}$'i aşmadı. Buna karşılık $d_{32:47}=0{,}02008$, $d_{48:63}=0{,}01399$ ve $d_{32:63}=0{,}02448$ bulduk. Uç indisler dahildir. Başlangıçta $-G_{64}^{-1}\mathcal D$ vektörünün son 32 bileşeninin normu $2{,}660\times10^{-6}$ idi. Bunlar, o anda serbest bırakılan kiplerin ivmeleridir. Dolayısıyla atılan kiplerde sıfır konum ve hız, sıfır ivme sağlamıyor.
+
+Yalnız $24\,T_+$ aralıklı 51 kayıtta $d_{32:63}$, $150/384$ ve $196/512$ ağlarında sırasıyla $0{,}024884742$ ve $0{,}024884743$ oldu. Aynı seyrek örneklemeyle ilk ağda, eşit $N_0$'lı $\pi$ fazında $0{,}008817$ bulduk. Bu oranlar atılan denklemlerdeki zorlamayı ölçer. Tepki frekansa ve faza bağlı olduğundan bu hesaptan yörünge hatası veya 63'ten sonraki kipler için üst sınır çıkmaz.
+
+\textbf{64 iç kiple dört ayrı kısa evrim.}
+Sıfır fazlı $\xi=0{,}004$ koşusunun dört farklı anında kaydedilen 32 kipli fiziksel durumdan başladık. Her başlangıçta ek 32 konumu ve hızı yeniden sıfırladık. $K,D,\Lambda$ sabitken $150/384$ ağında DOP853 ile kısıta geri yansıtmadan $24\,T_+$ ilerledik. Dış ölçek ve ilk 32 iç kip üzerinden $S_{64\to32}$'yi hesaplarken özgün dengeyi, $T_+$'yı ve $\tau=0$'daki $N_0$'ı koruduk.
+
+\begin{table}[!htb]\centering\small
+\caption{Ayrı başlangıçlardan sonraki 385 örnekte en büyük değerler. Örnek aralığı $T_+/16$, $\Delta S=S_{64\to32}-S_{32}$, $I=\{32,\ldots,63\}$.}\label{scope:local}
+\begin{tabular}{@{}crrrrr@{}}
+\toprule
+$\tau$ aralığı & $S_{32}$ & $S_{64\to32}$ & $10^6|\Delta S|$ & $10^6\|Q_I\|_2$ & $10^6\|v_I\|_2$\\\midrule
+0–24 & 1,054624 & 1,054624 & 0,544 & 0,324 & 0,643\\
+504–528 & 2,069104 & 2,069105 & 1,591 & 0,313 & 0,241\\
+624–648 & 8,240103 & 8,240071 & 39,693 & 3,159 & 1,028\\
+1152–1176 & 8,940067 & 8,940041 & 40,693 & 4,305 & 0,389\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+$\tau=504$'te başlayan hesapta iki kesimde de ilk $S>2$ örneği $\tau=522{,}1875$ oldu. Bağıl ve mutlak toleranslar $(2\times10^{-9},8\times10^{-15})$ iken elde edilen tabloyu dört kat sıkı toleranslarla denetledik. $S_{64\to32}$ farkı $4{,}7\times10^{-12}$, $|C_F|/(3\kappa)$ ise $1{,}7\times10^{-13}$ değerinin altında kaldı. Son aralıkta iki durumun ortak bileşenlerinin farkı için $\max N(\Delta Y)/N_0=1{,}139\times10^{-3}$ bulduk. Tek başına $|\Delta S|$, bu farkın ancak bir alt sınırıdır. Bu dört yerel çözüm birbirine eklenemez. Her yeni başlangıç, ek kiplerin daha önce biriktirebileceği hareketi dışarıda bırakır.
+
+\input{tam64}
+\input{momentum}
+\input{onar}
+\input{olcek}
+\input{yerelyogunluk}
+\input{korunum}
+\input{basinc}
+\input{kapsamson}
+\FloatBarrier
+\input{ornek}
+
+\textbf{Tüm ileri zamanlar için yeterli bir koşul.}
+Tam altı boyutlu kuramda kaynaklar ve koordinat seçimi belirlensin. Yerel kısıtları koruyan evrim, denge sapması $Z$ için $\|Z\|<\rho$ bölgesinde iyi tanımlı olsun ve daha küçük kapalı toplarda kaldıkça sürdürülebilsin. Bu bölgede $0<c\le C$ ve zamanda integrallenebilir $h\ge0$ ile
+\[
+ c\|Z\|^2\le\mathcal L(t,Z)\le C\|Z\|^2,\qquad
+ \dot{\mathcal L}\le h(t)\mathcal L,\qquad
+ B^2=(C/c)\exp\!\left(\int_0^\infty h(t)\,dt\right)
+\]
+sağlanırsa $B\|Z(0)\|<\rho$ için $\|Z(t)\|\le B\|Z(0)\|$ her $t\ge0$'da geçerlidir. Gerçekten, ilk çıkışa kadar tümleme aynı sınırı verir ve çıkışı engeller. Böyle bir işlevi tam sistem için kurmadık. \eqref{dallar:kisit}'in karesel kısmı karşıt işaretlidir. \eqref{an:finite} ise sabit bir kesimde süreyi sınırlar.

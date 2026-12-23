@@ -1,0 +1,353 @@
+\section{Bir çevrimin fazlarından ortak korunuma}
+\label{ilk:faz}
+
+\subsection{Hangi kanallar birlikte açılabilir?}
+
+Makale 95'teki on altı aday kanalın ötesinde, daha yüksek dereceli
+etkileşimlerin aynı korunum bağıntısını bozup bozamayacağını araştırdık.
+Başlangıç noktası, $\zeta=800$ için dört boyutlu periyodik indirgemedir
+\cite{H95}. Dış üç-kürede $\ell=2,4,6,8,10,12$ eksenel harmoniklerinin
+ikişer dalı ile bir homojen kip bulunur. Homojen kipin indisi $j=0$ olsun. Diğerlerini artan $\ell$
+sırasıyla her harmonik için önce $a$, sonra $b$ dalı gelecek
+biçimde $1$’den $12$’ye kadar numaraladık. Bu bölümdeki on üç eylem $I_j=|z_j|^2$ ve toplamları
+$\mathcal I=\sum_j I_j$ bu dönüş haritasına aittir.
+İleride elipsoidin iç biçim kiplerini sayarken farklı bir baz kullanacağız.
+
+Bir çevrimin süresi $T$, doğrusal Floquet fazları $\theta$ ve frekansın
+eylemlere göre ilk türevi $\alpha$ olsun. Homojen kipin simplektik
+işaretini $\Sigma=\operatorname{diag}(-1,1,\ldots,1)$ ile ayırıyoruz.
+$z^a\bar z^b$ monomunun net indisi $r=a-b$ için
+\begin{equation}
+\begin{split}
+ \omega&=\Sigma\theta,\qquad
+ D=\tfrac12\bigl[\Sigma T\alpha+(\Sigma T\alpha)^{\mathsf T}\bigr],
+ \qquad A_r=r^{\mathsf T}\Sigma,\\
+ \Delta_r(I)&= A_r(\omega+DI),\qquad
+ \mathcal P_u=\{I_j\geq0,\ \mathcal I\leq u\}.
+\end{split}
+\label{ilk:bant}
+\end{equation}
+Burada $\omega$ çevrim başına işaretli açıdır. Bir indisin aday sayılması için
+$\mathcal P_u$ içinde en az bir noktada
+$\operatorname{dist}(\Delta_r,2\pi\mathbb Z)\leq\eta$ gerekir.
+$\eta$ seçilen faz toleransıdır. $\eta=0$ eylemlerde doğrusal terime kadar
+açılan faz yasasında tam eşleşme aradığımız anlamına gelir. Daha yüksek
+derecelerden gelebilecek frekans değişimleri bu tanımın dışındadır.
+
+$\Delta_r$ afin olduğundan en küçük ve en büyük değerleri, orijin ile
+$u e_j$ köşelerinde aramak yeterlidir. $r$ ve $-r$ için bir temsilci
+seçtiğimizde $\|r\|_1=p$ düzeyinde sayılması gereken indis sayısı
+\[
+ N_p=\sum_{j=1}^{\min(13,p)}2^{j-1}
+       \binom{13}{j}\binom{p-1}{j-1}
+\]
+olur. Altıncı dereceye kadar $289\,562$ indise, yedinci derecede
+$880\,685$, sekizincide $3\,032\,705$ indis eklendi.
+Böylece $4\,202\,952$ ayrı temsilci tarandı. Bir monoma eşlenik çift
+eklemek $r$'yi değiştirmez. Dolayısıyla $p$ o indisi üretebilecek en
+düşük derecedir.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Faz taramasında aday sayısı ve işaretli satır matrisinin rütbesi.
+Son sütun, aynı eylem noktasında eşleşebilen en büyük grup boyutudur.}
+\label{ilk:tarama}
+\begin{tabular}{@{}ccrrr@{}}
+\toprule
+Üst derece & $\eta$ & $u=10^{-10}$ & $u=10^{-9}$ & Birlikte ($u=10^{-9}$)\\
+\midrule
+6 & $10^{-5}$ & $2\,/\,2$ & $9\,/\,9$ & \textnormal{—}\\
+7 & $10^{-5}$ & $14\,/\,11$ & $41\,/\,13$ & \textnormal{—}\\
+8 & $10^{-5}$ & $35\,/\,13$ & $143\,/\,13$ & \textnormal{—}\\
+8 & $0$       & $10\,/\,9$  & $121\,/\,13$ & 4\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{.94\linewidth}{\footnotesize
+Çizgili hücrelerde eşzamanlılık sayısı verilmemiştir. Sıfır toleransta
+$u=10^{-9}$ için altıncı ve yedinci dereceye dek sırasıyla 8 ve 35 aday bulundu.}
+\end{table}
+
+İlk iki veri kümesine, türev tensörlerinden üç çözünürlükte yeniden
+hesaplanan faz ve kayma matrislerini ekledik. On üç kipin
+$169$ girdili $\alpha$ matrisinde en büyük mutlak fark
+$5{,}83\times10^{-7}$, fazlarda $1{,}80\times10^{-12}$ radyanın
+altında kaldı. Homojen Poincaré dönüşündeki iki sıfır frekanslı dönem
+katkısını birlikte tutunca $(T\alpha)_{00}\simeq-3{,}23591724$
+elde edildi. Üç genlikle doğrudan dönüş hesabı bu değeri
+$9{,}7\times10^{-7}$ içinde verdi. Katkılardan biri çıkarılırsa
+sonuç $-3{,}24276$ olur.
+
+Sıfır toleransta orijine en yakın faz eşleşmesi
+$\mathcal I\simeq2{,}2974\times10^{-12}$ düzeyinde ortaya çıktı.
+Taranan bölgede sıfır dışındaki $2\pi$ katlarına erişilemedi.
+Çoklu eşleşme için seçili satırların fazlarını tek bir vektörde
+topladık. Aynı $I$'da sıfır olabilmeleri için bu vektörün 14 köşe
+görüntüsünün dışbükey zarfı orijini içermelidir. Beş ayrı veri kümesinin
+kayıtlı değerlerini rasyonel sayılar olarak denetlediğimizde
+$u=10^{-9}$ için 121 tekli, 447 ikili, 87 üçlü ve 5 dörtlü küme
+bulduk. Hiçbir beşli eşleşmedi. Bu denetim girdilerin yuvarlama öncesi
+değerlerine bir hata sınırı getirmez.
+
+\subsection{Katsayı sınaması ve kübik geri etki}
+
+Eşleşen bir terimin kuvvete katkısını görmek için önce homojen
+hareketi verilmiş kabul edip diğer on iki kipin doğrudan skaler
+potansiyelini inceledik. Dış üç-küre açısı $\psi$ için
+$Y_\ell=\sin((\ell+1)\psi)/\sin\psi$ ve ortalama ölçüsü
+$(2/\pi)\sin^2\psi\,d\psi$ olsun. $U$ indirgenmiş potansiyel,
+$q$ arka plan alanı ve $a$ dış ölçek olmak üzere
+\[
+ H_p(t)=\frac{a^3}{p!}\,\partial_q^p U\,\langle(\delta q)^p\rangle,
+ \qquad p=3,4 .
+\]
+Doğrusal Floquet çözümlerini kullanarak etkileşim gösteriminde
+$C_p=\int_0^T H_p(t)\,dt$ aldık. Açısal ortalaması sıfırdan farklı
+$1\,912$ kübik ve $16\,670$ dördüncü derece monom bulundu.
+Yalnız eylemlere bağlı terimler ayrıldıktan sonra en küçük
+$|\exp(i r\cdot\theta)-1|$ sırasıyla $8{,}88\times10^{-5}$
+ve $1{,}23\times10^{-4}$ oldu.
+
+Kübik terimi kaldıran üretecin her katsayısı
+$G_{3,r}=C_{3,r}/(\exp(i r\cdot\theta)-1)$ biçimindedir.
+$\{z_j,\bar z_k\}=i\delta_{jk}$ işaret seçimiyle dördüncü
+derecede eylemlere izdüşürülecek ifade
+\begin{equation}
+ C_4+\frac12\int_0^T
+ \left\{H_3(t),\int_0^t H_3(t')\,dt'\right\}dt
+ +\frac12\{C_3,G_3\}
+ \label{ilk:kubik}
+\end{equation}
+olur. Örneğin $I_5 I_7$ için bu üç katkı sırasıyla
+$209{,}06648$, $-525{,}65341$ ve $-8{,}18297$'dir.
+Yuvarlamadan önce hesaplanan toplam $-324{,}76991$ olduğundan doğrudan dördüncü derece terime
+dayanan bir yaklaşım katsayının işaretini ters verir.
+Zaman ağını 513 noktadan 1025'e çıkardığımızda 78 eylem
+katsayısının üç ayrı katkısında en büyük mutlak fark
+$2{,}34\times10^{-6}$ oldu.
+
+Dört ayrı başlangıcı 128 çevrim boyunca doğrudan izledik.
+$\mathcal I(0)=10^{-12}$ ve $10^{-10}$ için gözlenen en büyük
+$|\mathcal I(t)/\mathcal I(0)-1|$ sırasıyla
+$9{,}25\times10^{-6}$ ve $9{,}25\times10^{-5}$ oldu.
+Anlık kanonik enerjinin toplam eyleme oranı, $\ell=2$ bloğunda
+örneklenmiş özdeğerlere göre $0{,}00837$ ile $0{,}79485$
+arasında değişiyordu. Dolayısıyla eylemdeki küçük sapmadan
+anlık enerjinin aynı oranda değiştiği çıkarılamaz.
+
+Yedinci derecede iki örnek, aday sayısının neden yanıltıcı
+olabileceğini gösterir. Homojen indisi sıfırdan başlatarak
+$r_1=2e_1+e_2-e_4+3e_5$ ve $r_2=e_7-e_8+4e_9+e_{11}$ alalım.
+Ara kipleri beşinci dereceye kadar çözüp altıncı derece kuvveti
+hedefe izdüşürdük. Eşleşmenin sağlandığı iki ayrı iç noktada,
+$\mathcal I=6{,}105\times10^{-10}$ ve $1{,}856\times10^{-10}$
+için dört hedef üzerinden ortalama modüller $350{,}819$ ve
+$0{,}389994$ çıktı. Seçili kübik ve dördüncü derece etkileşimleri
+kapattığımızda parite nedeniyle iki toplam da sıfır oldu.
+$\mathcal I\leq10^{-9}$ iken iki faz uyumsuzluğunun büyük olanını
+$2{,}4997\times10^{-5}$ radyanın altına indirmek mümkün olmadı.
+Böylece aynı noktada iki kanalı birlikte açmak bu faz yasasına uymaz.
+İzdüşümler, arka plan ile özvektörlerin eyleme bağlı bütün
+düzeltmelerini içermediğinden bunlardan aktarım hızı çıkarmadık.
+
+\subsection{Grup değişirken kalan terim ne kadar birikebilir?}
+
+$A$ matrisinin satırları etkin $A_r$'lerden oluşsun.
+$Aw=0$ sağlayan $w>0$ varsa, yalnız bu doğrultularda aktarıma izin
+veren hareket $w\cdot I$'yı korur. Üçlü etkileşimler için benzer bir çekirdek hesabı \cite{harper} içinde kullanılır. Burada satırlar daha yüksek dereceli terimleri de kapsar. Bu koşul yedinci derece ve
+$\eta=10^{-5}$ için $\mathcal I\simeq3{,}3802\times10^{-11}$
+düzeyine kadar genişletilen aday birleşiminde ilk kez kayboldu.
+O noktada 12 satırın rütbesi 11'dir. Satır uzayındaki
+$103 e_0+187 e_1+134 e_5+43 e_{11}$ vektörü, herhangi bir
+pozitif ağırlıkla sıfır iç çarpım veremeyeceğinden bu engel
+doğrudan doğrulanır. Sekizinci derece eklenince aynı bantta
+orijinde bile 25 aday bulunur. Sıfır eylemde ilgili monomların
+genliği de sıfırdır. $u=10^{-8}$ alındığında ise altıncı, yedinci
+ve sekizinci dereceye kadarki birleşimler sırasıyla 73, 348 ve
+$1\,247$ satıra ulaşır. Üç matrisin de rütbesi 13 olur.
+
+Öte yandan $\eta=0$ ve $u=10^{-9}$ için yeni bir satır
+eklenemeyen 340 grubun 330'unda pozitif ağırlık bulduk.
+Kalan on grup ikişer kanallıdır. Bu gruplarda sabit ve özerk bir Hamiltonyen varsayarak
+\[
+ H_{\mathrm{gr}}=\omega\cdot I+\tfrac12 I^{\mathsf T}D I+V,\qquad
+ F=u_0\cdot I+\lambda H_{\mathrm{gr}},\qquad Au_0=0
+\]
+aldık. $V$ yalnız grubun açısal indislerini içerirse $F$ korunur.
+$V=2\operatorname{Re}\sum\kappa_{ab}z^a\bar z^b$ için dereceler
+en az yedi ve $\sum|\kappa_{ab}|\leq10^{11}$ varsayımı altında
+bu on grubun her birinde $0{,}999\mathcal I\leq F\leq13\mathcal I$
+eşitsizliği $\mathcal I\le u=10^{-9}$ bölgesinde sağlandı. Sabit grupta $\mathcal I(0)<0{,}999u/13$ seçilirse ilk çıkış anına kadar
+$\mathcal I(t)\le (13/0{,}999)\mathcal I(0)<u$ olur. Bu da çıkışı engeller. Katsayı sınırı örnek bir yeter koşuldur. Bu gruplardaki
+iki özel indisin dış harmonik çarpım ortalamaları 9 ve 3 olduğu
+halde, yalnız homojen ve ikinci derece Hamiltonyen tutulduğunda
+ayrı blokların işaret simetrisi bu terimleri yasaklar.
+Dış harmoniklerin çarpımı, hangi etkileşimlerin dinamikte
+gerçekleştiğini tek başına belirleyemez.
+
+Aynı $F$'yi farklı gruplara taşımak ayrıca gerekçe ister.
+Örneğin $\mathcal I\leq10^{-10}$ üzerinde faz toleransını
+artırarak seçtiğimiz sabit listede, 14 satır için daha küçük bir
+komşulukta böyle bir ölçü kurulabildi. On beşinci satır eklendiğinde
+satır uzayı hem $v_-=125e_0+54e_1+69e_5+15e_{10}+3e_{11}$
+hem $v_+=722e_0+4293e_3$ vektörünü içerir.
+$v_-\cdot\omega<0<v_+\cdot\omega$ olduğundan $u_0+\lambda\omega$
+her iki vektörle aynı anda pozitif iç çarpım veremez.
+Bu engel belirtilen sıralamaya ve korunum ölçüsü sınıfına özgüdür.
+
+Bantlar arası hareket için $\eta=10^{-6}$ ve $u=10^{-10}$ alıp
+kesişen bantları birleştirdik. On iki satır 4, 7 ve 1 satırlık
+üç bileşene ayrıldı. Her sonlu aralıkta mutlak sürekli bir akış için
+\begin{equation}
+ \dot I=\sum_r A_r^{\mathsf T} f_r(t)+E(t),\qquad
+ f_r=0\ \ (|\Delta_r|>\eta),\qquad
+ L(t)=\int_0^t\|E(t')\|_1\,dt'
+ \label{ilk:sizinti}
+\end{equation}
+varsayalım. İki farklı bileşen arasındaki boşlukta yalnız $E$
+hareket sağlayabilir. Kayıtlı beş veri kümesinde bileşenler
+arasındaki en küçük $\ell^1$ uzaklığının $4{,}8\times10^{-13}$
+üzerinde kaldığını doğruladık. $L(t)$ bu değeri aşmazsa yörünge
+en çok bir bileşene ulaşabilir. Her bileşenin kendi pozitif
+ağırlığı vardır. En büyük ağırlık oranı $67/8$ olduğundan
+$(67/8)[\mathcal I(0)+L(t)]<u$ koşuluyla aynı ifade
+$\mathcal I(t)$ için bir üst sınır verir.
+
+Orijine yakın başlayan yörüngelerde daha büyük bir birikimli
+hataya izin verebiliriz. En yakın bileşenin dört satırı
+$w=(5,5,7,5,5,5,5,5,14,14,6,5,5)$ ağırlığını kabul eder.
+Diğer bantlara ulaşmak için $\mathcal I>5{,}44304\times10^{-11}$
+gerekir. İlk erişim anına kadar $w\cdot\dot I=w\cdot E$ olduğundan
+\begin{equation}
+ \mathcal I(t)\leq\frac{14}{5}\,[\mathcal I(0)+L(t)]
+ \leq 5{,}432\times10^{-11}
+ \label{ilk:limit}
+\end{equation}
+elde edilir. Son eşitsizlik $\mathcal I(0)\leq10^{-11}$ ve
+$L(t)\leq9{,}4\times10^{-12}$ için geçerlidir. Bu üst sınır ilk
+erişimle çelişir. Böylece koşulların korunduğu süre boyunca
+öteki bantlara geçiş engellenir. Gerçek dönüşte bu hata bütçesinin
+süresiz sağlandığını göstermedik. Her çevrim için küçük bir hata
+bulmak, hataların toplamını sınırlamaya yetmez.
+
+\section{Uzamış iç yüzeyde alan ile biçim arasındaki aktarım}
+\label{ilk:sonda}
+
+\subsection{Geometrinin zorladığı momentum koşulu}
+
+Yeni yüzeyin iki iç koordinatı aynı dönel elipsoidi örter.
+Ekvator yarıçapı $b$, kutup yarı ekseni $bc$ olsun. $c=8(1+x)$,
+$u=\cos\chi$ ve $J^2=u^2+c^2(1-u^2)$ tanımlayalım.
+Gauss eğriliği $c^2/(b^2J^4)$ olduğundan $x=0$'da kutup
+eğriliğinin ekvator eğriliğine oranı $4096$'dır. Yeni iç
+geometriye önceki üç-kürenin $\theta$ ve $\alpha$ verilerini
+taşımadık. Önce birim zaman çarpanı ($N=1$) ve homojen dış ölçek
+$a_{\mathrm e}$ ile şu ayrı örnek üzerinde momentum kısıtını inceledik.
+\begin{equation}
+ ds^2=-dt^2+a_{\mathrm e}^2\,d\mathbf x^2+
+ b^2\bigl[J^2(d\chi+B\,dt)^2+\sin^2\chi\,d\varphi^2\bigr].
+ \label{ilk:metric}
+\end{equation}
+Kesitin birim normali $n=\partial_t-B\partial_\chi$ için doğrudan
+Ricci hesabı
+\[
+ G(n,\partial_\chi)=\frac{c^2}{J^2}
+  \left(\frac{\dot c}{c}\sin\chi\cos\chi-B\right)
+\]
+verir. İç yönde normal momentum akısı sıfır olan arka plan
+$B=(\dot c/c)\sin\chi\cos\chi$ gerektirir. $B=0$'ı baştan
+seçip aynı $J$'yi tutmak farklı bir geometri üretir.
+Eşhareketli $y$ koordinatında
+$u=(1+x)y/\sqrt{1-y^2+(1+x)^2y^2}$ dönüşümü kaymayı kaldırır
+ve uzaysal metrik katsayılarını değiştirir. Bu iki gösterimde
+16 kipli çevrim çarpanları arasındaki fark $2{,}00\times10^{-9}$
+altında kaldı. Sıfır akı koşulu, diğer Einstein denklemlerini
+ve uyarılan alanın ikinci dereceden momentumunu açık bırakır.
+
+\subsection{Sürülen sonda ve kapalı mekanik sistem}
+
+$a_{\mathrm e}=1$ iken kütlesiz, minimal bağlı skaler alanın
+azimut indisi sıfır, ekvator yansımasında tek sektörünü aldık.
+$b=1$ ve $c=8$ için
+$-\partial_u[(1-u^2)\partial_u f/J]=\omega^2 J f$ denkleminde
+kutupta düzenlilik ve ekvatorda sıfır değer istedik. Atış yöntemi
+ile Legendre izdüşümü ilk tek frekansı
+$\omega_1=0{,}233886576077$ verdi. Küredeki karşılığı $\sqrt2$'dir.
+Örnek bir Hill denkleminde $\omega_1=1/8$ almak, bu yüzey
+özdeğerini yeniden üretmez.
+
+Statik özfonksiyonlar üzerinde alan katsayılarına $q$, kinetik ve
+gradyan matrislerine $M$ ve $K_\Phi$ diyelim. Kaymasız örnekte
+\[
+ M_{ij}=b^2\int_{-1}^1 J f_i f_j\,du,\qquad
+ (K_\Phi)_{ij}=\int_{-1}^1 \frac{1-u^2}{J}f_i'f_j'\,du .
+\]
+Sıfır akılı örnekte aynı işlemi eşhareketli metrikle yaptık.
+$x=\epsilon\cos(\Omega t)$ verildiğinde tek kipin
+$\sqrt{M_{11}}q_1$ değişkeni için frekans karesi
+$(K_\Phi)_{11}/M_{11}-\ddot M_{11}/(2M_{11})
++\dot M_{11}^2/(4M_{11}^2)$ olur. $\Omega=2\omega_1$'de
+birinci dereceden bağıl sürüş katsayısı
+$\partial_x\ln[(K_\Phi)_{11}M_{11}]|_{x=0}$'dır.
+Sabit $b$ ile kaymasız örnekte $-0{,}025785$,
+sıfır akılı örnekte $-1{,}568417$ bulduk.
+$\epsilon=0{,}05$ için ilk örnekte nominal frekansta büyüme
+ayırt edilemezken $\Omega/(2\omega_1)=1{,}00120618$'de
+en büyük Floquet çarpanı modülü $1{,}00101750$'ye ulaştı.
+
+Biçimin hareketini de çözdüğümüz karşılaştırmada birim eylemsizlik
+ve karesel biçim potansiyeli seçtik. $p=M\dot q$ ile
+\begin{equation}
+\begin{split}
+ E&=\tfrac12\bigl(\dot x^2+\Omega^2x^2+
+ p^{\mathsf T}M^{-1}p+q^{\mathsf T}K_\Phi q\bigr),\\
+ \ddot x+\Omega^2 x&=\tfrac12
+ \bigl(\dot q^{\mathsf T}M_x\dot q-q^{\mathsf T}(K_\Phi)_xq\bigr).
+\end{split}
+\label{ilk:enerji}
+\end{equation}
+Alan enerjisinin türevi ikinci satırdaki sağ yanın $-\dot x$ katıdır.
+Toplam $E$ korunur. $E(0)<\Omega^2/2$ koşulu
+$|x|\leq\sqrt{2E(0)}/\Omega<1$ verir. Bu kapalı aralıkta
+$M$ ve $K_\Phi$ pozitif tanımlıdır. Tek parite seçimi sabit
+fonksiyonu dışlar. Her sabit sonlu kesimde matrislerin uç
+özdeğerleri sınırlı ve en küçükleri sıfırdan uzaktır. Böylece
+çözüm tüm zamanlara uzar ve sınırlı kalır.
+
+\begin{table}[!htb]
+\centering\small
+\caption{On iki kipte iki ayrı deney. $\rho$, dışarıdan sürülen alanın
+en büyük genlik çarpanıdır. Son iki sütun geri etkili çözümün
+$T=2\pi/\Omega$ aralıklarla örneklenen alan enerjisi paylarıdır.}
+\label{ilk:aktarim}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Arka plan & Sabit tutulan & $\rho$ & Tepe ve zamanı & Son pay \\
+\midrule
+$B=0$ & $b$ & $1{,}001018$ & $\%0{,}001139$ ($256T$) & $\%0{,}001139$\\
+$B=0$ & Yüzey alanı & $1{,}040594$ & $\%99{,}74583$ ($171T$) & $\%0{,}44968$\\
+Sıfır akı & $b$ & $1{,}062025$ & $\%99{,}87948$ ($114T$) & $\%51{,}96855$\\
+Sıfır akı & Yüzey alanı & $1{,}104401$ & $\%99{,}92928$ ($69T$) & $\%0{,}00339$\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{.94\linewidth}{\footnotesize
+$x(0)=0{,}05$, $\dot x(0)=0$. Alan ilk özfonksiyonda, başlangıç
+momenti sıfır ve $E_\Phi(0)/E_{\text{biçim}}(0)=10^{-5}$.
+İlk iki satırda $\Omega/(2\omega_1)$ sırasıyla $1{,}00120618$
+ve $1{,}00040905$, son ikisinde 1'dir. İlk iki satırda $256T$, diğerlerinde
+$128T$ boyunca izledik. Alanı sabitlemek için
+$2\pi b^2\int_{-1}^1J\,du$ sabit kalacak biçimde $b$ değerini ayarladık.}
+\end{table}
+
+Son örnekte (Tablo~\ref{ilk:aktarim}) alan, başlangıçta
+biçimde bulunan enerjinin hemen tümünü geçici olarak alır ve
+büyük kısmını geri verir. Toplam enerjinin gözlenen bağıl
+sapması dört koşuda da $6\times10^{-14}$ altında kaldı.
+Enerji sınırlı olsa bile alanın sıfır olduğu periyodik yörüngeye
+yakınlık kaybolabilir. Burada biçim potansiyelini biz seçtik. Geri dönüşün
+geometrik bir kaynağı olup olmadığını araştırmak için sonraki adımda
+$8{:}1$ geometrisindeki geri çağırıcı kuvveti sabit kaynaklı
+Einstein–sigma eyleminden hesapladık.

@@ -1,0 +1,30 @@
+\subsubsection{Hangi nicelikleri aynı anda sabit tutabiliriz?}
+$\lambda=0$ için başlangıç koşullarından $N_0=\omega_3\xi\sqrt{1+z^2}$ çıkar. $\varphi_3=0$ iken her $\varphi\in\{0,\pi\}$ için $\xi=0{,}0038$ ile $0{,}0044$ arasında $5\times10^{-6}$ aralıkla 121 noktada kısıt kökünü izledik. Ardışık $\Delta N_0/\Delta\xi$ değerleri sırasıyla $0{,}4007$–$0{,}4024$ ve $0{,}3788$–$0{,}3804$ aralığındaydı. Bu tarama boyunca sabit fazda $N_0$ ile $\xi$ bağımsız kontrol değişkenleri gibi davranmadı. Bu bir küresel monotonluk kanıtı değildir.
+
+\input{eylem}
+
+\textbf{Konumları da koruyup yalnız hızları ters çevirmek.}
+$\varphi_3=0$ ve $\varphi=\pm\pi/2$ seçtik. İkinci başlangıçta ilk durumun tüm hızlarını, $H$ dahil, ters çevirdik. Konumlar, tek tek başlangıç eylemleri ve kısıt aynıdır. $\ddot x=F(x,\dot x)$, $F(x,-v)=F(x,v)$ ve çözümün tekliği, iki çözümün tanımlı olduğu ortak zamanlarda $S_-(t)=S_+(-t)$ verir. Aynı ileri zamandaki değerler eşit olmak zorunda değildir. Örneğin $\ddot x=1$, $x(0)=0$, $\dot x(0)=\pm1$ iken $x^2+\dot x^2$ büyüklüğünün başlangıç türevleri $\pm2$'dir.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+$\xi$& $M_{1056}^{+}$&$M_{1056}^{-}$&$\tau_2^{+}$&$\tau_2^{-}$&$\max|S_+-S_-|$\\\midrule
+0,0040548802 & 1,24289&1,24209&—&—&0,07981\\
+0,00423&7,93573&8,06680&567,3125&572,7500&6,39553\\\bottomrule
+\end{tabular}
+\end{center}
+İlk satırda $N_0$ ana çiftle eşlendi. İkinci satırda $L=570$ seçilirse yalnız artı yön iki katı geçer. $L=1056$ için ikisi de geçer. Sonradan seçilen $570$ değeri, gözlem zamanının rolünü gösterir. İki yön kalıcı biçimde farklı sınıflara ayrılmamıştır. \input{yonduy}
+
+\subsubsection{İzleme süresini uzatmak}
+Dört koşuda özgün kaydın son durumunu değiştirmeden $2112\,T_+$'a kadar ilerledik. DOP853 ile bağıl ve mutlak toleranslar $2\times10^{-9}$ ve $2\times10^{-12}\xi$ idi. Başlangıç normu, dönem, ağ ve örnek aralığını koruduk. Dört uzatmanın hiçbirinde $R=0{,}30$ durdurma koşuluna ulaşılmadı.
+
+\begin{center}\small
+\begin{tabular}{@{}crrrrr@{}}\toprule
+$\varphi$&$\xi$&Başlangıç kaydının sonu&$M_{2112}$&Tepe zamanı&İlk $S>2$\\\midrule
+0&0,00400&1200&9,12178&1813,4375&522,1875\\
+$\pi$&0,0041131326&1200&1,23439&1647,5000&—\\
+0&0,00391&1056&1,39423&498,5625&—\\
+$\pi$&0,00422&1056&1,33110&504,5625&—\\\bottomrule
+\end{tabular}
+\end{center}
+Son iki satırda tepe ilk kayıttaydı. Üç koşuda gözlem süresini uzatmak yeni bir aşım göstermedi. Bu, aşımın her gelecek zamanda olanaksız olduğu anlamına gelmez.

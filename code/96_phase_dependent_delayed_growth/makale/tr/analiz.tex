@@ -1,0 +1,176 @@
+\section{Küçük sapmada denetim ve tam eşleşmede kararsızlık}\label{analiz}
+
+\subsection{Rezonans dışında bir karşılaştırma fonksiyonu}
+Pozitif $N$ normu ile işaretli Friedmann biçimi farklı sorulara yanıt verir. İlkinde iki kipin de büyümesi toplamı artırır. İkincisinde karşıt işaretler aynı artışı birbirine karşı dengeleyebilir. Bu nedenle $C_F$ küçük kaldığı halde $N$ büyüyebilir. Küçük hareketleri sınırlamak için $N^2/2$'ye kübik bir düzeltme ekledik. Yöntem, normal biçim hesabındaki küçük bölenleri açıkta bırakır \cite{grebert}.
+
+$\Omega=\operatorname{diag}(\omega_i)$, $y=(\Omega p,\dot p)$ olsun. $\|y\|_2=N$ ve
+\begin{equation}
+ \dot y=J y+Q_2(y,y)+R_3(y),\qquad
+ J=\begin{pmatrix}0&\Omega\\-\Omega&0\end{pmatrix},\qquad Q_2=\tfrac12D^2f(0)
+ \label{an:y}
+\end{equation}
+yazıyoruz. $f$ sağ tarafın tamamıdır. $\mathcal E_2=N^2/2$'nin türevindeki kübik terim $y^\top Q_2(y,y)=\mathcal S[y,y,y]$ olsun. $\mathcal S$ simetrikleştirilmiş tensördür. $\mathcal E_3=\mathcal T[y,y,y]$ için
+\begin{equation}
+ \nabla\mathcal E_3\cdot Jy=-\mathcal S[y,y,y],\qquad
+ \mathcal E=\mathcal E_2+\mathcal E_3
+ \label{an:E}
+\end{equation}
+denklemini çözeriz. $J$'nin karmaşık birimdik özbazında özdeğerler $i\nu_j$ ve $\nu=(\omega,-\omega)$'dır. Bu bazda her $\mathcal S_{ijk}$ katsayısını $-i(\nu_i+\nu_j+\nu_k)$ ile böleriz. Tüm bölenler sıfırdan farklıysa çözüm tektir. Eşlenik simetrisi gerçek koordinatlara dönüldüğünde gerçek bir biçim verir.
+
+\begin{on}[Sabit kesimde sonlu süre]
+Denge tam, doğrusal frekanslar pozitif ve yukarıdaki tüm üçlü toplamlar sıfırdan farklı olsun. Bir $N\le\rho$ topunun komşuluğunda $f$ üç kez sürekli türevlenebilir olsun. Bu topta
+\[
+ \|\mathcal T[\cdot,y,y]\|\le C N^2,\quad
+ \|Q_2(y,y)\|\le A_2N^2,\quad \|R_3(y)\|\le M_3 N^3,\quad 4C\rho\le1
+\]
+alalım. $B_4=M_3+3C(A_2+\rho M_3)>0$ ve $0<\epsilon=N(0)<\rho/2$ ise
+\begin{equation}
+ |t|\le(64 B_4\epsilon^2)^{-1}\quad\Longrightarrow\quad N(t)<2\epsilon .
+ \label{an:finite}
+\end{equation}
+\end{on}
+\begin{proof}
+Kübik terim $|\mathcal E_3|\le CN^3$ olduğundan $N^2/4\le\mathcal E\le3N^2/4$ elde ederiz. \eqref{an:E} ile kübik türev gider ve
+\[
+ |\dot{\mathcal E}|=
+ |y^\top R_3+\nabla\mathcal E_3\cdot(Q_2+R_3)|
+ \le B_4N^4\le16B_4\mathcal E^2 .
+\]
+İlk çıkışa kadar $1/\mathcal E$ için tümleme,
+$\mathcal E(t)\le\mathcal E(0)/(1-16B_4\mathcal E(0)|t|)$ verir. Belirtilen sürede payda en az $13/16$ olduğundan $\mathcal E(t)\le12\epsilon^2/13$ ve $N(t)\le\sqrt{48/13}\,\epsilon<2\epsilon$ olur. Böylece çözüm topu terk edemez ve süre tamamlanır. $B_4=0$ halinde aynı bölgede $\mathcal E$ sabittir.
+\end{proof}
+
+\textbf{Sayıların izin verdiği yorum.}
+On iki iç kipte $26^3=17\,576$ sıralı üçlü taradık. En küçük mutlak bölen $0{,}0007956204$ oldu. Aynı $2{:}1$ yakınlığının altı sıra ve işaret seçimi $\|\mathcal T\|_F^2$ toplamının $\%87{,}17$'sini verdi. Frobenius normundan $C=420{,}644$, açılmış $26\times676$ matrisin en büyük tekil değerinden $C=249{,}031$ elde ettik. İkincisi $1/(4C)=0{,}00100389$ verir. Otuz iki iç kipte $66^3=287\,496$ üçlü arasında en küçük mutlak toplam $0{,}0007956043$, sonraki farklı büyüklük yaklaşık $0{,}00129345$ oldu. Yeterli yarıçap $0{,}00092073$'e indi.
+
+$\xi=0{,}001$ için $N_0\simeq0{,}00039218$ her iki kesimde yarım yarıçap koşulunu sağlar. $\xi=0{,}004$ için $N_0\simeq0{,}00158394$ iki yarıçapı da aşar. On iki iç kipte $1056\,T_+$ boyunca $\xi=0{,}001$ ve $0{,}002$ koşularında başlangıca göre en büyük bağıl değişim $\mathcal E_2$ için sırasıyla $\%3{,}734$ ve $\%10{,}962$ iken düzeltilmiş biçim için $\%0{,}151$ ve $\%0{,}788$ oldu. Daha büyük başlangıçta $\mathcal E$ işaret değiştirdi. Yerel ölçüyü bu durumda enerji gibi kullanamayız.
+
+Sonlu fark adımlarını yarılayınca on iki kipte $\mathcal T$'nin bağıl değişimi $3{,}4\times10^{-8}$'in altında kaldı. Altmış dört örnek yönde normu yarılayarak türevin gözlenen derecesinin üçten dörde çıktığını sınadık. Bu örnekler topun tamamında $M_3$ üst sınırı sağlamaz. Hatta hesapta $M_3$'ü iyimser biçimde sıfıra koyduğumuzda küçük başlangıç için \eqref{an:finite}'in süresi on iki kipte $0{,}06055\,T_+$, otuz iki kipte $0{,}01338\,T_+$ çıkar. Bu değerler garanti edilen süreler değildir. Kanıt, belirli bir koşunun yüzlerce dönemini kontrol etmekten çok, başlangıç küçüldükçe sürenin nasıl ölçeklendiğini açıklar.
+
+\subsection{Karşıt işaretli iki kipin bağlaşım katsayıları}
+Şekil~\ref{fig:s}'de iki eğri kesişmesi ayrılmalıdır. $s\simeq0{,}75235$ yakınında iki frekans eşitlenir. $s\simeq0{,}50943$ yakınında ise biri diğerinin iki katı olur. İkinci olayda doğrusal hareket hâlâ salınımlı olabilir. Karşıt işaretli $1{:}2$ rezonansının normal biçimi bu ayrım için doğal bir karşılaştırmadır \cite{cushman}. İki akışkanlı bir başka modelde, üçüncü derece Hamiltonyenin Cherry biçimine indirgenmesi, karşıt işaretli kiplerin tam eşleşmede birlikte büyüyebileceğini gösterir \cite{casti}. Bu örnek, bizim sonlu genlikteki hareketimizin nedenini belirlemez. Bağlaşımın gerçekten var olup olmadığını kendi kuvvetimizden hesaplarız.
+
+$u_i=(b_i,v_i)$ özvektörünün ilk bileşeni dış ölçeği, $v_i$ iç uzaydaki yönü göstersin. Bu alt bölümde $v_i$ bir hız değildir. $u_i^\top Xu_j=\sigma_i\delta_{ij}$ ile
+$v_i^\top G_*v_j=\sigma_i\delta_{ij}+6b_ib_j$ olur. $b_0$, $(v_1)_0$ ve $(v_3)_2$ pozitif seçildi. $x_0=\ln(a/a_*)$ ve $\mathcal W=U+r+L-3\kappa e^{-2x_0}$ tanımlayalım. Dengede $\rho_i=g\cdot v_i-b_i$, $e_i=\boldsymbol\ell\cdot v_i$ için
+\begin{equation}
+\begin{aligned}
+ T_{100}&=\mathcal W'''[u_1,u_0,u_0]\\
+ &=U'''[v_1,v_0,v_0]+r_*\rho_1\rho_0^2+L_* e_1 e_0^2+24\kappa b_1 b_0^2,\\
+ M_{100}&=v_1^\top(DG_*[v_0])v_0 .
+\end{aligned}
+\end{equation}
+\eqref{model:system}'i ikinci dereceye açıp $\sigma_i u_i^\top X$ ile izdüşürdük. Konum ve hız terimlerini sıralı çiftler üzerinden toplarsak
+\[
+ \ddot p_i+\omega_i^2p_i=\sum_{j,k}\big(P_{ijk}p_jp_k+D_{ijk}\dot p_j\dot p_k\big)+O(N^3).
+\]
+$G^{-1}$ türevi ile bağlantı katkısını birlikte tutmak gerekir. \eqref{model:action} içindeki profiller için $\partial_m G_{ij}$ üç indiste tam simetriktir. $T=T_{100}$ ve $M=M_{100}$ kısaltmalarıyla sonuç
+\begin{equation}
+\begin{aligned}
+ 2P_{100}&=-T+2\omega_0^2 M, & 2D_{100}&=-M-6b_1,\\
+ 2P_{001}&= T-(\omega_0^2+\omega_1^2) M, & 2D_{001}&=M-3b_1,\\
+ c_1&=(P_{100}-\omega_0^2 D_{100})/(4\omega_1),&
+ c_0&=(P_{001}+\omega_0\omega_1D_{001})/(2\omega_0)
+\end{aligned}
+\label{an:c}
+\end{equation}
+olur. $c_i$ gösterimi, hesap dosyalarındaki iki rezonans katsayısını \eqref{model:sources}'daki kaynak vektörü $g$'den ayırır. Potansiyel türeviyle kurulan hesabı, 26 bileşenli gerçek kuvvet üzerinde merkezî fark ve kutuplaştırma ile tekrarladık. Katsayılarda en büyük mutlak fark $6{,}45\times10^{-10}$ oldu.
+
+$Z_i=p_i-i\dot p_i/\omega_i$, $A=Z_0e^{-i\omega_0 t}$, $B=Z_1e^{-2i\omega_0 t}$ yazıp yalnız yakın eşleşen terimleri tutunca
+\begin{equation}
+ i\dot A=c_0\bar A B,\qquad i\dot B=-\delta B+c_1 A^2,\qquad
+ \delta=\omega_1-2\omega_0
+ \label{an:pair}
+\end{equation}
+elde edilir. $s=0{,}500$ için on iki iç kipte $c_0=-0{,}00622019$ ve $c_1=0{,}00154484$'tür. Tam eşleşmede \eqref{an:c} içindeki iki pay birbirinin ters işaretlisidir ve $c_0=-4c_1$ olur. Kısıtta işaretler karşıt olduğundan bu bağıntı aynı anda iki genliğin de büyümesine izin verir.
+
+\subsection{Tam eşleşmede kısıt üzerinde bir çözüm}
+\begin{on}[Tam $2{:}1$ eşleşmesinde koşullu kararsızlık]\label{an:kararsiz}
+Sonlu ve düzgün sistemin doğrusal kipleri basit ve salınımlı olsun. Artan frekans sırasıyla $\omega_1=2\omega_0$, $\omega_2>4\omega_0$ ve $c_1\ne0$ olsun. \eqref{an:c} yapısı altında denge, $C_F=0$ üzerinde Lyapunov anlamında kararsızdır.
+\end{on}
+\begin{proof}
+Karmaşık doğrusal koordinatlarda eşleşmeyen her ikinci derece terimi, ilgili özdeğer farkına bölerek ikinci derece bir değişken dönüşümüyle kaldırırız. Sonlu kesimde sıfır olmayan bölenlerin en küçüğü pozitiftir. Doğrusal dönmeleri ayırdıktan sonra
+\[
+ \dot W=\mathcal Q(W)+\mathcal R(t,W),\qquad
+ \mathcal R=O(\|W\|^3),\quad D_W\mathcal R=O(\|W\|^2)
+\]
+olur. Burada $W$ dönen genlik vektörüdür ve kalan kestirimleri zamanda düzgündür. $\mathcal Q$ yalnız tam eşleşen ikinci derece terimleri içerir. İlk iki kipin en büyük frekans toplamı $4\omega_0$ olduğundan bunlar üst kipleri bu derecede rezonansla süremez. Böylece ilk iki bileşene kısıtlanan karesel alan \eqref{an:pair}'in $\delta=0$ halidir.
+
+$\gamma=\sqrt{-c_0c_1}$ ve $Y_*=(1/\gamma,i/c_0,0,\ldots)$ seçimiyle doğrudan $\mathcal Q(Y_*)=Y_*$ bulunur. $t<0$ için $\theta=\ln(-t)$ ve $W=e^{-\theta}(Y_*+\eta)$ yazalım. Gerçek bileşenlerde $L_0=I-D\mathcal Q(Y_*)$ ile
+\[
+ d\eta/d\theta=L_0\eta+F(\theta,\eta),\quad
+ F=O(\|\eta\|^2+e^{-\theta}),\quad
+ D_\eta F=O(\|\eta\|+e^{-\theta}).
+\]
+İlk iki kipin değişmez alt uzayında $s_c=\operatorname{sgn}c_1$ ile gerçek ve sanal bileşenleri sırayla alırsak
+\[
+ \left.L_0\right|_{A,B}=
+ \begin{pmatrix}
+ 0&0&0&2s_c\\0&2&-2s_c&0\\0&-s_c&1&0\\s_c&0&0&1
+ \end{pmatrix},\qquad
+ \det(\lambda I-\left.L_0\right|_{A,B})
+ =(\lambda+1)\lambda(\lambda-2)(\lambda-3).
+\]
+Sıfır özdeğeri nedeniyle ayırma doğrusunu sanal eksene koymuyoruz. Üst kipleri de içeren matrisin boyutu sonlu olduğundan kaçınılacak gerçek kısımların sayısı sonludur.
+$0<d<1$ sayısını $-d$ hiçbir özdeğerin gerçek kısmına değmeyecek biçimde seçelim. Bu doğrunun solundaki ve sağındaki spektral izdüşümler $P_-$ ve $P_+$ olsun. Şu integral denklemini ele alırız.
+\begin{equation}
+\begin{aligned}
+ \eta(\theta)={}&\int_{\theta_0}^{\theta}
+ e^{L_0(\theta-u)}P_- F(u,\eta(u))\,du\\
+ &-\int_\theta^\infty e^{L_0(\theta-u)}P_+ F(u,\eta(u))\,du .
+\end{aligned}
+\end{equation}
+$\sup_{\theta\ge\theta_0}e^{d(\theta-\theta_0)}\|\eta(\theta)\|$ normunda iki integral de sınırlı işleç verir. Ağırlık eklendiğinde soldaki bileşen ileri, sağdaki geri yönde üstel azalır. Yarıçapı $r$ olan kürede sağ tarafın normu en çok $C_*(r^2+e^{-\theta_0})$, Lipschitz sabiti en çok $C_*(r+e^{-\theta_0})$ olur. Önce $r$ küçük, sonra $\theta_0$ büyük seçildiğinde dönüşüm küreyi kendine götüren bir daralmadır.
+
+Böylece $t\to-\infty$ iken $W=(Y_*+o(1))/(-t)$ sağlayan, sabit olmayan bir çözüm vardır. Doğrusal dönmeler normu korur. Birime teğet düzgün koordinat değişiminin yerel tersi vardır ve normlar sıfır yakınında eşdeğerdir. Daralma yarıçapını $\|Y_*\|/2$ altında seçersek $t_0=-e^{\theta_0}$ anında özgün sapma $X(t_0)\ne0$ olur. \eqref{model:balance} ile $\dot C_F=0$ ve çözüm geçmişte dengeye gittiği için çözüm tam kısıt üzerindedir. Asıl sistem özerktir. Bu yörüngede geçmişte dengeye istenildiği kadar yakın seçilen noktalar, ileri zamanda sabit ve sıfırdan farklı aynı noktaya ulaşır. $t_1<t_0$ başlangıcını sıfır zamana taşıyınca çözüm $t_0-t_1$ sonra $\|X(t_0)\|/2$ yarıçaplı topun dışına çıkar. Bu, Lyapunov kararlılığını dışlar.
+\end{proof}
+
+On iki iç kipte frekans farkının sayısal kökü $s\simeq0{,}5094331254$ oldu. Otuz iki kipte $0{,}509432925$ ve $0{,}509432929$ uçlarında işaretler zıttır. Bu işaretleri iki uzaysal çözünürlükte ve iki fark adımında gözledik. Yakında $\omega_2\simeq0{,}23393>4\omega_0\simeq0{,}09286$ ve $c_1\simeq0{,}00165$ bulundu. İşaretlerin hata payı aralık aritmetiğiyle doğrulanmadı. Önerme~\ref{an:kararsiz} varsayımları sağlayan bir denge hakkındadır. Yuvarlanmış parametreyle tam eşleşmeyi, $s=0{,}500$'deki kararsızlığı veya sınırsız kaçışı kanıtlamaz.
+
+\section{Üçüncü kipin faz kayması ve büyümenin zamanı}\label{fazduzelt}
+\subsection{İki kip hangi dönüşü öngörüyor?}
+$r_0=-c_0/c_1>0$, $n=|B|^2$ için \eqref{an:pair}'in iki sabiti
+\[
+ I=|A|^2-r_0 n,\qquad J_0=2c_1\operatorname{Re}(\bar A^2B)-\delta n
+\]
+olur. $B(0)=0$ ve $|A(0)|=a_{\rm s}$ alıp $y=\sqrt{r_0 n}/a_{\rm s}$, $u=a_{\rm s}\gamma t$ ve $\chi=|\delta|/(2a_{\rm s}\gamma)$ tanımlarsak
+\begin{equation}
+ (dy/du)^2=(1+y^2)^2-\chi^2y^2 .
+ \label{an:y2}
+\end{equation}
+$\chi>2$ ise ilk dönüş $y_-=2/(\chi+\sqrt{\chi^2-4})$ noktasındadır. $\chi=2$ için $y=\tanh u$ bulunur. $\chi<2$ için bu denklemde erken dönüş yoktur. İndirgenmiş ifadenin büyük genlikteki kutbu fiziksel tekillik anlamına gelmez. On iki iç kipte öncü kritik genlik $a_{\rm s}=|\delta|/(4\gamma)\simeq0{,}06417$'dir. Otuz iki kipte faz sıfır başlangıcına çevrildiğinde $\xi\simeq0{,}005147$ çıkar. Dolayısıyla bu yaklaşım $\xi=0{,}004$'te gözlenen büyümeyi erken keser.
+
+\subsection{Hızlı kip yaklaşık sabitken nasıl etkili olabilir?}
+Bir kipin genliği az değişse bile biriktirdiği faz, iki düşük kip arasındaki göreli fazı değiştirebilir. Bunu görmek için $Z$ ve eşleniklerinde doğrusal özdeğerler $\lambda_i=\pm i\omega_i$, ikinci ve üçüncü derece terimler $Q$ ve $R_3$ olsun. $Z=w+\mathcal H(w,w)$ dönüşümünde tutulan $2{:}1$ terimleri için $\mathcal H=0$, diğerleri için
+\[
+ \mathcal H_{ijk}=\frac{Q_{ijk}}{\lambda_j+\lambda_k-\lambda_i}
+\]
+aldık. Kalan karesel alana $\mathcal N$ diyelim. Kübik alan $R_3+DQ\,\mathcal H-D\mathcal H\,\mathcal N$ içindeki $w_i|w_j|^2$ terimlerinin faz katsayılarını $d_{ij}$ ile gösterdik. Ara toplamda tüm kipler ve eşlenikleri yer alır. Başlangıçta $w\simeq Z-\mathcal H(Z,Z)$ ile etkin üç bileşeni ayırdık. Çıkışta ters dönüşümle diğer bileşenleri ikinci dereceye kadar geri kurduk.
+
+$W_0=A$, $W_1=B$ ve $W_3$ hızlı dönen kipin yavaş genliği olsun. Artık bunlar düzeltilmiş koordinatlardır. $D_i=\sum_{j=0,1,3}d_{ij}|W_j|^2$ tanımıyla tutulan sistem
+\begin{equation}
+ i\dot A=c_0\bar A B-AD_0,\quad
+ i\dot B=-\delta B+c_1 A^2-BD_1,\quad
+ i\dot W_3=-W_3D_3 .
+ \label{an:three}
+\end{equation}
+Burada $|W_3|$ ve $I$ sabittir. $\nu_j=d_{1j}-2d_{0j}$, $\alpha=\delta+\nu_0I+\nu_3|W_3|^2$, $\beta=(\nu_1+r_0\nu_0)/2$ yazılırsa $J=2c_1\operatorname{Re}(\bar A^2B)-\alpha n-\beta n^2$ de sabit kalır. $\dot n$'nin sanal kısma bağlı ifadesiyle birlikte
+\begin{equation}
+ \dot n^2=P(n,\xi)=4c_1^2 n(I+r_0n)^2-(J+\alpha n+\beta n^2)^2
+ \label{an:poly}
+\end{equation}
+elde edilir. Başlangıç verisi, $I$, $J$ ve $\alpha$ üzerinden polinoma girer.
+
+On iki kipte $\xi=0{,}004$ için başlangıçtaki frekans farkına üç katkı sırasıyla $-1{,}761\times10^{-5}$, $-9{,}60\times10^{-8}$ ve $-8{,}356\times10^{-5}$ oldu. Etkin fark $0{,}00079562$'den $0{,}00069435$'e iner. En büyük katkı hızlı kipten gelir ve indirgenmiş polinomun iki ara gerçek kökünü ortadan kaldırır.
+
+\begin{table}[htbp]\centering\small
+\caption{Aynı düzeltilmiş başlangıçla \eqref{an:poly}'de birbirini izleyen kökler arasında $\int dn/\sqrt{P}$ hesabı. Süreler $T_+$ birimindedir. Son sütun büyük başlangıç içindir.}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Tutulan faz kaymaları & $\xi=0{,}001$ & $\xi=0{,}004$ & Gerçek kök sayısı\\\midrule
+Yok &175,33&217,66&3\\
+Yalnız 0 ve 1 &175,59&248,92&4\\
+0, 1 ve 3 &176,71&861,52&2\\\bottomrule
+\end{tabular}
+\end{table}
+
+Küçük başlangıçta $1056\,T_+$ boyunca en büyük bağıl $S$ farkı $0{,}000495$'in altındadır. Büyük başlangıçta $384\,T_+$'a kadar öngörülen ve gözlenen tepe $S$ değerleri $1{,}39725$ ve $1{,}49223$ oldu. Birinci pozitif kipin en büyük payları ise $\%23{,}945$ ve $\%28{,}189$ idi. Karşılaştırmayı bağıl norm farkı $\%10$'u, pay farkı 5 yüzde puanını veya üç genliğin normu $0{,}10$'u ilk aştığında kestik. İlk aşım $\tau=402{,}6875$ anında pay farkında görüldü. Bu yüzden tablodaki $861{,}52$ yalnız biçimsel bir dönüm zamanıdır. Erken dönüşün kaybı indirgenmiş modelin bir sonucudur. Bu hesap çok kipli büyümenin nedenini belirlemez ve geç dönüşün zamanını güvenilir biçimde vermez.

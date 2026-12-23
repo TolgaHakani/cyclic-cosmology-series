@@ -1,0 +1,252 @@
+\section{Dynamics of the internal geometry}\label{model:geometry}
+
+Prescribing the oscillation of a surface lets us identify the frequencies at which a field on it grows. To determine what force restores the surface, we treated its shape as a dynamical variable as well. At this stage we tested the equations at two levels. First we evaluated the six-dimensional action on a selected set of profiles. We then examined how closely these profiles satisfy the six-dimensional initial constraints point by point.
+
+\subsection{Fixed target geometry and a finite-amplitude profile}
+
+We take the equatorial radius as the unit of length. Along a meridian from pole to pole, let $0\leq\chi\leq\pi$, $R=\sin\chi$, $J(\chi)=\sqrt{1+63\sin^2\chi}$ and $d\ell=J\,d\chi$. This describes the $8{:}1$ equilibrium shape of the ellipsoid of revolution. We write $X^\prime=dX/d\ell$. For the warp factor $W$, the conditions $W'=\kappa_W R$, $W(0)=0.8$ and $W(\pi)=1.2$ give $\kappa_W=0.4/\int R\,d\ell$. We denote the internal Gaussian curvature by $\mathcal K=-R''/R=64/J^4$ and the curvature parameter of the external space by $K$.
+
+We use the Einstein–sigma action and target metric of Paper 94 \cite{H94},
+\begin{equation}\label{model:six}
+\begin{aligned}
+\frac{S_6}{M_6^4}
+ &=\int d^6x\,\sqrt{-g_6}\left[
+ \frac{\mathcal R_6}{2}
+ -\frac{F(\Phi^1)}{2}\gamma_{ab}(\Phi)\,\partial\Phi^a\!\cdot\!\partial\Phi^b
+ -V(\Phi^1)\right],\\
+d\gamma^2&=J(f)^2df^2+\sin^2 f\,d\varphi^2
+\end{aligned}
+\end{equation}
+With $A_W=W'/W$ and $D_R=R'/R$, our choice for the equilibrium solution is
+\begin{equation}\label{model:fv}
+ F=\mathcal K-2A_WD_R+3A_W^2,\qquad
+ V=-4A_WD_R-6A_W^2
+\end{equation}
+We hold the two functions defined in terms of $\chi$ fixed throughout the evolution and evaluate them in the field equations at the current value of the map $f$. Reconstructing the theory for each new surface would prevent us from measuring the restoring force.
+
+To check the sign of the sigma-model kinetic coefficient, take $z=|\cos\chi|$ and $c=8$. Since $A_W D_R=\kappa_W\cos\chi/(WJ)$, $W\geq0.8$ and $J\leq c$,
+\[
+ F\geq\frac{1}{c^2}\left(1-\frac{2\kappa_W M}{0.8\,c^2}\right)
+ \simeq0.01239186,\qquad
+ M=\max_{0\leq z\leq1}zJ^3=\frac{3\sqrt3\,c^4}{16\sqrt{c^2-1}}.
+\]
+The smallest sampled value of $F$ was $0.018234$. In the static comparison we constructed separate functions $F,V$ for each aspect ratio. Going from the sphere to surfaces with $c=2,4,8$ reduced the lowest axisymmetric scalar eigenvalue from $0.103232$ to $0.038001$, $0.011032$ and $0.002892$, respectively. The first eight eigenvalues on the sphere agreed with earlier results to within $1.5\times10^{-13}$. The dynamical calculation uses only the fixed theory constructed for $c=8$.
+
+We retain $k$ modes homogeneous in the external space and axisymmetric on the internal surface. Each of the profiles $p,\sigma,\Xi$ has an expansion of the form $p=\sum_{i=0}^{k-1}p_i(\chi)Q_i(t)$. The field displacement along the meridian is $\Xi$. We choose the continuation
+\begin{equation}\label{model:family}
+\begin{aligned}
+ ds_6^2&=W^2 e^{2p} ds_4^2+e^{2u}d\ell^2+R^2e^{2\nu}d\varphi^2,\\
+ u&=-p+\sigma,\qquad \nu=-p-\sigma,\qquad
+ \Phi=(f,\varphi),\qquad f=\chi+\Xi/J(\chi),\\
+ F\Xi_i&=-2p_i'+\sigma_i'-4A_Wp_i+2(A_W+D_R)\sigma_i
+\end{aligned}
+\end{equation}
+The last line follows from the linear momentum constraint. Extending this profile family to finite amplitude is an additional choice. The two internal coordinates describe a single surface. We did not require that surface to remain exactly ellipsoidal during oscillation.
+
+\subsection{Kinetic metric, potential and shape observables}
+
+Let $M_4^2=2\pi M_6^4\int W^2R\,d\ell=1$ and
+$\langle X\rangle=\int W^2R X\,d\ell/\int W^2R\,d\ell$. The identity $2p+u+\nu=0$ keeps the coefficient of the four-dimensional Einstein term constant. After removing total derivatives in the external coordinates, the geometry contributes $-2\langle(\partial p)^2\rangle-\langle(\partial\sigma)^2\rangle$. Substituting $\partial f/\partial Q_i=\Xi_i/J(\chi)$ in the sigma term gives
+\begin{equation}\label{model:action}
+\begin{aligned}
+ \mathcal L_4&=\mathcal R_4/2-G_{ij}(Q)\,\partial Q_i\!\cdot\!\partial Q_j/2-U(Q),\\
+ G_{ij}(Q)&=\left\langle 4p_i p_j+2\sigma_i\sigma_j+
+ F(f)\frac{J(f)^2}{J(\chi)^2}\Xi_i\Xi_j\right\rangle
+\end{aligned}
+\end{equation}
+Write $\alpha=A_W+p'$, $\beta=u'$, $d=D_R+\nu'$ and
+$P=\mathcal K-2D_R\nu'-(\nu')^2-\nu''+\beta d$. The spatial contribution $\rho_\sigma$ of the field and the full potential on the profile family are given by
+\begin{equation}\label{model:pot}
+\begin{aligned}
+ \rho_\sigma&=\frac{F(f)}{2}\left[e^{-2u}J(f)^2(f')^2+
+ e^{-2\nu}\frac{\sin^2 f}{R^2}\right]+V(f),\\
+ \frac{\mathcal R_{\rm stat}}{2}
+ &=e^{-2u}\left[P-4\big(\alpha'+(d-\beta)\alpha\big)-10\alpha^2\right],\\
+ U(Q)&=\left\langle W^2 e^{2p}\left(\rho_\sigma-\mathcal R_{\rm stat}/2\right)\right\rangle
+\end{aligned}
+\end{equation}
+We used this potential for time integration. To remove numerical residuals at equilibrium we used $U(Q)-U(0)-\nabla U(0)\cdot Q$ and evaluated the kinetic metric as $\mathbf 1+G(Q)-G(0)$. The error due to retaining a finite number of profiles remains.
+
+We measured the internal area ratio as $\mathcal A=\int R e^{-2p}d\ell/\int R\,d\ell$. This measure contains no factor of $W^2$. The effective aspect ratio $c_{\rm eff}$ is that of the ellipsoid of revolution with the same ratio of pole-to-pole meridian length to equatorial radius. We measure shape changes by $d_j=\partial_{Q_j}\ln c_{\rm eff}|_0$. For modes normalized to $G(0)=\mathbf 1$, we have $\nabla^2U(0)=\operatorname{diag}(\lambda_i)$ and $\omega_i=\sqrt{\lambda_i}$. At basis degree 160 the maximum component errors in the metric and Hessian identities were $6.93\times10^{-13}$ and $2.34\times10^{-12}$, respectively.
+
+\begin{table}[!htb]
+\centering
+\caption{Contributions of the first three internal modes to two geometric measures near equilibrium. We chose the signs so that mode zero increases the area and the other modes increase the embedded height ratio.}\label{model:modes}
+\begin{tabular}{crrr}
+\toprule
+$i$ & $\lambda_i$ & $d_i$ & $\partial_{Q_i}\ln\mathcal A|_0$\\
+\midrule
+0 & $0.00289229$ & $0.067583$ & $1.027081$\\
+1 & $0.05600497$ & $0.354371$ & $-0.008723$\\
+2 & $0.07819203$ & $1.143333$ & $-0.022200$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{model:modes} shows why area and shape must be tracked separately. For example, the shape derivative for mode two is about 17 times that for mode zero. The absolute area derivative, in turn, is about 46 times as large for mode zero. This distinction allows energy supplied to a shape mode to produce a large change in area through another mode.
+
+\subsection{Two regimes distinguished by the sign of expansion in flat space}
+
+Let $v=\dot Q$, $H=\dot a/a$, $J_v=v^{\mathsf T}Gv$ and
+$\Gamma_i[v,v]=(\partial_jG_{im}+\partial_mG_{ij}-\partial_iG_{jm})v_jv_m/2$. For flat external spatial sections without additional sources, we obtain
+\begin{equation}\label{model:flat}
+\begin{aligned}
+ G(\dot v+3Hv)+\Gamma[v,v]+\nabla U&=0,\qquad
+ E=U+J_v/2=3H^2,\\
+ \dot H&=-J_v/2,\qquad \dot E=-3HJ_v
+\end{aligned}
+\end{equation}
+The last identity follows by contracting the first equation with $v$. Here $E$ is the four-dimensional energy density of the internal modes. The energy per unit comoving volume is $a^3E$.
+
+\textbf{Local result.}
+For fixed finite $k$, suppose $G$ is smooth and positive definite, $U(0)=0$, $\nabla U(0)=0$ and $\nabla^2 U(0)>0$. Take a small ball in which the center is the only critical point. Choose an energy below the minimum potential on the boundary, and take the component of the closed energy sublevel set containing the center. A lower bound on $G$ also bounds the velocities, so this set is compact in $(Q,v,H)$. On the expanding branch $\dot E\leq0$ prevents escape. The energy $E$ is constant on the limit set, where $H=0$ is possible only at the center. For $H>0$, the condition $\dot E=0$ requires $v=0$, and remaining there further requires $\nabla U=0$. Hence the solution approaches the center. On the contracting branch, $H\leq H_0<0$ and $E\geq E_0>0$, so the same argument rules out remaining in the small compact set indefinitely.
+
+Moreover, a smooth periodic solution of the full reduced system requires
+\begin{equation}\label{model:nocycle}
+ 0=H(T)-H(0)=-\frac12\int_0^T J_v\,dt
+\end{equation}
+If $G>0$, then $v$ vanishes at all times and $H$ is constant. Requiring $a(T)=a(0)$ also forces $H=0$. Under these assumptions the flat branch admits no nontrivial full cycle. An individual internal observable can still return to its previous value.
+
+\textbf{Energy barrier and time scales.}
+Varying only the area mode gave a potential maximum of $5.43955\times10^{-4}$. Solving $\nabla U=0$ with 24 modes gave a saddle whose Hessian has one negative eigenvalue. At the saddle we found $U_{\rm ey}=3.02218\times10^{-4}$ and $\mathcal A_{\rm ey}=2.71970$. The saddle energy is 44.44\% lower. We have not shown that this saddle gives the lowest of all possible barriers.
+
+Take $Q(0)=0$, $v_j(0)=\varepsilon\omega_j/d_j$ and all other velocities zero. The linear period $T_j=2\pi/\omega_j$ sets the time unit. For $j=1$ and $\varepsilon=0.05$ we found $E_0=5.57468\times10^{-4}>U_{\rm ey}$. In the expanding 24-mode solution the energy dropped below the saddle value after $0.588\,T_1$. Over $80\,T_1$ the largest sampled $\mathcal A$ was $1.171345$ and its final value was $0.99670$. The ratio $E/E_0$ ended at $5.09\times10^{-4}$ with $a/a_0=12.9517$. We do not assume that these numerical initial data lie in the small set used in the local proof.
+
+In a control run with the external metric fixed and the Friedmann constraint removed, the energy remained constant. With $Y$ the negative direction at the saddle, the trajectory crossed the plane $[G(Q_{\rm ey})Y]^{\mathsf T}(Q-Q_{\rm ey})=0$ at $3.717\,T_1$. When the minimum value of $\partial_\chi f$ fell to $0.1$ at $4.983\,T_1$, we stopped the calculation at $\mathcal A=5.0095$. In a control run with the same energy supplied entirely by the initial displacement, the corresponding times were $3.956$ and $5.485\,T_1$. We chose the stopping criterion to monitor regularity of the map. We detected no physical singularity in this calculation.
+
+In a scan that included resolution checks, all 36 expanding runs reached the scheduled end time. Of the 36 runs with a fixed metric, 31 reached it. All five early stops occurred for $j=1$, $\varepsilon=0.05$ at $k=6,8,12,16,24$. The three-mode truncation of the same case ran for $80\,T_1$. A low mode count can therefore miss the stopping event. The maximum value of $|3H^2-E|/E_0$, or of $|E-E_0|/E_0$ for a fixed metric, stayed below $1.80\times10^{-8}$.
+
+We solved the contracting branch with separate initial data. All 33 runs reached $E\geq U_{\rm ey}$, but only 23 crossed the corresponding plane. For example, with 24 modes, $j=1$, $Q_1(0)=0.01/d_1$ and the internal modes initially at rest, the energy condition was met after $6.866\,T_1$ and the plane was crossed after $8.537\,T_1$. In the nearly harmonic limit with slow contraction, the period average gives $\langle J_v\rangle_t\simeq E$, hence $E\simeq E_0(a/a_0)^{-3}$. This yields $t_{\rm ey}\simeq 2(1-\sqrt{E_0/U_{\rm ey}})/(3|H_0|)$. With six modes at $\varepsilon=0.001$, the predictions for $j=1,2$ were $89.62$ and $294.33$ periods, respectively. Direct integration gave $89.66$ and $294.57$ periods.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{sekil1.pdf}
+\caption{First five periods for the same internal initial data. Expansion lowers the internal energy below the saddle value before the area ratio $\mathcal A$ reaches large values. At fixed external scale factor the calculation ends at the regularity cutoff.}\label{fig:genis}
+\end{figure}
+
+\subsection{Three comparisons in the search for resonance}
+
+\textbf{Driving by a single internal mode.}
+For these profiles $B_{ijm}=\partial_m G_{ij}(0)$ is fully symmetric. Removing the linear part of the kinetic metric by the transformation $Q_i=q_i-B_{ijm}q_jq_m/4+O(\|q\|^3)$ gives the cubic potential tensor
+\[
+ C_{ijm}=\partial_i\partial_j\partial_m U(0)
+ -(\lambda_i+\lambda_j+\lambda_m) B_{ijm}/2
+\]
+For example, we found $C_{000}/2=-0.00488424$. Retaining only a diagonal drive, we tested $\ddot y_i+[\lambda_i+C_{iij}(\varepsilon/d_j)\cos(\Omega t)]y_i=0$ in 12 cases. None of the natural driving frequencies fell in the first Mathieu band. For $j=1$, $i=0$, $\varepsilon=0.05$ the band extended from $0.09318$ to $0.12112$, whereas $\omega_1=0.23665$. Tuning the drive artificially to $2\omega_0=0.10756$ gave a one-period amplitude multiplier of $1.503$.
+
+In a separate control we modified $U$ by adding $\gamma(\ln\mathcal A)^4/4$. This term preserves the first three derivatives at equilibrium. For $\gamma=0.0006$ and $0.0024$, all expanding and fixed-metric runs with 6, 8 and 12 modes reached $80\,T_1$. The two peak area ratios with a fixed metric and 12 modes were $2.116$ and $2.143$, respectively. We have not derived a local six-dimensional source for this term, which depends on the total area. We omit it from subsequent calculations.
+
+\textbf{Externally driven probe field.}
+On a surface with zero shift and prescribed aspect ratio $8[1+\varepsilon\cos(\Omega t)]$, the first two modes of a massless scalar field with odd equatorial parity had frequencies $\varpi_1=0.233887$, $\varpi_2=0.626560$. These are distinct from the Einstein–sigma frequencies defined by Table~\ref{model:modes}. With twenty spatial modes and $\varepsilon=0.05$, we compared a Fourier expansion in time with direct integration over one period. The full band widths near $2\varpi_1$, $\varpi_1+\varpi_2$ and $(\varpi_1+\varpi_2)/2$ were $3.032\times10^{-4}$, $4.336\times10^{-4}$ and $2.580\times10^{-6}$, respectively. For the last band we obtained $0.43073675<\Omega<0.43073934$. The indices of the two matching temporal harmonics differ by two, so the leading coupling appeared at second order. For weak driving the width scaled as $0.0010259\,\varepsilon^2$. Sampling only at the nominal frequencies would have missed all three bands.
+
+\textbf{Matching to the earlier external modes.}
+We also built a single-field periodic background from the lowest internal mode and repeated the phase scan for the original 13 external modes. In this separate calculation we expanded the meridional displacement in arc length and redetermined the sources. As the period increased from $19.465$ to $116.850$, the angles per cycle increased by 0.74\% to 5.14\%. The frequencies per unit time on the principal branch therefore decreased. At $\mathcal I\leq10^{-10}$ with zero phase tolerance and degree at most eight, none of the original ten candidates remained. The 69 new candidates had 133 pairwise and nine triple intersections. Of 125 maximal groups, 120 admitted positive linear weights. The remaining five groups share the row $\theta_{\rm H}-5\theta_{2-}-\theta_{10-}$. Its signed action direction $-e_{\rm H}-5e_{2-}-e_{10-}$ cannot be orthogonal to any positive weight vector. Here $\mathrm H$ labels the external homogeneous mode. Without the coefficient of this seventh-degree term we cannot interpret this obstruction as physical growth.
+
+\subsection{Local checks of the six-dimensional constraints}
+
+For flat external spatial sections, lapse $N=We^p$ and zero shift, the five-dimensional spatial scalar curvature and the Hamiltonian and meridional momentum constraints are
+\begin{equation}\label{model:local}
+\begin{aligned}
+ \mathcal R_5/2&=e^{-2u}[P-3(\alpha'+(d-\beta)\alpha)-6\alpha^2],\\
+ C_H&=\mathcal R_5/2-\rho_\sigma+
+ \frac{3H^2-2\dot p^2-\dot\sigma^2-F(f)J(f)^2\dot f^2/2}{N^2},\\
+ N C_M&=-3\dot p'-\dot\nu'+(3\dot u+\dot\nu)\alpha+
+ (\dot u-\dot\nu)d-F(f)J(f)^2 f'\dot f
+\end{aligned}
+\end{equation}
+The goal is to satisfy $C_H=C_M=0$ at each point. Equation~\eqref{model:flat} requires only $\langle N^2C_H\rangle=0$. For instance, at the equilibrium shape with only $v_j$ nonzero, we have $2N^2 C_H=(1-4p_j^2-2\sigma_j^2-F\Xi_j^2)v_j^2$. Mode normalization makes the average of the factor in parentheses vanish. Its local values are generally nonzero.
+
+Keep the initial shape and velocities of the internal geometry fixed. Denote the second-order contributions to $C_H$ and $NC_M$ by $C_2,M_2$. Using $V'=4A_W F$, the change in $f$ contributes $-(W^4RFJ\,\delta f)'/(W^4R)$ to the Hamiltonian constraint. The corrections
+\begin{equation}\label{model:repair}
+ \delta f(\ell)=\frac{\int_0^\ell W^4 R C_2\,ds}{W^4RFJ},\qquad
+ \delta\dot f=\frac{M_2}{FJ}
+\end{equation}
+therefore cancel both residuals at this order. The averaged constraint makes the numerator vanish at the second pole. We then iteratively corrected $\dot f$ using the momentum equation, $H^2$ using the average and $f$ using the remaining Legendre components.
+
+We tested 30 initial states covering two modes, three phases and five amplitudes on a separate grid of 917 points. The maxima of $|C_H|$ and $|NC_M|$ were $4.58\times10^{-12}$ and $1.39\times10^{-17}$, respectively. The minimum $\partial_\chi f$ was approximately $0.80546$. We also compared the time derivative of $\delta f$ along the linear harmonic motion with $\delta\dot f$. At phase $\pi/4$, $\varepsilon=0.0025$ and basis degree 240, the relative discrepancies after extrapolation for $j=1,2$ were $3.16\times10^{-10}$ and $3.21\times10^{-9}$, respectively. The corrected data lie outside the family~\eqref{model:family}. This calculation on a single slice leaves both the six-dimensional evolution and the local constraints for the curved external space below unsolved.
+
+\section{A periodic orbit with external curvature and sources}\label{model:closed}
+
+\subsection{Terms that allow a return}
+
+What can balance the integral of fixed sign in~\eqref{model:nocycle}? In the four-dimensional effective model we introduced positive external spatial curvature $K$. We also added a domain-wall fluid with pressure $-2r/3$ and a negative potential. These sources and the following choice of coupling are additional model assumptions. The coefficient vector $\boldsymbol\ell$ is distinct from the internal length coordinate.
+\begin{equation}\label{model:sources}
+\begin{aligned}
+ r&=D\,e^{g\cdot Q}/a,\qquad L=\Lambda e^{\boldsymbol\ell\cdot Q},
+ \qquad D>0,\quad \Lambda<0,\\
+ g_i&=\frac{\langle W p_i\rangle}{\langle W\rangle},\qquad
+ \ell_i=2\frac{\langle W^2 p_i\rangle}{\langle W^2\rangle}.
+\end{aligned}
+\end{equation}
+We use the homogeneous equations of motion together with the Friedmann constraint,
+\begin{equation}\label{model:system}
+\begin{aligned}
+ \dot a&=Ha,\qquad \dot Q=v,\qquad
+ \dot H=K/a^2-J_v/2-r/6,\\
+ G(\dot v+3Hv)&+\Gamma[v,v]+\nabla U+rg+L\boldsymbol\ell=0,\\
+ 3(H^2+K/a^2)&=E+r+L
+\end{aligned}
+\end{equation}
+Since $\dot r=r(g\cdot v-H)$ and $\dot L=L\boldsymbol\ell\cdot v$, we obtain
+\begin{equation}\label{model:balance}
+ \dot E=-3HJ_v-(rg+L\boldsymbol\ell)\cdot v,\qquad
+ \frac{d(E+r+L)}{dt}=-3HJ_v-Hr.
+\end{equation}
+The last expression equals the derivative of the left-hand side of the Friedmann constraint. There is no need to divide by $H$ at turning points or to reverse its sign by hand. A full period requires $\langle K/a^2\rangle_t=\langle J_v/2+r/6\rangle_t$. This average condition alone does not ensure that all internal modes return together.
+
+\subsection{Two turning points and four examples}
+
+We chose $Q_j(0)=A=\varepsilon/d_j$, $\mu=\omega_j^2A^2/6$, $K=\zeta\mu$, $a(0)=1$, $H(0)=0$ and $v(0)=0$. The parameter $\varepsilon$ labels the linear shape contribution from a single component. The initial constraint gives
+\begin{equation}\label{model:shot}
+ D=[3K-U(Q(0))-\Lambda e^{\boldsymbol\ell\cdot Q(0)}]e^{-g\cdot Q(0)}
+\end{equation}
+We determined the remaining $k-1$ positions, $\Lambda$ and $T$ by imposing $v(T/2)=0$ and $H(T/2)=0$. Time reversal changes the signs of $v$ and $H$ together. Uniqueness of the solution makes the second half the time reverse of the first. We also checked closure by integrating forward through the full period.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Periodic solutions with twelve internal modes. Here $T$ is the period in model time and $\rho$ is the spectral radius of the return matrix on the section. In case D we set $g=\boldsymbol\ell=0$.}\label{model:four}
+\begin{tabular}{@{}ccr r l r r@{}}
+\toprule
+Case & $j$ & $\varepsilon$ & $\zeta$ & Coupling & $T$ & $\rho$\\
+\midrule
+A & 1 & $0.001$ & 800 & On & $26.59688$ & $\simeq1$\\
+B & 1 & $0.010$ & 80 & On & $27.29691$ & $1.059056$\\
+C & 2 & $0.010$ & 800 & On & $23.03565$ & $1.286564$\\
+D & 1 & $0.010$ & 800 & Off & $26.78108$ & $\simeq1$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We discarded the first shooting solution for B at $\zeta=800$ because its period was nearly zero. The curvature also differs between B and D, so we cannot attribute their difference to coupling alone. The four selected examples in Table~\ref{model:four} do not measure the probability of instability.
+
+For C we found $A\simeq0.00874636$, $\mu\simeq9.96933\times10^{-7}$ and
+\begin{equation}\label{model:C}
+ 10^3(K_C,D_C,\Lambda_C)\simeq
+ (0.797546325819,\ 4.825038441873,\ -2.434681238040)
+\end{equation}
+Through two phases of expansion and two of contraction over one period, $a$ varied only between $0.99999799$ and $1.00000848$. The integral of the term $-3HJ_v$ in~\eqref{model:balance}, in units of $E_0$, was $-4.391\times10^{-5}$ during expansion and $+4.391\times10^{-5}$ during contraction. In the same units, direct work by the sources was $-2.10\times10^{-13}$, and the final relative energy change was $-1.57\times10^{-12}$. This balance is consistent with the time symmetry sought.
+
+\subsection{Return to the section and splitting of the multipliers}
+
+We used $x=Q/A$, $z=v/(A\omega_j)$, $b=\ln a$, $h=\omega_jH/\mu$ and $\tau=\omega_jt$. At fixed $K,D,\Lambda$ we recorded crossings of the section $z_j=0$ in the same direction. When the constraint can be solved for $x_j$, there are $2k$ free variables. If $\mathcal F$ denotes the scaled flow and $Y$ a perturbation at fixed time, the projection that accounts for the shift in the crossing time is
+\begin{equation}\label{model:section}
+ Y_\Sigma=Y-\mathcal F\frac{Y_{z_j}}{\mathcal F_{z_j}},
+ \qquad \mathcal F_{z_j}\ne0
+\end{equation}
+Let $\mathcal R$ denote the reduced return matrix. The central differences and the variational equations used the same force routine. For the latter method we obtained the coefficients of the variational equations by Fourier interpolation on 43 and 85 time nodes. Across B and C the largest difference in $\rho$ between direct differencing and the 85-node solution was $5.17\times10^{-7}$.
+
+In the family with $j=2$ and $\zeta=800$, the arguments of two multipliers approached $0.825$ radians. From these multipliers $m_1,m_2$ we computed
+\[
+ \Delta=\big[(m_1+m_1^{-1})-(m_2+m_2^{-1})\big]^2
+\]
+The values of $\varepsilon$ at which the real part changed sign for $k=4,6,12$ were $0.008678586$, $0.008677585$ and $0.008677590$, respectively. At $10^{-6}$ below the last value, we used the reduced symplectic form $J_\Sigma$ to evaluate $\operatorname{Im}(w^\dagger J_\Sigma w)$ for the two eigenvectors associated with multipliers on the unit circle. The signs were opposite. At $10^{-6}$ above the transition, the moduli were $1.006880$ and $0.993167$. These findings are consistent with a collision of modes of opposite Krein signature. For each $\varepsilon$ we redetermined $K,D,\Lambda$. This transition therefore cannot serve as a safe amplitude bound for fixed sources.
+
+\subsection{Geometric signatures of growth}
+
+One growing multiplier in C was $m\simeq0.847548+0.967941\,\mathrm i$. For the projection $c_n$ of the perturbation onto the corresponding left eigenvector, the linear prediction is $|c_n/c_0|=|m|^n$. We added perturbations of $\pm2\times10^{-5}$ times the real part of the unit right eigenvector and solved the constraint again for $x_j$. After twenty returns, the prediction for B was $3.15049$ and the measurements were $3.15047$ and $3.15048$. For C the corresponding values were $154.39393$, $154.39468$ and $154.39200$. The relative energy changes in C were only about $\pm6.147\times10^{-6}$.
+
+We tested for the same growth in the internal area, the meridian length and the area integral of squared Gaussian curvature. The total curvature is $4\pi$ for this topology and is insensitive to changes in shape. For each observable $X$ we used two initial phases and both signs of the perturbation to define
+\begin{equation}\label{model:geom}
+ b_n^X(\phi)=\frac12\ln\frac{X_n(+\delta,\phi)}{X_n(-\delta,\phi)},\qquad
+ B_n^X=\sqrt{b_n^X(0)^2+b_n^X(\pi/2)^2}
+\end{equation}
+The opposite signs cancel even powers. The two phases give the amplitude of the rotating linear response. All three observables yielded $B_{20}^X/B_0^X\simeq154.3943$. For example, the relative response of the internal area increased from $4.655\times10^{-9}$ to $7.187\times10^{-7}$. This ratio traces the same growing mode pair in three observables. After twenty returns the surface itself remains very close to the reference surface.

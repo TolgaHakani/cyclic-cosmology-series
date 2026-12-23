@@ -1,0 +1,15 @@
+\textbf{İş ve hareket denklemlerinin iki fazda birlikte çözümü.}
+Kayıt aralığının iş hesabına etkisini ayırmak için aynı $N_0$ ile başlayan $0$ ve $\pi$ fazlarını $32$ iç kipte yeniden çözdük. \eqref{extra:work} içindeki beş integrali başlangıçta sıfır olan değişkenler olarak ekledik. Her birinin türevini DOP853'ün ara aşamalarında doğrudan durumdan hesapladık. Bağıl toleransı $5\times10^{-10}$, mutlak toleransı hareket için $5\times10^{-13}\xi$, iş için $10^{-15}$ seçtik. İlk andan sonra kısıta geri yansıtma yapmadık.
+
+\begin{table}[htbp]\centering\small
+\caption{İki fazda $1200\,T_+$ sonundaki değişimler. $\mathcal D_X$, tam dönemlerde $X$'in başlangıca göre değişimi ile \eqref{extra:work} uyarınca tümlediğimiz katkıların toplamı arasındaki en büyük mutlak farktır.}
+\label{extra:aug}
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+$\varphi$ & $10^6\Delta E$ & $10^6\Delta\rho_{\rm m}$ & $\mathcal D_E$ & $\mathcal D_{\rho_{\rm m}}$ & $\mathcal D_{3H^2}$\\\midrule
+$0$ & $+36{,}97915$ & $+286{,}25004$ & $1{,}18\times10^{-16}$ & $1{,}16\times10^{-16}$ & $2{,}72\times10^{-18}$\\
+$\pi$ & $-0{,}25585$ & $-35{,}79891$ & $1{,}04\times10^{-16}$ & $1{,}04\times10^{-16}$ & $1{,}94\times10^{-18}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+$N_0$ eşlense de $10^6 E(0)$ faz sırasıyla $0{,}69822$ ve $1{,}40821$ idi. Tablo~\ref{extra:aug} her çözümü kendi başlangıcıyla karşılaştırır. Her koşuda $T_+/16$ aralıklı $19\,201$ örnek aldık. İki koşu birlikte ele alındığında en büyük $|C_F|/(3\kappa)$ değeri $1{,}03\times10^{-13}$, önceki çözümlerle en büyük $|\Delta S|$ değeri $6{,}77\times10^{-8}$ oldu. İş integrali artık kayıt aralığına bağlı değildir. Tümlemeler aynı kuvvet kodunu kullandığından küçük farklar denklemlerin sayısal tutarlılığını sınar.

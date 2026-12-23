@@ -1,0 +1,54 @@
+\subsection{Can the omitted modes stay at zero?}\label{scope:k64}
+
+The close agreement of the last two peaks in Table~\ref{esik:tab} leaves the equations of the omitted modes untested. We rebuilt 64 internal profiles on the same grid. The first 32 profiles, their derivatives and the source coefficients agreed between the two cutoffs to within $10^{-12}$. We used $\iota z=(z,0)$ to extend the physical vectors $Q=Q_*+\Delta Q$ and $v$ by zeros. We kept each run's $a,H,K,D,\Lambda$ and evaluated $\dot v$ from the 32-mode equations \eqref{model:system} in model time. The internal residual at the extended state and its relative measure for index set $I$ are
+\begin{equation}\label{scope:res}
+\begin{aligned}
+ \mathcal D &= G_{64}\iota(\dot v+3Hv)+\Gamma_{64}[\iota v,\iota v]
+       +\nabla U_{64}+r g_{64}+L\boldsymbol\ell_{64},\\
+ d_I^2 &= \frac{\sum_j\|\mathcal D_I(t_j)\|_2^2}
+ {\sum_j\|G_{32}(t_j)(\dot v+3Hv)(t_j)\|_2^2}.
+\end{aligned}
+\end{equation}
+Indices refer to the internal profiles before mixing with the external scale.
+
+At zero phase and $\xi=0.004$ on the $150/384$ grid, the residual norm in the first 32 rows stayed below $2\times10^{-18}$ across all $19\,201$ samples. We found $d_{32:47}=0.02008$, $d_{48:63}=0.01399$ and $d_{32:63}=0.02448$, with both endpoints included. Initially the last 32 components of $-G_{64}^{-1}\mathcal D$ had norm $2.660\times10^{-6}$. These are the accelerations of the omitted modes if released at that instant. Setting their positions and velocities to zero thus leaves a nonzero acceleration.
+
+Using only the 51 records spaced by $24\,T_+$, we found $d_{32:63}=0.024884742$ and $0.024884743$ on the $150/384$ and $196/512$ grids, respectively. With the same sparse sampling on the first grid, the matched-$N_0$ run at phase $\pi$ gave $0.008817$. These ratios measure forcing in the omitted equations. The response depends on frequency and phase, so this calculation gives no upper bound on trajectory error or on modes beyond index 63.
+
+\textbf{Four separate short evolutions with 64 internal modes.}
+We started from the physical state recorded at four different times in the zero-phase 32-mode run with $\xi=0.004$. We reset the 32 added positions and velocities to zero at each start. With $K,D,\Lambda$ fixed, we advanced each state for $24\,T_+$ on the $150/384$ grid using DOP853 without constraint projection. We evaluated $S_{64\to32}$ on the external scale and the first 32 internal modes using the original equilibrium, $T_+$ and the value of $N_0$ at $\tau=0$.
+
+\begin{table}[!htb]\centering\small
+\caption{Column maxima over 385 samples per separate start at spacing $T_+/16$. Here $\Delta S=S_{64\to32}-S_{32}$ and $I=\{32,\ldots,63\}$.}\label{scope:local}
+\begin{tabular}{@{}crrrrr@{}}
+\toprule
+$\tau$ interval & $S_{32}$ & $S_{64\to32}$ & $10^6|\Delta S|$ & $10^6\|Q_I\|_2$ & $10^6\|v_I\|_2$\\\midrule
+0–24 & 1.054624 & 1.054624 & 0.544 & 0.324 & 0.643\\
+504–528 & 2.069104 & 2.069105 & 1.591 & 0.313 & 0.241\\
+624–648 & 8.240103 & 8.240071 & 39.693 & 3.159 & 1.028\\
+1152–1176 & 8.940067 & 8.940041 & 40.693 & 4.305 & 0.389\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the start at $\tau=504$, the first sample above $S=2$ occurred at $\tau=522.1875$ at both cutoffs. We checked the table, computed at relative and absolute tolerances $(2\times10^{-9},8\times10^{-15})$, by tightening both fourfold. The change in $S_{64\to32}$ stayed below $4.7\times10^{-12}$ and $|C_F|/(3\kappa)$ below $1.7\times10^{-13}$. In the final window the difference in shared state variables gave $\max N(\Delta Y)/N_0=1.139\times10^{-3}$. The scalar $|\Delta S|$ gives only a lower bound on this difference. These four local solutions cannot be joined into one trajectory. Each restart discards any motion the added modes might have accumulated earlier.
+
+\input{tam64}
+\input{momentum}
+\input{onar}
+\input{olcek}
+\input{yerelyogunluk}
+\input{korunum}
+\input{basinc}
+\input{kapsamson}
+\FloatBarrier
+\input{ornek}
+
+\textbf{A sufficient condition for all forward times.}
+Suppose the sources and gauge of the full six-dimensional theory are specified. Assume the evolution preserves the local constraints, is well posed for perturbations $\|Z\|<\rho$ of an equilibrium and continues while the solution stays in any smaller closed ball. Suppose that in this region, with $0<c\le C$ and integrable $h\ge0$,
+\[
+ c\|Z\|^2\le\mathcal L(t,Z)\le C\|Z\|^2,\qquad
+ \dot{\mathcal L}\le h(t)\mathcal L,\qquad
+ B^2=(C/c)\exp\!\left(\int_0^\infty h(t)\,dt\right).
+\]
+Then $B\|Z(0)\|<\rho$ implies $\|Z(t)\|\le B\|Z(0)\|$ for every $t\ge0$. Integration up to a first exit gives the same bound and precludes exit. We have no such functional for the full system. The quadratic part of \eqref{dallar:kisit} has both signs, and \eqref{an:finite} controls a finite interval at fixed cutoff.

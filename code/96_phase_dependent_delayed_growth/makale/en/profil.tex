@@ -1,0 +1,16 @@
+\textbf{Transferring the same coefficients to a second grid.}
+If insufficient spatial flexibility explains the discrepancies of the simple profiles, adding spatial degrees of freedom should reduce them. On each slice we fit $\sum_{j=0}^{d}b_jP_j(\cos\chi)$ to $Y$ on the $150/384$ grid by weighted least squares, with Legendre polynomials $P_j$. Without refitting, we compared this expansion to $Y$ at the same $\tau$ from a separate integration on the $196/512$ grid. For each diagnostic we first formed the ratio of norms on each slice and then took the maximum of the 51 ratios. The subscript $w$ denotes the reference weight and $\infty$ the largest absolute value on the second grid's nodes.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}\toprule
+Profile& $\max_\tau\|Y_d-Y\|_w/\|Y\|_w$&$\max_\tau\|Y_d-Y\|_\infty/\|Y\|_\infty$\\\midrule
+$1,W,W^2$ & 0.264337 & 1.75826\\
+$d=48$& 0.022797&0.67979\\
+$d=64$& 0.008310&0.25536\\
+$d=96$& 0.000641&0.02145\\
+$d=112$&0.000151&0.00526\\
+$d=128$&0.0000331&0.00119\\\bottomrule
+\end{tabular}
+\end{center}
+
+At $d=64$, only the weighted error fell below our chosen $1\%$ diagnostic level. At $d=112$ both measures did. These degrees do not establish minimality. Here $64$ is a polynomial degree. The underlying dynamics retains 32 internal modes. The second grid tests spatial resolution. Since each slice has its own fit, this procedure does not predict a different time.

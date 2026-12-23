@@ -1,0 +1,24 @@
+\subsubsection{The local momentum constraint with external curvature}\label{mom:curved}
+
+What additional momentum flux would a state satisfying the Friedmann constraint require in six dimensions? In \eqref{model:family} we take zero shift, lapse $\mathcal N=We^p$ and future unit normal $n=\mathcal N^{-1}\partial_t$. Let $h$ be the spatial metric and $D$ its connection. With the convention $k=\tfrac12\mathcal L_n h$, the external, meridional and azimuthal components of $k^A{}_B$ are
+\[
+ (k_x,k_\ell,k_\varphi)=\mathcal N^{-1}(H+\dot p,\dot u,\dot\nu).
+\]
+Write $G^{(6)}$ for the Einstein tensor. With $\alpha=\partial_\ell\ln(a\mathcal N)$ and $d=\partial_\ell\ln(Re^\nu)$, the Codazzi identity gives
+\begin{equation}\label{mom:codazzi}
+ G^{(6)}(n,\partial_\ell)=D_A k^A{}_\ell-\partial_\ell\operatorname{tr} k
+ =-3k_x'-k_\varphi'+3\alpha(k_\ell-k_x)+d(k_\ell-k_\varphi).
+\end{equation}
+The constant-curvature external metric is independent of $\ell$. Since $\mathcal N'/\mathcal N=\alpha$, the terms containing $H$ cancel. Thus the momentum equation in \eqref{model:local} retains its form at $K>0$.
+
+Let $B_\sigma=F(f)J(f)^2 f'\dot f$ and express the stress tensor $T_{\rm add}$ of all sources other than the sigma field in units of $M_6^4$. The reconstructed profiles satisfy the local momentum constraint only if
+\begin{equation}\label{mom:flux}
+ \mathcal D_\ell=\mathcal N G^{(6)}(n,\partial_\ell)-B_\sigma
+ =\mathcal N T_{\rm add}(n,\partial_\ell),\qquad
+ -T_{\rm add}(n,e^{-u}\partial_\ell)=-e^{-u}\mathcal D_\ell/\mathcal N.
+\end{equation}
+The last expression is the physical energy flux toward increasing $\ell$.
+
+For zero phase and $\xi=0.004$, we examined 51 states spaced by $24\,T_+$ in each of two 32-mode runs. We used the fixed reference weights in $\|X\|_w^2=\langle X^2\rangle$. On both grids the largest sampled $\|\mathcal D_\ell\|_w$ occurred at $\tau=1176$. The values on the $150/384$ and $196/512$ grids were $5.93124\times10^{-5}$ and $5.93125\times10^{-5}$, respectively. At this time the residual norm was about $13.83\%$ of $\|B_\sigma\|_w$ on both grids. The required physical flux had norm $6.519\times10^{-5}$ while $|C_F|/(3\kappa)<1.8\times10^{-13}$. As controls we evaluated each state with $v=0$ and separately with $Q=0$. In the latter case the linear momentum identity applies. Both controls gave a maximum $|\mathcal D_\ell|$ below $6\times10^{-16}$.
+
+Thus if the added sources carry zero meridional flux, the recorded profiles cannot directly serve as six-dimensional data on these slices. Equation~\eqref{model:sources} leaves the local flux unspecified. Computing the required flux does not establish a consistent source or a full evolution.

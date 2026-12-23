@@ -1,0 +1,38 @@
+\subsubsection{Can the same source be conserved at nearby times?}\label{loc:localtest}
+Splitting a required density into two parts on a slice may be straightforward. The stronger question is whether the source can be conserved in a time neighborhood with the same pressure laws. Connecting successive, independently corrected slices as if they belonged to one solution cannot answer this question. Instead we derive a local condition necessary for \emph{any smooth extension} through a single slice.
+
+\begin{on}[Compatibility for separately conserved sources without flux]\label{loc:beta}
+Consider the geometry of \eqref{model:family} with $\mathcal N=We^p>0$ on the connected interior. Assume zero shift and zero material flux in a time neighborhood. Each extra component has a diagonal, separately covariantly conserved stress tensor, smooth nowhere vanishing density, external pressure $w_x\rho$ and equal internal pressures $\beta\rho$. Let $w_x,\beta$ be constant, with $w_x=-2/3$ or $-1$. Assume commuting mixed derivatives and spatial variation of both $\mathcal N$ and $\dot p$ on the slice. Then
+\begin{equation}\label{loc:branch}
+ (\beta+1)(2\beta+1-3w_x)=0 .
+\end{equation}
+For the first component the profile $\mathcal N^2\rho$ is constant or proportional to $\mathcal N$. For the second it is constant or proportional to $\mathcal N^2$.
+\end{on}
+\begin{proof}
+The local external scale is $a\mathcal N$. The two internal logarithmic rates sum to $-2\dot p$. The time and meridional components of $\nabla_A T^A{}_B=0$ therefore give
+\[
+ \begin{aligned}
+ \partial_t\ln|\rho|&=-3(1+w_x)H-(1+3w_x-2\beta)\dot p,\\
+ \beta\partial_\ell\ln|\rho|
+ &=-(1+4\beta-3w_x)\partial_\ell\ln\mathcal N .
+ \end{aligned}
+\]
+The meridional derivative of the azimuthal scale factor drops out of the second equation because the internal pressures agree. This equation excludes $\beta=0$. Comparing $\beta$ times the meridional derivative of the first equation with the time derivative of the second gives the left side of \eqref{loc:branch} times $\partial_\ell\dot p$ equal to zero. The latter factor cannot vanish identically. Finally $\mathcal N^2\rho\propto\mathcal N^{2-(1+4\beta-3w_x)/\beta}$, giving exponents $\{0,1\}$ and $\{0,2\}$, respectively.
+\end{proof}
+
+\textbf{Testing the four branches directly.}
+On each of the 50 slices corrected by \eqref{mom:scale} on either grid, the range of nodal values of $\dot p$ exceeded $4.08\times10^{-5}$. Imposing the means for two sources with external pressures $-2\rho/3$ and $-\rho$, respectively, leaves
+\[
+ Y_{jm}=r\frac{\mathcal N^j}{\langle\mathcal N^j\rangle}
+       +L\frac{\mathcal N^m}{\langle\mathcal N^m\rangle},
+ \qquad j\in\{0,1\},\quad m\in\{0,2\}.
+\]
+We report $100\|Y-Y_{jm}\|_w/\|Y\|_w$. The last column allows free coefficients in the span of $1,\mathcal N,\mathcal N^2$. This basis uses the evolving $\mathcal N$ in place of the earlier $W$.
+\begin{center}\small
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+$\tau$ & $(0,0)$ & $(0,2)$ & $(1,0)$ & $(1,2)$ & Free fit\\\midrule
+648 &42.36&31.96&60.17&39.27&26.85\\
+1176&5.97&13.98&25.90&9.55&3.78\\\bottomrule
+\end{tabular}
+\end{center}
+Both grids give the same rounded values. All four branches miss the required density on both slices. This is numerical evidence against this particular two-component extension through the corrected data. We did not assume that previous slices had evolved with corrected velocities. Exchange between components, anisotropic internal pressures, flux or variable pressure ratios lie outside the proposition. Introducing any of these requires specifying equations of motion for the new source.

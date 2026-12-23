@@ -1,0 +1,36 @@
+\subsubsection{A conditional bound on position between samples}\label{konum:ara}
+Consider the main run with zero phase, $\xi=0.004$ and 32 internal modes. The change in the external expansion rate limits the motion between samples. Here the interval length in \emph{physical time} is $d=T_+/16$. Write $b=\ln(a/a_*)$, $q=Q-Q_*$, $x=(b,q)$ and $z=g\cdot q-b$. Equations \eqref{model:system} and \eqref{dallar:statik} give
+\[
+ \dot H=F_H-\tfrac12 v^\top Gv,\qquad
+ F_H=\kappa[\exp(-2b)-\exp(z)],\qquad \dot x=(H,v).
+\]
+Assume that the solution remains regular with $b\ge-1$ and $G\succeq\mu\mathbf 1$ throughout the interval. We set $\mu=0.9$. Hats denote recorded values, bars denote endpoint means and $\Delta$ denotes the right endpoint value minus the left. Assume at both endpoints that $\|x-\hat x\|_2\le e$ and $T_+|H-\hat H|\le e$. Write $\hat R=\|\hat x\|_2$.
+
+\textbf{Integrated speed bound.}
+Start with $C=\kappa\exp(2)$ as an upper bound on $F_H$. Integrating $\dot H\le C$ forward from the left and backward from the right gives $|H|\le M$. Integrating the equation for $\dot H$ also bounds the squared internal speed.
+\[
+\begin{aligned}
+ M&=\max(\hat H_j,-\hat H_{j+1})+e/T_++d\max(C,0),\\
+ d\int_{t_j}^{t_{j+1}}\|\dot x\|^2dt
+ &\le L^2=d^2M^2+\frac{2d}{\mu}(dC-\Delta\hat H+2e/T_+).
+\end{aligned}
+\]
+By Cauchy--Schwarz the path length is at most $L$. Adding the distances from an interior point to the two endpoints gives $b\ge\overline{\hat b}-e-dM/2$ and $z\ge\overline{\hat z}-c_g(e+L/2)$, where $c_g=\sqrt{1+\|g\|^2}$. Thus we may update
+\[
+ C\ \leftarrow\ \min\!\left\{C,\ \kappa\left[
+ \exp(-2\overline{\hat b}+2e+dM)-\exp(\overline{\hat z}-c_g(e+L/2))\right]\right\}
+\]
+and recompute $M,L$. We performed three such updates.
+
+\textbf{From speed to position.}
+At fraction $0<u<1$ of the interval, let $w$ be the displacement from the chord joining the true endpoints. Cauchy--Schwarz on each subinterval gives
+$\|\Delta x\|^2+\|w\|^2/[u(1-u)]\le L^2$. With $D=\max(0,\|\Delta\hat x\|-2e)$, we have
+$R\le (1-u)\hat R_j+u\hat R_{j+1}+e+\sqrt{u(1-u)(L^2-D^2)}$. Maximizing the right side gives the bound
+\[
+ R\le\mathcal U_j=\overline{\hat R}+e+\tfrac12\sqrt{(\Delta\hat R)^2+L^2-D^2}
+\]
+throughout the interval.
+
+For $e=0$ and $e=10^{-6}$ the respective values of $\max_j\mathcal U_j$ were about $0.272222$ and $0.272244$. In both cases the computed bound was below $0.25$ on $19\,112$ of $19\,200$ intervals. Of the remaining 88 intervals, 80 already had at least one recorded endpoint outside. The test was inconclusive on eight intervals with both endpoints inside. An interval may contain several crossings or none.
+
+Across all $19\,201$ samples the minima of $b$ and $\lambda_{\min}(G)$ were $-0.12498$ and $0.98274$, respectively. The value $0.98369$ in Table~\ref{esik:tab} used a subset of $1\,203$ samples. Samples cannot verify the hypotheses throughout the interval. The choices of $e$ test sensitivity. We have not shown that a single exact solution fits the rounded endpoints within these errors. The computation did not use outward rounding.

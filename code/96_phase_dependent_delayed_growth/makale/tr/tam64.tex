@@ -1,0 +1,21 @@
+\subsubsection{Kalanın ne kadarı büyümeden önce görülüyor?}
+Denklem~\eqref{scope:res}'de iki toplamı da aynı zaman penceresiyle sınırladık. $\tau<522{,}1875$ olan $8355$ örnekte $d_{32:63}=0{,}00978$ bulduk. Bu andan itibaren kalan $10\,846$ örnekte oran $0{,}02961$'e çıktı. Atılan kuvvetin kareleri toplamının $\%94{,}32$'si ikinci pencerededir. Pencereyi yalnız $S>6$ örneklerine indirince oran $0{,}04861$ oldu. Büyüme başladıktan sonra kalan kuvvetin de artması, büyümeyi onun başlattığını göstermez. Üstelik sıfırla tamamlanan hızlarla bu kuvvetin atılan bileşenlerdeki anlık işi sıfırdır. İvme yine de sıfır olmayabilir.
+
+Bir yörünge hata sınırı için başka bir çarpan gerekir. $\dot y=F(y)$ olsun. Aynı bölgede bir yaklaşık çözüm $\tilde y$ ve $F$ için Lipschitz sabiti $L_F$ varsa fark denkleminin tümlemesinden
+\[
+ \|y(t)-\tilde y(t)\|\le e^{L_F t}\|y(0)-\tilde y(0)\|
+ +\int_0^t e^{L_F(t-u)}
+ \|\dot{\tilde y}(u)-F(\tilde y(u))\|\,du
+\]
+çıkar. \eqref{scope:res} bir kuvvet oranıdır. Bu eşitsizlikteki birinci derece vektör alanı farkını hesaplamak için kinetik matrisin tersini ve bütün denklemleri de hesaba katmak gerekir. Ayrık zamanlı bir indirgeme için Lipschitz ve adım koşullarının benzer rolü \cite{lee}, Teorem 4.3'te görülebilir. Burada sayısal büyüklüğü denetlenmiş, süreden bağımsız bir hata çarpanımız yoktur.
+
+\subsubsection{Ek kipler hareketlerini biriktirince ne oluyor?}
+Dört karşılaştırmayı $\tau=0$'dan başlattık. İç konum ve hızları yalnız başlangıçta sıfırlarla tamamladık. Başlangıçtaki $a,H,K_*,D,\Lambda$ değişmedi. Dengeyi yeniden çözmedik. DOP853 ile $24\,T_+$ uzunluğunda aralıklar kullandık. Her aralığın sonunda 130 bileşenin tamamını sonraki aralığa taşıdık. Hiçbir kipi sıfırlamadık ve hiçbir kısıt düzeltmesi yapmadık. Ağ $150/384$, bağıl tolerans $2\times10^{-9}$ ve mutlak tolerans $2\times10^{-12}\xi$ idi. 64 kipten ortak bileşenlere izdüşümü yalnız karşılaştırma için kullandık.
+
+\input{tamsonuc}
+\begin{figure}[!htb]\centering
+\includegraphics[width=.99\linewidth]{sekil5.pdf}
+\caption{Başlangıç normu eşlenmiş iki yörüngede o ana kadarki en yüksek sapma. Panellerin düşey ölçekleri farklıdır. Ortak ölçüdeki iki eğri $1200\,T_+$'a kadar bu çözünürlükte üst üste görünür. Kesikli düşey çizginin sağında yalnız 32 kipli uzatma gösterildi.}
+\label{fig:uzatma}
+\end{figure}
+\FloatBarrier

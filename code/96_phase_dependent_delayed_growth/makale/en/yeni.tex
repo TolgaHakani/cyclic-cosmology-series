@@ -1,0 +1,183 @@
+\FloatBarrier
+\subsection{Which findings survive a change of resolution?}\label{new:record}
+\textbf{A two-sided bound on position.}
+We supplement the upper bound in Section~\ref{konum:ara} by projecting onto the direction of the mean endpoint. For $\hat x_0+\hat x_1\ne0$, let $n$ be the unit vector parallel to this sum and put $h_i=n\cdot\hat x_i$. Applying the same chord estimate to $R\ge n\cdot x$ gives
+\[
+ \bar h-e-\tfrac12\sqrt{(\Delta h)^2+L^2-D^2}\ \le R\le\mathcal U_j .
+\]
+With $\mu=0.9$, dividing each of 88 candidate intervals into eight pieces gave an upper bound of at most $0.249961$ on the eight previously unresolved intervals. On the 66 with both endpoints outside, the lower bound was at least $0.250092$. The remaining 14 intervals straddled the threshold.
+
+We also tested the choice of $\mu$. With $J^2=1+63\sin^2 f$ and $W\ge0.8$, the bound $\max_{|z|\le1}|z|(64-63z^2)^{3/2}=3\sqrt3\,8^4/(16\sqrt{63})$ gives $F(f)J(f)^2>0.79307$. For $X_{ji}=\Xi_i(\chi_j)$ and normalized weights $w_j$,
+\[
+ G\succeq I+X^\top\operatorname{diag}\big[w_j(0.79307/J_j^2-F_j)\big]X .
+\]
+The fixed matrix on the right had a computed least eigenvalue of about $0.29878$. With $\mu=0.29$ we subdivided 100 candidate intervals into 256 parts each. Assuming regularity, $b\ge-1$ and the $e=10^{-6}$ endpoint bounds for \emph{one common solution} at all new nodes, the resulting upper bound over $0\le\tau\le1200$ was $0.270732$. We did not certify the endpoint errors or use outward rounding.
+
+DOP853 restarts from the left endpoints at two tolerances gave seven exits, each followed by re-entry. Position reached $R=0.27070078$ at $\tau=1170.88166$, exceeding the chosen threshold of $0.25$. Uniqueness of each crossing still requires a continuous velocity bound.
+
+\textbf{Three growth levels.} The table compares the first samples with $S>q$ in the common components of the 32- and 64-mode solutions. A dash means no crossing in the stated time.
+\begin{center}\small
+\begin{tabular}{@{}crrrrr@{}}\toprule
+$\varphi$&$\xi$&$\tau_f$&$q=2$&$q=4$&$q=6$\\\midrule
+$0$&0.00400000&1200&522.1875&606.1875&630.6875\\
+$\pi$&0.00411313&1200&—&—&—\\
+$0$&0.00392000&1056&833.1875&917.6250&942.1250\\
+$\pi$&0.00422000&1056&—&—&—\\\bottomrule
+\end{tabular}
+\end{center}
+Each truncation supplied $72\,196$ time-matched records. All $216\,588$ comparisons across the three levels agreed. These are repeated measurements on four trajectories. The separate pairs matched in every action lie outside this comparison.
+
+\FloatBarrier
+\subsubsection{Direction of the deviation, time reversal and the local constraint}
+\textbf{What can a norm difference miss?} In the common modes of \eqref{dallar:norm}, set $z=(\omega_i p_i,\dot p_i)_i/N_0$ and $u=z/\|z\|$. Let 1 and 2 denote the 32-mode solution and the common projection of the 64-mode solution. Expanding the inner product gives
+\[
+ \|z_2-z_1\|^2=(S_2-S_1)^2+S_1S_2\|u_2-u_1\|^2 .
+\]
+Before the first $S>2$ sample of the main run, $\max|\Delta S|=3.7942\times10^{-5}$ on $8355$ samples, while the largest vector difference across 22 full states was $8.7717\times10^{-4}$. Over the full run, the largest difference on the $24\,T_+$ grid reached $0.00283184$ at $\tau=1176$. There $|\Delta S|=0.00024619$. Direction accounted for $99.24\%$ of the squared difference, including changes in phase and modal composition.
+
+Write $y_1$ for the zero-extended 32-mode state and $y_2$ for the full 64-mode state. Set $r_c=\dot y_1-F_{64}(y_1)$ and $e_c=y_2-y_1$. For a continuously differentiable field along the joining segments,
+\[
+ \dot e_c=\bar J e_c-r_c,\qquad
+ \bar J=\int_0^1 DF_{64}(y_1+\theta e_c)\,d\theta .
+\]
+For equal initial states, $e_c(t)=-\int_0^t U(t,s)r_c(s)\,ds$ with $U$ the propagator of the averaged Jacobian. The omitted-force ratio alone supplies no uniform bound for arbitrary time.
+
+\textbf{Reversal.} For the velocity reversal $\mathcal R$, we checked $F(\mathcal R y)=-\mathcal R F(y)$ and $C_F(\mathcal R y)=C_F(y)$ on 360 states from four runs at two tolerances. With $\xi=0.00423$ and $\varphi=\pm\pi/2$, the first upward events at $S=2$ occurred at $567.276624$ and $572.707813$, respectively. The first samples above two were $567.3125$ and $572.7500$. Reversal pairs opposite starts in opposite time directions, allowing different forward crossing times.
+
+We reversed the velocities at the left endpoint and integrated backward on $[0,2]$ for all four starts and also on $[552,576]$ for the last pair. The largest absolute discrepancy in $S$ from the archive was below $2.36\times10^{-12}$ in these six windows. The late window is a local check.
+
+\textbf{Nodal check.} By \eqref{mom:flux} and \eqref{mom:scale}, the corrected residual is $\alpha_v(\mathcal D_\ell-A_f\delta\dot f)=0$ pointwise wherever $A_f>0$. Across 50 noninitial slices on each grid, $\min A_f>0.1424$. The largest $|\mathcal D_\ell|$ fell from about $1.08\times10^{-4}$ to below $4.87\times10^{-16}$. The best weighted projection of the required density on $\{1,W,W^2\}$ still missed by at least $1\%$ on 30 of 50 slices on each grid. The relative error was $26.43\%$ at $\tau=648$ and $3.81\%$ at $\tau=1176$. We distinguish this fixed basis from the evolving $\mathcal N$ below.
+
+\FloatBarrier
+\subsection{From a common initial slice to spatial evolution}\label{new:local}
+Correcting a single slice leaves the subsequent motion undetermined. For example, imposing the previous $\dot H$ together with the corrected internal velocities forces the split below through the external Einstein equation. On seven of 51 slices of the main run, some nodes on both grids then give $Y_L>0$. These seven slices are counted separately from the seven position excursions.
+
+\textbf{Flux-free model A.} We take the initial spatial metric in \eqref{model:family} from the 32-mode phase-zero start at rest. The local Hamiltonian constraint sets the total extra density. We evolve $p,\sigma,f$ as independent meridional profiles without projecting them back onto the original modes. Write $\mathcal N=We^p$, $k=K/a^2$, $Y_i=\mathcal N^2\rho_i$, $P_i=\mathcal N^2 p_{\mathrm{int},i}$, $Y=Y_r+Y_L$, $P=P_r+P_L$, $r=\langle Y_r\rangle$, $w_r=-2/3$ and $w_L=-1$. The fixed weight $W^2\sin\chi\,d\ell$ is normalized to unity.
+\begin{equation}\label{new:split}
+\begin{aligned}
+ \mathcal T&=4\dot p^2+2\dot\sigma^2+B_f\dot f^2,\qquad B_f=F(f)J(f)^2,\\
+ Y_r&=6(k-\dot H)-3\mathcal T,\qquad
+ \dot H=k-\tfrac12\langle\mathcal T\rangle-r/6,\\
+ Y_r&=r-3(\mathcal T-\langle\mathcal T\rangle).
+\end{aligned}
+\end{equation}
+The first expression for $Y_r$ follows by subtracting the temporal Einstein equation from the external spatial equation. Averaging and subtracting gives the next two identities. For $c_i=1-3w_i$ we impose
+\[
+ (\mathcal N^2P_i)'=-c_i\mathcal N^2Y_i(\ln\mathcal N)',\qquad
+ \langle c_iY_i+2P_i\rangle=0 .
+\]
+The second condition fixes the pressure integration constant using the entire slice, a spatially nonlocal assumption. Let $Z_i=c_iY_i+2P_i$ and $Z=Z_r+Z_L$. Equal and opposite energy exchange of zero mean then gives
+\[
+ \dot Y=-HY_r+Z\dot p,\quad
+ \dot r=-Hr+\langle Z_r\dot p\rangle,\quad
+ \dot E=-3H\langle\mathcal T\rangle-\langle Z\dot p\rangle .
+\]
+We separately computed $E$ from the geometry. With 768 nodes, the integrated balance residual stayed below $4.49\times10^{-15}$ on 3401 records over $0\le t\le340$. Changes of sign of $H$ locate the turns below. The profile distance satisfies $D_p^2=\langle4(p-p_0)^2+2(\sigma-\sigma_0)^2+(f-f_0)^2\rangle$.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+External scale & $t$ & $a/a_0$ & $\langle\mathcal T\rangle$ & $D_p$\\\midrule
+Minimum &155.772 &0.945670 & $3.47\times10^{-7}$ &0.005854\\
+Next maximum &311.397 &1.00000839 & $9.43\times10^{-7}$ &0.006078\\\bottomrule
+\end{tabular}
+\end{center}
+At the next maximum the external scale returned to within about eight parts per million of its initial value. The internal area ratio was $1.00594$. The internal state had yet to return at this peak. A longer common period remains possible.
+
+\FloatBarrier
+\subsubsection{Can changing the density split restore compatibility?}
+First use the computed geometry of A as a prescribed background. Assume each component is separately conserved and flux-free, with a constant ratio $\beta_i$ for both internal pressures. Set $b=\ln(a/a_0)$, $d_i=c_i+2\beta_i$ and $\mathcal N_0=\mathcal N(0,\ell)$. Time transport and meridional compatibility require
+\[
+ \widehat Y_i=Y_i(0)e^{-3(1+w_i)b+d_i(p-p_0)},\qquad
+ M_i=\beta_i\widehat Y_i'+d_i\widehat Y_i(\ln\mathcal N)'=0 .
+\]
+By \eqref{loc:branch}, $d_i(1+\beta_i)=0$. Velocities vanish at $t=0$. We checked the spatial variation required in that derivation at $t=120$, finding $\max\dot p-\min\dot p>1.35\times10^{-4}$ on all three grids. With $y_i=\widehat Y_i/\mathcal N^{d_i}$,
+\[
+ M_i=\mathcal N^{d_i}[\beta_i y_i'+d_i(1+\beta_i)y_i(\ln\mathcal N)']
+     =\beta_i\mathcal N^{d_i} e^{-3(1+w_i)b}
+        \left(\frac{Y_i(0)}{\mathcal N_0^{d_i}}\right)' .
+\]
+All four branches have $\beta_i\ne0$. An initial spatial mismatch therefore persists under time transport throughout regular evolution. Imposing the mean pressure condition of A as well gives $d_i\langle Y_i\rangle=0$, leaving only $d_i=0$ for nonzero means.
+
+\textbf{Fixed split.} Equation~\eqref{new:split} forces $Y_r(0)=r_0$ at rest. The smallest initial $\|M_L\|_w$ was $5.966\times10^{-4}$ for $d_L=2$. Of the four time-only transports, $(0,0)$ gave the smallest $\|\widehat Y_r+\widehat Y_L-Y\|_w/\|Y\|_w$, namely $1.165\times10^{-4}$ at $t=120$ and $1.944\times10^{-5}$ at $t=340$. This passive comparison omits backreaction.
+
+\textbf{Free split.} Drop even the sign and mean requirements. For $j=d_r\in\{0,1\}$ and $m=d_L\in\{0,2\}$, we still need $Y=C_r e^{-b}\mathcal N^j+C_L\mathcal N^m$ with the same two constants. Fitting three independent coefficients on each slice in the larger span of $\{1,\mathcal N,\mathcal N^2\}$ gives a lower bound for all branches. The last column allows the best two-term branch on each slice.
+\begin{center}\small
+\begin{tabular}{@{}rrr@{}}\toprule
+$t$ & Three-term relative lower bound & Two-term relative error\\\midrule
+0&0.01472410&0.01472488\\120&0.01340677&0.01340711\\340&0.01458153&0.01458234\\\bottomrule
+\end{tabular}
+\end{center}
+All digits shown agreed across 384, 512 and 768 nodes. With shared coefficients, the smallest root mean square of the three relative errors was $0.01425078$. The additional spatial equation accounts for the difference from the much smaller time-only errors.
+
+\FloatBarrier
+\subsubsection{Which energy exchange is required at the initial instant?}\label{new:rate}
+\textbf{Necessary condition.} With $r_0>0$ and spatially varying $\mathcal N_0$, the rest condition $Y_r(0)=r_0$ forces $d_r=0$ in the meridional equation. Separate conservation then makes $Y_r=r_0e^{-b}$ spatially constant. By \eqref{new:split} this requires uniform $\mathcal T$. On all three grids the range of $\mathcal N_0$ exceeded $0.4004$ and $\|\mathcal T-\langle\mathcal T\rangle\|_w\simeq1.0140\times10^{-6}$ at $t=120$.
+
+In A, $\Gamma=\dot Y_r+HY_r-Z_r\dot p$ enters the other component with opposite sign. The pressure equation gives $Z_r(0)=0$ at rest. Write $a_p=\ddot p(0)$, $a_\sigma=\ddot\sigma(0)$, $a_f=\ddot f(0)$ and $\mathcal A=4a_p^2+2a_\sigma^2+B_f(0)a_f^2$. Using $\mathcal T=t^2\mathcal A+O(t^3)$ and $\dot r+Hr=\langle Z_r\dot p\rangle$ gives
+\begin{equation}\label{new:slope}
+ \Gamma(0)=0,\qquad \dot\Gamma(0)=-6\big(\mathcal A-\langle\mathcal A\rangle\big).
+\end{equation}
+A smooth law $\Gamma=\mathcal G(Y_r,Y_L,p,\dot p)$ without explicit time dependence obeys $\dot\Gamma(0)=\mathcal G_{\dot p}\,a_p$ by the chain rule. The other three arguments have zero initial derivative. Thus the law fails if $\mathcal A\ne\langle\mathcal A\rangle$ at any zero of $a_p$.
+
+\begin{center}
+\includegraphics[width=.97\linewidth]{sekil7.pdf}
+\captionsetup{hypcap=false}\captionof{figure}{Narrow angular intervals around $a_p=0$ for two phases. At the dashed line the two-coefficient law predicts zero. Both slices require a positive derivative.}\label{new:fig}
+\end{center}
+For the matched-norm pair at rest, $a_p$ changed sign. Linear interpolation on 768 nodes gave $(\chi,10^7\dot\Gamma)=(1.44828,2.155)$ and $(2.10843,1.515)$. For phase $\pi$ we zeroed velocities below $6\times10^{-20}$. These are two initial slices of A. The test uses no long spatial evolution at phase $\pi$.
+
+\FloatBarrier
+\subsubsection{Transferring a candidate law between phases}
+We tested $\Gamma=(\lambda_rY_r+\lambda_LY_L)\dot p$ by a weighted least-squares fit to the right-hand side of \eqref{new:slope} with columns $Y_r(0)a_p$ and $Y_L(0)a_p$. Only phase zero determined the coefficients, giving $(\lambda_r,\lambda_L)=(15.68039,35.75558)$ at 768 nodes. Errors are weighted norms of derivative differences divided by the norm of the required derivative.
+\begin{center}\small
+\begin{tabular}{@{}crrr@{}}\toprule
+Phase & $10^7\|\dot\Gamma(0)\|_w$ & Fixed coefficients & Best separate fit\\\midrule
+0 & 3.80334 &0.89543&0.89543\\
+$\pi$ & 4.29712&0.89887&0.88813\\\bottomrule
+\end{tabular}
+\end{center}
+Both phases left large discrepancies. The final column gives the best attainable fit even with readjustment on the second phase. As a further check on the derivative norm, we divided the norm of $\Gamma$ after one RK4 step by the step length. Halving the step from $2\times10^{-4}$ to $10^{-4}$ reduced the relative discrepancy by about a factor of four in both phases to below $1.37\times10^{-6}$.
+
+\textbf{Sign check around each root.} Let $g(\chi)=\sum c_n\cos(n\chi)$ be the finite cosine interpolant of the required derivative. We divided the interval between adjacent nodes of opposite $a_p$ sign into 256 parts. With substep $h$,
+\[
+ \inf g \ \ge\ \min_{0\le j\le256}g(\chi_j)-\frac h2\sum_n n|c_n| .
+\]
+The right side exceeded $1.25\times10^{-7}$ for both phases on all three grids. The required derivative thus stays positive at any zero of the interpolated acceleration within the bracket. This diagnostic concerns finite interpolants. We have no certified bound on continuum truncation or roundoff error.
+
+\textbf{Can extra velocities help?} We extended $\Gamma=\sum_v(\lambda_{rv}Y_r+\lambda_{Lv}Y_L)v$ successively by $\dot\sigma$ and $\sin f\,\dot f$, retaining the earlier terms. The first two errors use coefficients fitted only to phase zero. The last column minimizes the root mean square of both relative errors jointly.
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Velocities & Fit at $0$ & Test at $\pi$ & Joint minimum\\\midrule
+$\dot p$ &0.89543&0.89887&0.89215\\
+$+\dot\sigma$ &0.80713&2.43290&0.88098\\
+$+\sin f\,\dot f$ &0.70580&8.50053&0.74267\\\bottomrule
+\end{tabular}
+\end{center}
+Six coefficients improved the fit to one phase and degraded transfer to the other. The phase-zero weighted matrix has condition number about $4877$, so we avoid physical interpretations of individual coefficients. Even without imposing zero mean, the joint minimum limits this linear family. Other velocity dependences and independent matter fields remain open.
+
+\FloatBarrier
+\subsubsection{A physical check when flux is allowed}
+\textbf{Model B.} We start with the same spatial metric, vanishing velocities and equal total density. Now $u,\nu$ evolve independently. Set the external scale to $A=a_0We^p$, the lapse to $N=We^{3p+u+\nu}$ and $\xi_v=(u+\nu)/2$. Here $t$ is harmonic time, distinct from the clock of A and from $\tau$. Let $Y_i=N^2\rho_i$, $j_i=-T^{(i)}_{\hat0\hat\ell}$, $\Pi_i=Ne^u j_i$, $c=Ne^{-u}$ and $\mu=W^2\sin\chi$. Define the internal pressure ratio $\beta$ relative to the normal observer. Separate conservation with flux gives
+\[
+\begin{aligned}
+ \dot Y_i+\mu^{-1}(\mu c^2\Pi_i)'&=[3(1-w_i)\dot p+2(1-\beta)\dot\xi_v]Y_i,\\
+ \dot\Pi_i+\beta Y_i'&=-[(1-\beta)(\ln N)'+3(\beta-w_i)(\ln A)']Y_i .
+\end{aligned}
+\]
+Initially $Y_r=r_0+\theta(Y-\langle Y\rangle)$ and $Y_L=Y-Y_r$. Changing $\theta$ changes the matter data at fixed total density. For $\rho_i\ne0$ the time–meridian block requires $q_i=2|j_i|/[(1+\beta)|\rho_i|]<1$ for a finite rest frame. For $q_L$ the 1024-node runs gave
+\begin{center}\small
+\begin{tabular}{@{}ccrrr@{}}\toprule
+$\theta$ & $\beta$ & Last valid $t$ & First $q_L\ge1$ & $\max Y_L$ then\\\midrule
+0&$1/3$&0.1260&0.1265&$-3.96\times10^{-5}$\\
+$1/2$&$1/3$&4.890&4.891&$-2.88\times10^{-4}$\\
+$1/2$&1&6.860&6.865&$-1.36\times10^{-4}$\\\bottomrule
+\end{tabular}
+\end{center}
+The first recorded failure occurs while the density remains negative. Loss of this fluid interpretation for one component does not imply a geometric singularity.
+
+\textbf{Averaged and local errors.} With $x=p+\xi_v$ and $X=\langle x\rangle$, the internal energy in the averaged Friedmann equation receives the following terms inside the common factor $e^{-6X}$,
+\[
+ -3\langle(\dot x-\dot X)^2\rangle-3(K/a_0^2)(\langle e^{4x}\rangle-e^{4X}).
+\]
+In a separately sampled run with $(\theta,\beta)=(1/2,1/3)$, including these terms reduced the largest absolute residual over $0\le t\le4$ from $2.84\times10^{-8}$ to below $3.43\times10^{-16}$. The weighted norms of the local Hamiltonian and momentum constraints reached about $1.06\times10^{-11}$ and $7.17\times10^{-12}$, respectively.
+
+\textbf{Scope of conservation.} With regular poles and total stress-energy conservation, the Bianchi identity gives homogeneous constraint propagation in both models. The positive constraint energy in the spatial evolution supplement satisfies $\dot{\mathcal E}_c\le B_c(t)\mathcal E_c$. For integrable $B_c$ on a finite interval, zero initial constraints stay zero as long as the solution remains smooth. This energy does not measure the distance between neighboring physical solutions.
+\FloatBarrier

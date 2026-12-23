@@ -1,0 +1,37 @@
+\subsubsection{İki kayıt arasında konum için koşullu bir üst sınır}\label{konum:ara}
+Sıfır fazlı, $\xi=0{,}004$ ve 32 iç kipli ana koşuya dönelim. İki kayıt arasındaki hareketi sınırlamak için dış genişleme hızındaki değişimi kullanabiliriz. Burada aralık uzunluğu \emph{fiziksel zamanda} $d=T_+/16$'dır. $b=\ln(a/a_*)$, $q=Q-Q_*$, $x=(b,q)$ ve $z=g\cdot q-b$ ile \eqref{model:system} ve \eqref{dallar:statik} şu eşitliği verir.
+\[
+ \dot H=F_H-\tfrac12 v^\top Gv,\qquad
+ F_H=\kappa[\exp(-2b)-\exp(z)],\qquad \dot x=(H,v).
+\]
+Aralık boyunca çözümün düzenli kaldığını, $b\ge-1$ ve $G\succeq\mu\mathbf 1$ olduğunu varsayalım. $\mu=0{,}9$ seçtik. Şapka kayıtlı değeri, üst çizgi iki uçtaki değerlerin ortalamasını, $\Delta$ sağ uçtan sol ucun çıkarılmasını göstersin. Her iki uçta
+$\|x-\hat x\|_2\le e$ ve $T_+|H-\hat H|\le e$ varsayıyoruz. $\hat R=\|\hat x\|_2$ olsun.
+
+\textbf{Hızın tümleşik sınırı.}
+$F_H\le C$ için $C=\kappa\exp(2)$ ile başlayalım. $\dot H\le C$ eşitsizliğini soldan ileri ve sağdan geri tümleyince $|H|\le M$ bulunur. Ardından $\dot H$ eşitliğini tümlemek, iç hızın karesini de sınırlar.
+\[
+\begin{aligned}
+ M&=\max(\hat H_j,-\hat H_{j+1})+e/T_++d\max(C,0),\\
+ d\int_{t_j}^{t_{j+1}}\|\dot x\|^2dt
+ &\le L^2=d^2M^2+\frac{2d}{\mu}(dC-\Delta\hat H+2e/T_+).
+\end{aligned}
+\]
+Cauchy--Schwarz ile yol uzunluğu en çok $L$'dir. Her iç noktanın iki uçtan uzaklıklarını toplarsak $b\ge\overline{\hat b}-e-dM/2$ ve $z\ge\overline{\hat z}-c_g(e+L/2)$ elde ederiz, burada $c_g=\sqrt{1+\|g\|^2}$. Bu nedenle
+\[
+ C\ \leftarrow\ \min\!\left\{C,\ \kappa\left[
+ \exp(-2\overline{\hat b}+2e+dM)-\exp(\overline{\hat z}-c_g(e+L/2))\right]\right\}
+\]
+güncellemesinden sonra $M,L$ yeniden hesaplanabilir. Bunu üç kez yaptık.
+
+\textbf{Konuma geçiş.}
+Aralığın $0<u<1$ kesrinde gerçek uçları birleştiren kirişten sapma $w$ olsun. İki parçaya ayrı ayrı Cauchy--Schwarz uygularsak
+$\|\Delta x\|^2+\|w\|^2/[u(1-u)]\le L^2$ buluruz. $D=\max(0,\|\Delta\hat x\|-2e)$ ile
+$R\le (1-u)\hat R_j+u\hat R_{j+1}+e+\sqrt{u(1-u)(L^2-D^2)}$ olur. Sağ tarafın en büyük değeri
+\[
+ \mathcal U_j=\overline{\hat R}+e+\tfrac12\sqrt{(\Delta\hat R)^2+L^2-D^2}
+\]
+olduğundan aralıkta $R\le\mathcal U_j$ geçerlidir.
+
+$e=0$ ve $e=10^{-6}$ için $\max_j\mathcal U_j$ sırasıyla yaklaşık $0{,}272222$ ve $0{,}272244$ çıktı. Her ikisinde de $19\,200$ aralığın $19\,112$'sinde hesaplanan sınır $0{,}25$'in altındaydı. Kalan 88 aralığın 80'inde en az bir uç zaten dışarıdaydı. İki ucu da içeride olan sekiz aralıkta sınır karara yetmedi. Bir aralıkta birden çok geçiş olabilir ya da hiç geçiş olmayabilir.
+
+$19\,201$ kayıtta en küçük $b$ ve $\lambda_{\min}(G)$ sırasıyla $-0{,}12498$ ve $0{,}98274$ oldu. Tablo~\ref{esik:tab}'daki $0{,}98369$ $1\,203$ noktadaki denetime aittir. Örnekler, aralığın tamamındaki varsayımları doğrulamaz. $e$ değerleri duyarlılık denemesidir. Yuvarlanmış uçların tek bir tam çözümle bu hatalar içinde uyumlu olduğunu göstermedik. Sayısal işlemde dışa yuvarlama kullanmadık.

@@ -1,0 +1,39 @@
+\section{Konum, enerji, eşik ve uzun süreli kararlılık sınamaları}\label{testler}
+Sınırın aşılması, enerjinin değişmesi, farklı başlangıçların sıralanması ve çözümün uzun süre korunması ayrı sorulardır. Bunları aynı hareket denklemleri üzerinde sınamak için önce sayısal hata denetimini veriyor, ardından tanıların birbirinden ayrıldığı örnekleri inceliyoruz.
+
+\textbf{Kısıt ne kadar iyi korundu?}
+Başlangıçtan sonra hiçbir durumu yeniden kısıt yüzeyine taşımadık. Karşılaştırma ölçeği olarak $b_C=10^{-3}|\omega_1-2\omega_0| I_0(0)$ seçtik. Bu bir tanı ölçüsüdür. Ne tümleme hatasını ne de yörüngenin doğruluğunu tek başına sınırlar.
+\begin{center}\small
+\begin{tabular}{@{}lcrrr@{}}\toprule
+Yöntem & $\varphi$ & Durum sayısı & $\max|C_F|$ & $b_C$\\\midrule
+DOP853 & 0 & 1217 & $2{,}014\times10^{-16}$ & $2{,}233\times10^{-11}$\\
+DOP853 & $\pi$ & 1203 & $1{,}802\times10^{-16}$ & $2{,}111\times10^{-11}$\\
+LSODA & 0 & 1202 & $9{,}194\times10^{-17}$ & $2{,}233\times10^{-11}$\\
+LSODA & $\pi$ & 1202 & $8{,}890\times10^{-17}$ & $2{,}111\times10^{-11}$\\\bottomrule
+\end{tabular}
+\end{center}
+Eşlenmiş koşularda tam dönemleri ve örneklenmiş $S$ tepesini kullandık. DOP853 ayrıca $R$ tepesini ve $R=0{,}25$ geçişlerini kapsar. Sıfır fazlı DOP853 koşusunda saklanan $19\,201$ durumun tamamında en büyük mutlak kalan $2{,}171\times10^{-16}$ oldu. Öteki üç koşunun her birinde saklanan 51 tam durumu ayrıca denetledik. Bu sayılar sürekli zamanlı üst sınırlar değildir.
+\input{konum}
+\input{ara}
+\input{bilanco}
+\input{is}
+\FloatBarrier
+\subsection{Fazdan bağımsız tek bir genlik eşiği yeterli mi?}\label{test:sira}
+Bir eşik savını yanlışlanabilir hale getirelim. Başlangıcın büyüklüğünü $u=\xi$ veya $u=N_0$ ile ölçelim. Gözlem süresi $L$ ve sapma çarpanı $q$ sabitken, fazdan bağımsız bir $u_c$ ile
+\[
+ {\bf 1}\{M_L>q\}={\bf 1}\{u>u_c\}
+\]
+yazılabiliyorsa soldaki değer, $u$ arttıkça birden sıfıra dönemez. Tablo~\ref{esik:32}'deki iki koşuyu $L=1056$ için karşılaştıralım.
+\begin{center}\small
+\begin{tabular}{@{}crrrr@{}}\toprule
+$\varphi$&$\xi$&$10^3 N_0$&$M_{1056}$&İlk $S>2$ örneği\\\midrule
+0&0,00392&1,551849&8,56658&833,1875\\
+$\pi$&0,00422&1,624485&1,33110&—\\\bottomrule
+\end{tabular}
+\end{center}
+İkinci koşuda iki başlangıç ölçüsü de daha büyük olmasına rağmen tepe daha küçüktür. Üstelik $2\le q\le6$ aralığının tamamında ilk satır eşiği aşar, ikinci satır aşmaz. İki tepe değerinde ayrı ayrı $0{,}6689$'dan küçük mutlak değişiklikler, başlangıç sırası korunduğu sürece bu sonucu değiştirmez. Bu sayı sınıflandırma payıdır, hesap hatası tahmini değildir. Altı başlangıcın genliğe göre sıralı sonuçları $0,0,1,0,1,1$ olduğundan tek bir artan basamak en az birini yanlış sınıflandırır.
+
+Bu karşı örnek kaydedilen sayılarda yalnızca belirtilen iki ölçüye dayalı tek bir artan eşiği dışlar. Sabit fazda yerel bir geçiş, fazı da içeren bir sınır ya da düzeltilmiş bir rezonans değişmezi farklı savlardır. Eşlenmiş $N_0$ aynı fiziksel genlik veya özdeş eylemler demek değildir. Nitekim eşlenmiş iki koşuda $10^5 I_0(0)$ değerleri $2{,}8063$ ve $2{,}6532$'dir.
+\input{uzatma}
+\FloatBarrier
+\input{kapsam}

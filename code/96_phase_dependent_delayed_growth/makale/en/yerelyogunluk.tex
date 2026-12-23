@@ -1,0 +1,46 @@
+\subsubsection{Which source profile satisfies the local Hamiltonian constraint?}\label{yerelyogunluk}
+We can now evaluate what remains once a slice satisfies both momentum and the averaged energy equation. Tildes denote rates corrected by \eqref{mom:scale}. Let $\mathcal R_{5,0}$ denote the flat external expression in \eqref{model:local}. Curvature of the external space adds $3K_*/(a^2\mathcal N^2)$ to $\mathcal R_5/2$. In units of $M_6^4$ the required local density of the extra sources is therefore determined by
+\begin{equation}\label{loc:req}
+ \begin{aligned}
+ Y(\ell)&=\mathcal N^2\rho_{\rm extra}(\ell)\\
+ &=\mathcal N^2(\mathcal R_{5,0}/2-\rho_\sigma)+3(H^2+K_*/a^2)
+ -2\widetilde{\dot p}^{\,2}-\widetilde{\dot\sigma}^{\,2}
+ -B_f\widetilde{\dot f}^{\,2}/2 .
+ \end{aligned}
+\end{equation}
+Here $Y$ denotes a lapse-squared weighted density only in this subsection. For regular poles the boundary term of the following total derivative vanishes.
+\[
+ W^2R\mathcal N^2(\mathcal R_{5,0}-\mathcal R_{\rm stat})/2
+ =\big[W^4R e^{4p-2\sigma}\alpha\big]' .
+\]
+Integration thus gives $\langle Y\rangle=r+L$. Across 51 slices on each of two grids, including the initial state, the maximum discrepancy between this mean computed directly from local geometry and $r+L$ was below $3.43\times10^{-16}$. The raw local expression omits the numerical reference corrections described after \eqref{model:pot}.
+
+\textbf{Testing fixed profiles.}
+The constant $r+L$ and $rW/\langle W\rangle+LW^2/\langle W^2\rangle$ have the same mean. We use these as trial profiles. Equation~\eqref{model:sources} specifies neither. We also tested a larger class by freely choosing the coefficients on each slice to compute
+\[
+ \varepsilon_{\rm shape}=
+ \min_{c_0,c_1,c_2}\frac{\|Y-c_0-c_1W-c_2W^2\|_w}{\|Y\|_w}.
+\]
+For the weighted least-squares fit we verified orthogonality of the residual to all three basis functions. At $\tau=1176$ the absolute error norms of the first two profiles were $8.98\times10^{-5}$ and $1.35\times10^{-4}$. Even the best fit left a relative error of $3.807\%$. The maximum relative error in these records was about $26.43\%$ at $\tau=648$ on both grids. This result concerns only the span of the chosen three functions.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=.99\linewidth]{sekil6.pdf}
+\caption{Local density required by the constraint on two slices and the best fit using three functions. The horizontal coordinate is the internal angle from pole to pole. The dotted line shows the mean density. The error uses the reference volume weight.}
+\label{fig:density}
+\end{figure}
+
+\input{profil}
+
+\begin{on}[Two sources of prescribed sign on one slice]\label{loc:split}
+Suppose $\langle 1\rangle=1$, $r\ge0$, $L\le0$ and $\langle Y\rangle=r+L$. Integrable profiles $Y_r\ge0$ and $Y_L\le0$ summing to $Y$ and having means $r$ and $L$, respectively, exist if and only if
+\[
+ \langle Y_-\rangle\le -L,\qquad Y_\pm=\max(\pm Y,0).
+\]
+\end{on}
+\begin{proof}
+If $Y=Y_r+Y_L$, then $Y_-\le -Y_L$. Conversely set $c=-L-\langle Y_-\rangle\ge0$. The profiles $Y_r=Y_++c$ and $Y_L=-Y_--c$ have the required sum, signs and means.
+\end{proof}
+
+Under strict inequality and for smooth $Y$, we can smooth the corner introduced by the sign split. Nodal positivity checks for $A_f$ alone do not cover the poles or the gaps between nodes. We replaced $Y_\pm$ by $(\sqrt{Y^2+\delta^2}\pm Y)/2$ and recomputed $c$. Each part increases by at most $\delta/2$. With $\delta=10^{-4}$, both grids gave $c>0.001015$. Nodal errors in the sum were below $9\times10^{-19}$ and errors in the means below $3.5\times10^{-16}$. The construction chooses a separate distribution on each slice. It is nonunique, since sufficiently small zero-mean perturbations can be added to the two parts with opposite signs.
+
+This decomposition does not determine pressures, internal stresses or transport. A common six-dimensional matter action would also have to generate these profiles, reproduce the effective coupling forces and ensure covariant conservation of the total stress tensor. One cannot freely modify velocities while keeping positions fixed throughout a trajectory. The slice construction therefore leaves the evolution from corrected initial data to be solved.

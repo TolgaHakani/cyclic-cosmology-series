@@ -1,0 +1,16 @@
+\textbf{Aynı katsayılarla ikinci ağda sınama.}
+Basit profillerin bıraktığı hata biçimin yetersizliğinden geliyorsa daha fazla uzaysal serbestlikle azalmalıdır. Her kesitte $150/384$ ağındaki $Y$ verisine $\sum_{j=0}^{d}b_jP_j(\cos\chi)$ biçiminde ağırlıklı en küçük kareler uyumu yaptık. $P_j$ Legendre polinomudur. Katsayıları değiştirmeden, $196/512$ ağında ayrı tümlemeyle elde edilen aynı $\tau$ değerindeki $Y$ ile karşılaştırdık. İki hata ölçüsü için önce her kesitte normların oranını, sonra 51 oran arasından en büyüğünü aldık. $w$ referans ağırlığını, $\infty$ yalnız ikinci ağ düğümlerindeki en büyük mutlak değeri gösterir.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}\toprule
+Profil& $\max_\tau\|Y_d-Y\|_w/\|Y\|_w$&$\max_\tau\|Y_d-Y\|_\infty/\|Y\|_\infty$\\\midrule
+$1,W,W^2$ & 0,264337 & 1,75826\\
+$d=48$& 0,022797&0,67979\\
+$d=64$& 0,008310&0,25536\\
+$d=96$& 0,000641&0,02145\\
+$d=112$&0,000151&0,00526\\
+$d=128$&0,0000331&0,00119\\\bottomrule
+\end{tabular}
+\end{center}
+
+Tanı için seçtiğimiz $\%1$ düzeyinin altında kalmak, $d=64$'te yalnız ağırlıklı normda, $d=112$'de her iki ölçüde mümkün oldu. Bu dereceler gereken en küçük dereceyi vermez. Buradaki $64$ bir polinom derecesidir. Hesabın iç kip sayısı 32'dir. İkinci ağ uzay çözünürlüğünü sınar. Her kesitte katsayıları yeniden seçtiğimiz için bu yöntem başka bir zamanı öngörmez.

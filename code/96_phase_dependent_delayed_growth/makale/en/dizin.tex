@@ -1,0 +1,84 @@
+\section{Data index for the nine calculations}\label{dizin}
+
+Roman numerals identify the original archives. Section numbers refer to this paper. Look up each file in the archive indicated in its row.
+
+\medskip
+\begingroup
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.05}
+\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{21mm}>{\raggedright\arraybackslash}p{59mm}>{\raggedright\arraybackslash}p{74mm}@{}}
+\toprule
+\textbf{Run} & \textbf{Result examined} & \textbf{Original records}\\
+\midrule
+\textbf{I}\newline Sec.~\ref{ilk:faz} &
+Phase-band indices at orders seven and eight and sensitivity to tolerance. &
+\texttt{candidates14.csv}\newline
+\texttt{threshold.txt}\newline
+\texttt{sensitivity.txt}\\
+\addlinespace
+\textbf{II}\newline Sec.~\ref{ilk:faz} and \ref{ilk:sonda} &
+Cubic coupling, fourth-order normal form and first calculation on the elongated surface. &
+\texttt{vertices.csv}\newline
+\texttt{normal4.txt}\newline
+\texttt{ellipsoid.txt}\\
+\addlinespace
+\textbf{III}\newline Sec.~\ref{ilk:faz} &
+Phase shifts from derivative tensors, candidate rescan and homogeneous return. &
+\texttt{tensor13.txt}\newline
+\texttt{new\_candidates.csv}\newline
+\texttt{return0.txt}, \texttt{cert.txt}\\
+\addlinespace
+\textbf{IV}\newline Sec.~\ref{ilk:faz} and \ref{ilk:sonda} &
+Simultaneous matches, accumulated error, momentum condition and field backreaction. &
+\texttt{joint.txt}, \texttt{leakage.txt}\newline
+\texttt{momentum.txt}\newline
+\texttt{comoving\_energy.csv}\\
+\addlinespace
+\textbf{V}\newline Sec.~\ref{model:geometry} &
+Potential saddle, expanding solution and fixed-scale control. &
+\texttt{barrier.csv}\newline
+\texttt{long\_24.csv}\newline
+\texttt{control\_24.csv}\\
+\addlinespace
+\textbf{VI}\newline Sec.~\ref{model:geometry} and \ref{model:closed} &
+Local constraints, contraction, periodic family, multiplier collision and geometric response. &
+\texttt{constraints\_340.csv}, \texttt{contract\_24.csv}\newline
+\texttt{family\_12\_120.csv}, \texttt{collision\_12.csv}\newline
+\texttt{geometry\_12.csv}\\
+\addlinespace
+\textbf{VII}\newline Sec.~\ref{dallar:C} &
+Orbit C at fixed sources, long-term deviation, work balance and neutral initial data. &
+\texttt{fixed.csv}\newline
+\texttt{h96c\_long/summary.csv}\newline
+\texttt{budget\_80.csv}, \texttt{quadratic.csv}\\
+\addlinespace
+\textbf{VIII}\newline Sec.~\ref{dallar:denge} &
+Linear boundary of the static branch, periodic returns and constrained initial data. &
+\texttt{branch.csv}, \texttt{threshold.csv}\newline
+\texttt{returns.csv}, \texttt{initial.csv}\newline
+\texttt{follow\_trace.csv}\\
+\addlinespace
+\textbf{IX}\newline Sec.~\ref{hareket}–\ref{fazduzelt} &
+Fourth re-entry, phase scan, corrected measure and resonance envelope. &
+\texttt{excursions.csv}, \texttt{overview.csv}\newline
+\texttt{bounds.csv}, \texttt{turns.csv}\newline
+\texttt{cubic\_scores.csv}\\
+\addlinespace
+\textbf{IX}\newline Sec.~\ref{esik} &
+Amplitude scan, doubled horizon, delay with 32 internal modes, fixed curvature and solver check. &
+\texttt{transition.csv}, \texttt{double.csv}\newline
+\texttt{test32.csv}, \texttt{delay\_results.csv}\newline
+\texttt{fixedK.csv}, \texttt{solvercheck.csv}\\
+\bottomrule
+\end{tabular}\par
+\endgroup
+\medskip
+
+\textbf{Verification.}
+\texttt{verifyarc.py} compares archive contents against their SHA-256 manifests. \texttt{denetle.py} recomputes selected counts, sampled peaks, first crossings and prediction errors. \texttt{figures.py} generates the first four figures in English. To solve the equations of motion again, follow the instructions and original scripts in the corresponding archive.
+
+\medskip
+\textbf{Additional tests.} For Section~\ref{testler}, \texttt{Ek\_Kontrol} contains the second solver and constraint checks. The \texttt{extra96} folder contains the other calculations. See \texttt{position} and \texttt{enclosure} for position, \texttt{balance} and \texttt{aug} for work, and \texttt{tests}, \texttt{paired} and \texttt{time} for thresholds and phases. See \texttt{scope} for local tests of the cutoff, \texttt{long64} for continuous evolutions, \texttt{momentum} and \texttt{density} for the local constraints and \texttt{figures.py} for Figures 5 and 6. The package guide lists commands and data dependencies.
+
+\textbf{Spatial evolution and new checks.} The \texttt{pos} folder contains the position bounds and \texttt{local} the two spatial evolutions. In the top-level \texttt{tests} folder, \texttt{exchange.py} and \texttt{free\_split.py} test the exchange and the density split. Use \texttt{fig\_exchange.py} for Figure~\ref{new:fig} and \texttt{check\_new96.sh} to check the new tables in a temporary copy.

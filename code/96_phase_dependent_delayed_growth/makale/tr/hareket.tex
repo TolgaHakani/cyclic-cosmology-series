@@ -1,0 +1,63 @@
+\section{Dördüncü geri dönüş ve başlangıç fazının etkisi}\label{hareket}
+\subsection{Ölçülen üç farklı olay}
+Dokuzuncu hesapta ilk işimiz, açık kalan son geçişi izlemek oldu. $s=0{,}500$, $\xi=0{,}004$ ve on iki iç kiple kaydı $1200\,T_+$'a uzattık. Burada $\tau=t/T_+$ bir zaman koordinatıdır. $T_+$, hızlı kipin doğrusal dönemidir. Hareketin bu süre içinde tam kapanması gerekmez. $R=0{,}25$ yüzeyinden son geri giriş $\tau=1056{,}07488$ anında gerçekleşti. İlk kaydın yalnız $0{,}075\,T_+$ daha sürmesi bu soruyu çözmeye yetecekti.
+
+\begin{table}[htbp]
+\centering\small
+\caption{On iki iç kipte dört çıkış ve geri giriş. Süreler $T_+$ birimindedir. $S_{\rm iç}$, içeri dönüldüğü andaki göreli kip normudur. Son sütun, örneklenen ivmelerle hesaplanan koşullu süre sınırıdır.}
+\label{tab:don}
+\begin{tabular}{@{}crrrrrrr@{}}
+\toprule
+Sıra & Çıkış & Dönüm & Giriş & $R_{\max}$ & $S_{\rm iç}$ & Süre & $2P_0/m$\\
+\midrule
+1&647,3691&647,6537&647,9373&0,25887&6,041&0,5682&0,6559\\
+2&873,6786&874,0110&874,3423&0,26226&6,188&0,6637&0,8052\\
+3&1052,0148&1052,3814&1052,7470&0,26497&6,267&0,7321&0,9279\\
+4&1055,9076&1055,9913&1056,0749&0,25042&7,941&0,1673&0,1691\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Bir geri giriş, $R$ için bir eşik geçişidir. $R$'nin dönümü radyal hızın işaret değişimidir. $S$'nin yavaş zarfındaki dönüm ise bunların ikisinden de farklıdır. Örneğin son girişte $S=7{,}941$ idi. $S$'nin en büyük değeri $8{,}65348$ olarak kaldı ve $\tau=1200$ anında $S=5{,}83779$ ölçüldü. Bu sayılar, konumun içeri dönmesiyle ilk duruma dönülmediğini doğrudan gösterir.
+
+\subsection{Radyal ivme ve geri çağırıcı terim}
+$\ddot x=-M_x x+F_x$, $M_x=X^{-1}V$ ve $B_x=(M_x+M_x^\top)/2$ olsun. Nokta fiziksel zamanı, bu paragrafta üs konumundaki kesme işareti $\tau$ türevini göstersin. $I_R=R^2/2$ için
+\begin{equation}
+ I_R''=\|x'\|^2-T_+^2 x^\top B_xx+T_+^2 x^\top F_x .
+ \label{hareket:ir}
+\end{equation}
+Denge çevresindeki bu bazda $B_x$'in en küçük özdeğeri yaklaşık $0{,}00028917$ bulundu. Bu yüzden ortadaki terim içeri yöneliktir. Hızın karesi dışarı yöneliktir. Son terimin işareti yola bağlıdır. İlk üç çıkışta son terim negatifti. Dördüncüde $0{,}0271$ ile $0{,}0294$ arasına yükselerek dönüşü geciktirdi. Aynı çıkış konumu ve hızıyla başlatılan doğrusal hesap, son dışarıda kalış süresini yalnız $0{,}0859\,T_+$ verdi.
+
+Çıkışta $P_0=I_R'(0)>0$ olsun ve bu andan itibaren geçen süreye $u$ diyelim. İlk geri girişe ya da $2P_0/m$ anına kadar $I_R''\le -m<0$ ise
+\[
+ I_R(u)-I_R(0)\le P_0u-mu^2/2 .
+\]
+İlk geri giriş en geç $2P_0/m$ anında olur. Tablo~\ref{tab:don}'da her geçişi yeniden tümleyip 257 noktadaki en büyük $I_R''$ değerinden $m$ tahmin ettik. Sürekli aralığın tamamında eşitsizliği doğrulayacak bir hata sınırımız yoktur. Tablo gerçekleşmiş yörüngenin denetimidir.
+
+\subsection{Başlangıç normunu ve genliği ayrı ayrı sabitlemek}
+Genel başlatmayı $p_i(0)=a_i\cos\varphi_i$, $\dot p_i(0)=-\omega_i a_i\sin\varphi_i$ biçiminde yazalım. Hızlı kip için $a_3=\xi$, yavaş kip için $\varphi_0=\varphi$ olsun. İsteğe bağlı birinci pozitif kipin genliğini $\lambda$ ile belirleyerek
+\begin{equation}
+ a_1=\lambda\,\xi\omega_3/\omega_1,\qquad
+ a_0=z\,\xi(\omega_3/\omega_0)\sqrt{1+\lambda^2}
+ \label{hareket:init}
+\end{equation}
+aldık. Diğer genlikler başta sıfırdır. $z$'yi her defasında $C_F=0$ ile çözüyoruz. Dolayısıyla aynı $\xi$ ile faz değiştirmek $N_0$'ı tam sabit tutmayabilir. İkinci bir deneyde $N_0$'ı da sabitleyip $\xi$'yi ayarladık. Böylece yavaş fazı değiştirirken toplam ilk sapmayı eşleştirdik. Kipler arasındaki dağılımın da özdeş olmasını dayatmadık.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Aynı $N_0=0{,}001583940096$ için sekiz yavaş faz. On iki iç kip, $s=0{,}500$, $\varphi_3=0$, $\lambda=0$ ve $0\le\tau\le1056$. Çıkış sayısı $R=0{,}25$ yüzeyine aittir.}
+\label{tab:faz}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+$\varphi/\pi$&0&0,25&0,50&0,75&1&1,25&1,50&1,75\\
+\midrule
+$10^3\xi$&4,000&4,025&4,055&4,087&4,113&4,087&4,055&4,025\\
+$\max S$&8,653&8,181&1,243&1,217&1,233&1,217&1,242&8,402\\
+Çıkış&4&1&0&0&0&0&0&1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Aynı $\xi=0{,}004$ ile yalnız hızlı fazı $\pi/2,\pi,3\pi/2$ yaptığımızda $S$ tepeleri $8{,}229$, $8{,}300$ ve $8{,}220$ oldu. Yalnız yavaş fazı aynı sırayla değiştirince $1{,}218$, $1{,}193$ ve $1{,}219$ bulduk. Her iki ana faz sıfırken $\lambda=0{,}2$ ile eklediğimiz birinci pozitif kipin fazı $0,\pi/2,\pi,3\pi/2$ için sonuçlar sırasıyla $1{,}137$, $8{,}359$, $8{,}205$ ve $8{,}128$ oldu. Bu süre içinde tepe değeri, ek uyarımın fazına göre değişti.
+
+Kaynak katsayısını değiştirdiğimizde de tekdüze bir sıra çıkmadı. $\xi=0{,}004$ ve sıfır fazlarda $s$ değerleri $0{,}490$, $0{,}495$, $0{,}500$, $0{,}505$, $0{,}5094331254$, $0{,}515$ ve $0{,}520$ iken $S$ tepeleri sırasıyla $1{,}089$, $1{,}122$, $8{,}653$, $6{,}971$, $5{,}572$, $1{,}559$ ve $1{,}109$ oldu. Bu taramada en büyük tepelerden biri, doğrusal frekans eşleşmesine en yakın noktadan uzakta çıktı. Bunun nedenini anlamak için önce küçük sapmada neyi kanıtlayabileceğimizi, sonra faz kaymasının bu hesabı nasıl değiştirdiğini inceleyeceğiz.

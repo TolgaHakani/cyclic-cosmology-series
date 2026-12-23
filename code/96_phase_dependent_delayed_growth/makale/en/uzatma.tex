@@ -1,0 +1,30 @@
+\subsubsection{Which quantities can be held fixed together?}
+For $\lambda=0$, initialization gives $N_0=\omega_3\xi\sqrt{1+z^2}$. With $\varphi_3=0$, we followed the constraint root at 121 points from $\xi=0.0038$ to $0.0044$ in steps of $5\times10^{-6}$ for each $\varphi\in\{0,\pi\}$. Consecutive ratios $\Delta N_0/\Delta\xi$ ranged from $0.4007$ to $0.4024$ and from $0.3788$ to $0.3804$, respectively. At fixed phase, $N_0$ and $\xi$ did not act as independent controls along this scan. A global monotonicity proof would require more.
+
+\input{eylem}
+
+\textbf{Keeping positions fixed and reversing all velocities.}
+We chose $\varphi_3=0$ and $\varphi=\pm\pi/2$. For the second initial state we reversed every velocity, including $H$. Positions, individual initial actions and the constraint agree. For $\ddot x=F(x,\dot x)$ with $F(x,-v)=F(x,v)$, uniqueness gives $S_-(t)=S_+(-t)$ where both sides exist. It does not imply equal values at the same forward time. For instance, if $\ddot x=1$, $x(0)=0$ and $\dot x(0)=\pm1$, the initial derivatives of $x^2+\dot x^2$ are $\pm2$.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+$\xi$& $M_{1056}^{+}$&$M_{1056}^{-}$&$\tau_2^{+}$&$\tau_2^{-}$&$\max|S_+-S_-|$\\\midrule
+0.0040548802 & 1.24289&1.24209&—&—&0.07981\\
+0.00423&7.93573&8.06680&567.3125&572.7500&6.39553\\\bottomrule
+\end{tabular}
+\end{center}
+The first row matches $N_0$ of the main pair. In the second row, only the plus case has doubled at $L=570$. By $L=1056$ both have doubled. The post hoc choice of $570$ illustrates sensitivity to the observation horizon. These directions have no permanent classification here. \input{yonduy}
+
+\subsubsection{Extending the observation horizon}
+For four runs we continued from the last stored state without modifying it, up to $2112\,T_+$. DOP853 used relative and absolute tolerances $2\times10^{-9}$ and $2\times10^{-12}\xi$. We retained the initial normalization, period, grid and sampling interval. None of these four continuations triggered the $R=0.30$ stop.
+
+\begin{center}\small
+\begin{tabular}{@{}crrrrr@{}}\toprule
+$\varphi$&$\xi$&End of original run&$M_{2112}$&Peak time&First $S>2$\\\midrule
+0&0.00400&1200&9.12178&1813.4375&522.1875\\
+$\pi$&0.0041131326&1200&1.23439&1647.5000&—\\
+0&0.00391&1056&1.39423&498.5625&—\\
+$\pi$&0.00422&1056&1.33110&504.5625&—\\\bottomrule
+\end{tabular}
+\end{center}
+The last two peaks were already present in the original data. Three runs still showed no crossing over the longer horizon. Crossings beyond it remain possible.

@@ -1,0 +1,15 @@
+\textbf{Integrating the work along both trajectories.}
+To isolate the effect of the recording interval, we repeated the two 32-mode runs with equal $N_0$ and phases $0$ and $\pi$. We added the five integrals in~\eqref{extra:work} as variables initially set to zero. At every DOP853 stage we evaluated their derivatives directly from the state. We used relative tolerance $5\times10^{-10}$ and absolute tolerances $5\times10^{-13}\xi$ for the dynamics and $10^{-15}$ for the work. We applied no constraint projection after initialization.
+
+\begin{table}[htbp]\centering\small
+\caption{Changes at $1200\,T_+$ for both phases. For each $X$, $\mathcal D_X$ is the largest absolute difference at whole periods between the change from its initial value and the sum of integrated contributions in~\eqref{extra:work}.}
+\label{extra:aug}
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+$\varphi$ & $10^6\Delta E$ & $10^6\Delta\rho_{\rm m}$ & $\mathcal D_E$ & $\mathcal D_{\rho_{\rm m}}$ & $\mathcal D_{3H^2}$\\\midrule
+$0$ & $+36.97915$ & $+286.25004$ & $1.18\times10^{-16}$ & $1.16\times10^{-16}$ & $2.72\times10^{-18}$\\
+$\pi$ & $-0.25585$ & $-35.79891$ & $1.04\times10^{-16}$ & $1.04\times10^{-16}$ & $1.94\times10^{-18}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Even with matched $N_0$, the initial values $10^6 E(0)$ were $0.69822$ and $1.40821$, respectively. Table~\ref{extra:aug} compares each solution with its own initial state. Across both runs, with $19\,201$ samples each at spacing $T_+/16$, the largest $|C_F|/(3\kappa)$ was $1.03\times10^{-13}$. The maximum $|\Delta S|$ compared with the earlier solutions was $6.77\times10^{-8}$. The work integral is now independent of the recording interval. Since all integrations share the force routine, the small discrepancies test numerical consistency within this model.

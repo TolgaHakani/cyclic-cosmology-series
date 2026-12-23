@@ -1,0 +1,215 @@
+\section{Sabit kaynaklarla C yörüngesinden ayrılma}
+\label{dallar:C}
+
+C yörüngesinin büyüyen çarpanı, yakın bir çözümün başlangıçta nasıl ayrılacağını belirler. Sapma büyüdüğünde başka kiplerin uyarılması bu ayrılmayı durdurabilir mi? Bunu sınamak için önce hangi serbestliklerin kararsızlığı üretmeye yettiğini, ardından büyüyen bileşenin ve iç enerjinin nasıl değiştiğini inceledik. Bu bölümde $K_C,D_C,\Lambda_C$ sabitleri \eqref{model:C} ile aynıdır. $T$ her kesimde yeniden bulunan referans dönemidir. Yörüngeden uzaklaştıktan sonra $t/T$ yalnızca geçen süreyi ölçer.
+
+\subsection{İki iç kipten yirmi dört kipe}
+
+C'nin yüksek bileşenlerini silmek, başlangıçta bile kısıtı bozabilir. Örneğin ilk üç iç kipi tutunca Friedmann kalanı, referansın ilk iç enerji yoğunluğu $E_0$ cinsinden $-0{,}002163$ oldu. Yalnız $Q_2$'yi düzelttiğimizde kısıt kapandı, ancak bir dönem sonundaki bağıl konum hatası $4{,}92\times10^{-4}$ kaldı. Bu yüzden eylemi tutulan profillere kısıtlayıp her kesimde yeni bir periyodik çözüm aradık. Başlangıçta tüm hızlar ve $H$ sıfırdır. Bilinmeyen $k$ iç konumu, $\ln a(0)$ ve $T$'yi ilk kısıt ve $v(T/2)=0$, $H(T/2)=0$ koşullarından bulduk. Zaman tersinirliği iki durma noktasını bir tam döneme tamamlar. Sabit $K_C$ altında bile $a(0)$ değişebildiğinden başlangıçtaki $K_C/a(0)^2$ her çözümde aynı olmak zorunda değildir.
+
+Yalnızca ağırlıkla iç alanı değiştiren $Q_0$, ikinci biçim kipi $Q_2$ ve dış ölçeği bırakalım. Kısıt ile akış yönünü ayırınca gerçel $4\times4$ kesit matrisi $\mathcal R$ kalır. Tersinir bir simplektik biçim korunuyorsa karakteristik polinom karşılıklıdır. $t_r=\operatorname{tr}\mathcal R$ ve $c_2=[t_r^2-\operatorname{tr}(\mathcal R^2)]/2$ ile
+\begin{equation}
+  X_\lambda=\lambda+\lambda^{-1},\qquad
+  X_\lambda^2-t_r X_\lambda+c_2-2=0,\qquad
+  \Delta=t_r^2-4(c_2-2).
+  \label{dallar:quartet}
+\end{equation}
+Birim çember üzerinde $X_\lambda$ gerçeldir. Dolayısıyla $\Delta<0$ ise karşılıklı köklerden bir eşlenik çift büyür. Varyasyon denklemleri ve doğrudan merkezî farklar, iki uzaysal çözünürlükte $-0{,}572566$ ile $-0{,}572559$ arasında değerler verdi. Bu, işarete ilişkin sayısal bir kontroldür. Aynı yöntemi dört boyuttan yüksek kesitlere genellemeden, çarpanları o kesitlerin kendi matrislerinden bulduk.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Sabit $K_C,D_C,\Lambda_C$ ile yeniden kurulan yörüngeler. $\rho$ en büyük çarpan modülüdür. Son iki sütun iç alanın referans iç yüzey alanına oranının 4 ve 9'a ulaştığı $t/T$ değerleridir. Çizgi, olayın ölçülmediğini gösterir.}
+\label{dallar:kesimler}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+İç kip indisleri & $\rho$ & Alan oranı 4 & Alan oranı 9 \\
+\midrule
+$\{0,2\}$ (iki kip) & $1{,}281940$ & — & — \\
+$0$–$2$  & $1{,}286602$ & $73{,}94206$ & — \\
+$0$–$5$  & $1{,}286561$ & $73{,}87787$ & — \\
+$0$–$7$  & $1{,}286562$ & $73{,}87406$ & — \\
+$0$–$11$ & $1{,}286564$ & $73{,}87139$ & $74{,}84648$ \\
+$0$–$15$ & $1{,}286565$ & $73{,}87081$ & $74{,}84428$ \\
+$0$–$23$ & $1{,}286566$ & $73{,}87048$ & $74{,}84320$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+İki iç kipli ve on iki iç kipli çözümlerin büyüyen özvektörlerini, iç hızları ilgili referans frekanslarına, $\delta H$'yi ikinci biçim frekansına bölerek karşılaştırdık. Eksik katsayıları sıfırla tamamladığımızda normalize edilmiş iç çarpımın mutlak değeri $0{,}999973$, çarpan fazlarının farkı $0{,}00230$ radyan çıktı. Bu yakınlık, düşük kiplerin kararsızlığı üretebildiğini destekler. Atılan kiplerin tam denklemlerde sıfır kalacağını göstermez.
+
+\subsection{Başlangıç sapması, faz ve izleme süresi}
+
+Aynı yönlü $\dot Q_2=0$ kesitinde en büyük modüllü çiftin pozitif sanal kısımlı üyesini seçtik. Ölçekli kesitte sağ özvektörün normunu bir, en büyük bileşenini pozitif gerçel aldık. Gerçel kısmını $\delta_C$ ile çarpıp kısıt teğetinden tam duruma taşıdık ve $Q_2$'yi tam kısıttan yeniden çözdük. $\delta_C$ yörüngeye eklenen sapmayı ölçer. C'nin $\varepsilon=0{,}01$ etiketi değişmez.
+
+On iki kipte ilgili sol özvektör izdüşümünün mutlak değeri ilk aşamada $\rho^n$ ile büyür. Bu nedenle $\delta_C$'yi on kat küçültmek, sabit bir düzeye varışı yaklaşık $\ln(10)/\ln\rho=9{,}138$ dönüş geciktirmelidir. $\delta_C=2\times10^{-3},2\times10^{-4},2\times10^{-5},2\times10^{-6}$ sıralamasında izdüşümün 1'e ulaştığı kesit indisleri logaritmik ara değerlemeyle $27{,}415$, $36{,}551$, $45{,}690$, $54{,}831$ oldu. Buradaki gecikme üstel büyüyen doğrultunun başlangıç katsayısından kaynaklanır.
+
+Kesit dışında, referans fazını serbest bırakıp $d_C(t)=\min_{0\le u<T}\|Y(t)-C(u)\|_W$ uzaklığını kullandık. $Y=(Q,v,\ln a,H)$, $A_{\rm ref}=0{,}00874636$ ve $\omega_{\rm ref}$ ikinci iç biçimin referans frekansı olmak üzere
+\begin{equation}
+ \|\Delta Y\|_W^2 =
+ \frac{\|\Delta Q\|^2+6(\Delta\ln a)^2}{A_{\rm ref}^2}
+ +\frac{\|\Delta v\|^2+6(\Delta H)^2}{A_{\rm ref}^2\omega_{\rm ref}^2}.
+ \label{dallar:metrik}
+\end{equation}
+Ana koşuda $\delta_C=2\times10^{-5}$ aldık. Yirminci kesitte uzaklığın başlangıca oranı $227{,}99$, çözücünün ölçekli koordinatlarında eşit ağırlıkla $37{,}84$ oldu. Her iki tanımda da faz farkını ayırdıktan sonra büyüme sürüyor. Referansın çeyrek döneminde farklı bir kesite taşınan çarpanlar ilk kesittekilerle $3\times10^{-11}$ içinde uyuştu. $d_C\ge0{,}1$ veren ilk örnek $48{,}84375\,T$'de, başlangıçta sapma eklenmeyen sayısal kontrolde $92{,}21875\,T$'de alındı. Geç zamanlarda yuvarlama ve tümleme hatalarının da büyüyebildiğini bu kontrol gösterir.
+
+Tablo~\ref{dallar:kesimler}'deki ana sınamada alan oranı 4, harita eğiminin en küçüğü $0{,}1$, $G$'nin en küçük özdeğeri $0{,}1$ veya $|\ln a|=1$ olduğunda durduk. İki kipte önce eğim sınırına ulaşıldı. On iki kipte başlangıç sapmasının işaretini ters çevirdiğimizde alan oranı $75{,}211\,T$'de 4'e ulaştı. Başlangıç fazını $\pi/2$ seçtiğimizde ise $76{,}396\,T$'de önce eğim sınırına geldik. $k=12,16,24$ için $73\,T$'den başlayıp alan tavanını 16'ya çıkardık. Alan oranı 9'a varış zamanları $0{,}0033\,T$ içinde uyuşurken eğim sınırındaki oranlar sırasıyla $10{,}68$, $11{,}75$ ve $14{,}30$ oldu. Son nokta kip sayısına duyarlıdır. Profilin izlenebilir bölgesinden çıkışı fiziksel tekillik olarak yorumlamıyoruz.
+
+\subsection{İş bilançosu ve büyümenin geçici olarak yavaşlaması}
+
+On iki kipli çözümde \eqref{model:balance} bağıntısını $0$ ile $73\,T$ arasında tümleyip aynı sürede C üzerinde hesaplanan katkıyı çıkardık. $E_0$ biriminde, dış ölçekten $+3{,}956$, duvar akışkanından $+469{,}514$, negatif potansiyelden $-334{,}217$ geldi. Net iç enerji yoğunluğu artışı $139{,}253$ oldu. İç enerjiyi önce yalnız $Q_0,Q_2$ ve hızlarıyla, sonra kalan kiplerle ayrı ayrı hesapladık. Tam enerjiden bu ikisini çıkararak çapraz katkıyı tanımladık. Her grubun kendi dış işini ayırınca iki iç aktarım ile çapraz enerji değişimi sırasıyla $+9{,}488$, $+66{,}231$, $-75{,}718$ çıktı. Yuvarlamadan önce toplam sıfırla uyumludur. Bu koordinat seçimine bağlı ayrımda, diğer kiplere aktarılan miktarı tek başına sönüm sayamayız.
+
+İzdüşümün nasıl değiştiğini görmek için hareketin vektör alanını $F_Y$, referans üzerindeki türevini $J_Y$, durum farkını $\eta$ ile gösterelim. Monodromi matrisinin sol özvektörü $l$ ve karşılık gelen çarpan $\lambda$ için $\dot\psi=-\psi J_Y$, $\psi(T)=l$ seçelim. $c_n=l\eta(nT)$ bileşeni
+\begin{equation}
+ c_{n+1}=\lambda c_n+\int_0^T \psi(u)
+ \big[F_Y(C(u)+\eta_n(u))-F_Y(C(u))-J_Y(u)\eta_n(u)\big]\,du
+ \label{dallar:adjoint}
+\end{equation}
+bağıntısını sağlar. Burada $\eta_n(u)=\eta(nT+u)$'dur. Bu eşitlik $\psi\eta_n$ çarpımını türetmekten gelir. Sayısal kapanma kalanı, $50\,T$ ile $73\,T$ arasındaki adımlarda $|\lambda c_n|$'nin $2\times10^{-11}$ katından küçüktü.
+
+$69$–$70\,T$ aralığında $|c_{n+1}/c_n|=1{,}187$ bulundu. Bu, doğrusal kazancın $0{,}923$ katıdır. $72$–$73\,T$ aralığında aynı iki sayı $1{,}728$ ve $1{,}343$ oldu. Her aralığı kendi ilk durumundan başlatarak $Q_0,Q_2$ çiftinin iç kuvvetteki doğrusal ötesi öz katkısını çıkardığımızda son oranlar $1{,}038$ ve $0{,}846$'ya değişti. Yalnız kalan kiplerin doğrusal ötesi iç kuvvet katkısını çıkardığımızda ise $0{,}921$ ve $1{,}317$ elde ettik. Bu müdahaleler kısıtı bozabildiğinden yalnız terimlerin etkisini ayırmaya yarar. İlk aralıktaki yavaşlama sırasında dahi izdüşüm büyümüştür.
+
+\subsection{Doğrusal olarak nötr başlangıçlar}
+
+Bir nötr kesit özvektörünü $w$, çarpanını $e^{i\theta}$, büyüyen özvektörü $u$ ile gösterelim. $\pm\delta_C\operatorname{Re}(w e^{i\phi})$ sapmaları için kararsız kesit bileşeninin işaret ortalaması tek kuvvetleri götürür. İlk dönüşte kalan terimin ölçülen ölçek üssü iki nötr yönde $1{,}999968$ ile $2{,}000022$ arasındaydı. Karesel katsayı $B(\phi)=\sum_{m=0,\pm2}B_m e^{im\phi}$ biçimindedir. $q_n$ ilgili sol özvektör ile ölçülen bileşen olsun. $q_0=O(\delta_C^2)$ için ve sabit dönüş sayısında karesel yinelemenin çözümünü şöyle elde ederiz.
+\begin{align}
+ q_{n+1}&=\lambda q_n+\delta_C^2 B(\phi+n\theta)+O(\delta_C^3),\nonumber\\
+ b(\phi)&=\sum_{m=0,\pm2}\frac{B_m e^{im\phi}}{e^{im\theta}-\lambda},
+ \nonumber\\
+ q_n&=\delta_C^2 b(\phi+n\theta)+\lambda^n[q_0-\delta_C^2b(\phi)]+O(\delta_C^3).
+ \label{dallar:neutral}
+\end{align}
+$|\lambda|>1$ olduğundan paydalar sıfırdan uzaktır. Her iki başlangıca $2\delta_C^2\operatorname{Re}[b(\phi)u]$ ekleyip kısıtı tekrar çözerek üstel terimi ikinci mertebeye kadar kaldırdık. Katsayıların hesabına girmeyen $\phi=0{,}31$ ve $\delta_C=0{,}006$ ile on ikinci dönüşte işaret ortalamasının modülü, iç konum $Q_1$ ve hız $v_3$ ağırlıklı yönlerde sırasıyla $13{,}47$ ve $13{,}30$ kat azaldı. İlk $d_C$ uzaklıklarını eşitlediğimizde düz başlangıçlarda $0{,}1$ düzeyine $53{,}625\,T$ ve $51{,}8125\,T$'de ulaşıldı. Düzeltilmiş başlangıçlarda $88\,T$ boyunca bu düzey görülmedi. Daha düşük $0{,}01$ düzeyindeki geçişler sayısal sürüklenmenin de etkili olduğu sürelere rastladı. Başlangıcı ayarlayarak ayrılmayı geciktirmek, kararlı bir değişmez yüzeyin varlığını kanıtlamaz.
+
+\section{Denge ailesi ve iki farklı kararlılık sınaması}
+\label{dallar:denge}
+
+C'yi bozan başlangıç farkını küçülttüğümüzde ayrılma gecikti. Şimdi yörüngenin kendi salınımını küçültelim. Büyüme hızı sıfıra giderse kararsızlığın kaynağını periyodik zorlamada aramak gerekir. Hız pozitif bir değere yaklaşırsa durağan noktadaki iç ve dış hareketin bağlaşımı tek başına yeterli olabilir.
+
+\subsection{Denge dalının kurulması}
+
+$D=D_C$ ve $\Lambda=s\Lambda_C$ alalım. Durağan bir çözümde $v=0$, $H=0$ ve türevleri de sıfırdır. \eqref{model:system} bu koşullarda
+\begin{equation}
+ \kappa=\frac{K_*}{a_*^2}=\frac{r_*}{6},\qquad
+ r_*=-2(U_*+L_*)>0,\qquad
+ \nabla U_*+r_*g+L_*\boldsymbol\ell=0
+ \label{dallar:statik}
+\end{equation}
+eşitliklerini verir. Önce $Q_*$ ile $r_*$, sonra $a_*=D\exp(g\cdot Q_*)/r_*$ ve $K_*$ bulunur. Eşdeğer olarak $\beta=D^2/K_*$ ile
+\begin{equation}
+ F(Q)=U(Q)+\Lambda e^{\boldsymbol\ell\cdot Q}+\frac{\beta}{12}e^{2g\cdot Q},
+ \qquad F(Q_*)=0,\qquad \nabla F(Q_*)=0 .
+ \label{dallar:F}
+\end{equation}
+$M=\nabla^2U_*+r_*gg^\top+L_*\boldsymbol\ell\boldsymbol\ell^\top$ pozitif tanımlıysa $\nabla^2F_*=M+r_*gg^\top$ terslenebilir. Ayrıca $\partial_\beta F>0$ olduğundan örtük fonksiyon teoremi yerel bir denge eğrisi verir. Eğri boyunca $\nabla F_*=0$ sayesinde $d\beta/d\Lambda=-12\exp[(\boldsymbol\ell-2g)\cdot Q_*]$ elde edilir.
+
+Bu koşul, bir dengeyi C ile karşılaştırırken hangi katsayıyı değiştirdiğimizi belirler. Üç sabiti de C değerlerinde tutunca yakındaki durağan adayda $\|\nabla F\|_\infty<2\times10^{-17}$ iken $F\simeq-2{,}8164\times10^{-6}$ kaldı. Bu aday kısıtı sağlamaz. Yalnız $K$ serbest bırakıldığında $s=1$ için $K_*=0{,}00079660718$, yani $K_C$'den yaklaşık $\%0{,}118$ düşük bir değer bulduk. $K_C,D_C$ korunup $\Lambda$ değiştirildiğinde ise $s=0{,}99882282$ ile bir denge bulundu.
+
+\subsection{Karşıt işaretli iki düşük frekansın çakışması}
+
+$x=(\ln(a/a_*),Q-Q_*)$ konum sapmasını tanımlayalım. $C_F=3(H^2+K_*/a^2)-E-r-L$ kısıtının birinci türevi dengede sıfırdır. İlk anlamlı terim ve hareketin doğrusallaştırılması
+\begin{align}
+ X&=\operatorname{diag}(-6,G_*),\qquad
+ V=\begin{pmatrix}-r_*&-r_*g^\top\\-r_*g&M\end{pmatrix},
+ \qquad X\ddot x+Vx=0, \label{dallar:XV}\\
+ C_F&=-\tfrac12\big(\dot x^\top X\dot x+x^\top Vx\big)+O(\|(x,\dot x)\|^3)
+ \label{dallar:kisit}
+\end{align}
+biçimindedir. Tamamı geçmişe doğru sönen bir doğrusal çözüm için parantez içi korunur ve geçmişte sıfıra yaklaşır. Böyle bir büyüyen çözümü ikinci derece kısıt dışlamaz.
+
+$G_*=B^\top B$, $A=B^{-\top}MB^{-1}$, $c=r_*B^{-\top}g/\sqrt6$ alalım. $u=B(Q-Q_*)$, $y=\sqrt6\ln(a/a_*)$ ile
+\[
+ \ddot u=-Au+cy,\qquad \ddot y=-c^\top u-\kappa y .
+\]
+$A$'nın özbazında $c$ bileşenlerine $z_i$ diyelim. Tekrarlı bir özdeğerde yalnız bağlaşan doğrultuyu tutup ayrışan tüm kipleri kendi pozitif frekans kareleriyle ayrıca sayalım. Kalan özdeğerler $d_0<d_1<\cdots$ olsun. $u$'yu elediğimizde bağlı kiplerin frekans kareleri için
+\begin{equation}
+ P(\lambda)=\kappa-\lambda+\sum_i\frac{z_i^2}{d_i-\lambda}=0,
+ \qquad m=\min_{\lambda<d_0}P(\lambda)
+ \label{dallar:sekuler}
+\end{equation}
+kalır. Burada $\lambda$ bir frekans karesidir. Periyodik yörüngedeki dönüş çarpanını bu bölümde $\nu$ ile göstereceğiz.
+
+\paragraph{Koşullu ölçüt.}
+$A>0$, $\kappa>0$, $z_0\ne0$ ve $d_0-\kappa>\|z_{i\ge1}\|_2$ olsun. $m<0$ için tüm doğrusal çözümler sınırlıdır. $m=0$ için çift kökte tek özvektör kalır ve zamanla orantılı büyüyen çözümler vardır. $m>0$ için salınımlı üstel büyüme oluşur.
+
+\paragraph{İspat.}
+İlk kutbun solunda $P$ sıkı dışbükeydir, iki uçta artı sonsuza gider ve $\lambda\le0$ için pozitiftir. Dolayısıyla $m<0$ ise iki basit pozitif kök vardır. Çift kökte $u$ bileşenleri $y$ tarafından belirlendiğinden geometrik çokluk birdir. Ardışık kutuplar arasında $P$ eksi sonsuzdan artı sonsuza geçer. Buradaki her kökte ilk kesir negatif olduğundan
+\[
+ \lambda-\kappa
+ \le \|z_{i\ge1}\|_2
+ \left(\sum_i\frac{z_i^2}{(d_i-\lambda)^2}\right)^{1/2}
+ =\|z_{i\ge1}\|_2\sqrt{1+P'(\lambda)} .
+\]
+Varsayım gereği $P'(\lambda)>0$ çıkar. Böylece her ara aralıkta tek kök bulunur. Son kutbun sağında $P<0$'dır. $m>0$ ise derece sayımından kalan iki kök karmaşık eşleniktir. Bunların $\pm\sqrt{-\lambda}$ zaman üsleri bir büyüyen, bir küçülen eşlenik çift verir. Bu çıkarım sonlu sayıda kip içindir.
+
+İki düşük frekansın neden birlikte incelendiği de aynı hesaptan anlaşılır. Gerçel bir bağlı kökün özvektörünü $y=1$ ile ölçekleyelim. İç bileşenler $u_i=z_i/(d_i-\lambda)$ olduğundan bu vektörün $X$ biçimindeki değeri $\|u\|^2-1=P'(\lambda)$ olur. İlk kutbun altındaki iki kökte türevlerin işaretleri zıttır. $s=0{,}750$ için sayısal frekanslar $0{,}03496097$ ve $0{,}03714955$ olup bu işaret ayrımını doğrular. $s=1$'de yalnız doğrusal matristeki $c$ ve $-c^\top$ bağlaşımlarını ortak bir katsayıyla çarptığımızda, katsayı yaklaşık $0{,}493885$'i aşınca karmaşık dörtlü oluştu. Bu işlem iki bloğun etkisini ayırır. Değiştirilmiş matrisin yeni bir fiziksel dengeyi temsil ettiğini varsaymıyoruz.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{sekil2.pdf}
+\caption{On iki iç kipli denge ailesi. Solda kesikli eğri ile üstteki sürekli eğrinin kesişmesi $2\omega_0=\omega_1$ koşulunu verir. Sağda üstel büyüme, iki frekansın çakıştığı $s\simeq0{,}752351$ sınırı aşıldığında başlar. Sınırda büyüme zamanla doğrusaldır.}\label{fig:s}
+\end{figure}
+
+\subsection{Kaynak şiddeti ve periyodik salınımın etkisi}
+
+On iki iç kipte $0{,}200\le s\le1{,}250$ aralığını $0{,}005$ adımla taradık. Ölçütün son eşitsizliğindeki fark tüm örneklerde $1{,}71\times10^{-4}$'ten büyüktü. Toplam 211 dengenin 111'inde doğrusal hareket sınırlı, 100'ünde salınımlı üstel büyüme bulundu. $m=0$ için sayısal kök 12 kipte $0{,}75235128$, 24 kipte $0{,}75235079$ oldu. İki dengede potansiyelden ayrı bir karmaşık türev hesabı ile kuvvet türevlerinden bulunan spektrumlar arasındaki en büyük fark $6{,}3\times10^{-12}$'nin altındaydı. Bu denetim örnekler arasındaki tüm geçişleri kapsamaz.
+
+Büyümenin kaynağını ayırmak için her dengeden ikinci biçim kipi boyunca periyodik çözümü sürdürdük. $Q_2(0)-Q_{2*}=f_a\,0{,}0087316034$ tanımında $f_a$ göreli başlangıç genliğidir. Her genlik için $K$ yeniden çözülür, sonra aynı yörüngede ve bozuntularında sabit kalır. $s=1$ ve $f_a=1$ başlangıcı C'yi verir. Tablo~\ref{dallar:aile}'de solda büyüme hızını, sağda iki düşük çarpanın çakıştığı $s$ değerini veriyoruz.
+
+\begin{table}[!htb]
+\centering\small
+\caption{On iki iç kipte periyodik devam. Soldaki üç sayısal sütun $s=1$ içindir. Son sütun $s$ değiştirilerek elde edilir. $f_a=0$ satırında kesit tanımsız olduğundan küçük salınım dönemi ve doğrudan denge üssü kullanılmıştır.}
+\label{dallar:aile}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+$f_a$ & $10^3K$ & $T$ & Büyüme hızı $\ln\rho/T$ & Çakışma $s$ \\
+\midrule
+$1$   & $0{,}7975463$ & $23{,}035654$ & $0{,}010938494$ & $0{,}74819405$\\
+$1/2$ & $0{,}7968433$ & $23{,}004262$ & $0{,}010868022$ & $0{,}75130700$\\
+$1/4$ & $0{,}7966664$ & $22{,}996375$ & $0{,}010850237$ & $0{,}75208964$\\
+$1/64$& $0{,}7966074$ & $22{,}993749$ & $0{,}010844308$ & — \\
+$0$   & $0{,}7966072$ & $22{,}993738$ & $0{,}010844285$ & $0{,}75235128$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+$f_a=1/64$ için büyüme hızının denge değerinden farkı $2{,}33\times10^{-8}$, büyüyen yönlerin normalize örtüşmesi $0{,}99999972$ bulundu. $K_C,D_C$ korunarak bulunan öteki dengede de büyüme hızı $0{,}01082010$ idi. Böylece C'deki büyümenin sıfırdan farklı bir denge üssüne kadar izlenebildiğini gördük. Salınım ise çakışma sınırını kaydırır. Bunu, izlenen iki çarpan için $[(\nu_1+\nu_1^{-1})-(\nu_2+\nu_2^{-1})]^2$ ifadesinin gerçel kısmının işaretinden belirledik. Örneğin $s=0{,}750$'de denge doğrusal olarak sınırlı kalırken $f_a=1$ için $\rho=1{,}022216$ çıktı.
+
+\subsection{Birim çembere yakın çarpanlarla 512 dönüş}
+
+$s=0{,}500$ için sınanan sekiz genlikte üstel büyüme saptamadık. $f_a=1$ durumunda $K=0{,}00159726689$ ve $T=22{,}76875810$'dur. $k=6,12,16,24$ için çarpan modüllerinin birden en büyük sapması $3{,}6\times10^{-11}$'in altındaydı. Bununla birlikte \eqref{dallar:metrik} normunun kesit teğetine kısıtlanmasıyla elde edilen ortonormal koordinatlarda, on iki kipli dönüşün ilk 512 kuvveti arasında en büyük tekil değer $346$. dönüşte $16{,}51906$ oldu. En fazla büyüyen başlangıç yönünde kısıtı yeniden çözüp doğrusal olmayan hareketi izledik. $\pm2\times10^{-5}$ için tepe oranları $16{,}51925$ ve $16{,}51887$ iken $512$. dönüşte $8{,}79929$ ve $8{,}79946$'ya indiler. $+0{,}002$ başlangıcında tepe $16{,}53887$ oldu.
+
+Bu koordinatlarda dönüş matrisi $\mathcal R=V_r\operatorname{diag}(\nu_i)V_r^{-1}$ biçiminde tam köşegenleşiyor ve $|\nu_i|=1$ eşitlikleri tam olarak sağlanıyorsa
+\begin{equation}
+ P_r=\operatorname{Re}\big[(V_r^{-1})^\dagger V_r^{-1}\big]>0,\quad
+ \mathcal R^\top P_r\mathcal R=P_r,\quad
+ \|\mathcal R^n\|_2\le\sqrt{\operatorname{cond}_2(P_r)} .
+ \label{dallar:pozitif}
+\end{equation}
+Son eşitsizlik, korunan karesel biçimi en küçük ve en büyük özdeğerleriyle sınırlamaktan gelir. Sayısal sağ taraf $17{,}75735$, özdeşliğin bağıl kalanı $3{,}47\times10^{-12}$ bulundu. Küçük kalan sonsuz kuvvetler için kesin eşitlik sağlamaz. Bu pozitif ölçünün mekanik enerjiyle özdeşliği de gösterilmemiştir.
+
+\subsection{Dengedeki kısıtı karşıt işaretli iki kiple sağlamak}
+
+Şimdi aynı $s=0{,}500$ ile \eqref{dallar:statik} dengesine dönelim. $a_*=1{,}99062027$ ve $K_*=0{,}00159346204$ olduğundan önceki 512 dönüşün periyodik arka planı değişmiştir. \eqref{dallar:XV} için $Vu_i=\omega_i^2 Xu_i$ ve $u_i^\top X u_j=\sigma_i\delta_{ij}$ seçelim. Artan frekans sırasıyla $\sigma_0=-1$, diğerleri $+1$'dir. Eksi işareti dış ölçeğin kısıta katkısından gelir. Bu bölümden itibaren $\omega_i$, $\sigma_i$ ve $p_i(t)$ sırasıyla karışık kip frekansını, işaretini ve zaman katsayısını gösterir. İç profillerin $p_i(\chi),\sigma_i(\chi)$ indisleri ayrı bir sıralamaya aittir. $Q_2$ ağırlıklı pozitif kipin indisi 3'tür.
+
+Sıfır başlangıç hızında yalnız $x=\xi u_3$ alınırsa $C_F/\xi^2\to-\omega_3^2/2$ olur. $\nabla C_F$ dengede sıfır olduğundan $O(\xi^2)$ büyüklüğünde konum düzeltmesi bu baş terimi kaldıramaz. Bunun yerine
+\begin{equation}
+ x(0)=\xi\left(u_3+z\,\frac{\omega_3}{\omega_0}u_0\right),\qquad
+ \frac{\omega_3}{\omega_0}=12{,}06586547,\qquad
+ T_+=\frac{2\pi}{\omega_3}=22{,}72740327
+ \label{dallar:initial}
+\end{equation}
+aldık. $z=1$ ikinci dereceyi götürür. Kalanı ilk anda $z$ üzerinden tek değişkenli kök aramasıyla kapattık. Örneğin $\xi=0{,}001$ için mutlak kısıt kalanı tek kipte $3{,}82\times10^{-8}$, ikilide $4{,}67\times10^{-10}$, son düzeltmeyle $4{,}34\times10^{-19}$ oldu. Zaman evriminde bütün kipler serbest bırakıldı.
+
+$x=\sum_i p_i u_i$ açılımında pozitif büyüklüğü ve konum uzaklığını
+\begin{equation}
+ B_i=\dot p_i^2+\omega_i^2p_i^2,\qquad
+ N=\sqrt{\sum_i B_i},\qquad S=\frac{N}{N_0},\qquad N_0=N(0),\qquad R=\|x\|_2
+ \label{dallar:norm}
+\end{equation}
+ile tanımlıyoruz. $B_i/N^2$ sayıları bu ölçüdeki paylardır. $S$'nin fiziksel enerji oranı olduğu varsayılmıyor. İlk $128\,T_+$ içinde $\xi=0{,}001$, $0{,}002$ ve $0{,}004$ için örneklenmiş en büyük $S$ sırasıyla $1{,}01739$, $1{,}04713$ ve $1{,}16690$ oldu. Başlangıç ikilisi dışında en çok uyarılan kip, frekansı $\omega_1=0{,}04662052$ olan ilk pozitif kiptir. $\omega_0=0{,}02291245$ ile
+\[
+ \delta=\omega_1-2\omega_0\simeq0{,}00079562,\qquad
+ \frac{2\pi}{|\delta|}\simeq347{,}48\,T_+ .
+\]
+Dolayısıyla $128\,T_+$ bu göreli fazın tek bir doğrusal dönemini bile kapsamaz. Pencereyi $384\,T_+$'a uzattığımızda küçük ve büyük başlangıçlarda $S$ tepeleri $1{,}01850$ ve $1{,}49223$, ilk pozitif kipin en büyük payları $\%0{,}618$ ve $\%28{,}19$ oldu. Pencere sonunda $S$ sırasıyla $1{,}00266$ ve $1{,}38138$ idi. Bu uzatmalarda $|C_F|/(3\kappa)\le1{,}51\times10^{-13}$ ölçtük. Büyük başlangıçta $T_+$ başına örnek sayısını 16'dan 32'ye çıkarıp bağıl toleransı $2\times10^{-9}$'dan $3\times10^{-10}$'a düşürünce ortak noktalarda $S$ farkı $9{,}4\times10^{-11}$'in altında kaldı. Buna karşılık daha sık örnekleme, ilk pozitif kipin tepe payını $0{,}024$ yüzde puanı artırdı.
+
+Büyük başlangıçta $1056\,T_+$'a dek $R=0{,}25$ yüzeyinden dört çıkış ve üç geri giriş saptandı. Kayıt dördüncü çıkıştan sonra, $R>0{,}25$ iken kesildiğinden o aşamada kalıcı ayrılma ile gecikmiş geri dönüş ayırt edilemiyordu.

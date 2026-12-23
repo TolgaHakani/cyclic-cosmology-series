@@ -1,0 +1,176 @@
+\section{Bounds for small perturbations and instability at exact resonance}\label{analiz}
+
+\subsection{A comparison function away from resonance}
+The positive norm $N$ and the signed Friedmann form answer different questions. Growth in either mode increases the norm. In the Friedmann form, contributions of opposite sign can cancel as both modes grow. Thus $N$ can grow while $C_F$ remains small. To bound small perturbations, we added a cubic correction to $N^2/2$. This construction makes the small divisors in the normal form calculation explicit \cite{grebert}.
+
+Let $\Omega=\operatorname{diag}(\omega_i)$ and $y=(\Omega p,\dot p)$. Then $\|y\|_2=N$ and
+\begin{equation}
+ \dot y=J y+Q_2(y,y)+R_3(y),\qquad
+ J=\begin{pmatrix}0&\Omega\\-\Omega&0\end{pmatrix},\qquad Q_2=\tfrac12D^2f(0)
+ \label{an:y}
+\end{equation}
+where $f$ denotes the entire right-hand side. Write the cubic term in the derivative of $\mathcal E_2=N^2/2$ as $y^\top Q_2(y,y)=\mathcal S[y,y,y]$, with $\mathcal S$ the symmetrized tensor. For $\mathcal E_3=\mathcal T[y,y,y]$ we solve
+\begin{equation}
+ \nabla\mathcal E_3\cdot Jy=-\mathcal S[y,y,y],\qquad
+ \mathcal E=\mathcal E_2+\mathcal E_3 .
+ \label{an:E}
+\end{equation}
+In a complex orthonormal eigenbasis of $J$, the eigenvalues are $i\nu_j$ with $\nu=(\omega,-\omega)$. In this basis we divide each coefficient $\mathcal S_{ijk}$ by $-i(\nu_i+\nu_j+\nu_k)$. The solution is unique if all divisors are nonzero. Conjugate symmetry gives a real form upon returning to real coordinates.
+
+\begin{on}[Finite time at fixed cutoff]
+Suppose the equilibrium is exact, the linear frequencies are positive and all the triple sums above are nonzero. Let $f$ be three times continuously differentiable in a neighborhood of the ball $N\le\rho$. Assume that throughout this ball
+\[
+ \|\mathcal T[\cdot,y,y]\|\le C N^2,\quad
+ \|Q_2(y,y)\|\le A_2N^2,\quad \|R_3(y)\|\le M_3 N^3,\quad 4C\rho\le1 .
+\]
+If $B_4=M_3+3C(A_2+\rho M_3)>0$ and $0<\epsilon=N(0)<\rho/2$, then
+\begin{equation}
+ |t|\le(64 B_4\epsilon^2)^{-1}\quad\Longrightarrow\quad N(t)<2\epsilon .
+ \label{an:finite}
+\end{equation}
+\end{on}
+\begin{proof}
+Since $|\mathcal E_3|\le CN^3$, we have $N^2/4\le\mathcal E\le3N^2/4$. Equation~\eqref{an:E} cancels the cubic term in the derivative, giving
+\[
+ |\dot{\mathcal E}|=
+ |y^\top R_3+\nabla\mathcal E_3\cdot(Q_2+R_3)|
+ \le B_4N^4\le16B_4\mathcal E^2 .
+\]
+Integrating the inequality for $1/\mathcal E$ up to the first exit gives
+$\mathcal E(t)\le\mathcal E(0)/(1-16B_4\mathcal E(0)|t|)$. Over the stated interval the denominator is at least $13/16$, so $\mathcal E(t)\le12\epsilon^2/13$ and $N(t)\le\sqrt{48/13}\,\epsilon<2\epsilon$. The solution therefore stays in the ball and extends throughout the interval. If $B_4=0$, then $\mathcal E$ is constant in the same region.
+\end{proof}
+
+\textbf{What the numerical estimates establish.}
+With twelve internal modes we scanned $26^3=17\,576$ ordered triples. The smallest absolute divisor was $0.0007956204$. Six permutations and sign choices for the same near $2{:}1$ resonance accounted for $87.17\%$ of $\|\mathcal T\|_F^2$. The Frobenius norm gave $C=420.644$, while the largest singular value of the $26\times676$ unfolding gave $C=249.031$. The latter yields $1/(4C)=0.00100389$. With 32 internal modes, the smallest absolute sum among $66^3=287\,496$ triples was $0.0007956043$. The next distinct magnitude was approximately $0.00129345$. The sufficient radius fell to $0.00092073$.
+
+For $\xi=0.001$, the initial norm $N_0\simeq0.00039218$ is less than half the radius at both cutoffs. For $\xi=0.004$, the value $N_0\simeq0.00158394$ exceeds both radii. In the twelve-mode runs at $\xi=0.001$ and $0.002$, the maximum relative changes from the initial value over $1056\,T_+$ were $3.734\%$ and $10.962\%$ for $\mathcal E_2$, respectively. The corresponding changes for the corrected form were $0.151\%$ and $0.788\%$. At a larger initial amplitude $\mathcal E$ changed sign, precluding its use as an energy measure in that regime.
+
+Halving the finite difference steps changed $\mathcal T$ by less than $3.4\times10^{-8}$ in relative terms for twelve internal modes. By halving the norm along 64 sample directions, we checked that the observed order of the derivative rose from three to four with the correction. These samples do not bound $M_3$ over the whole ball. Even the optimistic substitution $M_3=0$ in \eqref{an:finite} gives only $0.06055\,T_+$ for twelve internal modes and $0.01338\,T_+$ for 32 at the smaller initial amplitude. Neither duration is guaranteed. The proof establishes how the time scale depends on the initial norm as that norm decreases. It cannot certify hundreds of periods in a particular run.
+
+\subsection{Coupling coefficients for two modes with opposite energy signs}
+Figure~\ref{fig:s} shows two distinct crossings. Near $s\simeq0.75235$ the two frequencies coincide. Near $s\simeq0.50943$ one is twice the other. In the second case the linear motion can remain oscillatory. The normal form of the $1{:}2$ resonance with opposite energy signs provides a natural comparison \cite{cushman}. In a two-fluid model, reduction of the cubic Hamiltonian to the Cherry form illustrates how modes of opposite sign can grow together at exact resonance \cite{casti}. This comparison leaves the cause of growth in our finite-amplitude runs open. We compute the coupling directly from our force law to determine whether it is present.
+
+In the eigenvector $u_i=(b_i,v_i)$, the first component describes the external scale factor and $v_i$ specifies a direction in the internal space. In this subsection $v_i$ does not denote a velocity. The normalization $u_i^\top Xu_j=\sigma_i\delta_{ij}$ implies
+$v_i^\top G_*v_j=\sigma_i\delta_{ij}+6b_ib_j$. We chose $b_0$, $(v_1)_0$ and $(v_3)_2$ positive. Define $x_0=\ln(a/a_*)$ and $\mathcal W=U+r+L-3\kappa e^{-2x_0}$. At equilibrium, writing $\rho_i=g\cdot v_i-b_i$ and $e_i=\boldsymbol\ell\cdot v_i$, we have
+\begin{equation}
+\begin{aligned}
+ T_{100}&=\mathcal W'''[u_1,u_0,u_0]\\
+ &=U'''[v_1,v_0,v_0]+r_*\rho_1\rho_0^2+L_* e_1 e_0^2+24\kappa b_1 b_0^2,\\
+ M_{100}&=v_1^\top(DG_*[v_0])v_0 .
+\end{aligned}
+\end{equation}
+We expanded \eqref{model:system} to second order and projected with $\sigma_i u_i^\top X$. Summing the position and velocity terms over ordered pairs gives
+\[
+ \ddot p_i+\omega_i^2p_i=\sum_{j,k}\big(P_{ijk}p_jp_k+D_{ijk}\dot p_j\dot p_k\big)+O(N^3).
+\]
+The derivative of $G^{-1}$ and the connection term must both be retained. In the profile family of \eqref{model:action}, differentiating $G_{ij}$ makes $\partial_m G_{ij}$ fully symmetric in the three indices. Writing $T=T_{100}$ and $M=M_{100}$ gives
+\begin{equation}
+\begin{aligned}
+ 2P_{100}&=-T+2\omega_0^2 M, & 2D_{100}&=-M-6b_1,\\
+ 2P_{001}&= T-(\omega_0^2+\omega_1^2) M, & 2D_{001}&=M-3b_1,\\
+ c_1&=(P_{100}-\omega_0^2 D_{100})/(4\omega_1),&
+ c_0&=(P_{001}+\omega_0\omega_1D_{001})/(2\omega_0) .
+\end{aligned}
+\label{an:c}
+\end{equation}
+The notation $c_i$ distinguishes the two resonance coefficients in the calculation files from the source vector $g$ in \eqref{model:sources}. We checked the calculation based on derivatives of the potential by applying central differences and polarization to the 26-component real vector field. The largest absolute difference between coefficients was $6.45\times10^{-10}$.
+
+Setting $Z_i=p_i-i\dot p_i/\omega_i$, $A=Z_0e^{-i\omega_0 t}$ and $B=Z_1e^{-2i\omega_0 t}$ and retaining only the near-resonant terms gives
+\begin{equation}
+ i\dot A=c_0\bar A B,\qquad i\dot B=-\delta B+c_1 A^2,\qquad
+ \delta=\omega_1-2\omega_0 .
+ \label{an:pair}
+\end{equation}
+At $s=0.500$ with twelve internal modes, $c_0=-0.00622019$ and $c_1=0.00154484$. At exact resonance the two numerators in \eqref{an:c} are negatives of one another, giving $c_0=-4c_1$. Because the modes enter the constraint with opposite signs, this relation allows both amplitudes to grow simultaneously.
+
+\subsection{A solution on the constraint surface at exact resonance}
+\begin{on}[Conditional instability at exact $2{:}1$ resonance]\label{an:kararsiz}
+Suppose the linear modes of the smooth finite-dimensional system are simple and oscillatory. In order of increasing frequency, let $\omega_1=2\omega_0$, $\omega_2>4\omega_0$ and $c_1\ne0$. Under the coupling relations \eqref{an:c}, the equilibrium is Lyapunov unstable on $C_F=0$.
+\end{on}
+\begin{proof}
+In complex linear coordinates we eliminate each nonresonant quadratic term by a quadratic change of variables, dividing its coefficient by the corresponding eigenvalue difference. At a finite cutoff the minimum magnitude of the nonzero divisors is positive. Factoring out the linear rotations gives
+\[
+ \dot W=\mathcal Q(W)+\mathcal R(t,W),\qquad
+ \mathcal R=O(\|W\|^3),\quad D_W\mathcal R=O(\|W\|^2) .
+\]
+Here $W$ is the vector of rotating amplitudes and the remainder estimates are uniform in time. Only exactly resonant quadratic terms enter $\mathcal Q$. Since the largest frequency sum from the first two modes is $4\omega_0$, they cannot resonantly drive the higher modes at this order. The quadratic field restricted to the first two components is therefore \eqref{an:pair} with $\delta=0$.
+
+With $\gamma=\sqrt{-c_0c_1}$ and $Y_*=(1/\gamma,i/c_0,0,\ldots)$, direct substitution gives $\mathcal Q(Y_*)=Y_*$. For $t<0$ put $\theta=\ln(-t)$ and $W=e^{-\theta}(Y_*+\eta)$. In real components, with $L_0=I-D\mathcal Q(Y_*)$, we obtain
+\[
+ d\eta/d\theta=L_0\eta+F(\theta,\eta),\quad
+ F=O(\|\eta\|^2+e^{-\theta}),\quad
+ D_\eta F=O(\|\eta\|+e^{-\theta}).
+\]
+On the invariant subspace of the first two modes, take real and imaginary parts in sequence and let $s_c=\operatorname{sgn}c_1$. Then
+\[
+ \left.L_0\right|_{A,B}=
+ \begin{pmatrix}
+ 0&0&0&2s_c\\0&2&-2s_c&0\\0&-s_c&1&0\\s_c&0&0&1
+ \end{pmatrix},\qquad
+ \det(\lambda I-\left.L_0\right|_{A,B})
+ =(\lambda+1)\lambda(\lambda-2)(\lambda-3).
+\]
+The zero eigenvalue prevents splitting along the imaginary axis. The full matrix, including the higher modes, has only finitely many real parts to avoid.
+Choose $0<d<1$ so that no eigenvalue has real part $-d$. Let $P_-$ and $P_+$ denote the spectral projections to the left and right of this line, respectively. Consider the integral equation
+\begin{equation}
+\begin{aligned}
+ \eta(\theta)={}&\int_{\theta_0}^{\theta}
+ e^{L_0(\theta-u)}P_- F(u,\eta(u))\,du\\
+ &-\int_\theta^\infty e^{L_0(\theta-u)}P_+ F(u,\eta(u))\,du .
+\end{aligned}
+\end{equation}
+Both integral operators are bounded in the norm $\sup_{\theta\ge\theta_0}e^{d(\theta-\theta_0)}\|\eta(\theta)\|$. With this weight the left spectral component decays exponentially forward in $\theta$ and the right component backward. On a ball of radius $r$ the right-hand side has norm at most $C_*(r^2+e^{-\theta_0})$ and Lipschitz constant at most $C_*(r+e^{-\theta_0})$. Choosing $r$ sufficiently small and then $\theta_0$ sufficiently large gives a contraction of the ball into itself.
+
+Hence a nonconstant solution exists with $W=(Y_*+o(1))/(-t)$ as $t\to-\infty$. The linear rotations preserve the norm. The smooth near-identity change has a local inverse and the norms are equivalent near zero. Taking the contraction radius below $\|Y_*\|/2$ ensures a nonzero original deviation $X(t_0)$ at $t_0=-e^{\theta_0}$. Shifting an initial time $t_1<t_0$ to zero, the solution leaves the ball of radius $\|X(t_0)\|/2$ by time $t_0-t_1$. Since \eqref{model:balance} gives $\dot C_F=0$ and the solution approaches the equilibrium in the past, it lies exactly on the constraint surface. The original system is autonomous. Points on this orbit arbitrarily close to the equilibrium in the past reach the same fixed nonzero point in forward time. This rules out Lyapunov stability.
+\end{proof}
+
+With twelve internal modes the numerical root of the detuning was $s\simeq0.5094331254$. With 32 internal modes the signs at $0.509432925$ and $0.509432929$ were opposite. We observed these signs at two spatial resolutions and two finite difference steps. Nearby we found $\omega_2\simeq0.23393>4\omega_0\simeq0.09286$ and $c_1\simeq0.00165$. We have no interval arithmetic certification of the signs. Proposition~\ref{an:kararsiz} applies to an equilibrium satisfying its hypotheses. It proves neither exact resonance at a rounded parameter value nor instability at $s=0.500$ or unbounded escape.
+
+\section{The phase shift due to a third mode and the timing of growth}\label{fazduzelt}
+\subsection{Which turning point do two modes predict?}
+For $r_0=-c_0/c_1>0$ and $n=|B|^2$, the two invariants of \eqref{an:pair} are
+\[
+ I=|A|^2-r_0 n,\qquad J_0=2c_1\operatorname{Re}(\bar A^2B)-\delta n .
+\]
+Take $B(0)=0$ and $|A(0)|=a_{\rm s}$. Defining $y=\sqrt{r_0 n}/a_{\rm s}$, $u=a_{\rm s}\gamma t$ and $\chi=|\delta|/(2a_{\rm s}\gamma)$ gives
+\begin{equation}
+ (dy/du)^2=(1+y^2)^2-\chi^2y^2 .
+ \label{an:y2}
+\end{equation}
+If $\chi>2$, the first turning point is at $y_-=2/(\chi+\sqrt{\chi^2-4})$. For $\chi=2$ the solution is $y=\tanh u$. For $\chi<2$ this equation has no early turning point. A pole at large amplitude in the reduced expression does not imply a physical singularity. With twelve internal modes the leading critical amplitude is $a_{\rm s}=|\delta|/(4\gamma)\simeq0.06417$. In the zero-phase initialization with 32 internal modes this corresponds to $\xi\simeq0.005147$. Thus the approximation cuts short the growth observed at $\xi=0.004$.
+
+\subsection{How can a fast mode of nearly constant amplitude affect growth?}
+Even when a mode changes little in amplitude, its phase contribution can accumulate and alter the relative phase of the two low-frequency modes. To see this, let $\lambda_i=\pm i\omega_i$ be the linear eigenvalues in $Z$ and its conjugates, and let $Q$ and $R_3$ denote the quadratic and cubic terms. In the transformation $Z=w+\mathcal H(w,w)$ we set $\mathcal H=0$ for the retained $2{:}1$ terms and otherwise used
+\[
+ \mathcal H_{ijk}=\frac{Q_{ijk}}{\lambda_j+\lambda_k-\lambda_i} .
+\]
+Denote the remaining quadratic field by $\mathcal N$. We write $d_{ij}$ for the phase coefficients of the $w_i|w_j|^2$ terms in the cubic field $R_3+DQ\,\mathcal H-D\mathcal H\,\mathcal N$. The intermediate sum includes all modes and their conjugates. At initialization we extracted the three active components with $w\simeq Z-\mathcal H(Z,Z)$. At output we reconstructed the remaining components through second order with the inverse transformation.
+
+Let $W_0=A$, $W_1=B$ and let $W_3$ be the slow amplitude of the rapidly rotating mode. These now denote corrected coordinates. With $D_i=\sum_{j=0,1,3}d_{ij}|W_j|^2$ the retained system is
+\begin{equation}
+ i\dot A=c_0\bar A B-AD_0,\quad
+ i\dot B=-\delta B+c_1 A^2-BD_1,\quad
+ i\dot W_3=-W_3D_3 .
+ \label{an:three}
+\end{equation}
+Here $|W_3|$ and $I$ are constant. Writing $\nu_j=d_{1j}-2d_{0j}$, $\alpha=\delta+\nu_0I+\nu_3|W_3|^2$ and $\beta=(\nu_1+r_0\nu_0)/2$ gives a further invariant $J=2c_1\operatorname{Re}(\bar A^2B)-\alpha n-\beta n^2$. Combining it with the expression for $\dot n$ in terms of the imaginary part yields
+\begin{equation}
+ \dot n^2=P(n,\xi)=4c_1^2 n(I+r_0n)^2-(J+\alpha n+\beta n^2)^2 .
+ \label{an:poly}
+\end{equation}
+The initial data enter this polynomial through $I$, $J$ and $\alpha$.
+
+At $\xi=0.004$ with twelve internal modes, the three contributions to the initial detuning were $-1.761\times10^{-5}$, $-9.60\times10^{-8}$ and $-8.356\times10^{-5}$, respectively. The effective detuning decreases from $0.00079562$ to $0.00069435$. The largest contribution comes from the fast mode and eliminates the two intermediate real roots of the reduced polynomial.
+
+\begin{table}[htbp]\centering\small
+\caption{Evaluation of $\int dn/\sqrt{P}$ between consecutive roots of \eqref{an:poly} with the same corrected initial data for each comparison. Times are in units of $T_+$. The last column refers to the larger initial amplitude.}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Phase shifts retained & $\xi=0.001$ & $\xi=0.004$ & Real roots\\\midrule
+None &175.33&217.66&3\\
+Modes 0 and 1 only &175.59&248.92&4\\
+Modes 0, 1 and 3 &176.71&861.52&2\\\bottomrule
+\end{tabular}
+\end{table}
+
+At the smaller initial amplitude the maximum relative difference in $S$ stayed below $0.000495$ over $1056\,T_+$. At the larger amplitude the predicted and observed peaks in $S$ through $384\,T_+$ were $1.39725$ and $1.49223$. The corresponding peak shares of the first positive mode were $23.945\%$ and $28.189\%$. We stopped the comparison as soon as the relative norm difference exceeded $10\%$, the share difference exceeded 5 percentage points or the norm of the three amplitudes exceeded $0.10$. The share difference crossed its limit first at $\tau=402.6875$. Thus the tabulated $861.52$ is only a formal turning time. The early turn disappears in the reduced model. This calculation neither identifies the cause of multimode growth nor reliably predicts the time of the late turn.

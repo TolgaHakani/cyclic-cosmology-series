@@ -1,0 +1,67 @@
+\section{Discussion and conclusions}\label{sonuc}
+\subsection{Which question does each bound answer?}
+We began by asking whether the restoring mechanism of the internal geometry can limit its own oscillations. Across the nine calculations, we found that a restoring force in one direction can coexist with substantial deviations in other combinations of position and velocity. The fourth re-entry illustrates the distinction. The solution had returned inside the position boundary while the modal norm was still about eight times its initial value.
+
+\textbf{Channel counts and transfer.}
+Our first calculations screened $4\,202\,952$ indices. In the specified small-action domain, at most four of the 121 candidates selected by the affine phase law at zero tolerance could match at any one point. Treating channels that open at different points as simultaneously active imposes an unnecessarily strong conservation condition. Conversely, a positive measure for each group need not yield one measure valid across transitions. Assessing accumulation requires the actual coupling coefficients, the residence time in each group and the residual force.
+
+\textbf{Backreaction of the geometry.}
+In the finite mechanical example, conservation of the system's own energy could limit growth under prescribed driving when the driver was allowed to respond. In the Einstein–sigma reduction the external scale factor changed the energy balance. On the flat branch, $\dot H\le0$ precludes a nontrivial full cycle for a regular, positive definite internal kinetic metric. Positive curvature and the chosen sources remove this sign obstruction. Orbit C returned to its starting point, yet a nearby growing direction had a one-return multiplier of modulus about $1.28656$. Periodicity of one solution thus offers no guarantee for nearby trajectories.
+
+\textbf{Distinct parameters.}
+The transition near $\varepsilon\simeq0.008677590$ belongs to a periodic family in which curvature and sources are adjusted together. On the equilibrium branch, two linear frequencies coincide near $s\simeq0.752351$ and reach a $2{:}1$ ratio near $s\simeq0.509433$. Finally, the pairs of $\xi$ values in \eqref{esik:araliklar} bracket an observed transition for a specified horizon and diagnostic at fixed $s=0.500$. Each of these four quantities answers a different question.
+
+\subsection{Main claim and scope}
+\textbf{Numerical finding.}
+We compared two initial conditions matched in the initial norm in the homogeneous system with $s=0.500$, 32 internal modes and the external scale factor. At phase zero the first sample with $S>2$ occurred at $\tau=522.1875$. At phase $\pi$ no sample exceeded two over $1200\,T_+$. In a separate amplitude scan, however, both phases admitted a crossing within $1056\,T_+$. The amplitude brackets shifted with phase. These observations give no permanent stability classification to either phase.
+
+\input{karar}
+
+\textbf{Limits of the proposed mechanism.}
+Opposite energy signs and the phase shift from the fast mode suggest a mechanism involving near resonance. Yet the reduced model misplaces the double root. All three delay forecasts were late, with an error of $30.630\,T_+$ at the only amplitude absent from the earlier scan. We cannot attribute the observed delay solely to the cubic interaction.
+
+\textbf{Scope of the analysis.}
+For small, nonresonant initial data, \eqref{an:finite} provides a finite time bound. At exact resonance, under the hypotheses of Proposition~\ref{an:kararsiz}, at least one solution can start arbitrarily close to equilibrium and leave a fixed neighborhood. The proposition does not apply to the $s=0.500$ runs. It leaves open the fate of other initial conditions, the duration of growth and the possibility of any physical singularity. Our data are numerical solutions of model equations. We used no cosmological observations or laboratory measurements.
+
+\textbf{Open tests.}
+The next step is to specify an exchange law derived from an independent matter field and test both phases with the same parameters. Local constraint propagation, regularity at the poles and the physical interpretation of each component all require monitoring. In the reduction, we must bound the effects of small divisors, residual forcing and nearby roots of $P$ on the crossing time. The supported result is \emph{phase-dependent delayed growth over finite times for the initial family studied}. Full physical stability over infinitely many cycles remains open.
+
+\medskip
+\noindent\textbf{Contribution statement.} Artificial intelligence tools were also used in preparing this paper.
+
+\par\medskip
+\section*{How to read the numerical results}
+\addcontentsline{toc}{section}{How to read the numerical results}
+When two peak values appear to differ for the same initial data, first compare the observable and the end time. For example, the main run uses $\xi=0.004$, $\varphi=0$ and $s=0.500$. The $S$ samples at spatial resolution $150/384$ give the following values.
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Initial condition and cutoff & $M_{1056}$ & $M_{1200}$\\\midrule
+24 internal modes, zero phase & 8.586849 & 8.940318\\
+32 internal modes, zero phase & 8.587380 & 8.940067\\
+32 internal modes, matched $N_0$ and $\varphi=\pi$ & 1.232973 & 1.232973\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the first two rows, the last 144 reference periods raise the peak. In the third row we adjusted $\xi$ to match the initial norm. This trajectory is separate from the three initial conditions in the direct amplitude scan at phase $\pi$ in Table~\ref{esik:32}.
+
+\textbf{Counting samples.} For each initial condition in Table~\ref{esik:32}, the record contains $1056\times16+1=16\,897$ samples including both endpoints. The counts satisfying $S>2$ are $0$, $0$, $3396$, $0$, $3024$ and $3277$, respectively. All $9697$ exceedances come from three trajectories. Successive samples on a trajectory are dependent. Likewise, the seven extensions use the same initial conditions as their original runs.
+
+\textbf{Levels of verification.} The SHA-256 manifests check file integrity. Reconstructing a table from stored samples checks the arithmetic and the sequence of operations. Reintegrating the equations additionally tests the choice of solver, initial data and resolution. None of these checks by itself establishes that the finite set of profiles represents all six-dimensional solutions. Appendix~\ref{dizin} identifies the corresponding data files.
+
+\begin{thebibliography}{99}
+\small
+\bibitem{H94} T. Hakani. \emph{The Finite Geometry of Infinity in the Passage Between Dimensions. Is a Conformal Cycle a Confinement?} Cyclic Cosmology Series, Paper 94 (2026). doi:\href{https://doi.org/10.5281/zenodo.25492084}{10.5281/zenodo.25492084}.
+\bibitem{H95} T. Hakani. \emph{Infinite-Cycle Stability in the Sixth Dimension. A Conditional Conservation Theorem.} Cyclic Cosmology Series, Paper 95 (2026). doi:\href{https://doi.org/10.5281/zenodo.25496342}{10.5281/zenodo.25496342}.
+\bibitem{muko} S. Mukohyama. Excitation of a Kaluza-Klein mode by parametric resonance. \emph{Physical Review D} \textbf{57} (1998), 6191–6205. \href{https://arxiv.org/abs/gr-qc/9711058}{arXiv:gr-qc/9711058}.
+\bibitem{tsuji} S. Tsujikawa. Are Kaluza-Klein modes enhanced by parametric resonance? \emph{Physical Review D} \textbf{61} (2000), 124002. \href{https://arxiv.org/abs/hep-ph/0001079}{arXiv:hep-ph/0001079}.
+\bibitem{harper} K. L. Harper, M. D. Bustamante and S. V. Nazarenko. Quadratic invariants for discrete clusters of weakly interacting waves. \emph{Journal of Physics A} \textbf{46} (2013), 245501. \href{https://arxiv.org/abs/1212.3156}{arXiv:1212.3156}.
+\bibitem{grebert} B. Grébert. \emph{Birkhoff Normal Form and Hamiltonian PDEs} (2006). \href{https://arxiv.org/abs/math/0604132}{arXiv:math/0604132}.
+\bibitem{cushman} R. H. Cushman, H. R. Dullin, H. Hanßmann and S. Schmidt. The $1{:}{+}2$ / $1{:}{-}2$ resonance. \emph{Regular and Chaotic Dynamics} \textbf{12} (2007), 642–663. \href{https://arxiv.org/abs/0708.3919}{arXiv:0708.3919}.
+\bibitem{casti} A. R. Casti, P. J. Morrison and E. A. Spiegel. Negative energy modes and gravitational instability of interpenetrating fluids. \emph{Annals of the New York Academy of Sciences} \textbf{867} (1998), 93–108. \href{https://arxiv.org/abs/astro-ph/9807310}{arXiv:astro-ph/9807310}.
+\bibitem{lee} K. Lee and K. T. Carlberg. Model reduction of dynamical systems on nonlinear manifolds using deep convolutional autoencoders. \emph{Journal of Computational Physics} \textbf{404} (2020), 108973. \href{https://doi.org/10.1016/j.jcp.2019.108973}{doi:10.1016/j.jcp.2019.108973}.
+\bibitem{scipy} SciPy. \href{https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html}{\texttt{scipy.integrate.solve\_ivp}}. Technical reference for initial value problems, numerical methods and event detection.
+\end{thebibliography}
+\clearpage
+\appendix
+\input{dizin}

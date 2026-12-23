@@ -1,0 +1,31 @@
+\subsubsection{Can a scalar velocity correction alone suffice?}\label{mom:repair}
+
+Assume zero additional meridional flux. On one time slice hold the geometry, its velocities, the profile $f$ and the added sources fixed. Define $B_f=F(f)J(f)^2$, $A_f=B_f f'$ and $\|\psi\|_{B_f}^2=\langle B_f\psi^2\rangle$. Wherever $A_f>0$, the unique scalar velocity satisfying \eqref{mom:flux} is
+\[
+ \dot f_{\rm c}=\dot f+\delta\dot f,\qquad
+ \delta\dot f=\mathcal D_\ell/A_f .
+\]
+We found $A_f>0.14242$ at every node on the 51 slices of each grid. After correction, recomputing \eqref{mom:codazzi} gave a maximum $|C_M|$ below $1.1\times10^{-16}$. At $\tau=1176$ both grids gave $\|\delta\dot f\|_w\simeq3.291\times10^{-4}$ and $\|\delta\dot f\|_{B_f}/\|\dot f\|_{B_f}\simeq0.45506$.
+
+This procedure frees the scalar velocity from the value prescribed by \eqref{model:family}. In the averaged Friedmann equation we change only the scalar time derivative contribution and hold the numerical reference correction fixed. With the weights of \eqref{model:action} this gives
+\begin{equation}\label{mom:deltaE}
+ \Delta E=\left\langle B_f\big(\dot f\,\delta\dot f+(\delta\dot f)^2/2\big)\right\rangle,
+ \qquad C_{F,\rm c}=C_F-\Delta E .
+\end{equation}
+At the same time both grids gave $\Delta E\simeq+1.14883\times10^{-7}$ and $|C_{F,\rm c}|/(3\kappa)\simeq9.523\times10^{-5}$.
+
+Conversely, any scalar velocity $\psi$ restoring the averaged constraint must satisfy $\|\psi\|_{B_f}=r_f=\sqrt{\|\dot f\|_{B_f}^2+2C_F}$. The reverse triangle inequality on the same nodes gives
+\[
+ \|\mathcal N C_M[\psi]\|_w
+ =\|A_f(\dot f_{\rm c}-\psi)\|_w
+ \ge \min_{\rm nodes}\frac{A_f}{\sqrt{B_f}}\,
+ \big|\|\dot f_{\rm c}\|_{B_f}-r_f\big|.
+\]
+The right side is about $1.784\times10^{-5}$ at $\tau=1176$ on both grids. Changing the scalar velocity alone therefore cannot meet both conditions on this slice. Keeping $f(t,\ell)$ fixed for all times would also fix its derivative. Evolution from a different velocity requires a different field history.
+
+\textbf{Allowing the external expansion rate to change.}
+The cancellation of $H$ in \eqref{mom:codazzi} permits a second adjustment. Holding $a$ and the source densities fixed, we set
+\[
+ H_{\rm new}^2=H^2+(\Delta E-C_F)/3
+\]
+with the original residual $C_F$. At $\tau=1176$ the nearest root took $H\simeq-1.13081\times10^{-4}$ to $H_{\rm new}\simeq-2.2601\times10^{-4}$ on both grids. Recalculation gave $|C_{F,\rm new}|<3\times10^{-19}$ and a maximum $|C_M|<8\times10^{-17}$. This step changes the extrinsic curvature of the slice and nearly doubles the contraction rate. It repairs the momentum and averaged Friedmann conditions on this slice only. The local Hamiltonian constraint and six-dimensional evolution remain unsolved.

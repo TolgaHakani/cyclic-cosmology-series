@@ -1,0 +1,24 @@
+\subsection{Which growth does the position threshold detect?}\label{konum:test}
+Let $U_\omega$ have columns $u_i/\omega_i$. By \eqref{dallar:norm},
+\[
+ R=\|U_\omega(\omega_i p_i)_i\|_2
+ \le \|U_\omega\|_2\,N_0 S .
+\]
+With 32 internal modes at $s=0.500$, the largest singular value was $28.29074$. In the zero-phase run with $\xi=0.004$, reaching $R\ge 0.25$ requires $S$ of at least about $5.579$. The converse fails. Over $1200\,T_+$, only 73 of the $10\,624$ samples with $S>2$ had $R>0.25$. The finer spatial grid and the tighter solver tolerance each gave the same counts. Among samples with $S>6$, the smallest $R$ was $0.05165$ at $\tau=1178.875$. At that point $S=6.007$ and the velocity share of $N^2$ was $\sum_i\dot p_i^2/N^2=87.96\%$.
+
+At $h=\Delta\tau=1/16$, linear and cubic Hermite interpolation of $I_R=R^2/2$ both recovered all 14 crossings recorded by the solver. The largest absolute differences in ordered crossing times were $0.00640$ and $1.14\times10^{-6}$, respectively. The Hermite interpolant used nodal derivatives $T_+x^\top\dot x$. When we kept every eighth sample starting at zero, linear interpolation found 12 crossings and Hermite interpolation found 14.
+
+\textbf{Could the trajectory reach the boundary between samples?}
+For $(\pi,0.00423)$ in Table~\ref{esik:32}, let $d_j=0.25^2/2-I_R(jh)>0$. Any twice continuously differentiable curve matching the recorded values exactly and reaching the boundary between samples must satisfy
+\[
+ \sup_{\tau}(-I_R'')\ \ge\
+ \min_j\frac{2(\sqrt{d_j}+\sqrt{d_{j+1}})^2}{h^2}
+ \simeq 1.46748 .
+\]
+Indeed, for $A=\sup(-I_R'')$, the height of $I_R$ above the chord at fraction $0<u<1$ of an interval is at most $Ah^2u(1-u)/2$. Reaching the boundary requires at least $(1-u)d_j+ud_{j+1}$. Minimizing the resulting lower bound on $A$ over $u$ gives the expression above. With $I_j=I_R(jh)$, the data gave $\max_j(2I_j-I_{j-1}-I_{j+1})/h^2=0.05197$. This finite difference provides no upper bound on $A$, so we cannot exclude contact between samples.
+
+\textbf{Reintegration near the peak.}
+All ten samples reaching at least $99\%$ of the sampled peak radius in this run fell in $960\le\tau\le984$. Starting from the stored state at $\tau=960$, we reintegrated this interval with DOP853, relative tolerance $2\times10^{-11}$, maximum step $1/128$ and sample spacing $1/256$. The largest absolute difference in $R$ at the 385 common points was below $7.81\times10^{-14}$. Among the 15 roots of $x^\top\dot x=0$ detected by the solver, the largest radius was $0.24730855$ at $\tau=964.81083$, exceeding the original sampled peak by $2.93\times10^{-7}$. The solver detected no crossing of $R=0.25$. This local check cannot measure error accumulated over the first 960 periods.
+
+\textbf{Position alone cannot control the state.}
+Take the equilibrium position $x=0$ and $w^\top G_*w=1$. With $H=\eta$ and $v=\sqrt{6}\,\eta w$ the Friedmann constraint holds exactly since $3H^2-v^\top G_*v/2=0$. For $\eta\ne0$ we have $R=0$ and $N>0$, even arbitrarily close to equilibrium. Hence no converse bound $N\le cR$ with finite $c$ holds on the constraint. The quantity here is $N$. Normalizing each trajectory by its own initial value gives $S(0)=1$ by definition.

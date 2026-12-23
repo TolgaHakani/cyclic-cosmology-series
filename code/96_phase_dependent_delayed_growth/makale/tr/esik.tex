@@ -1,0 +1,169 @@
+\section{Kip sayısı, genlik taraması ve gecikme sınaması}\label{esik}
+\subsection{Yirmi dört kipten otuz iki kipe geçince ne değişti?}
+İlk karşılaştırmada $D=D_C$ ve $s=0{,}500$ sabitken her kesimde denge noktasını ve $K_*$'ı yeniden çözdük. $k$ iç kip sayısıdır. Dış ölçekle birlikte $k+1$ konum, bir o kadar hız vardır. Sonlu hareket denklemlerinin sağ tarafında kübik kesme yapmadık. Uzaysal taban ve tümleme çözünürlüğünü $150/384$ seçtik. DOP853 ile bağıl tolerans $2\times10^{-9}$, örnekleme aralığı $T_+/16$ idi. İlk kısıtı çözdük ve evrim sırasında kısıta geri yansıtma yapmadık. Tepe büyüklükleri kayıtlı örneklere, yüzey geçişleri ise ayrıca belirlenen geçiş anlarına aittir.
+
+\begin{table}[htbp]\centering\small
+\caption{Sıfır başlangıç fazları ve $\xi=0{,}004$ ile $1200\,T_+$ boyunca kesim karşılaştırması. Çift sayısı $R=0{,}25$ için çıkış ve giriştir. İç alan, eğim ve metrik tam dönemlerde ve örneklenmiş $R,S$ tepelerinde ölçüldü. Kısıt denetimine kaydedilen geçişler de katıldı.}
+\label{esik:tab}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$k$ & $\max S$ & Çift & İç alan oranı $\mathcal A$ & $\min\partial_\chi f$ & $\min\lambda(G)$ & $\max |C_F|/(3\kappa)$\\
+\midrule
+12&8,653326&4&0,8073–1,2834&0,97916&0,98832&$1{,}58\times10^{-13}$\\
+16&8,678794&8&0,8084–1,2936&0,97890&0,98723&$8{,}14\times10^{-14}$\\
+24&8,940318&7&0,8039–1,2924&0,97875&0,98546&$1{,}29\times10^{-13}$\\
+32&8,940067&7&0,8039–1,2924&0,97877&0,98369&$1{,}67\times10^{-13}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On iki kipin Tablo~\ref{esik:tab}'daki tepesi ile Bölüm~\ref{hareket}'teki $8{,}65348$ arasındaki küçük fark, uzaysal ve zamansal çözünürlüklerin değiştiği iki hesaba aittir. Yirmi dörtten otuz ikiye geçişte tepe yaklaşık $\%0{,}0028$ azaldı. Aynı sıradaki çıkış ve giriş zamanları en çok $0{,}00435\,T_+$ ayrıldı. Bununla birlikte iki eğrinin aynı andaki en büyük mutlak $S$ farkı $0{,}00949$'a yaklaştı. On iki ile on altı kipin tepeleri de yakınken aynı andaki fark $5{,}12$'yi aşar. Bir tepe değerini karşılaştırmak, bütün zaman serisini karşılaştırmaktan daha zayıf bir sınamadır.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{sekil3.pdf}
+\caption{Solda 32 iç kipte aynı $N_0$ ile başlayan çözümlerin altışar $T_+$ aralığındaki en büyük $S$ değerleri. Sağda sıfır faz için aynı yörüngeye farklı konum sınırları uygulandığında sayılan çıkışlar.}
+\label{esik:fig}
+\end{figure}
+
+Otuz iki kipte yavaş faz $\pi$ yapılınca aynı $\xi$ ile $\max S=1{,}19341$ bulundu. Aynı $N_0$ için $\xi$'yi yaklaşık $0{,}00411313$ yapınca sonuç $1{,}23297$ oldu. Faz sıfırda ise $8{,}94007$ elde edildi. Bu fark, normun ilk büyüklüğüyle açıklanamıyor. Buna karşılık sıfır fazda tek bir yörünge için seçilen $R$ sınırı $0{,}24$, $0{,}25$ ve $0{,}26$ yapıldığında çıkış sayısı sırasıyla 12, 7 ve 3 olur. Geçiş sayısını sistemin tek başına belirlediği bir sabit sayamayız.
+
+İlk $384\,T_+$ boyunca doğrusal eylemleri $I_i=B_i/(2\omega_i)$ ile ölçtük. İki uç arasındaki değişimlerin oranı $\Delta I_0/\Delta I_1\simeq1{,}986$ oldu. Üçüncü kipin eylemi anlık olarak yaklaşık $\%29{,}1$ değişirken ardışık $24\,T_+$ ortalamaları ilk ortalamadan en çok $\%0{,}083$ ayrıldı. Bu, \eqref{an:three}'te hızlı genliğin yaklaşık sabit tutulması için erken dönemde sayısal bir gerekçe sunar. Tam bir korunum yasası vermez.
+
+\subsection{Aynı dış eğrilik ve ortak başlangıç verisi}
+Her kesimde yeni bir denge belirlemenin sonucu etkileyip etkilemediğini ikinci bir hesapla sınadık. Otuz iki kipli başlangıcın $(\ln a,Q,H,v)$ bileşenlerinden yalnız yüksek iç kipleri attık. Ortak ilk şekil fonksiyonlarını kontrol ettik. $K=0{,}001593462037594$, $D$ ve $\Lambda$ sabit kaldı. Friedmann kısıtını yalnız $\ln a$'yı en çok $1{,}53\times10^{-9}$ değiştirerek yeniden sağladık. Düzeltmeden sonra başlangıçlar tam özdeş değildir. Tüm süreleri 32 kipin $T_+$ değeriyle ölçtük.
+
+Ortak gözlenebilir $\widetilde S$ için 32 kipli dengeyi çıkardık. Dış ölçek ve ilk on iki iç bileşeni, aynı on iki kipli karesel ölçü ve aynı payda ile değerlendirdik. $\widetilde S$ ile her kesimin kendi $S$ değeri bu nedenle küçük farklılık gösterebilir. Eşit aralıklı zaman kayıtları için
+\[
+ e_k(L)=
+ \left(\frac{\sum_{\tau\le L}|\widetilde S_k-\widetilde S_{32}|^2}
+ {\sum_{\tau\le L}|\widetilde S_{32}|^2}\right)^{1/2}
+\]
+tanımını kullandık.
+\begin{table}[htbp]\centering\small
+\caption{Sabit eğrilikte ortak ölçünün zaman serileri. Son üç sütun yüzde cinsinden bağıl hatalardır.}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$k$&$10^9\Delta\ln a$&$\max\widetilde S$&İlk $\widetilde S>2$&$384\,T_+$&$710\,T_+$&$1200\,T_+$\\\midrule
+12&0,251&8,6820&522,1875&0,0031&0,1464&21,0157\\
+16&$-1{,}530$&8,6753&522,1875&0,0011&0,0392&2,3482\\
+24&$-0{,}706$&8,9403&522,1875&0,0003&0,0038&0,0327\\
+32&0,000&8,9400&522,1875&0&0&0\\\bottomrule
+\end{tabular}
+\end{table}
+
+Otuz iki kipte $196/512$ uzay çözünürlüğü ve ayrı bir koşuda dört kat sıkı bağıl tolerans kullandık. İki kontrolde de ana tepenin mutlak değişimi $1{,}35\times10^{-7}$'den küçüktü. On iki kipte $\xi=0{,}00392$ ve faz sıfır için $1056\,T_+$ boyunca LSODA ile DOP853 arasındaki mutlak tepe farkı $4{,}44\times10^{-8}$ oldu. Otuz iki kipte RK45'i yalnız $\tau=624$ ile $648$ arasında ileri ve ardından geri çalıştırdık. Geri dönüşte durum hatasının $N$ normu ilk $N_0$'a bölündüğünde $1{,}57\times10^{-8}$ elde edildi. Çözücüler aynı kuvvet kodunu kullanır \cite{scipy}. Bu son kontrol yalnız ilgili aralığı sınar.
+
+\textbf{İki faz için tam süreli ikinci çözücü denetimi.}
+Ayrıca $s=0{,}500$ ve $150/384$ ağında başlangıç kısıtını yeniden çözerek eşlenmiş $N_0$ çiftini LSODA ile baştan sona tümledik. Otuz iki iç kipte $(\varphi,\xi)$ çiftleri $(0,0{,}004)$ ve $(\pi,0{,}0041131325844)$ idi. Her iki koşuda $1200\,T_+$ boyunca $T_+/16$ aralıkla $19\,201$ örnek aldık. Bağıl tolerans $2\times10^{-10}$, mutlak tolerans $2\times10^{-13}\xi$ idi. LSODA ile DOP853 arasında $M_{1200}$ için mutlak farklar faz sırasıyla $1{,}20\times10^{-8}$ ve $9{,}64\times10^{-12}$ oldu. Eş zamanlı örneklerde en büyük $|\Delta S|$ değerleri $1{,}02\times10^{-7}$ ve $2{,}00\times10^{-10}$ idi. İlk $S>2$ örneği sıfır fazda iki yöntemle de $522{,}1875\,T_+$ anında görüldü. Eşlenmiş $\pi$ fazında iki yöntemde de aşım olmadı. Sıfır fazda iki çözücüde de ardışık $S$ değerleri yaklaşık $1{,}99676$ ve $2{,}00676$ idi. Bu iki nokta arasında süreklilikle en az bir $S=2$ geçişi vardır. Dolayısıyla $522{,}125<\tau<522{,}1875$ aralığındaki geçişi ilk aşım örneğinden ayırıyoruz. Daha önce örnekler arasında kısa bir aşım olup olmadığı bu kayıtlarla belirlenemez. Çözücü değişikliği yalnız zaman tümlemesini sınar. Denklemler, kuvvet kodu, $K_*$ hesabı, kipler ve ağ ortaktır. Aşağıdaki altı genlik koşusu için ikinci bir tam çözüm yapılmadı.
+
+\subsection{Eşik sözcüğünün işlemsel tanımı}
+Bir $L$ zaman sınırı, örnekleme aralığı $\Delta\tau$ ve $q>1$ çarpanı seçildiğinde
+\begin{equation}
+ M_L(\xi,\varphi)=\max_{0\le j\Delta\tau\le L} S(j\Delta\tau),\qquad
+ \tau_q=\min\{j\Delta\tau\le L:S(j\Delta\tau)>q\}
+ \label{esik:def}
+\end{equation}
+tanımlarını kullandık. Küme boşsa $\tau_q$ için sayı vermiyoruz. Aşağıdaki taramada $\varphi_3=0$, $\lambda=0$, $s=0{,}500$ ve $\Delta\tau=1/16$'dır. Genlikle birlikte $N_0$ da değişir. Sonlu sürede düzgün kalan çözüm ailesinde, aynı kısıt kökü izlendiği ve $N_0>0$ olduğu sürece, sonlu sayıda sürekli fonksiyonun en büyüğü de süreklidir. Komşu iki genlik arasında çok hızlı değişim, matematiksel bir süreksizlik göstermeye yetmez.
+
+\begin{table}[htbp]\centering\small
+\caption{On iki iç kipte 14 farklı başlangıç. İki sütun grubu ayrı faz taramalarıdır. Çizgi, süre içinde iki kat eşiğinin aşılmadığını gösterir.}
+\label{esik:12}
+\begin{tabular}{@{}rrr@{\qquad\qquad}rrr@{}}
+\toprule
+\multicolumn{3}{c}{$\varphi=0$}&\multicolumn{3}{c}{$\varphi=\pi$}\\
+\cmidrule(r){1-3}\cmidrule(l){4-6}
+$\xi$&$M_{1056}$&$\tau_2$&$\xi$&$M_{1056}$&$\tau_2$\\\midrule
+0,003900&1,369&—&0,004170&1,266&—\\
+0,003920&8,510&833,56&0,004200&1,295&—\\
+0,003935&8,612&689,44&0,004220&1,331&—\\
+0,003950&8,151&618,75&0,004240&8,018&743,81\\
+0,003960&8,462&593,81&0,004250&7,748&683,94\\
+0,003970&8,419&570,25&0,004300&8,029&564,19\\
+0,003990&8,363&534,50&0,004350&8,009&504,50\\\bottomrule
+\end{tabular}
+\end{table}
+
+Bu tarama $120/256$ ağında ilk altı başlangıca sekiz yenisi eklenerek kuruldu. Geçişin çevresindeki yedi çözümü son durumlarını yeniden kısıta taşımadan $2112\,T_+$'a uzattık. İlk yarıda küçük kalan üç başlangıcın birleşik tepeleri $1{,}369$, $1{,}295$ ve $1{,}331$ oldu. İlk yarıda büyüyen dördünün ikinci yarıdaki tepeleri $8{,}598$, $8{,}511$, $8{,}027$ ve $8{,}532$ idi. Küçük kalan örneklerin daha sonra da küçük kalacağı sonucu bu uzatmadan çıkmaz.
+
+\begin{table}[htbp]\centering\small
+\caption{Otuz iki iç kipte doğrudan altı sınama. $M_L$ sütunları gözlem süresini değiştirmenin etkisini gösterir. $R_{\max}$ yalnız konuma aittir.}
+\label{esik:32}
+\begin{tabular}{@{}crrrrrrrr@{}}
+\toprule
+$\varphi$&$\xi$&$M_{528}$&$M_{840}$&$M_{1056}$&$\tau_2$&$\tau_4$&$\tau_6$&$R_{\max}$\\\midrule
+0&0,00390&1,369&1,369&1,369&—&—&—&0,0485\\
+0&0,00391&1,394&1,394&1,394&—&—&—&0,0500\\
+0&0,00392&1,437&2,099&8,567&833,19&917,63&942,13&0,2596\\
+$\pi$&0,00422&1,331&1,331&1,331&—&—&—&0,0501\\
+$\pi$&0,00423&1,364&1,908&7,756&852,00&935,50&949,06&0,2473\\
+$\pi$&0,00424&1,402&5,286&8,052&743,75&816,50&840,81&0,2578\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{sekil4.pdf}
+\caption{Faz başına üç ayrı genlikte birikimli tepe $M_L$. Düşük genlikli eğrilerin bazıları üst üste gelir. Noktalı yatay çizgi $q=2$ sınırıdır. Yataylaşan bir parça, anlık $S$ değerinin sabit kaldığını göstermez.}
+\label{esik:peak}
+\end{figure}
+
+Altı başlangıcın tamamında $\tau=528$'e kadar $S<2$ ölçüldü. Faz $\pi$ ve $\xi=0{,}00423$ koşusunda $\tau=840$'a kadar en yüksek değer yalnız $1{,}908$ idi. On iki referans dönemi sonra ilk kez iki kat aşıldı. Sonunda $7{,}756$ görülmesine karşın $R$ hiçbir örnekte $0{,}25$ değerine ulaşmadı. Yalnız bu konum eşiğini kullanmış olsaydık büyümeyi gözden kaçıracaktık.
+
+$L=1056$ için $q=2,4,6$ seçimleri aynı üçer örneği ayırır. Otuz iki kipte sınıflandırmanın değiştiği komşu çiftler
+\begin{equation}
+ \begin{aligned}
+  \varphi=0 &: \quad 0{,}00391\ \text{ile}\ 0{,}00392,\\
+  \varphi=\pi &: \quad 0{,}00422\ \text{ile}\ 0{,}00423 .
+ \end{aligned}
+ \label{esik:araliklar}
+\end{equation}
+Her çiftin arasında süreklilik koşulları altında $M_L=q$ olan en az bir nokta vardır. Tek bir geçiş olduğunu veya daha küçük genliklerde başka bir pencere bulunmadığını göstermedik. Aralıklar istatistiksel güven aralığı da değildir.
+
+\subsection{Gecikmenin logaritmik terimi nereden geliyor?}
+Üç kipli zarf polinomunda $P=P_n=0$ sağlayan bir $(n_f,\xi_f)$ çift kökü aradık. Her iki fazda $\xi_f\pm10^{-6}$ noktalarında negatif olmayan gerçek kök sayısı dörtten ikiye indi. Bu, erken dönüşü sağlayan kök çiftinin kaybıdır. $u=n-n_f$, $\eta=\xi-\xi_f$, $a_f=P_{nn}/2>0$ ve $d_f=P_\xi>0$ ile
+\begin{equation}
+ P=a_f u^2+d_f\eta+O(|u|^3+|u|\eta+\eta^2),\qquad \eta>0 .
+\end{equation}
+Sabit küçük $h>0$ için $-h$'den $h$'ye gidiş süresinin karesel yaklaşımı
+\begin{equation}
+ \frac{\Delta t_{\rm karesel}}{T_+}=
+ \frac{2}{T_+\sqrt{a_f}}\operatorname{arsinh}
+ \left(h\sqrt{\frac{a_f}{d_f\eta}}\right)
+ =-B_\varphi\ln(\eta/\eta_0)+O(1),\qquad
+ B_\varphi=\frac{1}{T_+\sqrt{a_f}}
+ \label{esik:log}
+\end{equation}
+olur. Burada $\eta_0>0$ sabit bir genlik ölçeğidir. Yeterince küçük $h,\eta$ için $P$ ve karesel yaklaşımının her ikisi de aşağıdan $c(u^2+\eta)$ ile sınırlanır. Ters kareköklerinin farkı, sabit bir çarpanla
+$(|u|^3+|u|\eta+\eta^2)/(u^2+\eta)^{3/2}$ tarafından sınırlanır. Bu fonksiyonun $[-h,h]$ integrali $\eta\downarrow0$ iken sınırlı kalır. Dolayısıyla düzgün kalan, indirgenmiş polinom için logaritmik katsayıyı değiştirmez.
+
+\textbf{Çift kökün yeri ile gözlenen geçişin yeri.}
+On iki kipte faz sıfır için $\xi_f=0{,}00398295$, faz $\pi$ için $\xi_f=0{,}00430747$ elde ettik. Her ikisi de Tablo~\ref{esik:32}'de büyümenin görüldüğü ilk genliklerin üzerindedir. Örneğin faz sıfırda $\xi=0{,}00392$ için doğrudan çözüm büyürken kübik normal biçimden elde edilen zarf polinomu hâlâ erken bir dönüme izin verir. Bu farkı yalnız kip sayısına bağlayamayız. Aynı uyuşmazlık Tablo~\ref{esik:12}'de de vardır.
+
+\subsection{On iki kipten otuz iki kipe zaman öngörüsü}
+Zarfın çift kök yakınından geçmesi ile $S>2$ olayının aynı anda olması gerekmez. Bu nedenle \eqref{esik:log}'dan yalnız eğimi alıp
+\begin{equation}
+ \widehat{\tau}_2=C_\varphi-
+ B_\varphi\ln\!\left(\frac{\xi-\widehat{\xi}_\varphi}{10^{-5}}\right),
+ \qquad \xi>\widehat{\xi}_\varphi
+ \label{esik:fit}
+\end{equation}
+biçimini sınadık. $\widehat{\xi}_\varphi$ ayarlanmış yer parametresidir. $P$'nin çift kökü $\xi_f$ ile özdeşleştirmiyoruz. Her fazda Tablo~\ref{esik:12}'nin en büyük iki genliğini kullandık. $\xi_1<\xi_2$ ve bu noktalarda $t_1>t_2$ ölçülmüş boyutsuz ilk aşım zamanları ise
+\[
+ \widehat{\xi}_\varphi=\xi_1-
+ \frac{\xi_2-\xi_1}{\exp[(t_1-t_2)/B_\varphi]-1},\qquad
+ C_\varphi=t_1+B_\varphi\ln\!\left(\frac{\xi_1-\widehat{\xi}_\varphi}{10^{-5}}\right).
+\]
+$B_\varphi$ değerleri $150/384$ ağındaki on iki kipli çift kökten geldi. Sıfır fazda $B_0=116{,}837$, $C_0=771{,}266$, $\widehat\xi_0=0{,}00391413$ bulduk. Diğer fazda $B_\pi=116{,}714$, $C_\pi=799{,}186$, $\widehat\xi_\pi=0{,}00422511$ elde ettik. Yöntemi on iki kipli sonuçları gördükten sonra seçtik. Altı yeni 32 kipli koşunun sonuç dosyaları oluşmadan önce öngörüleri kaydettik. Bu işlem dışarıda ön kayıtlı bir deney değildir. Süre öngördüğümüz üç $(\varphi,\xi)$ çiftinden ikisini on iki kipte de sınamıştık. Yalnız $(\pi,0{,}00423)$ çifti o taramada yer almamıştı. Bu karşılaştırma öncelikle kip sayısı değiştiğinde kestirimin ne ölçüde korunduğunu sınar.
+
+\begin{table}[htbp]\centering\small
+\caption{Otuz iki iç kipte süre öngörülen üç koşu. Fark, öngörüden gözlenen ilk aşım örneği çıkarılarak hesaplandı. Farklar yuvarlamadan önce hesaplandı. Zamanlar $T_+$ birimindedir.}
+\label{esik:hata}
+\begin{tabular}{@{}crrrr@{}}
+\toprule
+Faz & Genlik & Öngörü & Gözlem & Fark\\\midrule
+$0$&0,00392&833,461&833,188&$+0{,}274$\\
+$\pi$&0,00423&882,630&852,000&$+30{,}630$\\
+$\pi$&0,00424&752,705&743,750&$+8{,}955$\\\bottomrule
+\end{tabular}
+\end{table}
+
+Ortalama mutlak hata $13{,}29\,T_+$, aynı iki noktadan doğrusal dışa uzatmada $161{,}92\,T_+$ oldu. Üç öngörü de geç kaldı. Daha önce sınanmamış tek genlikte sapma $+30{,}630\,T_+$ ile en büyüktü. Farkların tek yönde olması ve üç zamanla sınırlı karşılaştırma, genelleme yapmamızı engeller. Diğer üç başlangıçta formül süre üretmedi ve gözlem boyunca iki kat aşılmadı. Bunları sıfır hata ile ortalamaya katmadık. Logaritmik baş terim indirgenmiş zarf için türetilmiştir. Çok kipli çözümdeki ilk aşım süresi için yalnız bir kestirimdir.

@@ -1,0 +1,24 @@
+\subsection{Konum sınırı hangi büyümeyi yakalıyor?}\label{konum:test}
+$U_\omega$ matrisinin sütunları $u_i/\omega_i$ olsun. \eqref{dallar:norm} gereği
+\[
+ R=\|U_\omega(\omega_i p_i)_i\|_2
+ \le \|U_\omega\|_2\,N_0 S .
+\]
+Otuz iki iç kipte $s=0{,}500$ için en büyük tekil değer $28{,}29074$ oldu. Sıfır fazlı $\xi=0{,}004$ koşusunda $R\ge 0{,}25$ olması için $S$ en az yaklaşık $5{,}579$ olmalıdır. Tersi geçerli değildir. $1200\,T_+$ boyunca $S>2$ olan $10\,624$ örneğin yalnız 73'ünde $R>0{,}25$ idi. Daha sık uzay ağı ve daha sıkı çözücü toleransı ile ayrı ayrı aynı sayıları bulduk. $S>6$ olan örneklerde en küçük $R$, $\tau=1178{,}875$ anında $0{,}05165$ idi. O anda $S=6{,}007$ ve hızların $N^2$ içindeki payı $\sum_i\dot p_i^2/N^2=\%87{,}96$ oldu.
+
+$h=\Delta\tau=1/16$ ile $I_R=R^2/2$ için doğrusal ve kübik Hermite ara değerlemeleri, çözücünün kaydettiği 14 geçişi de buldu. Sıralı geçiş zamanlarında en büyük mutlak farklar sırasıyla $0{,}00640$ ve $1{,}14\times10^{-6}$ oldu. Hermite hesabında düğüm türevlerini $T_+x^\top\dot x$ ile aldık. Başlangıçtan itibaren her sekizinci örneği tuttuğumuzda doğrusal yöntem 12, Hermite yöntemi 14 geçiş buldu.
+
+\textbf{İki örnek arasında sınır aşılabilir mi?}
+Tablo~\ref{esik:32}'deki $(\pi,0{,}00423)$ için $d_j=0{,}25^2/2-I_R(jh)>0$ olsun. Kayıtlı noktaları tam sağlayan iki kez sürekli türevlenebilir bir eğri arada sınıra değerse
+\[
+ \sup_{\tau}(-I_R'')\ \ge\
+ \min_j\frac{2(\sqrt{d_j}+\sqrt{d_{j+1}})^2}{h^2}
+ \simeq 1{,}46748 .
+\]
+Gerçekten, $A=\sup(-I_R'')$ için $I_R$'nin iki uç arasındaki kirişin üzerine çıkabileceği miktar, aralığın $0<u<1$ kesrinde en çok $Ah^2u(1-u)/2$ olur. Sınıra ulaşmak için bu miktarın en az $(1-u)d_j+ud_{j+1}$ olması gerekir. $A$ için çıkan alt sınırı $u$ üzerinde en aza indirdik. Kayıtlarda $\max_j(2I_j-I_{j-1}-I_{j+1})/h^2=0{,}05197$ bulundu, burada $I_j=I_R(jh)$. Bu sonlu fark $A$ için üst sınır vermediğinden örnekler arasında teması kesin olarak dışlamıyoruz.
+
+\textbf{Tepe çevresinde yeniden tümleme.}
+Aynı koşuda örneklenmiş $R$ tepesinin en az $\%99$'una ulaşan on kaydın tümü $960\le\tau\le984$ aralığındaydı. $\tau=960$'ta kayıtlı durumdan başlayarak bu aralığı DOP853 ile yeniden çözdük. Bağıl tolerans $2\times10^{-11}$, en büyük adım $1/128$, örnek aralığı $1/256$ idi. Ortak 385 noktada en büyük mutlak $R$ farkı $7{,}81\times10^{-14}$'ün altında kaldı. Çözücünün bulduğu 15 adet $x^\top\dot x=0$ kökünde en büyük yarıçap $\tau=964{,}81083$ anında $0{,}24730855$ oldu. Bu değer ilk örneklenmiş tepeyi $2{,}93\times10^{-7}$ aştı. $R=0{,}25$ geçişi saptanmadı. Bu yerel denetim ilk 960 dönemde birikmiş olabilecek hatayı ölçmez.
+
+\textbf{Konum hareketi tek başına sınırlayamaz.}
+Denge konumunda $x=0$ ve $w^\top G_*w=1$ seçelim. $H=\eta$ ve $v=\sqrt{6}\,\eta w$ için $3H^2-v^\top G_*v/2=0$ olduğundan Friedmann kısıtı tam sağlanır. $R=0$ iken $\eta\ne0$ için $N>0$ olur. Bu örnek dengeye keyfî yakın da kurulabilir. Dolayısıyla kısıt yüzeyinde $N\le cR$ biçiminde sonlu bir ters sınır yoktur. Burada karşılaştırılan büyüklük $N$'dir. Her yörüngeyi kendi başlangıcıyla bölersek tanım gereği $S(0)=1$ olur.

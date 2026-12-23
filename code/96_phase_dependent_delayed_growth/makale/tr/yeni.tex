@@ -1,0 +1,181 @@
+\subsection{Sonlu kayıtlardan hangi sonuçlar korunuyor?}\label{new:record}
+\textbf{Konumun iki taraflı sınırı.}
+Bölüm~\ref{konum:ara}'daki üst sınırı, uçların ortalaması yönüne izdüşüm alarak bir alt sınırla tamamladık. $\hat x_0+\hat x_1\ne0$ iken $n$ bu toplamın birim yönü ve $h_i=n\cdot\hat x_i$ olsun. Aynı kiriş hesabında $R\ge n\cdot x$ kullanmak
+\[
+ \bar h-e-\tfrac12\sqrt{(\Delta h)^2+L^2-D^2}\ \le R\le\mathcal U_j .
+\]
+sonucunu verir. $\mu=0{,}9$ ile 88 aday aralığı sekize böldüğümüzde daha önce belirsiz sekizinin üst sınırı en çok $0{,}249961$, iki ucu dışarıdaki 66 aralığın alt sınırı en az $0{,}250092$ oldu. Diğer 14 aralıkta iki uç eşiğin karşı taraflarındaydı.
+
+$\mu$ seçimini ayrıca sınadık. $J^2=1+63\sin^2 f$ ve $W\ge0{,}8$ ile $F(f)J(f)^2>0{,}79307$ elde edilir. Burada $\max_{|z|\le1}|z|(64-63z^2)^{3/2}=3\sqrt3\,8^4/(16\sqrt{63})$ kullanıldı. $X_{ji}=\Xi_i(\chi_j)$ ve $w_j$ normalize ağırlıklar olmak üzere
+\[
+ G\succeq I+X^\top\operatorname{diag}\big[w_j(0{,}79307/J_j^2-F_j)\big]X .
+\]
+Sağdaki sabit matrisin en küçük sayısal özdeğeri yaklaşık $0{,}29878$ oldu. $\mu=0{,}29$ ile 100 aday aralığı 256 parçaya böldük. Düzenlilik, $b\ge-1$ ve bütün yeni uçlarda da \emph{aynı çözüm} için $e=10^{-6}$ hata koşulları altında $0\le\tau\le1200$ boyunca hesaplanan üst sınır $0{,}270732$ oldu. Uç hata koşullarını ispatlamadık ve dışa yuvarlama kullanmadık.
+
+İki toleransla sol uçlardan yeniden başlatılan DOP853 çözümlerinde yedi çıkışın her birini bir geri giriş izledi. En yüksek $R=0{,}27070078$ değeri $\tau=1170{,}88166$'da bulundu. Böylece konum seçilen $0{,}25$ eşiğini aştı. Her pencerede geçişin tekliği ayrıca sürekli bir hız sınırı gerektirir.
+
+\textbf{Üç büyüme düzeyi.} Ortak bileşenlerde 32 ve 64 kipli çözümler için ilk $S>q$ örneklerini karşılaştırdık. Çizgi, belirtilen sürede aşım görülmediğini gösterir.
+\begin{center}\small
+\begin{tabular}{@{}crrrrr@{}}\toprule
+$\varphi$&$\xi$&$\tau_f$&$q=2$&$q=4$&$q=6$\\\midrule
+$0$&0{,}00400000&1200&522{,}1875&606{,}1875&630{,}6875\\
+$\pi$&0{,}00411313&1200&—&—&—\\
+$0$&0{,}00392000&1056&833{,}1875&917{,}6250&942{,}1250\\
+$\pi$&0{,}00422000&1056&—&—&—\\\bottomrule
+\end{tabular}
+\end{center}
+Her kesimde $72\,196$ eşzamanlı kayıt vardı. Üç eşik için $216\,588$ karşılaştırmanın tamamında aşım kararı aynı çıktı. Bunlar dört yörüngeye ait tekrarlı ölçümlerdir. Bu denetim, bütün eylemleri eşleyen ayrı başlangıç çiftlerini kapsamaz.
+
+\subsubsection{Sapmanın yönü, zaman tersinmesi ve yerel kısıt}
+\textbf{Norm farkı neyi saklıyor?} \eqref{dallar:norm}'daki ortak kiplerde $z=(\omega_i p_i,\dot p_i)_i/N_0$ ve $u=z/\|z\|$ olsun. 1 ve 2 indisleri 32 kipli çözümü ve 64 kipin ortak uzaya izdüşümünü göstersin. İç çarpımı açmak
+\[
+ \|z_2-z_1\|^2=(S_2-S_1)^2+S_1S_2\|u_2-u_1\|^2 .
+\]
+özdeşliğini verir. Ana koşuda ilk $S>2$ örneğinden önceki $8355$ kayıtta $\max|\Delta S|=3{,}7942\times10^{-5}$ iken 22 tam durumdaki en büyük vektör farkı $8{,}7717\times10^{-4}$ idi. Tüm süre boyunca $24\,T_+$ aralıklı durumlarda en büyük fark $0{,}00283184$ ile $\tau=1176$'da çıktı. O anda $|\Delta S|=0{,}00024619$ idi. Farkın karesinin $\%99{,}24$'ü yön teriminden geldi. Bu terim faz ve kip bileşimindeki değişimleri birlikte kapsar.
+
+32 kipli çözümün sıfırlarla genişletilmiş tam durumuna $y_1$, 64 kipli duruma $y_2$ diyelim. $r_c=\dot y_1-F_{64}(y_1)$ ve $e_c=y_2-y_1$ için iki durumu bağlayan doğru parçasında alan türevlenebilirse
+\[
+ \dot e_c=\bar J e_c-r_c,\qquad
+ \bar J=\int_0^1 DF_{64}(y_1+\theta e_c)\,d\theta .
+\]
+elde edilir. Başlangıçlar aynıysa $e_c(t)=-\int_0^t U(t,s)r_c(s)\,ds$ olur. Burada $U$ ortalama türevin evrim operatörüdür. Atılan kuvvet oranından tek başına sınırsız süre için sapma sınırı çıkaramayız.
+
+\textbf{Tersinme.} Hızları tersleyen $\mathcal R$ için $F(\mathcal R y)=-\mathcal R F(y)$ ve $C_F(\mathcal R y)=C_F(y)$ eşitliklerini iki toleransta dört koşunun 360 durumunda denetledik. $\xi=0{,}00423$ ve $\varphi=\pm\pi/2$ için ileri yöndeki ilk $S=2$ yukarı geçişleri sırasıyla $567{,}276624$ ve $572{,}707813$ oldu. İlk aşım örnekleri $567{,}3125$ ve $572{,}7500$'dır. Tersinme, karşıt başlangıçları zıt zaman yönlerinde eşler. İki ileri geçişin zamanı farklı olabilir.
+
+Dört başlangıçta $[0,2]$, son iki geçiş için ayrıca $[552,576]$ penceresinin sol ucundaki durumun hızlarını tersleyip geriye tümledik. Altı pencerede arşivle en büyük mutlak $S$ farkı $2{,}36\times10^{-12}$'den küçüktü. Uzaktaki pencere yerel bir denetimdir.
+
+\textbf{Düğüm denetimi.} \eqref{mom:flux} ve \eqref{mom:scale} ile $A_f>0$ iken düzeltilmiş kalan her noktada $\alpha_v(\mathcal D_\ell-A_f\delta\dot f)=0$ olur. İki ağda başlangıç dışındaki 50'şer kesitte $\min A_f>0{,}1424$ idi. En büyük $|\mathcal D_\ell|$, $1{,}08\times10^{-4}$ düzeyinden $4{,}87\times10^{-16}$ altına indi. Buna rağmen gerekli yoğunluğun $\{1,W,W^2\}$ uzayına en iyi ağırlıklı izdüşümünde bağıl fark her iki ağda da 50 kesitin 30'unda en az $\%1$ oldu. Bu oran $\tau=648$'de $\%26{,}43$, $\tau=1176$'da $\%3{,}81$ idi. Sabit $W$ tabanını aşağıdaki hareketli $\mathcal N$ tabanından ayırıyoruz.
+
+\FloatBarrier
+\subsection{Aynı başlangıçtan yerel evrime geçiş}\label{new:local}
+Düzeltmenin tek bir kesitte işe yaraması, o kesitten hangi hareketin çıkacağını belirlemiyor. Örneğin eski $\dot H$ ile düzeltilmiş iç hızları birlikte dayatırsak, dış Einstein denklemi aşağıdaki ayrışımı zorunlu kılar. Ana koşunun 51 kesitinden yedisinde iki ağda da bazı düğümlerde $Y_L>0$ çıkar. Bu yedi kesitin sayısı ile konumun yedi çıkışı arasında bir eşleme yoktur.
+
+\textbf{Akısız model A.} \eqref{model:family}'deki uzaysal geometriyi 32 kipli, sıfır fazlı durgun başlangıçtan aldık. Toplam ek yoğunluğu yerel Hamilton kısıtından hesapladık. Sonraki hareketi eski kip uzayına yansıtmadık. $p,\sigma,f$ artık meridyen boyunca bağımsız profillerdir. $\mathcal N=We^p$, $k=K/a^2$, $Y_i=\mathcal N^2\rho_i$, $P_i=\mathcal N^2 p_{\mathrm{iç},i}$, $Y=Y_r+Y_L$, $P=P_r+P_L$, $r=\langle Y_r\rangle$ ve $w_r=-2/3$, $w_L=-1$ olsun. Sabit ağırlık $W^2\sin\chi\,d\ell$ bire normalize edilmiştir.
+\begin{equation}\label{new:split}
+\begin{aligned}
+ \mathcal T&=4\dot p^2+2\dot\sigma^2+B_f\dot f^2,\qquad B_f=F(f)J(f)^2,\\
+ Y_r&=6(k-\dot H)-3\mathcal T,\qquad
+ \dot H=k-\tfrac12\langle\mathcal T\rangle-r/6,\\
+ Y_r&=r-3(\mathcal T-\langle\mathcal T\rangle).
+\end{aligned}
+\end{equation}
+İlk $Y_r$ eşitliği dış uzay ve zaman bileşenlerinin farkından, sonraki iki eşitlik ortalama alıp çıkarma işleminden gelir. $c_i=1-3w_i$ ile
+\[
+ (\mathcal N^2P_i)'=-c_i\mathcal N^2Y_i(\ln\mathcal N)',\qquad
+ \langle c_iY_i+2P_i\rangle=0 .
+\]
+koşullarını uyguladık. İkincisi, basıncın tümleme sabitini bütün kesitin ortalamasından belirleyen ek bir varsayımdır. $Z_i=c_iY_i+2P_i$ ve $Z=Z_r+Z_L$ ile iki kaynağın eşit ve zıt enerji aktarımının ortalamasını sıfır seçince
+\[
+ \dot Y=-HY_r+Z\dot p,\quad
+ \dot r=-Hr+\langle Z_r\dot p\rangle,\quad
+ \dot E=-3H\langle\mathcal T\rangle-\langle Z\dot p\rangle .
+\]
+elde edilir. $E$'yi geometriden ayrıca hesapladık. 768 düğümde $0\le t\le340$ için 3401 kayıtta tümleşik bilanço farkı $4{,}49\times10^{-15}$ altında kaldı. $H$'nin işaret değişimlerinden bulunan dönüşler aşağıdadır. Profil uzaklığı $D_p^2=\langle4(p-p_0)^2+2(\sigma-\sigma_0)^2+(f-f_0)^2\rangle$ ile tanımlıdır.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Dış ölçek & $t$ & $a/a_0$ & $\langle\mathcal T\rangle$ & $D_p$\\\midrule
+Dip &155{,}772 &0{,}945670 & $3{,}47\times10^{-7}$ &0{,}005854\\
+Sonraki tepe &311{,}397 &1{,}00000839 & $9{,}43\times10^{-7}$ &0{,}006078\\\bottomrule
+\end{tabular}
+\end{center}
+İkinci tepede dış ölçek başlangıcına milyonda yaklaşık sekiz farkla yaklaştı. İç alanın başlangıç değerine oranı $1{,}00594$ idi. Bu tepede iç hareket geri dönmedi. Daha uzun bir ortak dönem mümkün kalıyor.
+
+\FloatBarrier
+\subsubsection{Kaynak paylaşımını değiştirerek uyumsuzluğu giderebilir miyiz?}
+Önce A'nın hesaplanan geometrisini sabit bir sınama ortamı olarak kullanalım. Her iki bileşenin akısız ve ayrı ayrı korunduğunu varsayalım. Her bileşen için iki iç yönde aynı sabit basınç oranını $\beta_i$ ile gösterelim. $b=\ln(a/a_0)$, $d_i=c_i+2\beta_i$ ve $\mathcal N_0=\mathcal N(0,\ell)$ olsun. Zaman denkleminin çözümü ve meridyen koşulu
+\[
+ \widehat Y_i=Y_i(0)e^{-3(1+w_i)b+d_i(p-p_0)},\qquad
+ M_i=\beta_i\widehat Y_i'+d_i\widehat Y_i(\ln\mathcal N)'=0 .
+\]
+biçimindedir. \eqref{loc:branch}'deki koşul $d_i(1+\beta_i)=0$ verir. $t=0$'da hızlar sıfırdır. Bu koşulun türetilmesinde gereken uzaysal değişimi $t=120$'de ayrıca sınadık. Üç ağda da $\max\dot p-\min\dot p>1{,}35\times10^{-4}$ bulduk. $y_i=\widehat Y_i/\mathcal N^{d_i}$ alınca
+\[
+ M_i=\mathcal N^{d_i}[\beta_i y_i'+d_i(1+\beta_i)y_i(\ln\mathcal N)']
+     =\beta_i\mathcal N^{d_i} e^{-3(1+w_i)b}
+        \left(\frac{Y_i(0)}{\mathcal N_0^{d_i}}\right)' .
+\]
+bulunur. Dört dalın hiçbirinde $\beta_i=0$ değildir. Dolayısıyla başlangıçtaki uzaysal uyumsuzluk düzenli evrim boyunca yalnız zaman denkleminden giderilemez. A'nın ortalama basınç koşulunu da dayatırsak $d_i\langle Y_i\rangle=0$ olur ve sıfır olmayan ortalamalarda yalnız $d_i=0$ kalır.
+
+\textbf{Sabit paylaşım.} Durgun kesitte \eqref{new:split} gereği $Y_r(0)=r_0$. $L$ bileşeninin en küçük başlangıç $\|M_L\|_w$ değeri $d_L=2$ için $5{,}966\times10^{-4}$ oldu. Yalnız zaman denklemini kullanan dört dal arasında $\|\widehat Y_r+\widehat Y_L-Y\|_w/\|Y\|_w$ en küçük değerlerini $(0,0)$ dalında, $t=120$ ve $340$ için sırasıyla $1{,}165\times10^{-4}$ ve $1{,}944\times10^{-5}$ aldı. Bu karşılaştırmada kaynaklar geometriye geri etki etmedi.
+
+\textbf{Serbest paylaşım.} Başlangıçtaki işaret ve ortalama koşullarını bile kaldıralım. $j=d_r\in\{0,1\}$, $m=d_L\in\{0,2\}$ için aynı iki sabitle $Y=C_r e^{-b}\mathcal N^j+C_L\mathcal N^m$ gereklidir. Her kesitte üç katsayıya ayrı ayrı izin veren daha geniş $\{1,\mathcal N,\mathcal N^2\}$ uzayına izdüşüm, bütün dallar için bir alt sınır sağlar. İkinci sütun bu bağıl alt sınırı, üçüncü sütun her kesitte ayrı seçilen en iyi iki terimli dalı verir.
+\begin{center}\small
+\begin{tabular}{@{}rrr@{}}\toprule
+$t$ & Üç terimli bağıl alt sınır & İki terimli bağıl fark\\\midrule
+0&0{,}01472410&0{,}01472488\\120&0{,}01340677&0{,}01340711\\340&0{,}01458153&0{,}01458234\\\bottomrule
+\end{tabular}
+\end{center}
+Sonuçlar 384, 512 ve 768 düğümde gösterilen basamaklarda uyuştu. Üç zamanın bağıl hatalarının kare ortalamasının karekökü, ortak katsayılarla en az $0{,}01425078$ oldu. Zaman denklemindeki küçük farkla burada ölçülen farkın ayrımı, uzaysal denklemin de uygulanmasıdır.
+
+\FloatBarrier
+\subsubsection{İlk anda hangi enerji aktarımı gerekiyor?}\label{new:rate}
+\textbf{Gerekli koşul.} Durgun başlangıçta $r_0>0$ ve $\mathcal N_0$ uzaysal olarak değişkense, $Y_r(0)=r_0$ meridyen denkleminde $d_r=0$ gerektirir. Ayrı korunumda $Y_r=r_0e^{-b}$ her yerde aynıdır. Oysa \eqref{new:split} bunun ancak $\mathcal T$ uzayda sabitse mümkün olduğunu gösterir. Üç ağda da $\mathcal N_0$ aralığı $0{,}4004$'ten büyük, $t=120$'de $\|\mathcal T-\langle\mathcal T\rangle\|_w\simeq1{,}0140\times10^{-6}$ çıktı.
+
+Model A'da $\Gamma=\dot Y_r+HY_r-Z_r\dot p$ aktarımı diğer bileşene ters işaretle girer. Durgun kesitte $Z_r(0)=0$ basınç denkleminden gelir. $a_p=\ddot p(0)$, $a_\sigma=\ddot\sigma(0)$, $a_f=\ddot f(0)$ ve $\mathcal A=4a_p^2+2a_\sigma^2+B_f(0)a_f^2$ yazalım. $\mathcal T=t^2\mathcal A+O(t^3)$ ve $\dot r+Hr=\langle Z_r\dot p\rangle$ kullanınca
+\begin{equation}\label{new:slope}
+ \Gamma(0)=0,\qquad \dot\Gamma(0)=-6\big(\mathcal A-\langle\mathcal A\rangle\big).
+\end{equation}
+elde edilir. Açık zaman bağımlılığı olmayan düzgün bir $\Gamma=\mathcal G(Y_r,Y_L,p,\dot p)$ için zincir kuralı $\dot\Gamma(0)=\mathcal G_{\dot p}\,a_p$ verir. Diğer üç girdinin ilk türevleri sıfırdır. Dolayısıyla $a_p$'nin sıfır olduğu bir noktada $\mathcal A\ne\langle\mathcal A\rangle$ ise bu yasa yetersizdir.
+
+\begin{center}
+\includegraphics[width=.97\linewidth]{sekil7.pdf}
+\captionsetup{hypcap=false}\captionof{figure}{İki fazda $a_p=0$ çevresindeki dar açısal aralıklar. Kesikli çizgide iki katsayılı yasa sıfır öngörür. Gerekli türev iki kesitte de pozitiftir.}\label{new:fig}
+\end{center}
+Başlangıç normu eşlenmiş çiftin durgun verilerinde $a_p$ işaret değiştirdi. 768 düğümde doğrusal ara değerlemeyle $(\chi,10^7\dot\Gamma)=(1{,}44828,2{,}155)$ ve $(2{,}10843,1{,}515)$ bulduk. $\pi$ fazında $6\times10^{-20}$ altındaki hızları sıfırladık. Bunlar A'nın iki başlangıç kesitidir. $\pi$ fazı için uzun uzaysal evrim kullanılmadı.
+
+\FloatBarrier
+\subsubsection{Yasanın bir fazdan diğerine taşınması}
+$\Gamma=(\lambda_rY_r+\lambda_LY_L)\dot p$ seçimini sınadık. \eqref{new:slope}'in sağ tarafına karşı $Y_r(0)a_p$ ve $Y_L(0)a_p$ sütunlarıyla ağırlıklı en küçük kareler hesabı yaptık. Katsayılar yalnız sıfır fazda belirlendi. 768 düğümde $(\lambda_r,\lambda_L)=(15{,}68039,35{,}75558)$ çıktı. Hata, türev farkının ağırlıklı normunun gerekli türevin normuna oranıdır.
+\begin{center}\small
+\begin{tabular}{@{}crrr@{}}\toprule
+Faz & $10^7\|\dot\Gamma(0)\|_w$ & Sabit katsayılar & Ayrı en iyi uyum\\\midrule
+0 & 3{,}80334 &0{,}89543&0{,}89543\\
+$\pi$ & 4{,}29712&0{,}89887&0{,}88813\\\bottomrule
+\end{tabular}
+\end{center}
+Her iki fazda da büyük fark kaldı. İkinci fazda yeniden ayara izin veren son sütun, ulaşılabilecek en iyi uyumu gösterir. $\Gamma$ normunun ilk adım sonundaki değerini adım uzunluğuna bölerek türevin normunu ayrıca sınadık. Tek RK4 adımını $2\times10^{-4}$'ten $10^{-4}$'e indirince bağıl fark iki fazda da yaklaşık dört kat küçüldü ve $1{,}37\times10^{-6}$ altında kaldı.
+
+\textbf{Kökün iki yanında işaret denetimi.} $g(\chi)=\sum c_n\cos(n\chi)$ gerekli türevin sonlu kosinüs ara değerleyicisi olsun. $a_p$'nin ters işaretli komşu düğümleri arasını 256 parçaya böldük. Alt adım $h$ için
+\[
+ \inf g \ \ge\ \min_{0\le j\le256}g(\chi_j)-\frac h2\sum_n n|c_n| .
+\]
+sağ tarafı, üç ağ ve iki fazda $1{,}25\times10^{-7}$'nin üstündeydi. Dolayısıyla ara değerlenen ivmenin bu aralıktaki herhangi bir kökünde istenen türev pozitif kalır. Bu hesap sonlu ara değerleyicilerle sınırlıdır. Sürekli alanın kesim hatası ve yuvarlama için ispatlı bir sınır yoktur.
+
+\textbf{Ek hızlar çözüm sağlıyor mu?} $\Gamma=\sum_v(\lambda_{rv}Y_r+\lambda_{Lv}Y_L)v$ ailesine sırasıyla $\dot\sigma$ ve $\sin f\,\dot f$ ekledik. Her satır önceki hızları korur. İlk iki hata sütununda yalnız sıfır fazına uyan katsayıları kullandık. Son sütun, iki fazın bağıl hatalarının kare ortalamasının karekökünü birlikte en aza indirir.
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Hızlar & $0$ uyumu & $\pi$ sınaması & Ortak en küçük hata\\\midrule
+$\dot p$ &0{,}89543&0{,}89887&0{,}89215\\
+$+\dot\sigma$ &0{,}80713&2{,}43290&0{,}88098\\
+$+\sin f\,\dot f$ &0{,}70580&8{,}50053&0{,}74267\\\bottomrule
+\end{tabular}
+\end{center}
+Altı katsayı tek fazın uyumunu artırdı, diğer faza aktarımı bozdu. Bu son uyumun ağırlıklı matrisinde koşul sayısı yaklaşık $4877$ olduğundan tek tek katsayılara fiziksel anlam yüklemiyoruz. Sıfır ortalama koşulunu bile dayatmadığımız ortak en küçük hata, bu doğrusal ailenin sınırlılığını gösterir. Başka hız bağımlılıkları ve bağımsız madde alanları açık seçeneklerdir.
+
+\FloatBarrier
+\subsubsection{Akı serbest bırakıldığında fiziksel denetim}
+\textbf{Model B.} Aynı başlangıç uzay metriği, sıfır hızlar ve aynı toplam yoğunlukla başlayalım. $u,\nu$ artık bağımsızdır. Dış uzay çarpanı $A=a_0We^p$, zaman katsayısı $N=We^{3p+u+\nu}$ ve $\xi_v=(u+\nu)/2$ olsun. Buradaki $t$ harmonik zamandır. A'nın zamanı veya $\tau$ ile doğrudan karşılaştırılmamalıdır. $Y_i=N^2\rho_i$, $j_i=-T^{(i)}_{\hat0\hat\ell}$, $\Pi_i=Ne^u j_i$, $c=Ne^{-u}$ ve $\mu=W^2\sin\chi$ alalım. İç basınç oranı $\beta$ kesit normaline göre tanımlıdır. Akılı her bileşenin ayrı korunumu
+\[
+\begin{aligned}
+ \dot Y_i+\mu^{-1}(\mu c^2\Pi_i)'&=[3(1-w_i)\dot p+2(1-\beta)\dot\xi_v]Y_i,\\
+ \dot\Pi_i+\beta Y_i'&=-[(1-\beta)(\ln N)'+3(\beta-w_i)(\ln A)']Y_i .
+\end{aligned}
+\]
+denklemlerini verir. Başlangıçta $Y_r=r_0+\theta(Y-\langle Y\rangle)$ ve $Y_L=Y-Y_r$ seçtik. $\theta$ değişince toplam aynı kalsa da madde verisi değişir. $\rho_i\ne0$ iken zaman ve meridyen bloğunda sonlu bir durgun çerçeve için $q_i=2|j_i|/[(1+\beta)|\rho_i|]<1$ gerekir. 1024 düğümlü koşularda $q_L$ için
+\begin{center}\small
+\begin{tabular}{@{}ccrrr@{}}\toprule
+$\theta$ & $\beta$ & Son uygun $t$ & İlk $q_L\ge1$ & O anda $\max Y_L$\\\midrule
+0&$1/3$&0{,}1260&0{,}1265&$-3{,}96\times10^{-5}$\\
+$1/2$&$1/3$&4{,}890&4{,}891&$-2{,}88\times10^{-4}$\\
+$1/2$&1&6{,}860&6{,}865&$-1{,}36\times10^{-4}$\\\bottomrule
+\end{tabular}
+\end{center}
+sonuçlarını bulduk. İlk ihlal kaydı, yoğunluğun işareti değişmeden önce gelir. Bileşenin bu akışkan yorumunu yitirmesi, geometrinin tekilleştiğini göstermez.
+
+\textbf{Ortalama ve yerel hata.} $x=p+\xi_v$, $X=\langle x\rangle$ için ortalama Friedmann denkleminde, ortak $e^{-6X}$ çarpanı içinde iç enerjiye eklenen terimler
+\[
+ -3\langle(\dot x-\dot X)^2\rangle-3(K/a_0^2)(\langle e^{4x}\rangle-e^{4X}).
+\]
+biçimindedir. $(\theta,\beta)=(1/2,1/3)$ için ayrı bir örneklemede $0\le t\le4$ boyunca bu terimleri ekleyince en büyük mutlak fark $2{,}84\times10^{-8}$'den $3{,}43\times10^{-16}$ altına indi. Yerel Hamilton ve momentum kısıtlarının ağırlıklı normları ise sırasıyla $1{,}06\times10^{-11}$ ve $7{,}17\times10^{-12}$ düzeyine ulaştı.
+
+\textbf{Korunumun kapsamı.} Düzgün kutuplarda, toplam enerji ve momentum korunurken Bianchi özdeşliği iki modelde de kısıtlar için homojen bir evrim verir. Yerel evrim ekindeki pozitif kısıt enerjisi $\dot{\mathcal E}_c\le B_c(t)\mathcal E_c$ sağlar. $B_c$ sonlu aralıkta tümlevlenebilirse sıfır başlangıç kısıtları çözüm düzgün kaldıkça sıfırdır. Bu enerji komşu fiziksel çözümler arasındaki uzaklığı ölçmez.
+\FloatBarrier

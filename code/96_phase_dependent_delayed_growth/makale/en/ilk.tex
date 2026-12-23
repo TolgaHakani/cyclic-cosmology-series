@@ -1,0 +1,365 @@
+\section{From phases over one cycle to a common invariant}
+\label{ilk:faz}
+
+\subsection{Which channels can open simultaneously?}
+
+Beyond the sixteen candidate channels in Paper 95, we asked whether
+higher-order interactions could violate the same conservation law.
+We start with the four-dimensional periodic reduction at $\zeta=800$
+\cite{H95}. On the external three-sphere, each axial harmonic
+$\ell=2,4,6,8,10,12$ has two branches. There is also a homogeneous mode,
+which we label $j=0$. In order of increasing $\ell$, with branch $a$ before
+branch $b$ for each harmonic, we number the remaining modes from $1$ to $12$. The thirteen actions $I_j=|z_j|^2$ and their sum
+$\mathcal I=\sum_j I_j$ in this section refer to this return map.
+We will use a different basis for the internal shape modes of the ellipsoid.
+
+Let $T$ be the cycle period, $\theta$ the linear Floquet phases, and
+$\alpha$ the first derivative of the frequencies with respect to the
+actions. We account for the symplectic sign of the homogeneous mode
+through $\Sigma=\operatorname{diag}(-1,1,\ldots,1)$.
+For a monomial $z^a\bar z^b$ with net index $r=a-b$, define
+\begin{equation}
+\begin{split}
+ \omega&=\Sigma\theta,\qquad
+ D=\tfrac12\bigl[\Sigma T\alpha+(\Sigma T\alpha)^{\mathsf T}\bigr],
+ \qquad A_r=r^{\mathsf T}\Sigma,\\
+ \Delta_r(I)&= A_r(\omega+DI),\qquad
+ \mathcal P_u=\{I_j\geq0,\ \mathcal I\leq u\}.
+\end{split}
+\label{ilk:bant}
+\end{equation}
+Here $\omega$ gives the signed angles per cycle. An index qualifies as a
+candidate if some point in $\mathcal P_u$ satisfies
+$\operatorname{dist}(\Delta_r,2\pi\mathbb Z)\leq\eta$.
+Here $\eta$ is the chosen phase tolerance. Setting $\eta=0$ tests for
+exact matches in the phase law truncated at first order in the actions. This definition excludes higher-order
+frequency shifts.
+
+Since $\Delta_r$ is affine, it suffices to evaluate its extrema at the
+vertices, namely the origin and $u e_j$. Keeping a single representative
+of each pair $r$ and $-r$, the number of indices with $\|r\|_1=p$ is
+\[
+ N_p=\sum_{j=1}^{\min(13,p)}2^{j-1}
+       \binom{13}{j}\binom{p-1}{j-1}
+\]
+To the $289\,562$ indices through degree six,
+we added $880\,685$ at degree seven and $3\,032\,705$ at degree eight.
+The scan thus covered $4\,202\,952$ distinct representatives. Multiplying
+a monomial by a conjugate pair leaves $r$ unchanged, so $p$ is the lowest
+degree at which that index can occur.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Candidate count and rank of the signed row matrix in the phase scan.
+The last column gives the largest group that can match at a single point in action space.}
+\label{ilk:tarama}
+\begin{tabular}{@{}ccrrr@{}}
+\toprule
+Max. degree & $\eta$ & $u=10^{-10}$ & $u=10^{-9}$ & Simultaneous ($u=10^{-9}$)\\
+\midrule
+6 & $10^{-5}$ & $2\,/\,2$ & $9\,/\,9$ & \textnormal{—}\\
+7 & $10^{-5}$ & $14\,/\,11$ & $41\,/\,13$ & \textnormal{—}\\
+8 & $10^{-5}$ & $35\,/\,13$ & $143\,/\,13$ & \textnormal{—}\\
+8 & $0$       & $10\,/\,9$  & $121\,/\,13$ & 4\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{.94\linewidth}{\footnotesize
+A dash indicates that no simultaneous count is reported. At zero tolerance
+and $u=10^{-9}$ we found 8 candidates through degree six and 35 through degree seven.}
+\end{table}
+
+We supplemented the first two data sets with phase and frequency-shift
+matrices recomputed from derivative tensors at three resolutions.
+Across the $169$ entries of the thirteen-mode matrix $\alpha$, the maximum
+absolute difference was below $5.83\times10^{-7}$. For the phases it was
+below $1.80\times10^{-12}$ radians. Retaining both zero-frequency
+contributions to the period in the homogeneous Poincaré return gave
+$(T\alpha)_{00}\simeq-3.23591724$. A direct return calculation at three
+amplitudes reproduced this value to within $9.7\times10^{-7}$. Omitting
+one contribution gives $-3.24276$.
+
+At zero tolerance the phase match closest to the origin occurred at
+$\mathcal I\simeq2.2974\times10^{-12}$. No nonzero multiple of $2\pi$
+was attainable in the region scanned. To test simultaneous matches, we
+assembled the phases of the selected rows into a single vector. For all
+entries to vanish at the same $I$, the convex hull of the images of the
+14 vertices must contain the origin. Treating the stored values in five
+distinct data sets as rational numbers, we found 121 singletons, 447
+pairs, 87 triples and 5 quadruples at $u=10^{-9}$. No quintuple matched.
+The check gives no error bound on the inputs prior to rounding.
+
+\subsection{Testing the coefficients and the effect of cubic terms}
+
+To determine how a phase-matched term contributes to the force, we first
+prescribed the homogeneous motion and examined the direct scalar potential
+for the other twelve modes. For the angle $\psi$ on the external
+three-sphere, we use $Y_\ell=\sin((\ell+1)\psi)/\sin\psi$ and the averaging
+measure $(2/\pi)\sin^2\psi\,d\psi$. With reduced potential $U$,
+background field $q$ and external scale factor $a$, we have
+\[
+ H_p(t)=\frac{a^3}{p!}\,\partial_q^p U\,\langle(\delta q)^p\rangle,
+ \qquad p=3,4 .
+\]
+Using the linear Floquet solutions, we evaluated
+$C_p=\int_0^T H_p(t)\,dt$ in the interaction picture. The angular average
+was nonzero for $1\,912$ cubic and $16\,670$ quartic monomials. After
+setting aside terms that depend only on the actions, the smallest
+values of $|\exp(i r\cdot\theta)-1|$ were $8.88\times10^{-5}$
+and $1.23\times10^{-4}$, respectively.
+
+The generator that removes the cubic term has coefficients
+$G_{3,r}=C_{3,r}/(\exp(i r\cdot\theta)-1)$. With the sign convention
+$\{z_j,\bar z_k\}=i\delta_{jk}$, the fourth-order expression to project
+onto the action terms is
+\begin{equation}
+ C_4+\frac12\int_0^T
+ \left\{H_3(t),\int_0^t H_3(t')\,dt'\right\}dt
+ +\frac12\{C_3,G_3\}
+ \label{ilk:kubik}
+\end{equation}
+For $I_5 I_7$, for example, the three contributions are
+$209.06648$, $-525.65341$ and $-8.18297$, respectively.
+Summing before rounding gives $-324.76991$, so retaining the direct quartic term alone
+gives the wrong sign. Refining the time grid from 513 to 1025 points
+changed the three separate contributions to the 78 action coefficients
+by at most $2.34\times10^{-6}$ in absolute value.
+
+We integrated four initial states directly over 128 cycles.
+For $\mathcal I(0)=10^{-12}$ and $10^{-10}$ the largest observed
+values of $|\mathcal I(t)/\mathcal I(0)-1|$ were
+$9.25\times10^{-6}$ and $9.25\times10^{-5}$, respectively.
+The sampled eigenvalues in the $\ell=2$ block gave a range of
+$0.00837$ to $0.79485$ for the ratio of instantaneous canonical
+energy to total action. A small deviation in the action therefore
+does not imply a proportionally small change in instantaneous energy.
+
+Two examples at degree seven illustrate why counting candidates can
+be misleading. With zero as the index of the homogeneous mode, take
+$r_1=2e_1+e_2-e_4+3e_5$ and $r_2=e_7-e_8+4e_9+e_{11}$.
+We solved for the intermediate modes through fifth order and projected
+the sixth-order force onto each target. At two distinct interior
+points satisfying the respective matching conditions,
+$\mathcal I=6.105\times10^{-10}$ and $1.856\times10^{-10}$,
+the mean moduli over four targets were $350.819$ and $0.389994$.
+When we switched off selected cubic and quartic interactions, both
+sums vanished by parity. For $\mathcal I\leq10^{-9}$ the larger of
+the two phase mismatches could not be reduced below
+$2.4997\times10^{-5}$ radians. This phase law therefore precludes
+opening both channels at the same point. The projections omit some
+action-dependent corrections to the background and eigenvectors,
+so we did not infer transfer rates from them.
+
+\subsection{How much can the remainder accumulate as the active group changes?}
+
+Let $A$ consist of the active rows $A_r$. If $Aw=0$ admits a solution
+$w>0$, then motion allowing transfer only along these directions
+conserves $w\cdot I$. A related nullspace calculation for triads
+appears in \cite{harper}. Our rows also cover higher-order terms.
+For the scan through degree seven with $\eta=10^{-5}$, the union of
+candidates first lost this property as the action budget reached
+$\mathcal I\simeq3.3802\times10^{-11}$. At that point the 12 rows
+have rank 11. The vector $103 e_0+187 e_1+134 e_5+43 e_{11}$
+lies in their row space and cannot be orthogonal to any positive
+weight vector. This directly verifies the obstruction.
+Including degree eight gives 25 candidates even at the origin for the
+same tolerance. At zero action the corresponding monomials also have
+zero amplitude. At $u=10^{-8}$ the unions through degrees six, seven
+and eight contain 73, 348 and $1\,247$ rows, respectively. All three
+matrices have rank 13.
+
+For $\eta=0$ and $u=10^{-9}$, however, 340 groups admit no further
+row. We found positive weights for 330 of them. Each of the remaining
+ten groups contains two channels. For these groups we assumed a fixed
+autonomous Hamiltonian and set
+\[
+ H_{\mathrm{gr}}=\omega\cdot I+\tfrac12 I^{\mathsf T}D I+V,\qquad
+ F=u_0\cdot I+\lambda H_{\mathrm{gr}},\qquad Au_0=0
+\]
+If $V$ contains only the angular indices of the group, then $F$ is
+conserved. For $V=2\operatorname{Re}\sum\kappa_{ab}z^a\bar z^b$,
+assuming degrees of at least seven and $\sum|\kappa_{ab}|\leq10^{11}$,
+all ten groups satisfied $0.999\mathcal I\leq F\leq13\mathcal I$
+on $\mathcal I\le u=10^{-9}$. For a fixed group, choosing
+$\mathcal I(0)<0.999u/13$ gives
+$\mathcal I(t)\le (13/0.999)\mathcal I(0)<u$ up to the first exit,
+which rules out such an exit. The coefficient bound is one example of
+a sufficient condition. For two particular indices in these groups,
+the external harmonic products have averages 9 and 3. Yet when only
+the homogeneous and quadratic Hamiltonian terms are retained, the
+sign symmetry of the separate blocks forbids these terms.
+The product of the external harmonics alone cannot determine which
+interactions occur in the dynamics.
+
+Using the same $F$ across different groups requires further justification.
+For example, we constructed a fixed list by increasing the phase
+tolerance on $\mathcal I\leq10^{-10}$. For 14 rows, we could construct
+such an invariant in a smaller neighborhood. Adding the fifteenth row
+puts both $v_-=125e_0+54e_1+69e_5+15e_{10}+3e_{11}$
+and $v_+=722e_0+4293e_3$ in the row space.
+Because $v_-\cdot\omega<0<v_+\cdot\omega$, the vector
+$u_0+\lambda\omega$ cannot have a positive inner product with both
+vectors. This obstruction is specific to the stated ordering and class
+of invariants.
+
+To study motion between bands, we took $\eta=10^{-6}$ and $u=10^{-10}$
+and joined intersecting bands. The twelve rows split into three
+components of 4, 7 and 1 rows. For a flow that is absolutely continuous
+on each finite interval, suppose that
+\begin{equation}
+ \dot I=\sum_r A_r^{\mathsf T} f_r(t)+E(t),\qquad
+ f_r=0\ \ (|\Delta_r|>\eta),\qquad
+ L(t)=\int_0^t\|E(t')\|_1\,dt'
+ \label{ilk:sizinti}
+\end{equation}
+Only $E$ can drive motion in the gap between distinct components.
+In the five stored data sets we verified that the minimum $\ell^1$
+distance between components exceeded $4.8\times10^{-13}$.
+If $L(t)$ does not exceed this value, a trajectory can reach at most
+one component. Each component has its own positive weights. The
+largest weight ratio is $67/8$, so if
+$(67/8)[\mathcal I(0)+L(t)]<u$, the expression on the left bounds
+$\mathcal I(t)$ from above.
+
+For trajectories starting near the origin, we can allow a larger
+accumulated error. The four rows of the nearest component admit the
+weight vector $w=(5,5,7,5,5,5,5,5,14,14,6,5,5)$.
+Reaching the other bands requires $\mathcal I>5.44304\times10^{-11}$.
+Up to the first such encounter, $w\cdot\dot I=w\cdot E$ implies
+\begin{equation}
+ \mathcal I(t)\leq\frac{14}{5}\,[\mathcal I(0)+L(t)]
+ \leq 5.432\times10^{-11}
+ \label{ilk:limit}
+\end{equation}
+The last inequality holds for $\mathcal I(0)\leq10^{-11}$ and
+$L(t)\leq9.4\times10^{-12}$. This upper bound contradicts the condition
+for a first encounter. A transition to the other bands is therefore
+impossible for as long as the assumptions hold. We have not shown that
+the actual return map respects this error budget indefinitely. A small
+error in each cycle need not yield a bounded sum of errors.
+
+\section{Transfer between field and shape on an elongated internal surface}
+\label{ilk:sonda}
+
+\subsection{The momentum constraint imposed by the geometry}
+
+The two internal coordinates parametrize a single ellipsoid of revolution.
+Let $b$ be the equatorial radius and $bc$ the polar semiaxis. Define
+$c=8(1+x)$, $u=\cos\chi$ and $J^2=u^2+c^2(1-u^2)$.
+The Gaussian curvature is $c^2/(b^2J^4)$, so at $x=0$ the ratio of
+polar to equatorial curvature is $4096$. We did not carry over
+$\theta$ and $\alpha$ from the earlier three-sphere to the new internal
+geometry. We first examined the momentum constraint in a separate
+example with unit lapse ($N=1$) and homogeneous external scale factor
+$a_{\mathrm e}$,
+\begin{equation}
+ ds^2=-dt^2+a_{\mathrm e}^2\,d\mathbf x^2+
+ b^2\bigl[J^2(d\chi+B\,dt)^2+\sin^2\chi\,d\varphi^2\bigr].
+ \label{ilk:metric}
+\end{equation}
+For the unit normal $n=\partial_t-B\partial_\chi$ to the slice, direct
+computation of the Ricci tensor gives
+\[
+ G(n,\partial_\chi)=\frac{c^2}{J^2}
+  \left(\frac{\dot c}{c}\sin\chi\cos\chi-B\right)
+\]
+A background with zero normal momentum flux in the internal direction
+requires $B=(\dot c/c)\sin\chi\cos\chi$. Setting $B=0$ at the outset
+while retaining the same $J$ yields a different geometry.
+In the comoving coordinate $y$, the transformation
+$u=(1+x)y/\sqrt{1-y^2+(1+x)^2y^2}$ removes the shift and changes the
+spatial metric coefficients. The 16-mode cycle multipliers in the two representations
+differed by less than $2.00\times10^{-9}$. The zero-flux condition leaves
+the other Einstein equations and the second-order momentum of the
+excited field to be addressed.
+
+\subsection{A driven probe and a closed mechanical system}
+
+At $a_{\mathrm e}=1$ we considered a massless, minimally coupled scalar
+field with azimuthal index zero and odd parity under reflection across
+the equator. For $b=1$ and $c=8$ we imposed regularity at the pole
+and a zero value at the equator in
+$-\partial_u[(1-u^2)\partial_u f/J]=\omega^2 J f$.
+Shooting and Legendre projection both gave a first odd frequency
+$\omega_1=0.233886576077$. Its counterpart on the sphere is $\sqrt2$.
+Setting $\omega_1=1/8$ in an illustrative Hill equation does not
+reproduce this surface eigenvalue.
+
+In the static eigenbasis, let $q$ denote the field coefficients and
+$M$ and $K_\Phi$ the kinetic and gradient matrices. In the zero-shift
+example,
+\[
+ M_{ij}=b^2\int_{-1}^1 J f_i f_j\,du,\qquad
+ (K_\Phi)_{ij}=\int_{-1}^1 \frac{1-u^2}{J}f_i'f_j'\,du .
+\]
+For the zero-flux example we repeated the calculation with the comoving
+metric. Given $x=\epsilon\cos(\Omega t)$, the squared frequency for the
+single-mode variable $\sqrt{M_{11}}q_1$ is
+$(K_\Phi)_{11}/M_{11}-\ddot M_{11}/(2M_{11})
++\dot M_{11}^2/(4M_{11}^2)$. At $\Omega=2\omega_1$ the first-order
+relative driving coefficient is
+$\partial_x\ln[(K_\Phi)_{11}M_{11}]|_{x=0}$.
+At fixed $b$ we found $-0.025785$ for zero shift and
+$-1.568417$ for zero flux. At $\epsilon=0.05$ we could resolve no
+growth at the nominal frequency in the first example, but at
+$\Omega/(2\omega_1)=1.00120618$ the largest Floquet multiplier modulus
+reached $1.00101750$.
+
+For comparison, we also solved for the shape dynamics, choosing unit
+inertia and a quadratic shape potential. With $p=M\dot q$ we have
+\begin{equation}
+\begin{split}
+ E&=\tfrac12\bigl(\dot x^2+\Omega^2x^2+
+ p^{\mathsf T}M^{-1}p+q^{\mathsf T}K_\Phi q\bigr),\\
+ \ddot x+\Omega^2 x&=\tfrac12
+ \bigl(\dot q^{\mathsf T}M_x\dot q-q^{\mathsf T}(K_\Phi)_xq\bigr).
+\end{split}
+\label{ilk:enerji}
+\end{equation}
+The time derivative of the field energy equals $-\dot x$ times the
+right-hand side of the second line. The total energy $E$ is conserved.
+The condition $E(0)<\Omega^2/2$ gives
+$|x|\leq\sqrt{2E(0)}/\Omega<1$. Both $M$ and $K_\Phi$ are positive
+definite on this closed interval. Odd parity excludes the constant
+function. At each fixed finite cutoff the extreme eigenvalues of the
+matrices remain bounded, and their minima stay away from zero.
+The solution therefore extends to all times and remains bounded.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Two distinct tests with twelve modes. The largest amplitude multiplier
+of the externally driven field is $\rho$. The last two columns give the
+field energy fractions in the solution with backreaction, sampled at
+intervals of $T=2\pi/\Omega$.}
+\label{ilk:aktarim}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Background & Held fixed & $\rho$ & Peak and time & Final fraction \\
+\midrule
+$B=0$ & $b$ & $1.001018$ & $0.001139\%$ ($256T$) & $0.001139\%$\\
+$B=0$ & Surface area & $1.040594$ & $99.74583\%$ ($171T$) & $0.44968\%$\\
+Zero flux & $b$ & $1.062025$ & $99.87948\%$ ($114T$) & $51.96855\%$\\
+Zero flux & Surface area & $1.104401$ & $99.92928\%$ ($69T$) & $0.00339\%$\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{.94\linewidth}{\footnotesize
+$x(0)=0.05$, $\dot x(0)=0$. The field starts in the first eigenfunction
+with zero momentum and $E_\Phi(0)/E_{\text{shape}}(0)=10^{-5}$.
+The values of $\Omega/(2\omega_1)$ are $1.00120618$ and $1.00040905$
+in the first two rows and 1 in the last two. We followed the first two
+cases for $256T$ and the others for $128T$. To hold the surface area
+$2\pi b^2\int_{-1}^1J\,du$ fixed, we adjusted $b$.}
+\end{table}
+
+In the last example (Table~\ref{ilk:aktarim}), the field temporarily
+absorbs almost all the energy initially stored in the shape and then
+returns most of it. The observed relative deviation of the total energy
+remained below $6\times10^{-14}$ in all four runs. Even with bounded
+energy, the system can depart from the periodic orbit on which the
+field vanishes. Here we chose the shape potential. To determine whether
+geometry itself can drive the return, we next calculated the restoring
+force for the $8{:}1$ geometry from the Einstein–sigma action with
+fixed sources.
