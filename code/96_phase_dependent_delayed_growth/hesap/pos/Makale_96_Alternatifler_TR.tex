@@ -1,0 +1,180 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage{fontspec,amsmath,amssymb,booktabs,geometry,xcolor,fancyhdr,hyperref}
+\setmainfont{Latin Modern Roman}
+\setsansfont{DejaVu Sans}
+\geometry{left=24mm,right=24mm,top=24mm,bottom=24mm,headheight=16pt,footskip=12mm}
+\definecolor{lacivert}{HTML}{15344A}
+\definecolor{petrol}{HTML}{006C70}
+\definecolor{gri}{HTML}{415C70}
+\hypersetup{pdftitle={Makale 96 | Konum sapması ve altı boyutlu evrim için ek sınamalar},pdfauthor={Tolga Hakani}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{gri}DÖNGÜSEL KOZMOLOJİ SERİSİ}
+\fancyhead[R]{\sffamily\footnotesize\color{petrol}MAKALE 96 \quad / \quad TEKNİK EK}
+\fancyfoot[L]{\sffamily\footnotesize\color{gri}Tolga Hakani\quad / \quad TH-6th Dimension Oscillation}
+\fancyfoot[R]{\sffamily\small\bfseries\color{petrol}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\linespread{1.07}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.16}
+\newcommand{\bas}[2]{\par{\sffamily\small\bfseries\color{petrol}#1}\par\vspace{1mm}{\sffamily\LARGE\bfseries\color{lacivert}#2\par}\vspace{2mm}}
+\newcommand{\alt}[1]{\par\vspace{1.4mm}{\sffamily\bfseries\color{petrol}#1\par}\nopagebreak}
+\newcommand{\zz}[1]{\langle #1\rangle}
+\newcommand{\NN}{\mathcal N}
+\newcommand{\II}{\mathcal I}
+\newcommand{\JJ}{\mathcal J}
+\newcommand{\Kc}{\mathcal C}
+\newcommand{\bo}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{petrol!6}{\parbox{\dimexpr\linewidth-18pt}{\color{lacivert}#1}}\par\endgroup}
+\raggedbottom
+\begin{document}
+\bas{EK SINAMALAR \quad / \quad 23 ARALIK 2026}{Konum sapması ne kadar büyüyor?\\Altı boyutlu evrim nerede zorlanıyor?}
+
+Makale 96'nın birinci ve dördüncü itirazları farklı ölçeklerde yanıt istiyor. İlkinde tek bir hesapta iki kayıt arasında ne olduğunu soruyoruz. İkincisinde aynı başlangıçtan geçen, yerel alan denklemlerini sağlayan bir uzay-zamanın varlığını sorguluyoruz. İkinci soru çözülmeden o uzay-zamanın sonsuz çevrim boyunca kararlı olduğunu söyleyemeyiz.
+
+\alt{1 \quad Sabit bir eşiğin ötesinde ne ölçülebilir?}
+
+Otuz iki iç kipli, $s=0{,}5$, $\xi=0{,}004$ ve sıfır fazlı koşuda $0\leq \tau=t/T_+\leq1200$ aralığını inceledik. $T_+$ hızlı karışık kipin denge periyodudur. Konum sapması $R=\|(\ln(a/a_*),Q-Q_*)\|_2$ için $R_*=0{,}25$ seçilmiş bir izleme eşiğidir. Bu değer bir tekillik veya fiziksel çöküş ölçütü değildir.
+
+\begin{center}
+\begin{tabular}{@{}lr@{}}\toprule
+Ölçüm & Sonuç\\\midrule
+Yerel yeniden çözümlerde en yüksek $R$ & $0{,}27070078$\\
+Bu tepenin zamanı $\tau$ & $1170{,}88166$\\
+Sayısal olarak bulunan çıkış ve dönüş & $7+7$\\
+Önceden belirsiz sekiz aralıktaki yeni geçiş & $0$\\
+Daha zayıf kinetik koşulla üst sınır, yukarı yuvarlanmış & $0{,}270732$\\\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Karar.} Bu koşu için $R<0{,}25$ savı gözlenen tepeyle çelişiyor. Sonlu süreli bir üst sınır ve geçişleri ayıran zaman aralıkları ise elde edilebiliyor. Üst sınır, ikinci sayfadaki uç hata ve düzenlilik koşullarına bağlı. Dönüş, yalnızca eşiğin içine geri giriştir.
+
+\alt{4 \quad Başlangıçtan evrime geçebiliyor muyuz?}
+
+Geometrinin ivmelerini bu sınamada 32 kipin belirlediği hareketten bağımsız seçtik. Durgun başlangıçta uzaysal Einstein denklemlerini sayısal hassasiyet içinde sağladık. Aynı zamanda sigma alanı denkleminin 128 bağımsız testteki bağıl kalanı yaklaşık $0{,}458$ düzeyinden $1{,}9\times10^{-5}$ altına indi.
+
+İki kaynak ayrı korunduğunda zamanda ikinci türevlerin uyumu yine bozuldu. Kaynaklar arasında özel bir aktarım bu farkı cebirsel olarak kaldırabiliyor. Buna karşılık eski ortalama kaynak yasalarının seçilen devamında toplam iş uyuşmazlığı kalıyor.
+
+\bo{\textbf{Öneri.} Sonlu süreli konum sonucunu koşullarıyla kullanalım. Tam evrim için yerel madde denklemlerinden ortalama kaynağı yeniden türetelim. Eski ortalama yasalarının ve yörüngenin ne ölçüde geri geldiğini bu çözümle karşılaştıralım.}
+
+\newpage
+\bas{01 \quad / \quad KONUM}{Kayıtlar arasındaki hareketin sınırı}
+$x=(b,Q-Q_*)$, $b=\ln(a/a_*)$ olsun. Şapka sayısal değerleri gösteriyor. Düzenli çözümde $b\geq-1$ ve kinetik matris $G\succeq\mu I$ olsun. Ek düğümler dahil her uç için $\|x-\hat x\|_2\leq e$ ve $T_+|H-\hat H|\leq e$ varsaydık, $e=10^{-6}$. Bunlar bir tam çözüm için doğrulanmış hata payları değildir.
+
+\alt{Üst ve alt sınır}
+Fiziksel uzunluğu $d$ olan aralıkta $\dot H=F_H-v^\top Gv/2$ ve $F_H=\kappa[\exp(-2b)-\exp(z)]$, $z=g\cdot(Q-Q_*)-b$ olsun. $C\geq F_H$ seçerek
+\[
+ M=\max(\hat H_0,-\hat H_1)+e/T_++d\max(C,0),\qquad
+ L^2=d^2 M^2+\frac{2d}{\mu}(dC-\Delta\hat H+2e/T_+)
+\]
+buluruz. $|H|\leq M$ ve $d\int\|\dot x\|^2dt\leq L^2$ olur. Kod $C=\kappa\exp(2)$ ile başlıyor. Üç güncellemede $b$ ve $z$ için sırasıyla $\overline{\hat b}-e-dM/2$ ve $\overline{\hat z}-\sqrt{1+\|g\|^2}(e+L/2)$ alt sınırlarını kullanıyor. Üst çizgi iki ucun ortalamasıdır. $\kappa=K/a_*^2$ ve $v=\dot Q$ aldık.
+
+$D=\max(0,\|\Delta\hat x\|-2e)$ ve $n=(\hat x_0+\hat x_1)/\|\hat x_0+\hat x_1\|$ yazalım. Aralığı kesir olarak $\theta$ noktasında ayıralım. Bu noktanın uçları birleştiren kirişten sapması $w$ için Cauchy--Schwarz ile $\|\Delta x\|^2+\|w\|^2/[\theta(1-\theta)]\le L^2$ olur. Alt sınır için $R\geq n\cdot x$ kullandık. $p_i=n\cdot\hat x_i$ ile
+\[
+ \bar p-e-\tfrac12\sqrt{(\Delta p)^2+L^2-D^2}
+ \ \leq R\leq\
+ \overline{\hat R}+e+\tfrac12\sqrt{(\Delta\hat R)^2+L^2-D^2}.
+\]
+$\mu=0{,}9$ için $19\,200$ aralığın $19\,112$'si doğrudan içeride kaldı. Diğer 88 aralığı kayıtlı sol uçlardan, iki toleransla yeniden çözdük. Sekize bölünce iki ucu içerideki sekiz aralıkta üst sınır en çok $0{,}249961$, iki ucu dışarıdaki 66 aralıkta alt sınır en az $0{,}250092$ oldu. Kalan 14 aralığın uçları eşiğin farklı yanlarındadır.
+
+\alt{Kinetik matris için daha zayıf bir koşul}
+Denge profilinde $J^2=1+63\sin^2\chi$, $W'=\kappa_W\sin\chi$ ve $W\geq0{,}8$. Makaledeki $F$ ifadesinden $B(f)=F(f)J(f)^2\geq 1-2\kappa_W\max_z(|z|J^3)/(0{,}8\cdot64)>0{,}79307$ elde edilir. Buradaki maksimumda $z=\cos f$ ve $\max |z|J^3=3\sqrt{3}\,8^4/(16\sqrt{63})$ aldık. Böylece kuadratür düğümlerindeki profil matrisi $X_{ji}=\Xi_i(\chi_j)$ için
+\[
+ G\succeq I+X^\top{\rm diag}\!\left[w_j\left(0{,}79307/J_j^2-F_j\right)\right]X .
+\]
+Betik yuvarlanmamış alt sınırı kullanıyor. Sabit matrisin en küçük özdeğeri yaklaşık $0{,}29878$. $\mu=0{,}29$ ile 100 aday çıktı. En çok 64 alt parçayla 20 iç ve 66 dış aralık ayrıldı. Adayları 256 parçaya bölünce bütün dönem için üst sınır $0{,}270732$ oldu. Bu işlemde dışa yuvarlamalı aritmetik kullanılmadı.\par\bo{\textbf{Kazanım.} Zaman boyunca değişen $G$ için $0{,}9$ varsayımının yerine sabit bir $32\times32$ matrisin alt sınırını denetleyebiliyoruz. Bu kolaylık seçilen sonlu kip ve tümleme düzenine aittir.}
+
+\newpage
+\bas{01 \quad / \quad GEÇİŞLER}{Yedi çıkışın ardından ne oldu?}
+Yörüngenin her dışarı çıkışını bir geri giriş izledi. Üçüncü çıkışta tepe yalnızca $0{,}000343$ kadar eşiğin üstündeydi. En yüksek sapma altıncı çıkışta, en uzun dışarıda kalış yedinci çıkışta görüldü. Zamanları $T_+$ biriminde veriyoruz.
+
+\begin{center}
+\begin{tabular}{@{}crrrr@{}}\toprule
+Sıra & Çıkış & Geri giriş & Dışarıda geçen süre & Tepe $R$\\\midrule
+1&647,376312&647,939668&0,56336&0,258718\\
+2&873,790210&874,387467&0,59726&0,259870\\
+3&877,643230&877,795218&0,15199&0,250343\\
+4&1040,239603&1040,866506&0,62690&0,260861\\
+5&1043,878587&1044,551713&0,67313&0,256791\\
+6&1170,454638&1171,308299&0,85366&0,270701\\
+7&1173,993926&1175,170106&1,17618&0,270315\\\bottomrule
+\end{tabular}
+\end{center}
+Yerel DOP853 çözümlerinin bağıl toleransları $2\times10^{-10}$ ve $2\times10^{-12}$, en büyük fiziksel adımları $T_+/64$ ve $T_+/128$ idi. İki hesapta da olay sırası aynı çıktı. Sıkı çözümle arşivdeki sağ uç arasındaki konum farkı en çok $6{,}7\times10^{-14}$ oldu. Her çözüm kaydın sol ucundan yeniden başladığı için bu fark, ilk andan itibaren biriken hatayı ölçmez.
+
+\alt{Bir pencerede ikinci bir geçişi nasıl dışlarız?}
+$\mu=0{,}29$ sınırıyla olası tüm temaslar, en genişi $0{,}00683594$ olan 14 zaman penceresine sıkıştı. Bir pencere $[a,b]$ olsun. Bu paragrafta türev $\tau$'ya göredir. $V_a$ sol uçta hesaplanan hız vektörü, $v=\|V_a\|$, $h=b-a$ ve $s_c$ çıkışta $+1$, girişte $-1$ olsun. Aranan ek koşul
+\[
+ \sup_{[a,b]}\|x'(\tau)-V_a\|\leq\delta
+\]
+biçimindedir. Temas anında $\|x\|=R_*$ ve $\|x-\hat x_a\|\leq e+h(v+\delta)$ olduğundan
+\[
+ s_c\,\frac{d(R^2/2)}{d\tau}\geq
+ s_c\,\hat x_a\cdot V_a-v(e+hv)-(R_*+hv)\delta .
+\]
+Sağ taraf pozitifse bütün temaslar aynı yöndedir. Ana aralığın iki ucu farklı yanlarda olduğundan bir geçiş vardır ve ikinci bir geçiş olamaz.
+
+Ortak $\delta=0{,}008$ seçimi 14 pencerenin hepsinde sağ tarafı $0{,}000117$ üzerinde tutuyor. Pencere başına 257 noktada en büyük hız sapması $0{,}001210$ değerinin altında kaldı. Bu örnekleme kesintisiz zaman koşulunu tek başına doğrulamaz.
+
+\bo{\textbf{Sonraki denetim.} Önce 14 pencerede hız vektörü için aralık aritmetiği kullanmak, ardından bütün düğümleri tek bir çözümle ilişkilendiren hata sınırını doğrulamak gerekir. İki denetimin amaçları farklıdır.}
+
+\newpage
+\bas{04 \quad / \quad ALTI BOYUTLU KISITLAR}{İvmeleri serbest bırakınca ne değişiyor?}
+Dış uzayda homojen ve içte eksensimetrik metrikte $\NN=We^p$, $u=-p+\sigma$, $\nu=-p-\sigma$ ve $R_g=\sin\chi$ alıyoruz. İç metrik $e^{2u}d\ell^2+R_g^2e^{2\nu}d\varphi^2$, dış metrik $\NN^2(-dt^2+a^2d\Sigma_K^2)$ biçimindedir. Nokta fiziksel $t$, asal işaret meridyen uzunluğu $\ell$ türevidir. Ortalamalar sabit $W^2R_g\,d\ell$ ağırlığıyla bire normlanmıştır. $\Kc=K/a^2$, $\alpha=(\ln\NN)'$, $d=(\ln(R_ge^\nu))'$ olsun.
+
+\alt{Dış Einstein denklemi kaynak ayrımını belirliyor}
+$r=\zz{Y_r}$ ve $L=\zz{Y_L}$ yazıyoruz. Ek bileşenlerde dış basınç oranları $-2/3$ ve $-1$ olsun. $Y_i=\NN^2\rho_i$, $P_i=\NN^2 p_{\mathrm{iç},i}$ ve $Y=Y_r+Y_L$ yazıyoruz. $Y$ yerel Hamilton kısıtından gelir. $B=F(f)J(f)^2$ ve $\mathcal T=4\dot p^2+2\dot\sigma^2+B\dot f^2$ ile
+\[
+ \NN^2(G^x{}_x-G^t{}_t)=2\Kc-2\dot H-4\dot p^2-2\dot\sigma^2
+ =Y_r/3+B\dot f^2,\qquad
+ Y_r=6(\Kc-\dot H)-3\mathcal T .
+\]
+Bu farkta uzaysal çarpanın türevleri birbirini götürür. Önceki toplam kuvvet uyumunda $Y_r$ serbestti. Burada indirgenmiş $\dot H$ ve düzeltilmiş hızlar sabitken bu serbestlik kalmıyor. İki ağda da 51 kesitin yedisinde bazı düğümlerde $Y_L>0$ çıkıyor. Beklenen işaretin bozulduğu zamanlar $\tau=648,672,864,1032,1056,1176,1200$. Bu yedi kesit ile önceki sayfadaki yedi çıkış ayrı sayımlardır.
+
+Sıfır hızda eski hareketin momentum farkı sıfırdır. Ancak ilk zaman türevinin ağırlıklı normu her iki ağda da $4{,}30131\times10^{-7}$ çıktı. Bütün ivmeleri eski değerlerinde tutmak bu nedenle sorun yaratıyor.
+
+\alt{Durgun kesitte bağımsız çözüm}
+Başlangıçta $H=\dot p=\dot\sigma=\dot f=0$, $Y_r=r$ sabit. İki iç basınç yönü eşit, ek meridyen akısı ve sigma alanına doğrudan ek kuvvet yok. $P=P_r+P_L$, $\JJ X=-\NN^{-2}\int_{\ell_0}^{\ell}\NN^2 X\alpha\,d\ell$ ile $P=\JJ(4Y-r)+C/\NN^2$. $A=\NN^2e^{-2u}[\alpha'+(d-u')\alpha+4\alpha^2]$ ve $\Delta_\sigma=\NN^2 F(f)[e^{-2u}J(f)^2 f'^2-e^{-2\nu}\sin^2 f/R_g^2]$ tanımlayalım. Uzaysal Einstein denklemleri ve momentum kısıtının ilk zaman türevi
+\[
+\begin{aligned}
+ 2\ddot p&=-3(\dot H+\Kc)+2A+\NN^2 V(f)-P,\\
+ 2\ddot\sigma&=\Delta_\sigma+4\NN^2e^{-2u}
+  [\alpha'-u'\alpha+\alpha^2-d\alpha],\\
+ B f'\ddot f&=-2(\ddot p)'+(\ddot\sigma)'-4\alpha\ddot p+2(\alpha+d)\ddot\sigma
+\end{aligned}
+\]
+verir. Son satırda $C$'ye bağlı terimler yok olur. $C$'yi $\zz{\ddot p}$ eski ortalamayla uyuşacak biçimde seçince başlangıçtaki köşegen Einstein kalanları iki ağda da $3{,}5\times10^{-14}$ altındadır. Sigma denklemini ayrıca $\sin\chi\,P_j(\cos\chi)$ ile $0\leq j<128$ için sınadık. Geometri ivmeleri eski değerlerindeyken de $\ddot f$ son satırdan alındı. Bağıl kalan, ortonormal testlerdeki fark normunun alan kuvveti normuna oranıdır. Yeni ivmelerde bu değer iki ağda sırasıyla $1{,}18\times10^{-5}$ ve $1{,}88\times10^{-5}$. Ağ sıklaşınca küçülmediği için bir yakınsama hızı çıkarmıyoruz.\par\bo{\textbf{Bedeli.} $\ddot p$ profilindeki değişimin normu eski profil normunun yaklaşık $3{,}03$ katı. Ortalama ivmeyi korumak yerel ivmeleri korumuyor. Bu nedenle eski yörüngeyi yeni ivmelerle elde edilmiş sayamayız.}
+
+\newpage
+\bas{04 \quad / \quad ZAMANDA DEVAM}{Hangi aktarım engeli kaldırabilir?}
+İki kaynak arasında eşit ve zıt aktarım tanımlayalım. $\II=0$ ayrı korunuma karşılık gelir. Akısız, iç basınçları eşit kaynaklarda
+\[
+ \dot Y_r=-H Y_r+(3Y_r+2P_r)\dot p+\II,\qquad
+ \dot Y_L=(4Y_L+2P_L)\dot p-\II .
+\]
+Başlangıçta $\II(0)=0$ ve meridyen denklemi gereği $P_r=-3r/2+\widehat C_r/\NN^2$. Bir önceki sayfadaki $Y_r$ eşitliğini iki defa türetip korunumla karşılaştıralım. $Z=24\ddot p^2+12\ddot\sigma^2+6B\ddot f^2$ ile gerekli koşul
+\[
+ Z+2\widehat C_r\ddot p/\NN^2+\dot\II(0)
+       =(r-12\Kc)\dot H-6H^{(3)}
+\]
+olur. Sağ taraf meridyen boyunca sabittir. $\ddot p=\psi+q/\NN^2$, $\zz{\psi/\NN^2}=0$ seçelim. $\ddot\sigma$ ve $\ddot f$ bu $q$'dan bağımsızdır. Ayrı korunumda $Z_0=24\psi^2+12\ddot\sigma^2+6B\ddot f^2$ mutlaka $1,\psi/\NN^2,\NN^{-4}$ fonksiyonlarının doğrusal birleşimi olmalıdır.
+
+\alt{İki ağda en küçük ağırlıklı kalan}
+\begin{center}
+\begin{tabular}{@{}lrr@{}}\toprule
+İzin verilen aktarım & $150/384$ & $196/512$\\\midrule
+Ayrı korunum & $1{,}27815\times10^{-7}$ & $1{,}27849\times10^{-7}$\\
+$\II=\lambda_r Y_r\dot p$ & $1{,}12958\times10^{-7}$ & $1{,}12996\times10^{-7}$\\
+$\II=(\lambda_r Y_r+\lambda_L Y_L)\dot p$ & $8{,}12600\times10^{-8}$ & $8{,}13158\times10^{-8}$\\\bottomrule
+\end{tabular}
+\end{center}
+Ağ başlıkları, baz derecesini ve tümleme düğümü sayısını gösterir. Katsayı çarpımlarını da bağımsız bıraktığımız için tabloda yalnız alt sınırları hesaplıyoruz. Ayrı korunum kalanı, seçilen $Z_0$ normunun yaklaşık $\%17{,}3$'üdür. Bu oran bir kararsızlık olasılığı değildir.
+
+\alt{Cebirsel olarak işleyen seçenek ve kalan engel}
+$\widehat C_r=0$ alıp $\II=-3(\dot{\mathcal T}-\zz{\dot{\mathcal T}})$ seçersek $\dot\II(0)=-Z+\zz Z$ olur. Böylece uzaysal fark tam olarak silinir. $6H^{(3)}=(r-12\Kc)\dot H-\zz Z$ seçimiyle iki ağda kalan $2{,}5\times10^{-22}$ altında. Bu kuralı uyum koşulundan kurduk. Uzaysal ortalama kullandığı için yerel bir madde kuramından türetilmesi ayrıca gerekir.
+
+İki zaman denklemini toplayınca $\II$ yok olur. Eski ortalama yasalarını serbest profillere $T_0=rW/\zz W+2LW^2/\zz{W^2}$ ile uzatırsak ek olarak
+\[
+ \mathcal W(C)=\zz{(4Y-r+2P-T_0)\ddot p}=0
+\]
+gerekir. $\mathcal W$ aşağı bakan bir paraboldür. Her iki ağda en büyük değeri yaklaşık $-6{,}616\times10^{-9}$ çıktı. Bu seçilen devamda aktarım tek başına yetmiyor. Bu sonuç indirgenmiş modelin kendi enerji bilançosunu geçersiz kılmaz.
+\alt{Bir sonraki model için öneri}
+Yerel madde denklemlerini seçtikten sonra $r_{\rm yer}=\zz{Y_r}$, $L_{\rm yer}=\zz{Y_L}$ alıp $\dot H=\Kc-\zz{\mathcal T}/2-r_{\rm yer}/6$ bağıntısını kullanalım. İlk sınama, ortak bir zaman aralığında yerel kısıtların ve kaynak işaretlerinin korunmasıdır. Sonsuz zaman kararlılığı açık kalıyor.
+\end{document}
