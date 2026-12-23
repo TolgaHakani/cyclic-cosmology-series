@@ -1,0 +1,231 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage{fontspec,amsmath,amssymb,booktabs,graphicx,geometry,xcolor,fancyhdr,hyperref}
+\setmainfont{Latin Modern Roman}
+\setsansfont{DejaVu Sans}
+\geometry{left=24mm,right=24mm,top=24mm,bottom=24mm,headheight=16pt,footskip=12mm}
+\definecolor{lacivert}{HTML}{15344A}
+\definecolor{petrol}{HTML}{006C70}
+\definecolor{gri}{HTML}{415C70}
+\hypersetup{pdftitle={Makale 96 | Yerel denklemlerden dört boyutlu ortalamalara},pdfauthor={Tolga Hakani}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{gri}DÖNGÜSEL KOZMOLOJİ SERİSİ}
+\fancyhead[R]{\sffamily\footnotesize\color{petrol}MAKALE 96 \quad / \quad TEKNİK EK}
+\fancyfoot[L]{\sffamily\footnotesize\color{gri}Tolga Hakani\quad / \quad TH-6th Dimension Oscillation}
+\fancyfoot[R]{\sffamily\small\bfseries\color{petrol}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\linespread{1.07}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.16}
+\newcommand{\bas}[2]{\par{\sffamily\small\bfseries\color{petrol}#1}\par\vspace{1mm}{\sffamily\LARGE\bfseries\color{lacivert}#2\par}\vspace{2mm}}
+\newcommand{\alt}[1]{\par\vspace{1.4mm}{\sffamily\bfseries\color{petrol}#1\par}\nopagebreak}
+\newcommand{\zz}[1]{\langle #1\rangle}
+\newcommand{\NN}{\mathcal N}
+\newcommand{\II}{\mathcal I}
+\newcommand{\JJ}{\mathcal J}
+\newcommand{\Kc}{\mathcal C}
+\newcommand{\bo}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{petrol!6}{\parbox{\dimexpr\linewidth-18pt}{\color{lacivert}#1}}\par\endgroup}
+\raggedbottom
+\begin{document}
+\bas{ARAŞTIRMA EKİ \quad / \quad 23 ARALIK 2026}{Yerel denklemlerden dört boyutlu\\ortalamalara}
+\textbf{Dış ölçek geri döndüğünde iç geometri de geri dönüyor mu?}
+Makale 96'nın durgun başlangıcından iki yeni madde modeli kurduk. Geometri ve toplam başlangıç yoğunluğu her iki modelde aynı. Ölçütümüz, her zamanda kaynağı yeniden ayarlamadan kısıtların korunması ve ortalama enerji değişiminin yerel hareketle açıklanmasıdır.
+
+\alt{Akısız modelde dış ölçek geri dönüyor}
+İç yüzeyde enerji akısını sıfır tuttuk. Bileşenler arasında eşit ve zıt enerji aktarımına izin verdik. Ortalama iç basıncı kesitin tamamını kullanarak belirledik. Bu ek varsayım altında dış ölçek önce küçüldü, sonra yeniden büyüdü. Dış ölçek ikinci tepeye ulaştığında iç hareket hâlâ sürüyordu.
+\begin{center}
+\includegraphics[width=0.98\linewidth]{olcek.pdf}
+\end{center}
+{\small\color{gri}Her iki eğri de 768 düğümlü aynı çözümden geliyor. Her eğri kendi başlangıç değerine bölündü. Dikey çizgiler dış ölçeğin başlangıçtan sonraki ilk iki dönüşünü gösteriyor.}
+
+\alt{Akılı modelde yerel bir sınır ortaya çıkıyor}
+İkinci modelde ortalama basınç kuralını kaldırdık. İki madde bileşenini ayrı koruyarak iç yönde akı taşıttık. Toplam yoğunluk aynı kalsa bile bileşenlerin başlangıçta nasıl dağıldığı, akının fiziksel yorumunu ne kadar sürdürebildiğimizi değiştirdi.
+
+\bo{\textbf{Önerilen sonuç.} Ortalama enerji denklemi yerel hareketten türetilebiliyor. Bir modelde dış ölçeğin dönüşünü izledik. Her iki model için de tam altı boyutlu durumun sonsuz sayıda çevrim boyunca kararlı kaldığı açık bir sorudur.}
+
+\newpage
+\bas{01 \quad / \quad AKISIZ MODEL}{İşi ve ortalama kaynakları birlikte hesaplamak}
+Makale 96'nın $8{:}1$ denge yüzeyinde $R=\sin\chi$, $d\ell=J(\chi)d\chi$, $J^2=1+63\sin^2\chi$, $W'=\kappa_W R$, $W(0)=0{,}8$ ve $W(\pi)=1{,}2$. Asal işaret $\ell$ türevidir. $\zz{\cdot}$ sabit $W^2R\,d\ell$ ölçüsüyle birime normlanmış ortalamadır. İlk durumda $s=0{,}5$, $\xi=0{,}004$ ve faz sıfırdır. Otuz iki kip başlangıç profillerini verir. Sonraki adımlarda bu kiplere geri izdüşüm yapmıyoruz.
+\[
+ ds^2=\NN^2(-dt^2+a^2d\Sigma_K^2)+e^{2u}d\ell^2+R^2e^{2\nu}d\varphi^2,\quad
+ \NN=We^p,\quad u=-p+\sigma,\quad\nu=-p-\sigma .
+\]
+$B=F(f)J(f)^2$ ve $V(f)$, Makale 96'nın sabit Einstein--sigma hedefinden alınır. $H=\dot a/a$, $k=K/a^2$, $Y_i=\NN^2\rho_i$, $P_i=\NN^2p_{{\rm iç},i}$ olsun. Dış basınç oranları $w_r=-2/3$ ve $w_L=-1$. $Y=Y_r+Y_L$, $P=P_r+P_L$, $r=\zz{Y_r}$ ve $L=\zz{Y_L}$ yazıyoruz. Nokta bu modelin $t$ koordinatına göre türevi gösterir.
+
+\alt{Einstein farkından genişlemeye}
+Dış uzay ve zaman bileşenlerinin farkı $Y_r=6(k-\dot H)-3\mathcal T$ verir. Bu denklemi önce ortalayıp sonra yerel ifadeden çıkarınca
+\[
+ \mathcal T=4\dot p^2+2\dot\sigma^2+B\dot f^2,\qquad
+ \dot H=k-\tfrac12\zz{\mathcal T}-r/6,\qquad
+ Y_r=r-3(\mathcal T-\zz{\mathcal T})
+\]
+bulunur. Böylece $Y_r$ profilini her kesitte serbestçe seçme olanağı ortadan kalkar. $c_i=1-3w_i$ ile meridyen denklemi ve seçtiğimiz ek basınç koşulu
+\[
+ (\NN^2 P_i)'=-c_i\NN^2 Y_i(\ln\NN)',\qquad
+ \zz{c_iY_i+2P_i}=0
+\]
+biçimindedir. İkinci eşitlik, ilk denklemin tümleme sabitini belirliyor. Uzaysal ortalama gerektirdiği için bu koşulu bağımsız bir mikroskobik yasadan çıkarmış saymıyoruz.
+
+\alt{Bilanço}
+$Z=4Y-Y_r+2P$ ve $Z_r=3Y_r+2P_r$ için toplam korunum ve ortalamada sıfır aktarım, $\dot Y=-HY_r+Z\dot p$ ve $\dot r=-Hr+\zz{Z_r\dot p}$ verir. Gerekli yerel aktarım $\II=\dot Y_r+HY_r-Z_r\dot p$ olur. İkinci bileşene $-\II$ girer. $\zz Z=0$ olması, $\zz{Z\dot p}=0$ olmasını gerektirmez.
+\[
+ 3(H^2+k)=E+r+L,\qquad
+ \dot E=-3H\zz{\mathcal T}-\zz{Z\dot p}.
+\]
+İlk denklemi türetip $\dot H$ ile $\dot Y$ ifadelerini yerleştirince ikinci denklem çıkar. Sayısal denetimde $E$'yi doğrudan geometriden hesapladık. $H=0$ iken bölme yapmadık.
+
+\newpage
+\bas{02 \quad / \quad KARŞILAŞTIRMA}{Dış ölçeğin dönüşü ve iç durumun farkı}
+\alt{Tam çözülebilen bir kontrol}
+$p=\sigma=0$, $f=\chi$, $Y_r=D/a$, $Y_L=-L_0$ ve $L_0>0$ alalım. İki ek yoğunluk değişkeni meridyen boyunca sabit kalır. $P_r=-3Y_r/2$ ve $P_L=-2Y_L$ ile $\II=0$. Denge geometrisinde iç denklemler sağlanır. Dış denklem $3(\dot a^2+K)=Da-L_0a^2$ ve $\ddot a=D/6-L_0a/3$ biçimine iner. $D^2>12KL_0>0$ için
+\[
+ a(t)=\frac{D+\sqrt{D^2-12KL_0}\cos(\sqrt{L_0/3}\,t)}{2L_0}
+\]
+düzgün, pozitif ve periyodiktir. $D=0{,}006$, $K=0{,}00075$, $L_0=0{,}003$ ile $a(t)=1+0{,}5\cos(\sqrt{0{,}001}\,t)$ bulduk. Periyot yaklaşık $198{,}69$. $0\leq t\leq200$ aralığında 384 düğümlü hesapla en büyük örneklenmiş mutlak ölçek farkı $3{,}3\times10^{-14}$ oldu. Bu özel çözümde yalnız dış ölçek salınıyor. Komşu çözümlerin kararlılığı bu sonuçtan çıkmaz.
+
+\alt{İç geometriyi de hareket ettirdiğimizde}
+Ana hesapta $a_0\simeq2{,}032752$, $K/a_0^2\simeq0{,}000385632$, $r_0\simeq0{,}00237804$ ve $L(0)\simeq-0{,}00122184$. Önceki indirgenmiş modelin $T_+\simeq22{,}7274$ değeri yalnız karşılaştırma birimidir. $340/T_+\simeq14{,}96$ oranı yeni bir çevrim sayısı vermez.
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Dış ölçek & $t$ & $a/a_0$ & $\zz{\mathcal T}$ & Profil farkı\\\midrule
+Başlangıç & 0 & 1 & 0 & 0\\
+Dip & 155,772 & 0,945670 & $3{,}47\times10^{-7}$ & 0,005854\\
+Tepe & 311,397 & 1,000008 & $9{,}43\times10^{-7}$ & 0,006078\\
+\bottomrule\end{tabular}
+\end{center}
+Tablodaki dönüşler $H$ işaretini değiştiren iki komşu kayıttan doğrusal ara değerlemeyle hesaplandı. Profil farkı $\zz{4(p-p_0)^2+2(\sigma-\sigma_0)^2+(f-f_0)^2}^{1/2}$ olarak tanımlandı. Bu tanı ölçüsü faz uzayındaki bütün değişkenleri kapsamaz. İkinci tepede dış ölçek başlangıcına milyonda yaklaşık 8 farkla yaklaşırken iç alan başlangıcından yaklaşık $\%0{,}59$ büyüktü. İç hızların ve profil farkının sıfır olmaması, bu iki tepe arasında tam bir dönüşe karşı sayısal bulgudur. Daha uzun bir ortak dönemi dışlamaz.
+
+\alt{İş koşulundaki değişiklik}
+Eski iki üstel kaynağı yeni hareket üzerinde hesapladığımızda $0\leq t\leq24$ için ortalama Friedmann denklemindeki en büyük mutlak fark yaklaşık $2{,}03\times10^{-7}$. Yeni yerel iş ile aynı aralıkta doğrudan enerji bilançosu kalanı $8{,}4\times10^{-16}$ altında kaldı. Bu iki değer farklı denetimlere aittir. Eski kaynak yasasının varsayımları değişti. Önceki modeldeki uyumsuzluğu yalnızca daha küçük zaman adımıyla gidermedik.
+
+
+\newpage
+\bas{03 \quad / \quad YEREL AKI}{İç hacmin bağımsız hareketi}
+İkinci modelde ortalamalar yerel evrime geri beslenmiyor. İç hacim ve dış ölçek birbirinden bağımsız. Karşılaştırma için aynı uzaysal metrikle, aynı sıfır hızlarla ve aynı toplam yoğunlukla başlıyoruz. Bu sayfadan itibaren nokta harmonik $t$ türevidir. İki modelin zaman koordinatlarını doğrudan eşitlemiyoruz.
+\[
+ ds^2=-N^2dt^2+A^2 d\Sigma_K^2+e^{2u}d\ell^2+R^2e^{2\nu}d\varphi^2,\qquad
+ A=a_0We^p,\quad N=We^{3p+u+\nu}.
+\]
+$\xi_v=(u+\nu)/2$, $\sigma=(u-\nu)/2$, $x=p+\xi_v$, $X=\zz x$, $\mu=W^2R$ ve $c=Ne^{-u}$ olsun. Başlangıçta $\xi_v=-p$ ve $X=0$. İç ortonormal yöndeki akı $j_i=-T^{(i)}_{\hat0\hat\ell}$, $\Pi_i=Ne^u j_i$, $Y_i=N^2\rho_i$. Dış basınç $w_i\rho_i$, iki iç basınç $\beta\rho_i$. Bunlar kesite dik gözlemcinin ölçtüğü gerilmelerdir. Ayrı ayrı kovaryant korunum şu yerel denklemleri verir.
+\[
+\begin{aligned}
+ \dot Y_i+\mu^{-1}(\mu c^2\Pi_i)'&=[3(1-w_i)\dot p+2(1-\beta)\dot\xi_v]Y_i,\\
+ \dot\Pi_i+\beta Y_i'&=-[(1-\beta)(\ln N)'+3(\beta-w_i)(\ln A)']Y_i .
+\end{aligned}
+\]
+Düzenli kutuplarda $\mu c^2\Pi_i$ sıfıra gider. Bu nedenle birinci denklemin ortalamasında akı terimi kaybolur. İç hareket ve yoğunluğun birlikte değişimi ise kalır.
+
+\alt{Dört boyutlu gözlenebilirler}
+$a_E=a_0e^X$, $d\tau_E=e^{3X}dt$, $H_E=e^{-3X}\dot X$ ve $\rho_{i,E}=e^{-6X}\zz{Y_i}$ seçelim. $x$ konuma bağlıysa bu, seçtiğimiz ortalama tanımıdır. Tek bir dört boyutlu metriği zorunlu kılmaz.
+\[
+\frac{d\rho_{i,E}}{d\tau_E}+3H_E(1+w_i)\rho_{i,E}
+=e^{-9X}\zz{Y_i[3(1-w_i)(\dot x-\dot X)-(1-3w_i+2\beta)\dot\xi_v]} .
+\]
+$k_0=K/a_0^2$, $V_x=\zz{(\dot x-\dot X)^2}$ ve $\Delta_k=k_0(\zz{e^{4x}}-e^{4X})$ olsun. $\mathcal E$ ve $\mathcal T$ aşağıda tanımlanan iç enerji ve kinetik terimdir. Yerel Einstein denklemleri
+\[
+\begin{aligned}
+ 3(H_E^2+K/a_E^2)&=e^{-6X}\big[\zz{\mathcal E+\sum_iY_i}-3V_x-3\Delta_k\big],\\
+ \frac{dH_E}{d\tau_E}&=e^{-6X}
+ \left[3V_x+k_0\zz{e^{4x}}-\tfrac12\zz{\mathcal T+\sum_i(1+w_i)Y_i}\right]
+\end{aligned}
+\]
+verir. Birinci satırdaki iki düzeltme de $K>0$ için sıfır ya da negatiftir. $x$ uzayda sabitken ikisi de sıfırlanır. Genişleme hızının yerel değişimini ortalamadan önce hesaba katmak sonuçları değiştiriyor.
+
+\newpage
+\bas{04 \quad / \quad FİZİKSEL DENETİM}{Aynı toplam yoğunluk neden yetmiyor?}
+İç akı taşıyan bir bileşenin enerji akısının sıfır olduğu yerel bir gözlemci bulunup bulunmadığını sınadık. Zaman ve meridyen doğrultularındaki gerilme tensörünün özdeğerleri için ayırt edici ifade $(1+\beta)^2\rho_i^2-4j_i^2$ olur. Sıfırdan farklı yoğunlukta sonlu bir durgun çerçeve için
+\[
+ q_i=\frac{2|j_i|}{(1+\beta)|\rho_i|}=
+       \frac{2c|\Pi_i|}{(1+\beta)|Y_i|}<1
+\]
+gerekir. Bu koşulun ihlali, ilgili bileşenin bu yorumunu sınırlar. Toplam gerilme tensörü için aynı sonucu zorunlu kılmaz. Negatif yoğunluklu $L$ zaten varsayımsal bir kaynaktır.
+
+\alt{Başlangıç dağılımını değiştirerek sınama}
+$Y$ ve ortalamalar sabitken $Y_r(0)=r_0+\theta(Y-\zz Y)$ ve $Y_L(0)=Y-Y_r(0)$ seçtik. $\theta=0$ akısız modelin başlangıç ayrımını korur. $\theta=1/2$ yalnızca ortalamadan sapmayı eşit paylaştırır. Bu ikinci seçimde başlangıç madde verisi değişir. Başlangıç akıları sıfırdır.
+
+\begin{center}
+\includegraphics[width=0.98\linewidth]{aki.pdf}
+\end{center}
+{\small\color{gri}Her iki panelde $\beta=1/3$ ve 1024 düğüm kullanıldı. Yatay ölçekler farklıdır. Kesikli çizgi $q_L=1$ sınırıdır. İlk ihlal anı gözlenen ilk örneği gösterir.}
+
+\begin{center}
+\begin{tabular}{@{}ccrrr@{}}\toprule
+$\theta$ & $\beta$ & Son uygun kayıt & İlk $q_L\geq1$ & İlk ihlalde $\max Y_L$\\\midrule
+0 & $1/3$ & 0,1260 & 0,1265 & $-3{,}96\times10^{-5}$\\
+$1/2$ & $1/3$ & 4,890 & 4,891 & $-2{,}88\times10^{-4}$\\
+$1/2$ & 1 & 6,860 & 6,865 & $-1{,}36\times10^{-4}$\\\bottomrule
+\end{tabular}
+\end{center}
+İlk satırda $Y_L$ işaretinin bozulduğu ilk örnek $t=0{,}1310$. Öteki iki satırda da durgun çerçeve koşulu yoğunluk negatifken ihlal edildi. Bu nedenle yalnızca yoğunlukların işaretini veya ortalama enerji hesabını denetlemek yeterli olmuyor. İhlal sonrasındaki sayılar denklemlerin biçimsel devamına aittir.
+
+
+\newpage
+\bas{05 \quad / \quad MATEMATİKSEL DENETİM}{Kısıtların korunması ile kararlılığın ayrımı}
+Enerji ve momentum kısıtları, evrimi hesaplarken bağımsız biçimde izlenebiliyor. İki modelde de $n$ zaman kesitinin birim normali, $C=(G-T)(n,n)$ ve $M=(G-T)_{t\ell}$ olsun. $G$ burada Einstein tensörünü gösterir. $M_6^4$ birimini gerilme tensörüne kattık.
+
+\alt{Akısız modelde koşullu korunum}
+$\alpha=(\ln\NN)'$, $d=(\ln (R e^\nu))'$ ve $S=a^3\NN^4 e^{u+\nu}R$ alalım. Sayısal gelişimde $\ddot p$'ye $-\lambda\NN^2 C/2$ ekledik. Bu terim tam çözümde sıfırlanır. İç gerilme farkının denklemi değişmez. Kısıt yüzeyi dışında karışık tensörün zaman ve dış uzay köşegenleri $-C$, iki iç köşegeni $\lambda C$ olur. Toplam kaynak korunuyorsa Bianchi özdeşliği
+\[
+\begin{aligned}
+ \dot C&=2(1+\lambda)\dot p\, C+
+ e^{-2u}\{M'+(4\alpha+d-u')M\},\\
+ \dot M&=-3HM+\NN^2[\lambda C'+4(1+\lambda)\alpha C]
+\end{aligned}
+\]
+verir. Sabit $0<\lambda<1$ için
+\[
+ \mathcal E_c=\tfrac12\int S\left[C^2+\frac{e^{-2u}}{\lambda\NN^2}M^2\right]d\ell
+\]
+pozitiftir. Türevdeki uzaysal ana terimler $\left[S e^{-2u}CM\right]_{\rm kutuplar}$ sınır terimine iner. Düzenli kutuplarda bu terim sıfırdır. Kalan katsayılar düzgün bir sonlu aralıkta sınırlıysa $\dot{\mathcal E}_c\leq B_c(t)\mathcal E_c$ elde edilir. Dolayısıyla sıfır başlangıç kısıtları düzgün çözüm var oldukça sıfır kalır.
+
+\alt{Akılı modelde karşılık gelen denetim}
+Dördüncü sayfadaki $N,c,\mu$ ile $Q_c=N^2 C$ ve $\eta=(\ln N)'$ tanımlayalım. Harmonik zamanda üç metrik ivmesine aynı $\lambda_f Q_c$ eklendi. $\lambda_f=1/8$, $h=\dot N/N$ ve $m=1-4\lambda_f$ ile
+\[
+ \mu\dot Q_c=(\mu c^2M)'+4\lambda_f h\mu Q_c,\qquad
+ \dot M=m Q_c'+4\lambda_f\eta Q_c .
+\]
+$m>0$ iken aynı çıkarım $\int\mu(mQ_c^2+c^2M^2)\,d\ell$ için geçerlidir. Her iki hesapta da kutup düzenliliği ve düzgün çözümün varlığı koşuldur.
+
+\bo{\textbf{Mantıksal sınır.} Kısıt enerjisi, iki farklı fiziksel çözümün birbirinden uzaklığını ölçmez. Bir çözüm bütün kısıtları sağlarken fiziksel sapmaları büyüyebilir. Bu yüzden ispat edilen koşullu korunum, sonsuz zaman kararlılığına eşit değildir.}
+
+\newpage
+\bas{06 \quad / \quad TEKRAR VE SINIRLAR}{Sayısal sonuçları nasıl denetledik?}
+\alt{Enerjinin doğrudan hesaplanması}
+$\alpha=(\ln A)'$, $d=(\ln (Re^\nu))'$, $\mathcal K_b=-e^{-2u}(d'+d^2-u'd)$ ve $B=F(f)J(f)^2$ olsun. Dış eğrilik terimini ayırdıktan sonra
+\[
+ \begin{aligned}
+ \mathcal R_{5,0}/2&=\mathcal K_b-3e^{-2u}[\alpha'+(d-u')\alpha+2\alpha^2],\\
+ \rho_{\sigma,\mathrm{uz}}&=\tfrac12[e^{-2u}B f'^2+e^{-2\nu}F(f)\sin^2 f/R^2]+V(f),\\
+ \mathcal T&=4\dot\xi_v^2+2\dot\sigma^2+B\dot f^2,\qquad
+ \mathcal E=\mathcal T/2+N^2(\rho_{\sigma,\mathrm{uz}}-\mathcal R_{5,0}/2).
+ \end{aligned}
+\]
+Akısız modelde $A=a\NN$, $N=\NN$ ve $\xi_v=-p$. $E=\zz{\mathcal E}$, kutup sınır terimleri atıldığında indirgenmiş eylemdeki enerjiye eşittir. Bilanço kalanı $E(t)-E(0)+\int_0^t[3H\zz{\mathcal T}+\zz{Z\dot p}]\,dt$ olarak hesaplandı. Akılı modelde $\rho_{\rm iç}=e^{-6X}(\zz{\mathcal E}-3V_x-3\Delta_k)$ için ayrıca $\rho_{\rm iç}+p_{\rm iç}=e^{-6X}(\zz{\mathcal T}-6V_x-2\Delta_k)$ kullanarak kaynak işiyle toplamı denetledik.
+
+\alt{Ağ ve zaman adımı}
+Kutup açılarını içermeyen eşit $\chi$ aralıklı düğümlerde çift alanlar için kosinüs, tek alanlar için sinüs serileri ve zamanda dördüncü mertebe Runge--Kutta kullandık. Adım sonunda $j$ frekansındaki katsayıyı $\exp[-\gamma\Delta t\,n(j/n)^{32}]$ ile çarptık. Bu sayısal filtre yüksek frekansları sönümler. Temel ayar $\gamma=0{,}5$, ek deneme $0{,}125$. İlk 120 birimde $\Delta t=0{,}002$, sonrasında 384, 512 ve 768 düğümde sırasıyla $0{,}004$, $0{,}003125$ ve $0{,}002$ aldık. Ara kayıttan devam ederken durumu düzeltmedik.
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}\toprule
+$0\leq t\leq340$ & $\max\|\NN^2C\|_w$ & $\max\|M\|_w$ & En büyük bilanço farkı\\\midrule
+384 & $2{,}17\times10^{-10}$ & $1{,}84\times10^{-10}$ & $7{,}05\times10^{-14}$\\
+512 & $4{,}40\times10^{-11}$ & $3{,}57\times10^{-11}$ & $1{,}88\times10^{-14}$\\
+768 & $1{,}75\times10^{-11}$ & $1{,}45\times10^{-11}$ & $4{,}49\times10^{-15}$\\
+\bottomrule\end{tabular}
+\end{center}
+
+Örneklenmiş değerlerde $\|v\|_w^2=\zz{v^2}$. Filtresiz 384 düğümlü koşu $t=15{,}15$ civarında, sabit iç geometri kontrolünün 96 düğümlü denemesi $t=12{,}6$ civarında sayısal olarak bozuldu. Filtresiz 1536 düğümde $t=24$'e ulaştık. Dış ölçek, filtreli 768 düğümle bu anda $3\times10^{-14}$ içinde uyuştu. Filtreyi zayıflatan ve $\lambda$ değerini $0{,}5$ düzeyinden $0{,}25$ düzeyine indiren ayrı koşular dahil beş uzun denemede dış ölçeğin ana koşudan en büyük mutlak farkı $8{,}4\times10^{-11}$ altında kaldı. Bu karşılaştırma filtrenin uzun süreli etkisini dışlamaz.
+
+\newpage
+\bas{07 \quad / \quad SONUÇ}{Makale 96 için savunulabilir sonuç}
+\alt{Yerel hareket ortalamada iz bırakıyor}
+Yerel modelin en açık sonucu, önce her konumda genişlemeyi hesaplamak ile doğrudan ortalama bir genişleme kullanmanın eşdeğer olmamasıdır. Eşit paylaşım, $\beta=1/3$, 1024 düğüm ve $0\leq t\leq4$ için $V_x$ ve $\Delta_k$ ihmal edildiğinde en büyük mutlak Friedmann farkı $2{,}84\times10^{-8}$ oldu. İki terimi ekleyince fark $3{,}43\times10^{-16}$ altında kaldı. Aynı örneklerde yerel Hamilton ve momentum kısıtlarının en büyük ağırlıklı normları sırasıyla $1{,}06\times10^{-11}$ ve $7{,}17\times10^{-12}$ düzeyindedir. Ortalama farkın küçük olması her düğümde aynı hassasiyet anlamına gelmez.
+
+\alt{Önceki uyumsuzluk ne oldu?}
+Makale 96'nın önceki ekinde eski ortalama kaynakların korunması istendiğinde toplam iş koşulunun ikinci türev düzeyinde çözülemediğini görmüştük. Burada yerel basınç ve akı denklemleri üzerinden yeni ortalama yasaları elde ettik. Değişen varsayımlarla bilançonun kapanması, önceki sistemin aynı kaynaklarla altı boyuta taşınabildiğini göstermez.
+
+İç basınç seçimi gözlenebilir bir fark doğuruyor. Akısız modelde $\zz{P_i}=-c_i\zz{Y_i}/2$ yerine $\zz{P_i}=-\zz{Y_i}$ alınca $t=24$ anındaki iç alanın denge alanına oranı $0{,}999141$ değerinden $0{,}990528$ değerine indi. İki koşu aynı 512 düğümü, zaman adımını ve başlangıcı kullandı. Basınç seçimini ayrıca gerekçelendirmek gerekiyor.
+
+\alt{Sonraki sınama}
+Akılı çözümde akı artarken iki iç yöndeki basıncı eşit ve kesite dik gözlemcinin yoğunluğuyla orantılı tuttuk. Yeni adayda bileşenlerin basıncını kendi durgun çerçevesinde tanımlayıp meridyen hızını bağımsız bir değişken olarak evrimleştirebiliriz. Hareketli bileşenin meridyen ve azimut gerilmeleri böylece birbirinden ayrılabilir. İlk eşik, aynı başlangıçlarda iki yoğunluğun işaretini ve sonlu bir durgun çerçeveyi koruyarak mevcut deneme süresini aşmaktır. Ardından birbirini izleyen dış ölçek tepelerinde iç profiller ile eşlenik hızlar birlikte karşılaştırılmalıdır.
+
+\bo{\textbf{Makaleye önerilen ifade.} Seçilen basınç kuralıyla dış ölçeğin yeniden genişlediğini ve başlangıç değerine çok yaklaştığını bulduk. Aynı anda iç alan profilleri ve hızlar başlangıç durumundan ayrılıyordu. Dış ölçeğin geri dönüşü, altı boyutlu yörüngenin kapandığını tek başına göstermiyor.}
+\end{document}
