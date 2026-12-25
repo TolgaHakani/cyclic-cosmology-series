@@ -1,0 +1,18 @@
+=== donus 2600
+rastgele 0.005       olcek max ilk/son ceyrek 2.13e-04 2.13e-04 | en buyuk frekans kaymasi 2.3e-09 (kip 12) | baskin kip genlik degisimi en buyuk 0.0% | burulma: olculen-ongoru goreli 0.009, olculen en buyuk 5.55e-07
+rastgele 0.02        olcek max ilk/son ceyrek 6.50e-05 6.39e-05 | en buyuk frekans kaymasi 7.8e-06 (kip 15) | baskin kip genlik degisimi en buyuk 0.3% | burulma: olculen-ongoru goreli 0.650, olculen en buyuk 8.19e-06
+rastgele 0.05        olcek max ilk/son ceyrek 4.23e-04 4.23e-04 | en buyuk frekans kaymasi 1.4e-07 (kip 12) | baskin kip genlik degisimi en buyuk 0.0% | burulma: olculen-ongoru goreli 0.000, olculen en buyuk 1.16e-05
+rastgele 0.05        olcek max ilk/son ceyrek 2.84e-04 2.86e-04 | en buyuk frekans kaymasi 1.9e-07 (kip 11) | baskin kip genlik degisimi en buyuk 0.0% | burulma: olculen-ongoru goreli 0.012, olculen en buyuk 1.31e-05
+rastgele 0.1         olcek max ilk/son ceyrek 6.38e-04 6.44e-04 | en buyuk frekans kaymasi 2.7e-06 (kip 11) | baskin kip genlik degisimi en buyuk 0.1% | burulma: olculen-ongoru goreli 0.035, olculen en buyuk 1.69e-05
+rastgele 0.1         olcek max ilk/son ceyrek 8.50e-05 8.56e-05 | en buyuk frekans kaymasi 8.0e-05 (kip 16) | baskin kip genlik degisimi en buyuk 5.1% | burulma: olculen-ongoru goreli 0.750, olculen en buyuk 5.01e-05
+rastgele 0.2         olcek max ilk/son ceyrek 7.32e-04 7.39e-04 | en buyuk frekans kaymasi 1.5e-06 (kip 12) | baskin kip genlik degisimi en buyuk 0.0% | burulma: olculen-ongoru goreli 0.010, olculen en buyuk 4.10e-05
+rastgele 0.4         olcek max ilk/son ceyrek 6.17e-04 6.02e-04 | en buyuk frekans kaymasi 4.2e-05 (kip 16) | baskin kip genlik degisimi en buyuk 0.5% | burulma: olculen-ongoru goreli 0.135, olculen en buyuk 1.04e-04
+=== donus 2600
+10,13,15,29 0.05     olcek max ilk/son ceyrek 2.68e-05 2.67e-05 | en buyuk frekans kaymasi 5.6e-07 (kip 10) | baskin kip genlik degisimi en buyuk 0.2% | burulma: olculen-ongoru goreli 0.033, olculen en buyuk 1.80e-05
+10,13,15,29 0.2      olcek max ilk/son ceyrek 7.95e-05 7.93e-05 | en buyuk frekans kaymasi 1.0e-05 (kip 10) | baskin kip genlik degisimi en buyuk 3.6% | burulma: olculen-ongoru goreli 0.093, olculen en buyuk 7.57e-05
+7,9,16 0.05          olcek max ilk/son ceyrek 3.35e-05 3.35e-05 | en buyuk frekans kaymasi 4.6e-09 (kip 16) | baskin kip genlik degisimi en buyuk 0.0% | burulma: olculen-ongoru goreli 0.002, olculen en buyuk 1.29e-05
+7,9,16 0.2           olcek max ilk/son ceyrek 7.87e-05 7.92e-05 | en buyuk frekans kaymasi 2.9e-08 (kip 16) | baskin kip genlik degisimi en buyuk 0.0% | burulma: olculen-ongoru goreli 0.001, olculen en buyuk 5.19e-05
+guclu yedi 0.05      olcek max ilk/son ceyrek 3.43e-05 3.40e-05 | en buyuk frekans kaymasi 4.8e-05 (kip 25) | baskin kip genlik degisimi en buyuk 5.5% | burulma: olculen-ongoru goreli 0.855, olculen en buyuk 4.90e-05
+guclu yedi 0.2       olcek max ilk/son ceyrek 5.93e-05 5.79e-05 | en buyuk frekans kaymasi 1.8e-04 (kip 25) | baskin kip genlik degisimi en buyuk 6.6% | burulma: olculen-ongoru goreli 0.574, olculen en buyuk 2.16e-04
+15,18,28,29,30 0.05  olcek max ilk/son ceyrek 3.47e-05 3.46e-05 | en buyuk frekans kaymasi 7.3e-06 (kip 15) | baskin kip genlik degisimi en buyuk 1.9% | burulma: olculen-ongoru goreli 1.777, olculen en buyuk 7.69e-06
+15,18,28,29,30 0.2   olcek max ilk/son ceyrek 5.00e-05 5.03e-05 | en buyuk frekans kaymasi 6.1e-05 (kip 28) | baskin kip genlik degisimi en buyuk 8.3% | burulma: olculen-ongoru goreli 0.598, olculen en buyuk 8.05e-05
